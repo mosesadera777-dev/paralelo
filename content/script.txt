@@ -1,0 +1,9 @@
+# Letters. "lang = letter:sound ..."   The example word is found automatically in the lessons.
+en = th:θ/ð sh:ʃ ch:tʃ w:w j:dʒ r:ɹ ee:iː oo:uː a:æ i:ɪ u:ʌ ou:aʊ ng:ŋ igh:aɪ
+ru = а:a б:b в:v г:g д:d е:ye ё:yo ж:zh з:z и:i й:y к:k л:l м:m н:n о:o п:p р:r с:s т:t у:u ф:f х:kh ц:ts ч:ch ш:sh щ:shch ъ:– ы:y ь:’ э:e ю:yu я:ya
+es = ñ:ɲ ll:ʝ j:x ch:tʃ rr:r r:ɾ z:θ/s qu:k gu:ɡ h:– b:b v:b á:a é:e í:i ó:o ú:u
+fr = é:e è:ɛ ê:ɛ ou:u u:y eu:ø œ:œ on:ɔ̃ an:ɑ̃ in:ɛ̃ oi:wa ch:ʃ j:ʒ gn:ɲ r:ʁ ç:s
+de = ä:ɛ ö:ø ü:y ß:s ch:ç/x sch:ʃ ei:aɪ ie:iː eu:ɔʏ au:aʊ z:ts w:v v:f j:j sp:ʃp st:ʃt
+zh = 人:rén 大:dà 小:xiǎo 水:shuǐ 火:huǒ 山:shān 月:yuè 日:rì 木:mù 女:nǚ 子:zǐ 口:kǒu 一:yī 二:èr 三:sān 十:shí
+ar = ا:ā ب:b ت:t ث:th ج:j ح:ḥ خ:kh د:d ذ:dh ر:r ز:z س:s ش:sh ص:ṣ ض:ḍ ط:ṭ ظ:ẓ ع:ʿ غ:gh ف:f ق:q ك:k ل:l م:m ن:n ه:h و:w/ū ي:y/ī
+pt = ã:ɐ̃ õ:õ ç:s lh:ʎ nh:ɲ ch:ʃ j:ʒ rr:h r:ɾ x:ʃ é:ɛ ê:e ó:ɔ ô:o ão:ɐ̃w

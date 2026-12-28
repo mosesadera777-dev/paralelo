@@ -1,0 +1,7 @@
+{
+  // The site is only files, so there is no Worker code and nothing to build.
+  // Put it online: npx wrangler deploy        Files that stay private: .assetsignore
+  "name": "paralelo",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "." }
+}
