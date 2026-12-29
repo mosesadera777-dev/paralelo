@@ -173,7 +173,7 @@ def verb_names():
     return out
 VERBS = verb_names()
 # Russian words that stand alone in a rule and could be stressed in two ways: the one that is meant
-RU_WORD = {x.replace('\u0301', ''): x for x in 'писа́ть лю́бим лю́бите часа́ семью́ дру́гом выходи́ть со́рок сорока́ пятью́ пора́ оди́н одна́ одно́ ху́же ве́чером у́тром ле́том то́лько ка́саться'.replace('ка́саться', 'каса́ться').split()}
+RU_WORD = {x.replace('\u0301', ''): x for x in 'писа́ть лю́бим лю́бите часа́ семью́ дру́гом выходи́ть со́рок сорока́ пятью́ пора́ оди́н одна́ одно́ ху́же ве́чером у́тром ле́том то́лько каса́ться пере-'.split()}
 SAID = {l: {} for l in SCRIPT}                                              # pronunciations written in the file: *بيت=bayt* or a table cell بيت=bayt
 def given(x, l):
     def keep(a, b): SAID[l][a.replace('*', '').strip()] = b.strip(); return a
@@ -181,7 +181,7 @@ def given(x, l):
     return re.sub(r'(?<=[-|>] )([^=|>]+)=([^=|>]+?)(?= \| | > |$)', lambda m: keep(m[1], m[2]) if SCRIPT[l].search(m[1]) else m[0], x) if x[:2] in ('- ', '! ') else x
 def sayings(B, l):
     """data/<new>/say.json: how the examples inside the rules sound {phrase: pinyin, stress marks or Latin letters}"""
-    pron, bad = B['pron'], B['bad']; out = {}; d, keep = B['cached'](f"say-{l}-{B['stamp']}"); has = SCRIPT[l].search; seen = set()
+    pron, bad = B['pron'], B['bad']; out = {}; d, keep = B['cached'](f"say2-{l}-{B['stamp']}"); has = SCRIPT[l].search; seen = set()
     def zh(s): return re.sub('[\u4e00-\u9fff]+', lambda m: (lambda p: p if m[0] in pron.NAMES else p[:1].lower() + p[1:])(pron.pinyin(m[0])[1]), s)
     def ru(s): return RU_WORD.get(s.strip().lower()) and s.replace(s.strip(), (s.strip()[0] if s.strip()[0].isupper() else RU_WORD[s.strip().lower()][0]) + RU_WORD[s.strip().lower()][1:]) or pron.marks(pron.accent(s))
     def say(s, lv, where):
