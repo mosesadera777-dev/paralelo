@@ -9,6 +9,7 @@ close = Close | Закрыть | Cerrar | Fermer | Schließen | 关闭 | إغل�
 levelq = Where do you want to start? | С какого уровня начнём? | ¿Desde dónde quieres empezar? | Où veux-tu commencer ? | Wo möchtest du anfangen? | 你想从哪里开始？ | من أين تريد أن تبدأ؟ | De onde você quer começar?
 place = Take the 5-question test | Пройти тест из 5 вопросов | Hacer la prueba de 5 preguntas | Faire le test en 5 questions | Den Test mit 5 Fragen machen | 做5道题的分级测试 | أجرِ اختبارًا من 5 أسئلة | Fazer o teste de 5 perguntas
 placeres = Start at {x}. You can change it at any time. | Начните с {x}. Уровень можно изменить в любой момент. | Empieza en {x}. Puedes cambiarlo cuando quieras. | Commence en {x}. Tu peux changer à tout moment. | Fang bei {x} an. Du kannst das jederzeit ändern. | 从{x}开始。你可以随时更改。 | ابدأ من {x}. يمكنك تغييره في أي وقت. | Comece no {x}. Você pode mudar quando quiser.
+begin = Start | Начать | Empezar | Commencer | Los geht's | 开始 | ابدأ | Começar
 start = Start learning | Начать учиться | Empezar a aprender | Commencer | Loslernen | 开始学习 | ابدأ التعلم | Começar a aprender
 A1 = Beginner | Начальный | Principiante | Débutant | Anfänger | 入门 | مبتدئ | Iniciante
 A2 = Elementary | Элементарный | Elemental | Élémentaire | Grundlagen | 初级 | أساسي | Básico

@@ -1,7 +1,7 @@
 // Exercises. The first half writes questions from lessons, words, verbs and grammar points; the second half plays them.
 // Kinds: choose (meaning), pick (the right words), listen, gap, build (word order), match (pairs), type (write it), tf (true or false).
 import { state, course, verbAnswer } from './store.js';
-import { t, T, K, words, links, items, joiner, trim, plain, first, target, map, wordInfo, wordsOf, units, LEVELS } from './content.js';
+import { t, T, K, words, links, items, joiner, trim, plain, first, target, map, wordInfo, wordsOf, drillable, units, LEVELS } from './content.js';
 import { $, $$, esc, tt, kt, btn, icon, play, duo, phon } from './ui.js';
 import { gsap, Flip, right, wrong, mood } from './motion.js';
 import { hush, distance } from './voice.js';
@@ -73,7 +73,7 @@ export function ruleGap(g, [ref, from, to]) {
 const tryMany = (list, f) => { for (const x of shuffle(list)) { const q = f(x); if (q) return q; } return null; };
 const refs = (list, kinds) => list.filter(x => kinds.includes(x[0])).map(x => x[1]);
 /** the words of a text that are in the dictionary, longest words first */
-const textWords = list => uniq(list.flatMap(r => links(r).flatMap(x => unpack(x)).filter(p => p.row >= 0 && 'nad'.includes(p.pos)).map(p => 10000 + p.row)));
+const textWords = list => uniq(list.flatMap(r => links(r).flatMap(x => unpack(x)).filter(p => p.row >= 0 && 'nad'.includes(p.pos)).map(p => 10000 + p.row).filter(drillable)));
 /** ten questions for a lesson */
 export function make(id, lv) {
   const own = items(id), near = units(lv).flatMap(u => u.l).flatMap(l => items(l[0])), w = refs(own, 'w'), long = refs(own, 'sdpfix'.split('')), all = refs(near, 'sdpfix'.split('')), s = long.length ? long : all, claims = own.filter(x => x[0] === 'q');

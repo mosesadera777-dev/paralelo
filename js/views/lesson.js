@@ -1,7 +1,7 @@
 // One step of a unit. The number in the address says which: a1-greet (a lesson), g: grammar, v: verbs, s: sounds, w: writing, t: unit test, x: level exam.
 import { state, finish } from '../store.js';
-import { t, T, K, items, needLevel, need, units, unitOf, unitGrammar, pairFile, pairData, map, plain, target, words, wordInfo, POS, trim } from '../content.js';
-import { $, $$, esc, tt, kt, btn, icon, pair, freePair, tools, play, toast, phon } from '../ui.js';
+import { t, T, K, items, needLevel, needRefs, need, units, unitOf, unitGrammar, pairFile, pairData, map, plain, target, words, wordInfo, POS, trim } from '../content.js';
+import { $, $$, esc, tt, kt, btn, icon, pair, freePair, tools, play, toast, phon, rich } from '../ui.js';
 import { arrive, unfold, right } from '../motion.js';
 import { hush, speakAll } from '../voice.js';
 import { frame, goQuiz, quiz, done } from './frame.js';
@@ -17,7 +17,8 @@ export async function lesson(root, { go, id }) {
   const kind = { g: 'grammar', v: 'vkind', s: 'sounds', w: 'write', t: 'test', x: 'exam' }[id.match(/^([gvswtx]):/)?.[1]], rest = id.slice(2);
   await Promise.all([need('names', 'dict'), pairFile('grammar'), pairFile('sounds')]);
   const info = stepInfo(id); if (!info) { location.hash = 'path'; return; }
-  const lv = info.lv; await Promise.all([needLevel(lv), loadVerbs()]); if (!root.isConnected) return;
+  const lv = info.lv, G = kind === 'grammar' ? pairData('grammar').filter(g => g.id === rest) : kind === 'test' ? unitGrammar(unitOf(rest)) : kind === 'exam' ? pairData('grammar').filter(g => g.lv === lv) : [];
+  await Promise.all([needLevel(lv), loadVerbs(), needRefs(G.flatMap(g => (g.at || []).map(a => a[0])))]); if (!root.isConnected) return;
   const again = () => { root.replaceChildren(); VIEW[kind || info.kind](root, ctx); }, ctx = { go, id, rest, lv, info, again };
   VIEW[kind || info.kind](root, ctx); return () => hush();
 }
@@ -56,11 +57,11 @@ const VIEW = {
   },
   write(root, c) { need('talk').then(() => writing(root, c)); },
   test(root, c) {
-    const u = unitOf(c.rest), ids = u.l.map(x => x[0]), f = frame(root, { ...c, kind: 'test', name: t('unittest'), lead: `${esc(K(u.t))}. ${t('testhint')}`, body: goQuiz(t('start')) });
+    const u = unitOf(c.rest), ids = u.l.map(x => x[0]), f = frame(root, { ...c, kind: 'test', name: t('unittest'), lead: `${esc(K(u.t))}. ${t('testhint')}`, body: goQuiz(t('begin')) });
     $('[data-act=quiz]', f.body).onclick = () => quiz(f, test(ids, c.lv, 14, unitGrammar(u)), { ...c, pass: .8, retry: false });
   },
   exam(root, c) {
-    const us = levelUnits(c.lv), f = frame(root, { ...c, kind: 'exam', name: t('exam', { x: c.lv }), lead: t('examhint'), body: goQuiz(t('start')) });
+    const us = levelUnits(c.lv), f = frame(root, { ...c, kind: 'exam', name: t('exam', { x: c.lv }), lead: t('examhint'), body: goQuiz(t('begin')) });
     $('[data-act=quiz]', f.body).onclick = () => quiz(f, test(us.flatMap(u => u.l.map(x => x[0])), c.lv, 25, pairData('grammar').filter(g => g.lv === c.lv)), { ...c, pass: .8, retry: false, after: (r, score) => { if (score < .8) return false; done(f, { ...c, score, right: r.right, total: r.total, pass: .8, missed: r.missed, extra: card(c.lv, score) }); return true; } });
   },
 };
@@ -90,8 +91,6 @@ export function wirePlay(root, L, el) {
   };
 }
 // ---------- grammar ----------
-/** *words* of the new language inside an explanation */
-export const rich = s => esc(s).replace(/\*([^*]+)\*/g, (_, x) => `<bdi class="tt" lang="${target().code}">${x}</bdi>`);
 export const table = tb => `<div class="gtab"><table>${tb.h ? `<thead><tr>${tb.h.map(x => `<th scope="col">${rich(x)}</th>`).join('')}</tr></thead>` : ''}<tbody>${tb.r.map(r => `<tr>${r.map((x, i) => x[0] === '~' ? `<th ${i ? '' : 'scope="row"'}>${rich(x.slice(1))}</th>` : !/\p{L}/u.test(x) || !i && /^-/.test(x) ? `<th>${esc(x)}</th>` : `<td><button type="button" class="cell tt" lang="${target().code}" dir="${target().dir}" data-say="${esc(x.replace(/\*/g, ''))}">${esc(x).replace(/\*([^*]+)\*/g, '<mark>$1</mark>')}</button></td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 export function grammarBody(g) {
   const at = g.at || [];

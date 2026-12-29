@@ -2,7 +2,7 @@
 // The data comes from tools/gloss.py: one item per written word, e.g. "Ot1f~ams^a5+...": role, part of speech, dictionary row, form, cause.
 import { t, T, K, P, words, links, joiner, trim, plain, first, target, known, map, BIG, POS, pairFile, pairData, ruleNos } from './content.js';
 import { state } from './store.js';
-import { $, $$, esc, tt, kt, tools, btn, wire, phon, phonOf } from './ui.js';
+import { $, $$, esc, tt, kt, tools, btn, wire, phon, phonOf, rich } from './ui.js';
 import { gsap, arrive } from './motion.js';
 import * as V from './verbs/index.js';
 import { open } from './views/dialogs.js';
@@ -82,7 +82,7 @@ export async function why(ref) {
   const rules = rulesFor(ref).slice(0, 6), p = phon(ref);
   const d = open(`<div data-i="${ref}"><h2>${t('whyt')}</h2>${coloured(ref)}${p ? `<p class="ph" dir="ltr">${esc(p)}</p>` : ''}${kt(esc(K(ref)), 'wk', 'p')}${tools(text, { say: false })}</div>
     <h3>${t('wordbyword')}</h3><ul class="wbw">${w.map(row).join('')}</ul>
-    ${rules.length ? `<h3>${t('rulesat')}</h3><ul class="rules">${rules.map(g => `<li><a href="#book/grammar/${g.id}"><b>${esc(g.t)}</b><span>${esc(g.r)}</span></a></li>`).join('')}</ul>` : ''}<div class="aiw"></div>`, 'dlg-why');
+    ${rules.length ? `<h3>${t('rulesat')}</h3><ul class="rules">${rules.map(g => `<li><a href="#book/grammar/${g.id}"><b>${esc(g.t)}</b><span>${rich(g.r)}</span></a></li>`).join('')}</ul>` : ''}<div class="aiw"></div>`, 'dlg-why');
   wire(d); arrive($$('.wbw li', d)); $$('.rules a', d).forEach(a => a.addEventListener('click', () => d.close()));
   moreFromClaude(d, text, K(ref));
 }

@@ -90,14 +90,14 @@ function drill(root, c, kind, one) {
   const f = frame(root, { kind: 'vkind', name, sw: false, back: kind === 'one' ? 'verbs/' + one : 'verbs' }), again = () => { root.replaceChildren(); drill(root, c, kind, one); };
   if (kind === 'speed') return speed(f, list, again);
   if (kind === 'tense') {
-    const E = V.engine(state.target), ts = E.tenses.filter(x => x[3] !== 'pass'); f.body.innerHTML = `<p class="tip">${t('tensepick')}</p><div class="seg wrapit">${ts.map(x => `<button type="button" data-v="${x[0]}">${tt(esc(x[1]))} <span>${x[4]}</span></button>`).join('')}</div><div class="goquiz">${btn(t('start'), 'quiz', 'sun big', 'disabled')}</div>`;
+    const E = V.engine(state.target), ts = E.tenses.filter(x => x[3] !== 'pass'); f.body.innerHTML = `<p class="tip">${t('tensepick')}</p><div class="seg wrapit">${ts.map(x => `<button type="button" data-v="${x[0]}">${tt(esc(x[1]))} <span>${x[4]}</span></button>`).join('')}</div><div class="goquiz">${btn(t('begin'), 'quiz', 'sun big', 'disabled')}</div>`;
     const on = new Set(), b = $('[data-act=quiz]', f.body); $$('.seg button', f.body).forEach(x => { x.onclick = () => { x.classList.toggle('on'); x.classList.contains('on') ? on.add(x.dataset.v) : on.delete(x.dataset.v); b.disabled = !on.size; }; }); b.onclick = () => quiz(f, verbQuestions(list, 12, { tenses: [...on] }), { go: c.go, again }); return;
   }
   quiz(f, verbQuestions(list, kind === 'one' ? 12 : 10, { irregular: kind === 'irregular', tenses: kind === 'one' ? V.engine(state.target).tenses.map(x => x[0]) : undefined }), { go: c.go, again });
 }
 /** one minute, as many right forms as possible */
 function speed(f, list, again) {
-  f.body.innerHTML = `<p class="lead">${t('speedtip')}</p><div class="goquiz">${btn(t('start'), 'go1', 'sun big')}</div>`;
+  f.body.innerHTML = `<p class="lead">${t('speedtip')}</p><div class="goquiz">${btn(t('begin'), 'go1', 'sun big')}</div>`;
   $('[data-act=go1]', f.body).onclick = () => {
     f.page.classList.add('quizzing'); let hits = 0, left = 60, qs = verbQuestions(list, 40), n = 0, over = false; f.stage.innerHTML = `<div class="race"><b class="clock">60</b><b class="hits">0</b></div><div class="rq"></div>`;
     const box = $('.rq', f.stage), clock = $('.clock', f.stage), timer = setInterval(() => { if (!f.page.isConnected) return clearInterval(timer); left--; clock.textContent = left; gsap.set(f.bar, { width: (60 - left) / .6 + '%' }); if (left <= 10) gsap.fromTo(clock, { scale: 1.3 }, { scale: 1, duration: .4 }); if (left <= 0) { clearInterval(timer); end(); } }, 1000);

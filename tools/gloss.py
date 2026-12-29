@@ -225,8 +225,12 @@ def run(G):
                     for t in got:
                         if id(t) not in best or score > best[id(t)][0]: best[id(t)] = (score, e, got)
                 for t in tk[l]:
-                    if t.pos in '.N' or not re.search(r'\w', t.text): continue
-                    total[l] += 1; b = best.get(id(t))
+                    if t.pos == '.' or not re.search(r'\w', t.text): continue
+                    b = best.get(id(t))
+                    if t.pos == 'N':
+                        if not b or b[1] < 0 or votes[b[1]] < 4 or rows[b[1]][3] == 'N': continue
+                        t.pos = rows[b[1]][3] if rows[b[1]][3] in 'nadi' else 'i' if rows[b[1]][3] == 'e' else t.pos
+                    total[l] += 1
                     if l == 'de' and t.a and t.text in ('Sie', 'Ihnen') and S[l][t.a - 2] not in '.!?„' and POLITE is not None: b = (0, POLITE, [t])
                     if b: t.ref = b[1]; hit[l] += 1
                     else: miss[l][(t.lem, t.pos)] += 1

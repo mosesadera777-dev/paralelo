@@ -19,6 +19,10 @@ CLAUSE = set('root ccomp xcomp advcl relcl acl acl:relcl conj cj oc rc re parata
 WHO = {('1', 's'): '1s', ('2', 's'): '2s', ('3', 's'): '3', ('1', 'p'): '1p', ('2', 'p'): '2p', ('3', 'p'): '3p'}
 QW = {'en': 'who whom whose what which where when why how', 'ru': 'кто что какой где куда откуда когда почему зачем как сколько чей', 'es': 'quién qué cuál dónde adónde cuándo cómo cuánto', 'fr': "qui que quoi quel où quand pourquoi comment combien lequel qu' quelle quels quelles", 'de': 'wer was welcher wo wohin woher wann warum wie wieso wessen wen wem welche', 'pt': 'quem que qual onde aonde quando como quanto', 'zh': '谁 什么 哪 哪个 哪里 哪儿 什么时候 为什么 怎么 怎么样 多少 几 几点 多久 哪些', 'ar': 'من ما ماذا أين متى لماذا كيف كم أي هل'}
 QW = {l: set(x.split()) for l, x in QW.items()}
+TIME = {'es': 'mañana tarde noche día semana mes año lunes martes miércoles jueves viernes sábado domingo hora vez fin', 'fr': 'matin soir midi après-midi nuit jour semaine mois an année lundi mardi mercredi jeudi vendredi samedi dimanche heure fois week-end fin',
+        'pt': 'manhã tarde noite dia semana mês ano segunda terça quarta quinta sexta sábado domingo hora vez fim', 'de': 'morgen abend nacht tag woche monat jahr montag dienstag mittwoch donnerstag freitag samstag sonntag stunde mal wochenende',
+        'en': 'morning evening afternoon night day week month year monday tuesday wednesday thursday friday saturday sunday hour time weekend', 'ru': 'утро вечер ночь день неделя месяц год час раз минута'}
+TIME = {l: set(x.split()) for l, x in TIME.items()}
 _table = {}
 def table(l):
     if l not in _table: p = CACHE / f'forms.{l}.json'; _table[l] = json.loads(p.read_text('utf-8')) if p.exists() else {}
@@ -38,7 +42,9 @@ def roles(l, toks, s):
     def verbal(t): return t.pos == 'v' or t.dep == 'root'
     def role(t, depth=0):
         d, h = t.dep, head(t)
-        if t.pos == '.' : return ''
+        if t.pos == '.' or t.pos == 'i': return ''
+        kid = [x for x in T if x is not t and HEAD.get(id(x)) is t and (x.dep in ('case', 'mark') or x.pos == 'r')]
+        if d in ('nmod', 'appos', 'dep', 'xcomp', 'flat', 'fixed') and t.pos in 'nN' and not kid and t.lem in TIME[l]: return 'A'
         if t.lem in QW[l] and question and (t.f.get('PronType') != 'Rel') and t.pos in 'pdtqcx?a' and d not in ('mark', 'cp'): return 'Q'
         if d in ('neg', 'ng') or low(t.text) in ('не', 'ne', "n'", 'not', "n't", 'nicht', '不', '没', '别') or l == 'fr' and low(t.text) == 'pas' or l in ('es', 'pt') and low(t.text) in ('no', 'não') and h is not t and d == 'advmod': return 'N'
         if d in ('cc', 'mark', 'cp', 'cd', 'cm', 'ju', 'preconj') and t.pos in 'cxdr?' and low(t.text) not in ('zu', 'to', 'à', 'de', 'a'): return 'L'
@@ -54,6 +60,8 @@ def roles(l, toks, s):
             if r == 'O' and l == 'de' and h.lem in ('heißen', 'sein', 'bleiben', 'werden'): r = 'C'
             if r == 'O' and l == 'fr' and d == 'obl:arg' and t.pos in 'nN' and any(HEAD.get(id(x)) is t and x.dep == 'case' and x.lem in ('en', 'dans', 'chez', 'sur', 'sous', 'avec') for x in T): r = 'A'
             return r
+        if h.pos == 'v' and t.pos in 'nNpP' and d in ('nmod', 'xcomp', 'dep', 'ccomp', 'fixed', 'flat', 'appos', 'punct', 'compound', 'advcl', 'acl', 'amod'):
+            return 'O' if not kid or l == 'fr' and all(low(x.text) in ('de', "d'", 'du', 'des') for x in kid) else 'A'
         if d == 'mnr' or d in ('acl', 'relcl', 'rc') and t.pos != 'v': return role(h, depth + 1) if depth < 9 else 'A'
         return role(h, depth + 1) if depth < 9 else ''
     for t in T: t.role = role(t)

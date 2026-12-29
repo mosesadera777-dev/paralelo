@@ -110,7 +110,12 @@ const endsW = (b, k) => { const D = { I: ['I', 'Iنa~', 'iيAنi~', 'Uنa~', 'I�
 const pre = (x, k) => { const o = {}; for (const m in x) o[m] = x[m].map((s, i) => fix(PR[i] + s)); return o; };
 
 const cache = {};
+/** "to have" is said with لدى (at) and an ending for the person; the time is shown by كان */
+const LADA = ['لَدَيَّ', 'لَدَيْكَ', 'لَدَيْكِ', 'لَدَيْهِ', 'لَدَيْهَا', 'لَدَيْكُمَا', 'لَدَيْهِمَا', 'لَدَيْهِمَا', 'لَدَيْنَا', 'لَدَيْكُمْ', 'لَدَيْكُنَّ', 'لَدَيْهِمْ', 'لَدَيْهِنَّ'], LADAR = ['ladayya', 'ladayka', 'ladayki', 'ladayhi', 'ladayhā', 'ladaykumā', 'ladayhimā', 'ladayhimā', 'ladaynā', 'ladaykum', 'ladaykunna', 'ladayhim', 'ladayhinna'];
+const LADAT = { past: ['كَانَ', 'kāna'], pres: null, fut: ['سَيَكُونُ', 'sa-yakūnu'], subj: ['يَكُونَ', 'yakūna'], juss: ['يَكُنْ', 'yakun'] };
+function lada1() { const t = {}, tr = {}; for (const k in LADAT) { const h = LADAT[k]; t[k] = LADA.map(x => h ? `${h[0]} ${x}` : x); tr[k] = LADAR.map(x => h ? `${h[1]} ${x}` : x); } return { base: 'لدى', refl: false, t, tr, tok: {}, inf: 'لَدَى', infr: 'ladā', parts: ['لَدَى'], partsr: ['ladā'], root: '', form: 0, code: '', irr: true, why: 'lada', guess: false, known: true }; }
 export function conj(text) {
+  if (/^\s*ل\u064E?د\u064E?ى(\s|$)/.test(text)) return cache['لدى'] ||= lada1();
   const kn = norm(text), pasv = /^\s*[\u0621-\u064A]\u064F/.test(text), k0 = kn && (pasv ? kn + ' *' : kn); if (!k0) return null; if (cache[k0]) return cache[k0]; const [w0, ...ex] = kn.split(' '); let code = /^(aa|ai|au|ia|ii|uu)$/.test(ex[0]) ? ex.shift() : '', masdar = ex[0] || '';
   let word = w0; if (!code && !masdar && F2.has(w0) && !VOW[w0]) word = w0.slice(0, 2) + 'ّ' + w0.slice(2);
   const laysa = word === 'ليس', r = laysa ? { form: 1, F: 'ل', E: 'ي', L: 'س', code: 'ai', known: true } : parse(word, code); if (!r) return null;

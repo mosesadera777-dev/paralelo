@@ -115,6 +115,8 @@ export async function sayIt(button, text, box) {
 }
 
 /** One listener per screen handles the buttons that look the same everywhere. */
+/** *words* of the new language inside an explanation */
+export const rich = s => esc(s).replace(/\*([^*]+)\*/g, (_, x) => `<bdi class="tt" lang="${target().code}">${x}</bdi>`);
 export function wire(root) {
   root.addEventListener('click', async e => {
     const b = e.target.closest('[data-act]'), wd = e.target.closest('.wd'), veil = e.target.closest('.veil');

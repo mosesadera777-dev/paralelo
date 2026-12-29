@@ -1,6 +1,6 @@
 // The reference book: dictionary by theme and level, my words with export, the whole grammar, sounds and writing, words that go together.
 import { state, course, learn, masteredVerbs, strength, day, inBank } from '../store.js';
-import { t, T, K, map, LEVELS, need, needLevel, pairFile, pairData, BIG, plain, target, known } from '../content.js';
+import { t, T, K, map, LEVELS, need, needLevel, needRefs, pairFile, pairData, BIG, plain, target, known } from '../content.js';
 import { $, $$, esc, tt, kt, btn, icon, saveFile, toast, wire, phon, freePair, switches } from '../ui.js';
 import { right } from '../motion.js';
 import { frame, quiz, goQuiz } from './frame.js';
@@ -54,11 +54,11 @@ const SHOW = {
   },
 };
 async function grammarPage(root, id, go) {
-  const G = pairData('grammar'), n = G.findIndex(x => x.id === id), g = G[n]; if (!g) { location.hash = 'book/grammar'; return; } await needLevel(...new Set((g.at || []).map(a => map.chunks[a[0] / BIG | 0]).filter(x => LEVELS.includes(x)))); if (!root.isConnected) return;
+  const G = pairData('grammar'), n = G.findIndex(x => x.id === id), g = G[n]; if (!g) { location.hash = 'book/grammar'; return; } await needRefs((g.at || []).map(a => a[0])); if (!root.isConnected) return;
   const f = frame(root, { kind: 'grammar', lv: g.lv, own: g.own, name: g.t, back: 'book/grammar', body: `${grammarBody(g)}${goQuiz()}<nav class="prevnext">${G[n - 1] ? `<a class="link" href="#book/grammar/${G[n - 1].id}">${icon.back}${esc(G[n - 1].t)}</a>` : '<span></span>'}${G[n + 1] ? `<a class="link" href="#book/grammar/${G[n + 1].id}">${esc(G[n + 1].t)}${icon.more}</a>` : ''}</nav>` }); wireGrammar(f.body);
   const qs = grammarQuiz(g, g.lv), b = $('[data-act=quiz]', f.body); if (qs.length < 3) b.remove(); else b.onclick = () => quiz(f, qs, { id: 'g:' + g.id, go });
 }
-function soundsPage(root, id, go) {
-  const s = pairData('sounds').find(x => x.id === id); if (!s) { location.hash = 'book/sounds'; return; } const f = frame(root, { kind: 'sounds', lv: 'A1', name: s.t, back: 'book/sounds', body: soundsBody(s) + goQuiz() }); wireSounds(f.body);
+async function soundsPage(root, id, go) {
+  const s = pairData('sounds').find(x => x.id === id); if (!s) { location.hash = 'book/sounds'; return; } await needLevel('A1'); if (!root.isConnected) return; const f = frame(root, { kind: 'sounds', lv: 'A1', name: s.t, back: 'book/sounds', body: soundsBody(s) + goQuiz() }); wireSounds(f.body);
   const qs = letterDrill(s), b = $('[data-act=quiz]', f.body); if (qs.length < 3) b.remove(); else b.onclick = () => quiz(f, qs, { id: 's:' + s.id, go });
 }
