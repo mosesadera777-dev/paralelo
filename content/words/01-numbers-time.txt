@@ -1,0 +1,83 @@
+# Words by theme. Format: content/README.md
+
+== numbers A1 | Numbers | Числа | Los números | Les nombres | Zahlen | 数字 | الأعداد | Os números
++ zero one two three four five six seven eight nine ten twenty one-hundred one-thousand half whole
+m eleven | одиннадцать | once | onze | elf | 十一 | أحد عشر | onze || aḥad ʿashar
+m twelve | двенадцать | doce | douze | zwölf | 十二 | اثنا عشر | doze || ithnā ʿashar
+m thirteen | тринадцать | trece | treize | dreizehn | 十三 | ثلاثة عشر | treze || thalāthat ʿashar
+m fourteen | четырнадцать | catorce | quatorze | vierzehn | 十四 | أربعة عشر | catorze || arbaʿat ʿashar
+m fifteen | пятнадцать | quince | quinze | fünfzehn | 十五 | خمسة عشر | quinze || khamsat ʿashar
+m sixteen | шестнадцать | dieciséis | seize | sechzehn | 十六 | ستة عشر | dezesseis || sittat ʿashar
+m seventeen | семнадцать | diecisiete | dix-sept | siebzehn | 十七 | سبعة عشر | dezessete || sabʿat ʿashar
+m eighteen | восемнадцать | dieciocho | dix-huit | achtzehn | 十八 | ثمانية عشر | dezoito || thamāniyat ʿashar
+m nineteen | девятнадцать | diecinueve | dix-neuf | neunzehn | 十九 | تسعة عشر | dezenove || tisʿat ʿashar
+m twenty-one | двадцать один | veintiuno | vingt et un | einundzwanzig | 二十一 | واحد وعشرون | vinte e um || wāḥid wa-ʿishrūn
+m thirty | тридцать | treinta | trente | dreißig | 三十 | ثلاثون | trinta || thalāthūn
+m forty | сорок | cuarenta | quarante | vierzig | 四十 | أربعون | quarenta || arbaʿūn
+m fifty | пятьдесят | cincuenta | cinquante | fünfzig | 五十 | خمسون | cinquenta || khamsūn
+m sixty | шестьдесят | sesenta | soixante | sechzig | 六十 | ستون | sessenta || sittūn
+m seventy | семьдесят | setenta | soixante-dix | siebzig | 七十 | سبعون | setenta || sabʿūn
+m eighty | восемьдесят | ochenta | quatre-vingts | achtzig | 八十 | ثمانون | oitenta || thamānūn
+m ninety | девяносто | noventa | quatre-vingt-dix | neunzig | 九十 | تسعون | noventa || tisʿūn
+m A2 two hundred | двести | doscientos | deux cents | zweihundert | 两百 | مئتان | duzentos || miʾatān
+m A2 a million | миллион | un millón | un million | eine Million | 一百万 | مليون | um milhão || milyūn
+m B1 a billion | миллиард | mil millones | un milliard | eine Milliarde | 十亿 | مليار | um bilhão
+a first | первый | primero | premier | erste | 第一 | الأول | primeiro || al-awwal
+a second | второй | segundo | deuxième | zweite | 第二 | الثاني | segundo || ath-thānī
+a third | третий | tercero | troisième | dritte | 第三 | الثالث | terceiro || ath-thālith
+a A2 fourth | четвёртый | cuarto | quatrième | vierte | 第四 | الرابع | quarto || ar-rābiʿ
+a A2 fifth | пятый | quinto | cinquième | fünfte | 第五 | الخامس | quinto || al-khāmis
+a A2 tenth | десятый | décimo | dixième | zehnte | 第十 | العاشر | décimo || al-ʿāshir
+a last | последний | último | dernier | letzte | 最后的 | الأخير | último || al-akhīr
+n A2 the quarter | четверть | el cuarto | le quart | das Viertel | 四分之一 | الربع | o quarto (1/4) || ar-rubʿ
+n A2 the third part | треть | el tercio | le tiers | das Drittel | 三分之一 | الثلث | o terço || ath-thulth
+n A2 the pair | пара | el par | la paire | das Paar | 一双 | الزوج | o par || az-zawj
+n A2 the dozen | дюжина | la docena | la douzaine | das Dutzend | 一打 | الدزينة | a dúzia || ad-dazīna
+n B1 the percentage | процент | el porcentaje | le pourcentage | der Prozentsatz | 百分比 | النسبة المئوية | a porcentagem
+n B1 the amount | количество, сумма | la cantidad | la quantité, le montant | die Menge, der Betrag | 数量 | الكمية | a quantidade
+n B1 the sum | сумма | la suma | la somme | die Summe | 总和 | المجموع | a soma
+d A2 once | один раз, однажды | una vez | une fois | einmal | 一次 | مرة | uma vez || marra
+d A2 twice | дважды | dos veces | deux fois | zweimal | 两次 | مرتين | duas vezes || marratayn
+n A2 the time, occasion | раз | la vez | la fois | das Mal | 次 | المرة | a vez || al-marra
+
+== time A1 | Days, months, hours | Дни, месяцы, часы | Días, meses, horas | Jours, mois, heures | Tage, Monate, Stunden | 日期和时间 | الأيام والشهور والساعات | Dias, meses, horas
++ monday tuesday wednesday thursday friday saturday sunday today tomorrow yesterday week month hour minute day year morning afternoon evening night now weekend spring summer autumn winter past future
+n January | январь | enero | janvier | Januar | 一月 | يناير | janeiro || yanāyir
+n February | февраль | febrero | février | Februar | 二月 | فبراير | fevereiro || fabrāyir
+n March | март | marzo | mars | März | 三月 | مارس | março || māris
+n April | апрель | abril | avril | April | 四月 | أبريل | abril || abrīl
+n May | май | mayo | mai | Mai | 五月 | مايو | maio || māyū
+n June | июнь | junio | juin | Juni | 六月 | يونيو | junho || yūnyū
+n July | июль | julio | juillet | Juli | 七月 | يوليو | julho || yūlyū
+n August | август | agosto | août | August | 八月 | أغسطس | agosto || aghusṭus
+n September | сентябрь | septiembre | septembre | September | 九月 | سبتمبر | setembro || sibtambar
+n October | октябрь | octubre | octobre | Oktober | 十月 | أكتوبر | outubro || uktūbar
+n November | ноябрь | noviembre | novembre | November | 十一月 | نوفمبر | novembro || nūfambar
+n December | декабрь | diciembre | décembre | Dezember | 十二月 | ديسمبر | dezembro || dīsambar
+n time | время | el tiempo | le temps | die Zeit | 时间 | الوقت | o tempo || al-waqt
+n the second (of time) | секунда | el segundo | la seconde | die Sekunde | 秒 | الثانية | o segundo || ath-thāniya
+n the date | число, дата | la fecha | la date | das Datum | 日期 | التاريخ | a data || at-tārīkh
+n the clock | часы | el reloj | l'horloge | die Uhr | 钟 | الساعة | o relógio || as-sāʿa
+d o'clock | час, часа, часов | en punto | heure, heures | Uhr | 点钟 | الساعة | horas || as-sāʿa
+n A2 the wristwatch | наручные часы | el reloj de pulsera | la montre | die Armbanduhr | 手表 | ساعة اليد | o relógio de pulso || sāʿat al-yad
+n A2 the alarm clock | будильник | el despertador | le réveil | der Wecker | 闹钟 | المنبه | o despertador || al-munabbih
+n A2 the calendar | календарь | el calendario | le calendrier | der Kalender | 日历 | التقويم | o calendário || at-taqwīm
+n A2 the season | время года | la estación | la saison | die Jahreszeit | 季节 | الفصل | a estação || al-faṣl
+n A2 noon | полдень | el mediodía | midi | der Mittag | 中午 | الظهر | o meio-dia || aẓ-ẓuhr
+n A2 midnight | полночь | la medianoche | minuit | die Mitternacht | 半夜 | منتصف الليل | a meia-noite || muntaṣaf al-layl
+d A2 the day after tomorrow | послезавтра | pasado mañana | après-demain | übermorgen | 后天 | بعد غد | depois de amanhã || baʿda ghad
+d A2 every day | каждый день | todos los días | tous les jours | jeden Tag | 每天 | كل يوم | todos os dias || kulla yawm
+d A2 last year | в прошлом году | el año pasado | l'année dernière | letztes Jahr | 去年 | العام الماضي | no ano passado || al-ʿām al-māḍī
+d A2 next year | в следующем году | el año que viene | l'année prochaine | nächstes Jahr | 明年 | العام القادم | no ano que vem || al-ʿām al-qādim
+d A2 this year | в этом году | este año | cette année | dieses Jahr | 今年 | هذا العام | este ano || hādhā l-ʿām
+n A2 the moment | момент, минутка | el momento | le moment | der Moment, der Augenblick | 时刻 | اللحظة | o momento || al-laḥẓa
+n A2 the beginning | начало | el principio | le début | der Anfang | 开始 | البداية | o começo || al-bidāya
+n A2 the end | конец | el final | la fin | das Ende | 结束、末尾 | النهاية | o fim || an-nihāya
+n A2 the middle | середина | la mitad, el medio | le milieu | die Mitte | 中间 | المنتصف | o meio || al-muntaṣaf
+n B1 the century | век | el siglo | le siècle | das Jahrhundert | 世纪 | القرن | o século
+n B1 the decade | десятилетие | la década | la décennie | das Jahrzehnt | 十年 | العقد | a década
+n B1 the dawn | рассвет | el amanecer | l'aube | die Morgendämmerung | 黎明 | الفجر | o amanhecer
+n B1 the sunset | закат | la puesta de sol | le coucher du soleil | der Sonnenuntergang | 日落 | غروب الشمس | o pôr do sol
+n B1 the period | период | el periodo | la période | der Zeitraum | 时期 | الفترة | o período
+n B1 the present (now) | настоящее | el presente | le présent | die Gegenwart | 现在 | الحاضر | o presente
+n B2 the era | эпоха | la época | l'époque | die Epoche | 时代 | العصر | a época

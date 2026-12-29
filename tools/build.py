@@ -86,14 +86,18 @@ for lv in LEVELS:
         if 'g' not in u: bad(u['id'], 'has no goal')
 
 # ---------- 3. more words: themes, small words, extra vocabulary, word partners ----------
-topics = []
+topics, also = [], []
 for f in [x for x in files('words') if x != 'words/zh.txt']:
     if f.endswith('chunks.txt'): continue
     for l in lines(f):
         if l.startswith('== '): h, r = head(l[3:]); tid, lv = h.split(); topics.append([tid, name(r, f)]); continue
         k, r = l.split(' ', 1); m = re.match(r'([ABC][12]) ', r)
+        if k == '+': also += [(x, tid, f) for x in r.split()]; continue                    # words of the course that belong to this theme too
         if m: r = r[3:]
         word(r, m[1] if m else lv, tid, f'{f} {tid}', '' if k == 'w' else k)
+for x, tid, f in also:
+    if x not in words: bad(f, tid, 'no such word:', x)
+    elif tid not in rows[words[x]][2]: rows[words[x]][2].append(tid)
 pairs = []                                                              # collocations: "make a mistake ~do" = not with "do"
 for l in lines('words/chunks.txt'):
     lv, r = l.split(' ', 1); c, ar = cols(r, 'chunks'); no = [x.partition(' ~')[2] for x in c]
