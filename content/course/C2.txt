@@ -7,10 +7,10 @@ goal | I can move an audience and see through a speech. | Я умею увлеч
 @ deck c2-rhetoric
 t | The art of argument | Искусство спора | El arte de argumentar | L'art d'argumenter | Die Kunst des Arguments | 论辩的艺术 | فن الجدل | A arte de argumentar
 w the nuance | нюанс | el matiz | la nuance | die Nuance | 细微差别 | الفارق الدقيق | a nuance
-w the irony | ирония | la ironía | l'ironie | die Ironie | 讽刺 | السخرية | a ironia
+w irony | ирония | la ironía | l'ironie | die Ironie | 讽刺 | السخرية | a ironia
 w the assumption | допущение | el supuesto | l'hypothèse | die Annahme | 假设 | الافتراض | o pressuposto
 w the contradiction | противоречие | la contradicción | la contradiction | der Widerspruch | 矛盾 | التناقض | a contradição
-w the wisdom | мудрость | la sabiduría | la sagesse | die Weisheit | 智慧 | الحكمة | a sabedoria
+w wisdom | мудрость | la sabiduría | la sagesse | die Weisheit | 智慧 | الحكمة | a sabedoria
 w to imply | подразумевать | insinuar | sous-entendre | andeuten | 暗示 | يلمّح | insinuar
 w to undermine | подрывать | socavar | saper | untergraben | 削弱 | يقوّض | minar
 w to acknowledge | признавать | reconocer | reconnaître | anerkennen | 承认 | يعترف | reconhecer

@@ -6,8 +6,8 @@
 goal | I can tell my life story in order and say how long things have lasted. | Я умею по порядку рассказать о своей жизни и сказать, сколько что длится. | Sé contar mi vida por orden y decir cuánto tiempo llevan las cosas. | Je sais raconter ma vie dans l'ordre et dire depuis quand les choses durent. | Ich kann meine Lebensgeschichte der Reihe nach erzählen und sagen, wie lange etwas dauert. | 我会按顺序讲自己的经历，也会说事情持续了多久。 | أستطيع أن أحكي قصة حياتي بالترتيب وأقول كم استمرت الأمور. | Sei contar a história da minha vida em ordem e dizer há quanto tempo as coisas duram.
 @ deck b1-life
 t | Stages of life | Этапы жизни | Etapas de la vida | Les étapes de la vie | Lebensabschnitte | 人生阶段 | مراحل الحياة | Fases da vida
-w the childhood | детство | la infancia | l'enfance | die Kindheit | 童年 | الطفولة | a infância
-w the youth | молодость | la juventud | la jeunesse | die Jugend | 青春 | الشباب | a juventude
+w childhood | детство | la infancia | l'enfance | die Kindheit | 童年 | الطفولة | a infância
+w youth | молодость | la juventud | la jeunesse | die Jugend | 青春 | الشباب | a juventude
 w the wedding | свадьба | la boda | le mariage | die Hochzeit | 婚礼 | حفل الزفاف | o casamento
 w the memory | воспоминание | el recuerdo | le souvenir | die Erinnerung | 回忆 | الذكرى | a lembrança
 w the event | событие | el acontecimiento | l'événement | das Ereignis | 事件 | الحدث | o acontecimento
@@ -169,9 +169,9 @@ w the tenant | жилец | el inquilino | le locataire | der Mieter | 房客 | 
 w the neighbour | сосед | el vecino | le voisin | der Nachbar | 邻居 | الجار | o vizinho
 w the deposit | залог | la fianza | la caution | die Kaution | 押金 | التأمين | o depósito
 w the balcony | балкон | el balcón | le balcon | der Balkon | 阳台 | الشرفة | a varanda
-w the furniture | мебель | los muebles | les meubles | die Möbel | 家具 | الأثاث | os móveis
+w furniture | мебель | los muebles | les meubles | die Möbel | 家具 | الأثاث | os móveis
 w the heating | отопление | la calefacción | le chauffage | die Heizung | 暖气 | التدفئة | o aquecimento
-w the electricity | электричество | la electricidad | l'électricité | der Strom | 电 | الكهرباء | a eletricidade
+w electricity | электричество | la electricidad | l'électricité | der Strom | 电 | الكهرباء | a eletricidade
 w the neighbourhood | район | el barrio | le quartier | das Viertel | 街区 | الحي | o bairro
 w the view | вид | la vista | la vue | die Aussicht | 景色 | الإطلالة | a vista
 w bright | светлый | luminoso | lumineux | hell | 明亮 | مضيء | claro
@@ -221,7 +221,7 @@ w the keyboard | клавиатура | el teclado | le clavier | die Tastatur |
 w the website | сайт | la página web | le site web | die Website | 网站 | الموقع الإلكتروني | o site
 w the programme | передача | el programa | l'émission | die Sendung | 节目 | البرنامج | o programa
 w the newspaper | газета | el periódico | le journal | die Zeitung | 报纸 | الجريدة | o jornal
-w the advertising | реклама | la publicidad | la publicité | die Werbung | 广告 | الإعلان | a publicidade
+w advertising | реклама | la publicidad | la publicité | die Werbung | 广告 | الإعلان | a publicidade
 w the button | кнопка | el botón | le bouton | der Knopf | 按钮 | الزر | o botão
 w to charge | заряжать | cargar | charger | aufladen | 充电 | يشحن | carregar
 w to install | устанавливать | instalar | installer | installieren | 安装 | يثبّت | instalar
@@ -266,15 +266,15 @@ q + Only three messages were important. | Важными были только �
 goal | I can talk about habits and what I would change. | Я умею говорить о привычках и о том, что бы я изменил. | Sé hablar de mis hábitos y de lo que cambiaría. | Je sais parler de mes habitudes et de ce que je changerais. | Ich kann über Gewohnheiten sprechen und sagen, was ich ändern würde. | 我会谈习惯，也会说想改变什么。 | أستطيع التحدث عن العادات وعمّا أودّ تغييره. | Sei falar dos meus hábitos e do que eu mudaria.
 @ deck b1-sport
 t | Sport and health | Спорт и здоровье | Deporte y salud | Sport et santé | Sport und Gesundheit | 运动与健康 | الرياضة والصحة | Esporte e saúde
-w the training | тренировка | el entrenamiento | l'entraînement | das Training | 训练 | التدريب | o treino
+w training | тренировка | el entrenamiento | l'entraînement | das Training | 训练 | التدريب | o treino
 w the team | команда | el equipo | l'équipe | die Mannschaft | 队 | الفريق | a equipe
 w the match | матч | el partido | le match | das Spiel | 比赛 | المباراة | a partida
 w the goal | гол | el gol | le but | das Tor | 进球 | الهدف | o gol
 w the habit | привычка | el hábito | l'habitude | die Gewohnheit | 习惯 | العادة | o hábito
 w the diet | питание | la alimentación | l'alimentation | die Ernährung | 饮食 | النظام الغذائي | a alimentação
 w the weight | вес | el peso | le poids | das Gewicht | 体重 | الوزن | o peso
-w the health | здоровье | la salud | la santé | die Gesundheit | 健康 | الصحة | a saúde
-w the stress | стресс | el estrés | le stress | der Stress | 压力 | الضغط النفسي | o estresse
+w health | здоровье | la salud | la santé | die Gesundheit | 健康 | الصحة | a saúde
+w stress | стресс | el estrés | le stress | der Stress | 压力 | الضغط النفسي | o estresse
 w the swimming pool | бассейн | la piscina | la piscine | das Schwimmbad | 游泳池 | المسبح | a piscina
 w strong | сильный | fuerte | fort | stark | 强壮 | قوي | forte
 w weak | слабый | débil | faible | schwach | 弱 | ضعيف | fraco
@@ -324,7 +324,7 @@ w the police | полиция | la policía | la police | die Polizei | 警察 |
 w the thief | вор | el ladrón | le voleur | der Dieb | 小偷 | اللص | o ladrão
 w the wallet | бумажник | la cartera | le portefeuille | die Brieftasche | 钱包 | المحفظة | a carteira
 w the accident | авария | el accidente | l'accident | der Unfall | 事故 | الحادث | o acidente
-w the insurance | страховка | el seguro | l'assurance | die Versicherung | 保险 | التأمين | o seguro
+w insurance | страховка | el seguro | l'assurance | die Versicherung | 保险 | التأمين | o seguro
 w the mistake | ошибка | el error | l'erreur | der Fehler | 错误 | الخطأ | o erro
 w the receipt | чек | el recibo | le reçu | der Kassenbon | 收据 | الإيصال | o recibo
 w the refund | возврат денег | el reembolso | le remboursement | die Rückerstattung | 退款 | استرداد المال | o reembolso
@@ -380,9 +380,9 @@ w the fireworks | фейерверк | los fuegos artificiales | le feu d'artifi
 w the custom | обычай | la costumbre | la coutume | der Brauch | 习俗 | العُرف | o costume
 w the guest | гость | el invitado | l'invité | der Gast | 客人 | الضيف | o convidado
 w the host | хозяин | el anfitrión | l'hôte | der Gastgeber | 主人 | المضيف | o anfitrião
-w the luck | удача | la suerte | la chance | das Glück | 运气 | الحظ | a sorte
+w luck | удача | la suerte | la chance | das Glück | 运气 | الحظ | a sorte
 w the wish | желание | el deseo | le vœu | der Wunsch | 愿望 | الأمنية | o desejo
-w the religion | религия | la religión | la religion | die Religion | 宗教 | الدين | a religião
+w religion | религия | la religión | la religion | die Religion | 宗教 | الدين | a religião
 w polite | вежливый | educado | poli | höflich | 有礼貌 | مهذب | educado
 w to celebrate | праздновать | celebrar | fêter | feiern | 庆祝 | يحتفل | comemorar
 w to congratulate | поздравлять | felicitar | féliciter | gratulieren | 祝贺 | يهنئ | parabenizar

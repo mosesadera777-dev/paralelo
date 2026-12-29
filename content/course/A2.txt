@@ -114,7 +114,7 @@ w the back | спина | la espalda | le dos | der Rücken | 背 | الظهر |
 w the tooth | зуб | el diente | la dent | der Zahn | 牙齿 | السن | o dente || as-sinn
 w the fever | температура | la fiebre | la fièvre | das Fieber | 发烧 | الحمى | a febre || al-ḥummā
 w the pain | боль | el dolor | la douleur | der Schmerz | 疼痛 | الألم | a dor || al-alam
-w the medicine | лекарство | la medicina | le médicament | das Medikament | 药 | الدواء | o remédio || ad-dawāʾ
+w medicine | лекарство | la medicina | le médicament | das Medikament | 药 | الدواء | o remédio || ad-dawāʾ
 w the pharmacy | аптека | la farmacia | la pharmacie | die Apotheke | 药店 | الصيدلية | a farmácia || aṣ-ṣaydaliyya
 w ill | больной | enfermo | malade | krank | 生病的 | مريض | doente || marīḍ
 w healthy | здоровый | sano | en bonne santé | gesund | 健康的 | سليم | saudável || salīm
@@ -159,11 +159,11 @@ w the piece | кусок | el trozo | le morceau | das Stück | 块 | القطع
 w the potato | картофель | la patata | la pomme de terre | die Kartoffel | 土豆 | البطاطس | a batata || al-baṭāṭis
 w the onion | лук | la cebolla | l'oignon | die Zwiebel | 洋葱 | البصل | a cebola || al-baṣal
 w the tomato | помидор | el tomate | la tomate | die Tomate | 西红柿 | الطماطم | o tomate || aṭ-ṭamāṭim
-w the cheese | сыр | el queso | le fromage | der Käse | 奶酪 | الجبن | o queijo || al-jubn
-w the butter | масло | la mantequilla | le beurre | die Butter | 黄油 | الزبدة | a manteiga || az-zubda
-w the salt | соль | la sal | le sel | das Salz | 盐 | الملح | o sal || al-milḥ
-w the sugar | сахар | el azúcar | le sucre | der Zucker | 糖 | السكر | o açúcar || as-sukkar
-w the flour | мука | la harina | la farine | das Mehl | 面粉 | الطحين | a farinha || aṭ-ṭaḥīn
+w cheese | сыр | el queso | le fromage | der Käse | 奶酪 | الجبن | o queijo || al-jubn
+w butter | масло | la mantequilla | le beurre | die Butter | 黄油 | الزبدة | a manteiga || az-zubda
+w salt | соль | la sal | le sel | das Salz | 盐 | الملح | o sal || al-milḥ
+w sugar | сахар | el azúcar | le sucre | der Zucker | 糖 | السكر | o açúcar || as-sukkar
+w flour | мука | la harina | la farine | das Mehl | 面粉 | الطحين | a farinha || aṭ-ṭaḥīn
 w fresh | свежий | fresco | frais | frisch | 新鲜 | طازج | fresco || ṭāzaj
 w to cut | резать | cortar | couper | schneiden | 切 | يقطع | cortar || yaqṭaʿ
 w to add | добавлять | añadir | ajouter | hinzufügen | 加 | يضيف | acrescentar || yuḍīf
@@ -319,7 +319,7 @@ w slim | стройный | delgado | mince | schlank | 苗条 | نحيف | magr
 w beautiful | красивый | hermoso | beau | schön | 漂亮 | جميل | bonito || jamīl
 w young | молодой | joven | jeune | jung | 年轻 | شاب | jovem || shābb
 w old | старый | viejo | vieux | alt | 老 | عجوز | velho || ʿajūz
-w the hair | волосы | el pelo | les cheveux | die Haare | 头发 | الشعر | o cabelo || ash-shaʿr
+w hair | волосы | el pelo | les cheveux | die Haare | 头发 | الشعر | o cabelo || ash-shaʿr
 w the beard | борода | la barba | la barbe | der Bart | 胡子 | اللحية | a barba || al-liḥya
 w the glasses | очки | las gafas | les lunettes | die Brille | 眼镜 | النظارة | os óculos || an-naẓẓāra
 w the face | лицо | la cara | le visage | das Gesicht | 脸 | الوجه | o rosto || al-wajh
@@ -374,7 +374,7 @@ w the break | перерыв | el descanso | la pause | die Pause | 休息 | ا�
 w the holiday | отпуск | las vacaciones | les vacances | der Urlaub | 假期 | الإجازة | as férias || al-ijāza
 w the lesson | урок | la clase | le cours | der Unterricht | 课 | الدرس | a aula || ad-dars
 w the exam | экзамен | el examen | l'examen | die Prüfung | 考试 | الامتحان | a prova || al-imtiḥān
-w the homework | домашнее задание | los deberes | les devoirs | die Hausaufgaben | 作业 | الواجب المنزلي | a lição de casa || al-wājib al-manzilī
+w homework | домашнее задание | los deberes | les devoirs | die Hausaufgaben | 作业 | الواجب المنزلي | a lição de casa || al-wājib al-manzilī
 w the mark | оценка | la nota | la note | die Note | 分数 | الدرجة | a nota || ad-daraja
 w the university | университет | la universidad | l'université | die Universität | 大学 | الجامعة | a universidade || al-jāmiʿa
 w to earn | зарабатывать | ganar | gagner | verdienen | 挣 | يكسب | ganhar || yaksib
@@ -472,7 +472,7 @@ goal | I can manage at the bank, at the post office and on the phone. | Я сп�
 @ deck a2-errands
 t | Bank, post and phone | Банк, почта и телефон | Banco, correos y teléfono | Banque, poste et téléphone | Bank, Post und Telefon | 银行、邮局和电话 | البنك والبريد والهاتف | Banco, correio e telefone
 w the bank account | банковский счёт | la cuenta bancaria | le compte en banque | das Bankkonto | 银行账户 | الحساب المصرفي | a conta bancária || al-ḥisāb al-maṣrifī
-w the cash | наличные | el efectivo | les espèces | das Bargeld | 现金 | النقد | o dinheiro vivo || an-naqd
+w cash | наличные | el efectivo | les espèces | das Bargeld | 现金 | النقد | o dinheiro vivo || an-naqd
 w the card | карта | la tarjeta | la carte | die Karte | 卡 | البطاقة | o cartão || al-biṭāqa
 w the letter | письмо | la carta | la lettre | der Brief | 信 | الرسالة | a carta || ar-risāla
 w the parcel | посылка | el paquete | le colis | das Paket | 包裹 | الطرد | a encomenda || aṭ-ṭard

@@ -16,7 +16,7 @@ w poverty | бедность | la pobreza | la pauvreté | die Armut | 贫困 | 
 w pollution | загрязнение | la contaminación | la pollution | die Verschmutzung | 污染 | التلوث | a poluição
 w the citizen | гражданин | el ciudadano | le citoyen | der Bürger | 公民 | المواطن | o cidadão
 w freedom | свобода | la libertad | la liberté | die Freiheit | 自由 | الحرية | a liberdade
-w the development | развитие | el desarrollo | le développement | die Entwicklung | 发展 | التنمية | o desenvolvimento
+w development | развитие | el desarrollo | le développement | die Entwicklung | 发展 | التنمية | o desenvolvimento
 w to protect | защищать | proteger | protéger | schützen | 保护 | يحمي | proteger
 s The new law is meant to reduce pollution. | Новый закон должен уменьшить загрязнение. | La nueva ley pretende reducir la contaminación. | La nouvelle loi vise à réduire la pollution. | Das neue Gesetz soll die Verschmutzung verringern. | 新法律旨在减少污染。 | يهدف القانون الجديد إلى الحد من التلوث. | A nova lei pretende reduzir a poluição.
 s Every citizen has the right to express an opinion. | Каждый гражданин имеет право выражать своё мнение. | Todo ciudadano tiene derecho a expresar su opinión. | Chaque citoyen a le droit d'exprimer son opinion. | Jeder Bürger hat das Recht, seine Meinung zu äußern. | 每个公民都有权表达自己的意见。 | لكل مواطن الحق في التعبير عن رأيه. | Todo cidadão tem o direito de expressar sua opinião.
@@ -162,17 +162,17 @@ s I promise I will do it tonight. | Обещаю, я сделаю это сег�
 goal | I can explain an invention, its use and its risks. | Я умею объяснить изобретение, его пользу и риски. | Sé explicar un invento, su utilidad y sus riesgos. | Je sais expliquer une invention, son utilité et ses risques. | Ich kann eine Erfindung, ihren Nutzen und ihre Risiken erklären. | 我会介绍一项发明、它的用处和风险。 | أستطيع شرح اختراع وفائدته ومخاطره. | Sei explicar uma invenção, sua utilidade e seus riscos.
 @ deck b2-science
 t | Research and invention | Наука и изобретения | Ciencia e inventos | Recherche et inventions | Forschung und Erfindungen | 科研与发明 | البحث والاختراع | Pesquisa e invenções
-w the research | исследования | la investigación | la recherche | die Forschung | 研究 | البحث العلمي | a pesquisa
+w research | исследования | la investigación | la recherche | die Forschung | 研究 | البحث العلمي | a pesquisa
 w the scientist | учёный | el científico | le scientifique | der Wissenschaftler | 科学家 | العالِم | o cientista
 w the invention | изобретение | el invento | l'invention | die Erfindung | 发明 | الاختراع | a invenção
 w the discovery | открытие | el descubrimiento | la découverte | die Entdeckung | 发现 | الاكتشاف | a descoberta
 w the experiment | эксперимент | el experimento | l'expérience | das Experiment | 实验 | التجربة | o experimento
-w the evidence | доказательство | la prueba | la preuve | der Beweis | 证据 | الدليل | a evidência
+w evidence | доказательство | la prueba | la preuve | der Beweis | 证据 | الدليل | a evidência
 w the risk | риск | el riesgo | le risque | das Risiko | 风险 | الخطر | o risco
 w the advantage | преимущество | la ventaja | l'avantage | der Vorteil | 优势 | الميزة | a vantagem
 w the disadvantage | недостаток | la desventaja | l'inconvénient | der Nachteil | 劣势 | العيب | a desvantagem
-w the progress | прогресс | el progreso | le progrès | der Fortschritt | 进步 | التقدم | o progresso
-w the energy | энергия | la energía | l'énergie | die Energie | 能源 | الطاقة | a energia
+w progress | прогресс | el progreso | le progrès | der Fortschritt | 进步 | التقدم | o progresso
+w energy | энергия | la energía | l'énergie | die Energie | 能源 | الطاقة | a energia
 w the planet | планета | el planeta | la planète | der Planet | 行星 | الكوكب | o planeta
 w to invent | изобретать | inventar | inventer | erfinden | 发明 | يخترع | inventar
 w to develop | развивать | desarrollar | développer | entwickeln | 开发 | يطور | desenvolver
@@ -276,8 +276,8 @@ w the loan | кредит | el préstamo | le prêt | der Kredit | 贷款 | ال
 w the debt | долг | la deuda | la dette | die Schulden | 债 | الدين | a dívida
 w the income | доход | los ingresos | le revenu | das Einkommen | 收入 | الدخل | a renda
 w the savings | сбережения | los ahorros | les économies | die Ersparnisse | 积蓄 | المدخرات | as economias
-w the growth | рост | el crecimiento | la croissance | das Wachstum | 增长 | النمو | o crescimento
-w the unemployment | безработица | el desempleo | le chômage | die Arbeitslosigkeit | 失业 | البطالة | o desemprego
+w growth | рост | el crecimiento | la croissance | das Wachstum | 增长 | النمو | o crescimento
+w unemployment | безработица | el desempleo | le chômage | die Arbeitslosigkeit | 失业 | البطالة | o desemprego
 w the budget | бюджет | el presupuesto | le budget | das Budget | 预算 | الميزانية | o orçamento
 w the demand | спрос | la demanda | la demande | die Nachfrage | 需求 | الطلب | a demanda
 w the consumer | потребитель | el consumidor | le consommateur | der Verbraucher | 消费者 | المستهلك | o consumidor
@@ -379,13 +379,13 @@ t | Living together | Жить вместе | Convivir | Vivre ensemble | Zusamm
 w the misunderstanding | недоразумение | el malentendido | le malentendu | das Missverständnis | 误会 | سوء التفاهم | o mal-entendido
 w the prejudice | предрассудок | el prejuicio | le préjugé | das Vorurteil | 偏见 | التحيز | o preconceito
 w the gesture | жест | el gesto | le geste | die Geste | 手势 | الإيماءة | o gesto
-w the respect | уважение | el respeto | le respect | der Respekt | 尊重 | الاحترام | o respeito
-w the behaviour | поведение | el comportamiento | le comportement | das Verhalten | 行为 | السلوك | o comportamento
+w respect | уважение | el respeto | le respect | der Respekt | 尊重 | الاحترام | o respeito
+w behaviour | поведение | el comportamiento | le comportement | das Verhalten | 行为 | السلوك | o comportamento
 w the relationship | отношения | la relación | la relation | die Beziehung | 关系 | العلاقة | a relação
 w the generation | поколение | la generación | la génération | die Generation | 一代人 | الجيل | a geração
 w the origin | происхождение | el origen | l'origine | die Herkunft | 出身 | الأصل | a origem
 w the community | сообщество | la comunidad | la communauté | die Gemeinschaft | 社区 | المجتمع المحلي | a comunidade
-w the dignity | достоинство | la dignidad | la dignité | die Würde | 尊严 | الكرامة | a dignidade
+w dignity | достоинство | la dignidad | la dignité | die Würde | 尊严 | الكرامة | a dignidade
 w rude | грубый | maleducado | impoli | unhöflich | 粗鲁 | وقح | grosseiro
 w open-minded | открытый | de mente abierta | ouvert d'esprit | aufgeschlossen | 开明 | منفتح | de mente aberta
 w to apologise | извиняться | disculparse | s'excuser | sich entschuldigen | 道歉 | يعتذر | pedir desculpas

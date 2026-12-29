@@ -235,7 +235,7 @@ def ar_forms(toks):
     prev = None
     for i, t in enumerate(toks):
         f = t.f
-        if t.pos == 'v' and f.get('asp'):
+        if t.pos == 'v' and f.get('asp') in ('p', 'i', 'c'):
             who = f.get('per', '3') + {'s': {'m': 's', 'f': 'f'}, 'd': {'m': 'd', 'f': 'd'}, 'p': {'m': 'p', 'f': 'fp'}}.get(f.get('num', 's'), {}).get(f.get('gen', 'm'), 's')
             who = {'1f': '1s', '1fp': '1p', '1d': '1p', '3s': '3m', '3d': '3md'}.get(who, who); pre = prev.text if prev is not None else ''
             k = {'p': 'past', 'i': 'pres', 'c': 'imp'}[f['asp']]; k = 'fut' if k == 'pres' and pre in ('س', 'سوف') else 'juss' if k == 'pres' and pre == 'لم' else 'subj' if k == 'pres' and pre in ('أن', 'لن', 'كي', 'لكي') else k

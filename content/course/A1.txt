@@ -70,7 +70,7 @@ w No smoking | Не курить | Prohibido fumar | Défense de fumer | Rauchen
 w danger | опасно | peligro | danger | Gefahr | 危险 | خطر | perigo || khaṭar
 w free of charge | бесплатно | gratis | gratuit | kostenlos | 免费 | مجاني | grátis || majjānī
 w occupied | занято | ocupado | occupé | besetzt | 有人 | مشغول | ocupado || mashghūl
-w the information | информация | la información | l'information | die Information | 问讯处 | المعلومات | a informação || al-maʿlūmāt
+w information | информация | la información | l'information | die Information | 问讯处 | المعلومات | a informação || al-maʿlūmāt
 w the emergency | экстренный случай | la emergencia | l'urgence | der Notfall | 紧急情况 | الطوارئ | a emergência || aṭ-ṭawāriʾ
 s The shop is closed on Sunday. | В воскресенье магазин закрыт. | La tienda está cerrada el domingo. | Le magasin est fermé le dimanche. | Das Geschäft ist am Sonntag geschlossen. | 这家商店星期天不营业。 | المتجر مغلق يوم الأحد. | A loja está fechada no domingo. || al-matjar mughlaq yawma l-aḥad.
 s Where is the exit, please? | Скажите, пожалуйста, где выход? | ¿Dónde está la salida, por favor? | Où est la sortie, s'il vous plaît ? | Wo ist der Ausgang, bitte? | 请问，出口在哪里？ | أين المخرج من فضلك؟ | Onde fica a saída, por favor? || ayna l-makhraj min faḍlik?
@@ -353,8 +353,8 @@ w hot | горячий | caliente | chaud | heiß | 热 | ساخن | quente || s
 w cold | холодный | frío | froid | kalt | 冷 | بارد | frio || bārid
 w the cup | чашка | la taza | la tasse | die Tasse | 杯子 | الكوب | a xícara || al-kūb
 w the glass | стакан | el vaso | le verre | das Glas | 玻璃杯 | الكأس | o copo || al-kaʾs
-w the lunch | обед | la comida | le déjeuner | das Mittagessen | 午饭 | الغداء | o almoço || al-ghadāʾ
-w the dinner | ужин | la cena | le dîner | das Abendessen | 晚饭 | العشاء | o jantar || al-ʿashāʾ
+w lunch | обед | la comida | le déjeuner | das Mittagessen | 午饭 | الغداء | o almoço || al-ghadāʾ
+w dinner | ужин | la cena | le dîner | das Abendessen | 晚饭 | العشاء | o jantar || al-ʿashāʾ
 w the bill | счёт | la cuenta | l'addition | die Rechnung | 账单 | الحساب | a conta || al-ḥisāb
 s I'm hungry. I want to eat something. | Я голоден. Я хочу что-нибудь съесть. | Tengo hambre. Quiero comer algo. | J'ai faim. Je veux manger quelque chose. | Ich habe Hunger. Ich will etwas essen. | 我饿了，想吃点儿东西。 | أنا جائع. أريد أن آكل شيئًا. | Estou com fome. Quero comer alguma coisa. || anā jāʾiʿ. urīd an ākul shayʾan.
 s I like tea, but I don't like coffee. | Мне нравится чай, но не нравится кофе. | Me gusta el té, pero no me gusta el café. | J'aime le thé, mais je n'aime pas le café. | Ich mag Tee, aber ich mag keinen Kaffee. | 我喜欢茶，但不喜欢咖啡。 | أحب الشاي، لكنني لا أحب القهوة. | Gosto de chá, mas não gosto de café. || uḥibb ash-shāy, lākinnanī lā uḥibb al-qahwa.
