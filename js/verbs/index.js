@@ -21,6 +21,7 @@ export const name = (lang, cell) => {
   if (lang === 'ru') { const c = conj(lang, cell); return c?.inf ? [].concat(c.inf).join(' / ') : v.replace('/', ' / '); }
   return v.replace(/_/g, ' ').replace(/~\w+$/, '').replace('|', '');
 };
+export const reading = (lang, cell) => cell?.nr || '';                      // Latin letters or pinyin for the name
 /** the sentence of one language: {t: text, r: pinyin or Latin letters when the engine knows them} */
 export function say(lang, cell, slot, who, mode = 'a', own = '') {
   const E = mod[lang]; if (!E || !cell) return null; const w = lang === 'ar' ? who : FALL[who] && !(lang === 'pt' && who === '2t') ? FALL[who] : who, c = {}; for (const k in cell) c[k] = typeof cell[k] === 'string' ? agree(cell[k], w) : cell[k];

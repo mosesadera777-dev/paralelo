@@ -4,7 +4,7 @@ A sentence exists in eight languages, so the languages check each other: of seve
 entry also turns up in most of the other seven versions. Result per sentence: one string, one item per word (words are the parts
 between spaces; between invisible borders in Chinese). Item = parts joined by "+", part = role, part of speech, entry, "~" form:
 
-    Sp3f~1s   subject, pronoun, dictionary row 3f (base 36), first person    Vvv12~pres.3m   verb number v12, present, he
+    Sp3f~1s   subject, pronoun, dictionary row 3f (base 36), first person    Vv=12~pres.3m   verb number 12, present, he
     role: S who  V verb  O what  A when, where, how  L linking word  N not  Q question word  - part of the word next to it
 """
 import json, re
@@ -238,5 +238,5 @@ def write(l, s, toks):
     out = [[] for _ in split(l, s)]
     for t in toks:
         if t.pos == '.': continue
-        out[t.word].append(f"{t.role or '-'}{t.pos}{'' if t.ref is None else 'v' + B36(-1 - t.ref) if t.ref < 0 else B36(t.ref)}{'~' + t.form if t.form else ''}{'^' + t.cause if t.cause else ''}")
+        out[t.word].append(f"{t.role or '-'}{t.pos}{'' if t.ref is None else '=' + B36(-1 - t.ref) if t.ref < 0 else B36(t.ref)}{'~' + t.form if t.form else ''}{'^' + t.cause if t.cause else ''}")
     return ' '.join('+'.join(x) or '.' for x in out)

@@ -1,142 +1,124 @@
-// One lesson: first the material (it looks different for each kind), then the quiz, then the result.
-import { state, course, save, addXp, rate, keep, inBank } from '../store.js';
-import { lesson as find, items, t, T, K, P, raw, note, chunks, linked, target, known, verbTable, verbName, persons, withPerson, TENSES } from '../content.js';
-import { $, $$, esc, tt, kt, icon, btn, pair, tools, switches, wire, play, reg, duo } from '../ui.js';
-import { gsap, scene, right, mood, arrive, unfold, count, ScrollTrigger } from '../motion.js';
-import { speak, hush } from '../voice.js';
-import { make, run, drill, letterWords } from '../quiz.js';
-import { explainWord } from '../phrases.js';
-import { nextLesson, kindName } from './path.js';
-import { flashcards } from './cards.js';
+// One step of a unit. The number in the address says which: a1-greet (a lesson), g: grammar, v: verbs, s: sounds, w: writing, t: unit test, x: level exam.
+import { state, finish } from '../store.js';
+import { t, T, K, items, needLevel, need, units, unitOf, unitGrammar, pairFile, pairData, map, plain, target, words, wordInfo, POS, trim } from '../content.js';
+import { $, $$, esc, tt, kt, btn, icon, pair, freePair, tools, play, toast, phon } from '../ui.js';
+import { arrive, unfold, right } from '../motion.js';
+import { hush, speakAll } from '../voice.js';
+import { frame, goQuiz, quiz, done } from './frame.js';
+import { stepInfo, levelUnits } from './path.js';
+import { make, test, grammarQuiz, verbQuestions } from '../quiz.js';
+import { coloured, loadVerbs } from '../word.js';
+import * as V from '../verbs/index.js';
+import { checkWriting, hasAi } from '../ai.js';
+import { letterDrill, soundsBody, wireSounds } from './sounds.js';
 
-const learn = { script, deck, verbs, grammar, dialogue, story, culture };
-
-export function lesson(root, { go, id }) {
-  const les = find(id); let stop = () => {}, gone = false;
-  const box = document.createElement('div'); box.className = `lesson k-${les.kind}`; root.replaceChildren(box);
-  const sw = switches(box, les.level);
-  box.innerHTML = `<header class="bar"><button type="button" class="ic" data-act="leave" aria-label="${t('topath')}">${icon.close}</button><div class="twin" role="progressbar" aria-valuemin="0" aria-valuemax="100"><i></i></div>${sw.html}</header>
-    <div class="stage"><div class="wrap"><header class="head"><p class="kind">${icon[les.kind]}${les.level} · ${kindName(les)}</p>${tt(esc(T(les.t)), '', 'h1')}${kt(esc(K(les.t)), '', 'p')}</header><div class="body"></div><footer class="goquiz">${btn(t('quiz'), 'quiz', 'sun big')}</footer></div></div>`;
-  sw.bind(box); wire(box);
-  const bar = v => { gsap.to($('.twin i', box), { width: `${v * 100}%`, duration: .5, ease: 'power2.out' }); $('.twin', box).setAttribute('aria-valuenow', Math.round(v * 100)); };
-  $('[data-act=leave]', box).onclick = () => go('path');
-  const extra = learn[les.kind]($('.body', box), les) || (() => {});
-  stop = scene(box, () => {
-    arrive('.body > *');
-    if ($('.rulebox p', box)) unfold($('.rulebox p', box));
-    if (les.kind === 'story') ScrollTrigger.create({ trigger: $('.body', box), start: 'top 60%', end: 'bottom 80%', onUpdate: s => { $('.twin i', box).style.width = s.progress * 40 + '%'; } }); else bar(.08);
-  });
-  $('[data-act=quiz]', box).onclick = quiz;
-
-  async function quiz() {
-    hush(); stop(); stop = () => {}; extra(); box.classList.add('quizzing'); scrollTo(0, 0);
-    const r = await run($('.stage', box), make(les), { onProgress: v => bar(.4 + v * .6) });
-    if (!gone) result(r);
-  }
-  function result(r) {
-    const score = r.right / r.total, c = course(), gain = r.right * 10 + 20, before = c.xp;
-    c.done[les.id] = Math.max(score, c.done[les.id] ?? 0); save(); addXp(gain);
-    if (les.kind === 'deck') items(les, 'w').forEach(it => { if (!c.cards['i:' + it[1]]) rate('i:' + it[1], true); });
-    const next = nextLesson(les.id);
-    $('.stage', box).innerHTML = `<section class="result"><div class="bigreg">${reg(0, `<span>0</span>%`)}</div>${duo('large')}<h2 tabindex="-1">${t('result', { a: r.right, b: r.total })}</h2><p class="gain">+${gain} <span>${t('xp')}</span></p>
-      <div class="acts">${btn(t('nextl'), 'next', 'sun big')}${btn(t('retry'), 'retry', 'line')}${btn(t('topath'), 'path', 'line')}</div><p class="upnext">${tt(esc(T(next.t)))} <span class="seam"></span> ${kt(esc(K(next.t)))}</p></section>`;
-    const s = $('.result', box); $('h2', s).focus({ preventScroll: true });
-    stop = scene(s, () => {                          // the better the score, the closer the two inks end up
-      gsap.to('.reg', { '--v': score, duration: 1.1, ease: 'elastic.out(1,.6)', delay: .15 }); count($('.reg span', s), Math.round(score * 100));
-      gsap.from('.gain', { scale: .4, duration: .7, delay: .5, ease: 'elastic.out(1.2,.45)' }); mood($('.duo', s), score >= .6);
-    });
-    $('[data-act=next]', s).onclick = () => go(next.id); $('[data-act=path]', s).onclick = () => go('path');
-    $('[data-act=retry]', s).onclick = quiz;
-  }
-  return () => { gone = true; hush(); extra(); stop(); };
+const dictKey = r => 'w:' + wordInfo(r)[0];
+export async function lesson(root, { go, id }) {
+  const kind = { g: 'grammar', v: 'vkind', s: 'sounds', w: 'write', t: 'test', x: 'exam' }[id.match(/^([gvswtx]):/)?.[1]], rest = id.slice(2);
+  await Promise.all([need('names', 'dict'), pairFile('grammar'), pairFile('sounds')]);
+  const info = stepInfo(id); if (!info) { location.hash = 'path'; return; }
+  const lv = info.lv; await Promise.all([needLevel(lv), loadVerbs()]); if (!root.isConnected) return;
+  const again = () => { root.replaceChildren(); VIEW[kind || info.kind](root, ctx); }, ctx = { go, id, rest, lv, info, again };
+  VIEW[kind || info.kind](root, ctx); return () => hush();
 }
 
-const rule = (key, text) => text ? `<aside class="rulebox"><h2>${t(key)}</h2>${kt(esc(text), '', 'p')}</aside>` : '';
+const VIEW = {
+  deck(root, c) {
+    const its = items(c.id), w = its.filter(x => x[0] === 'w').map(x => x[1]), s = its.filter(x => 'sfip'.includes(x[0])).map(x => x[1]);
+    const f = frame(root, { ...c, kind: 'deck', own: c.info.tt, name: c.info.kt, body: `${w.length ? `<div class="wlist">${w.map(wordRow).join('')}</div>` : ''}${s.length ? `<h2 class="sub">${t('examples')}</h2><div class="pairs">${s.map(r => pair(r)).join('')}</div>` : ''}${goQuiz()}` });
+    arrive($$('.wrow', f.body)); $('[data-act=quiz]', f.body).onclick = () => quiz(f, make(c.id, c.lv), { ...c, cards: w.map(dictKey) });
+  },
+  dialogue(root, c) {
+    const its = items(c.id), roles = Object.fromEntries(its.filter(x => x[0] === 'r').map(x => [x[2], x[1]])), L = its.filter(x => x[0] === 'd');
+    const f = frame(root, { ...c, kind: 'dialogue', own: c.info.tt, name: c.info.kt, body: `${talkBar(roles)}<div class="chat">${L.map(x => bubble(x[1], x[2], roles)).join('')}</div>${goQuiz()}` });
+    wireTalk(f.body, L); arrive($$('.msg', f.body)); $('[data-act=quiz]', f.body).onclick = () => quiz(f, make(c.id, c.lv), c);
+  },
+  story(root, c) {
+    const L = items(c.id).filter(x => x[0] === 's').map(x => x[1]), f = frame(root, { ...c, kind: 'story', own: c.info.tt, name: c.info.kt, body: `${readBar()}<div class="tale">${L.map(r => pair(r)).join('')}</div>${goQuiz()}` });
+    wireRead(f.body, L); $('[data-act=quiz]', f.body).onclick = () => quiz(f, make(c.id, c.lv), c);
+  },
+  culture(root, c) {
+    const its = items(c.id), says = [], ways = []; for (const x of its) { if (x[0] === 'p') says.push([x[1]]); else if (x[0] === 'm') says.at(-1).push(x[1]); else if (x[0] === 'f') ways.push([x[1]]); else if (x[0] === 'i') ways.at(-1)?.push(x[1]); }
+    const f = frame(root, { ...c, kind: 'culture', own: c.info.tt, name: c.info.kt, body: `<div class="says">${says.map(([p, m]) => `<article>${pair(p, { cls: 'say' })}${m ? `<p class="mn"><b>${t('means')}</b> ${kt(esc(K(m)))}</p>` : ''}</article>`).join('')}</div>${ways.length ? `<h2 class="sub">${t('manners')}</h2><div class="ways">${ways.map(([a, b]) => `<article><div class="way f"><h3>${t('formal')}</h3>${pair(a)}</div>${b ? `<div class="way i"><h3>${t('casual')}</h3>${pair(b)}</div>` : ''}</article>`).join('')}</div>` : ''}${goQuiz()}` });
+    $('[data-act=quiz]', f.body).onclick = () => quiz(f, make(c.id, c.lv), c);
+  },
+  grammar(root, c) {
+    const g = pairData('grammar').find(x => x.id === c.rest), f = frame(root, { ...c, kind: 'grammar', own: g.own, name: g.t, body: grammarBody(g) + goQuiz(), back: 'path' }), box = $('.rulebox p', f.body);
+    unfold(box); wireGrammar(f.body); const qs = grammarQuiz(g, c.lv); const b = $('[data-act=quiz]', f.body); if (qs.length < 3) { b.textContent = t('gotit'); b.onclick = () => done(f, { ...c }); } else b.onclick = () => quiz(f, qs, c);
+  },
+  vkind(root, c) {
+    const list = unitVerbs(unitOf(c.rest)), f = frame(root, { ...c, kind: 'vkind', name: t('unitverbs'), lead: esc(K(c.info.u.t)), body: `<p class="tip">${t('verbtip')}</p><div class="vlist">${list.map(verbRow).join('')}</div>${goQuiz(t('drill'))}` });
+    $('[data-act=quiz]', f.body).onclick = () => quiz(f, verbQuestions(list, 10), { ...c, cards: list.map(i => 'v:' + V.info()[i][0]) });
+  },
+  sounds(root, c) {
+    const s = pairData('sounds').find(x => x.id === c.rest), f = frame(root, { ...c, kind: 'sounds', name: s.t, body: soundsBody(s) + goQuiz() }); wireSounds(f.body); const qs = letterDrill(s), b = $('[data-act=quiz]', f.body);
+    if (qs.length < 3) { b.textContent = t('gotit'); b.onclick = () => done(f, { ...c }); } else b.onclick = () => quiz(f, qs, c);
+  },
+  write(root, c) { need('talk').then(() => writing(root, c)); },
+  test(root, c) {
+    const u = unitOf(c.rest), ids = u.l.map(x => x[0]), f = frame(root, { ...c, kind: 'test', name: t('unittest'), lead: `${esc(K(u.t))}. ${t('testhint')}`, body: goQuiz(t('start')) });
+    $('[data-act=quiz]', f.body).onclick = () => quiz(f, test(ids, c.lv, 14, unitGrammar(u)), { ...c, pass: .8, retry: false });
+  },
+  exam(root, c) {
+    const us = levelUnits(c.lv), f = frame(root, { ...c, kind: 'exam', name: t('exam', { x: c.lv }), lead: t('examhint'), body: goQuiz(t('start')) });
+    $('[data-act=quiz]', f.body).onclick = () => quiz(f, test(us.flatMap(u => u.l.map(x => x[0])), c.lv, 25, pairData('grammar').filter(g => g.lv === c.lv)), { ...c, pass: .8, retry: false, after: (r, score) => { if (score < .8) return false; done(f, { ...c, score, right: r.right, total: r.total, pass: .8, missed: r.missed, extra: card(c.lv, score) }); return true; } });
+  },
+};
+const card = (lv, score) => `<div class="certi"><p class="logo"><i></i><i></i>Paralelo</p><b class="num" style="--o:0px" data-x="${lv}">${lv}</b><p>${esc(target().name)} · ${Math.round(score * 100)}% · ${new Intl.DateTimeFormat(state.known, { dateStyle: 'long' }).format(new Date())}</p><small>${t('notofficial')}</small></div>`;
 
-function script(el, les) {
-  el.innerHTML = `${rule('manners', note(les.id))}<div class="glyphs">${letterWords().map(l => `<button type="button" class="glyph" ${l.i !== undefined ? `data-i="${l.i}"` : `data-t="${esc(l.ch)}"`}>${tt(l.ch, 'gl')}<span class="sd" dir="ltr">${esc(l.sound)}</span>${l.i !== undefined ? `${tt(esc(T(l.i)))}<span class="kt veil" lang="${known().code}">${esc(K(l.i))}</span>` : ''}</button>`).join('')}</div>`;
-  $$('.glyph', el).forEach(b => { b.onclick = () => { gsap.fromTo($('.gl', b), { scale: .75 }, { scale: 1, duration: .6, ease: 'elastic.out(1.2,.4)', clearProps: 'transform' }); play(b, b.dataset.t ?? T(+b.dataset.i)); }; });
+// ---------- words ----------
+export function wordRow(ref) {
+  const p = phon(ref), w = wordInfo(ref), text = plain(T(ref)); return `<div class="wrow pair" data-i="${ref}" data-s="${esc(w ? t(POS[w[3]] || 'phrase') : '')}"><div class="side a">${tt(esc(T(ref)), 'tx', 'p')}${p ? `<p class="ph" dir="ltr">${esc(p)}</p>` : ''}</div><div class="side b">${kt(esc(K(ref)), 'veil', 'p')}</div>${tools(text)}</div>`;
 }
-
-function deck(el, les) {
-  const w = items(les, 'w').map(x => x[1]);
-  el.innerHTML = `<div class="seg" role="group"><button type="button" class="on" data-m="cards">${t('cards')}</button><button type="button" data-m="list">${t('list')}</button></div><div class="pane"></div>
-    ${items(les, 's').length ? `<h2 class="sub">${t('examples')}</h2><div class="pairs">${items(les, 's').map(x => pair(x[1])).join('')}</div>` : ''}`;
-  const pane = $('.pane', el); let stop = () => {};
-  const show = m => { stop(); stop = () => {}; $$('.seg button', el).forEach(b => b.classList.toggle('on', b.dataset.m === m)); if (m === 'list') pane.innerHTML = `<div class="pairs">${w.map(i => pair(i, { cls: 'word' })).join('')}</div>`; else stop = flashcards(pane, w.map(i => ({ key: 'i:' + i, t: T(i), k: K(i), p: P(i) })), () => show('list')); };
-  $$('.seg button', el).forEach(b => { b.onclick = () => show(b.dataset.m); }); show('cards');
-  return () => stop();
+// ---------- conversations ----------
+export const bubble = (ref, who, roles) => `<div class="msg ${who === 'A' ? 'A' : 'B'}" data-who="${who}">${roles[who] !== undefined ? `<p class="nm">${tt(esc(T(roles[who])))}${T(roles[who]) !== K(roles[who]) ? ' ' + kt(esc(K(roles[who]))) : ''}</p>` : ''}${pair(ref)}<button type="button" class="cover" data-act="reveal">${t('yourline')}</button></div>`;
+export const talkBar = roles => `<div class="talkbar">${btn(icon.play + t('playall'), 'all', 'line')}<div class="seg" role="group" aria-label="${t('role')}"><button type="button" class="on" data-role="">${t('readall')}</button>${Object.entries(roles).map(([k, r]) => `<button type="button" data-role="${k}">${icon.say}${tt(esc(T(r)))}</button>`).join('')}</div></div>`;
+export function wireTalk(root, L) {
+  const msgs = $$('.msg', root); $$('[data-role]', root).forEach(b => { b.onclick = () => { $$('[data-role]', root).forEach(x => x.classList.toggle('on', x === b)); msgs.forEach(m => m.classList.toggle('mine', !!b.dataset.role && m.dataset.who === b.dataset.role)); if (b.dataset.role) toast(t('roletip')); }; });
+  $$('.cover', root).forEach(b => { b.onclick = () => { const m = b.closest('.msg'); m.classList.remove('mine'); right($('.pair', m)); play(null, plain(T(+$('.pair', m).dataset.i)), 1, $('.tx', m)); }; });
+  wirePlay(root, L.map(x => x[1]), i => msgs[i]);
 }
-
-/** Verb tables: three tenses, each with a real sentence. Tap a form to hear it. */
-export function verbPanel(v, examples = []) {
-  const tab = verbTable(v), who = persons();
-  const same = TENSES.map((_, n) => new Set(tab[n + 1]).size === 1);
-  return `<div class="tenses">${TENSES.map((ten, n) => { const ex = examples.find(x => x[2] === v && x[3] === ten); return `<section class="tense"><h3>${t(ten)}</h3><ul>${(same[n] && who.length > 5 && target().code === 'zh' ? [who.join(' ')] : who).map((p, j) => { const f = tab[n + 1][j], full = withPerson(who[j], f); return `<li><button type="button" class="form" data-t="${esc(full)}">${tt(esc(p), 'who')}${tt(esc(f), 'fm')}</button></li>`; }).join('')}</ul>${ex ? pair(ex[1], { cls: 'ex', html: esc(raw(ex[1])).replace(/\u200b/g, '').replace(/\[(.+?)\]/g, '<mark>$1</mark>') }) : ''}</section>`; }).join('')}</div>`;
+const readBar = () => `<div class="talkbar">${btn(icon.play + t('playall'), 'all', 'line')}</div>`;
+export const wireRead = (root, L) => wirePlay(root, L, i => $$('.tale .pair', root)[i]);
+/** "play all" becomes "stop" while it runs, and follows the text */
+export function wirePlay(root, L, el) {
+  const b = $('[data-act=all]', root); if (!b) return; let on = false;
+  b.onclick = async () => {
+    if (on) { hush(); return; } on = true; b.innerHTML = icon.stop + t('stop'); const { follow } = await import('../motion.js');
+    const ok = await speakAll(L.map(r => plain(T(r))), { each: i => { $$('.playing', root).forEach(x => x.classList.remove('playing')); const e = el(i); if (!e) return; e.classList.add('playing'); const r = e.getBoundingClientRect(); if (r.bottom > innerHeight - 40 || r.top < 90) e.scrollIntoView({ block: 'center', behavior: 'smooth' }); return follow($('.tx', e), plain(T(L[i]))); } });
+    on = false; if (!root.isConnected) return; b.innerHTML = icon.play + t('playall'); $$('.playing', root).forEach(x => x.classList.remove('playing')); if (!ok) toast(t('novoice'));
+  };
 }
-export function wireForms(el) { el.addEventListener('click', e => { const b = e.target.closest('.form'); if (b) { gsap.fromTo($('.fm', b), { x: 0 }, { x: document.dir === 'rtl' ? -8 : 8, duration: .12, yoyo: true, repeat: 1 }); play(b, b.dataset.t); } }); }
-
-function verbs(el, les) {
-  const ex = items(les, 'v'), vs = [...new Set(ex.map(x => x[2]))]; let drilling = false;
-  el.innerHTML = `<div class="seg" role="group">${vs.map((v, n) => `<button type="button" class="${n ? '' : 'on'}" data-v="${v}">${tt(esc(verbName(v, state.target)))} <span>${esc(verbName(v))}</span></button>`).join('')}</div><div class="pane"></div><section class="drillbox"><h2 class="sub">${t('drill')}</h2><div class="stage2"></div></section>`;
-  const show = v => { $$('.seg button', el).forEach(b => b.classList.toggle('on', b.dataset.v === v)); $('.pane', el).innerHTML = verbPanel(v, ex); };
-  $$('.seg button', el).forEach(b => { b.onclick = () => show(b.dataset.v); }); show(vs[0]); wireForms(el);
-  startDrill($('.stage2', el), () => vs);
+// ---------- grammar ----------
+/** *words* of the new language inside an explanation */
+export const rich = s => esc(s).replace(/\*([^*]+)\*/g, (_, x) => `<bdi class="tt" lang="${target().code}">${x}</bdi>`);
+export const table = tb => `<div class="gtab"><table>${tb.h ? `<thead><tr>${tb.h.map(x => `<th scope="col">${rich(x)}</th>`).join('')}</tr></thead>` : ''}<tbody>${tb.r.map(r => `<tr>${r.map((x, i) => i === 0 && tb.k !== 0 ? `<th scope="row">${rich(x)}</th>` : /^[~]/.test(x) ? `<td>${rich(x.slice(1))}</td>` : `<td><button type="button" class="cell tt" lang="${target().code}" dir="${target().dir}" data-say="${esc(x.replace(/\*/g, ''))}">${esc(x).replace(/\*([^*]+)\*/g, '<mark>$1</mark>')}</button></td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+export function grammarBody(g) {
+  const at = g.at || [];
+  return `<div class="rulebox"><h2>${t('rule')}</h2>${kt(rich(g.r), 'rl', 'p')}</div>${g.b?.length ? `<div class="gbody">${g.b.map(x => kt(rich(x), '', 'p')).join('')}</div>` : ''}${(g.tb || []).map(table).join('')}
+    ${g.no?.length ? `<div class="slips">${g.no.map(([a, b, w]) => `<p><span class="bad">${tt(esc(a))}</span><span class="good">${tt(esc(b))}</span>${w ? kt(rich(w)) : ''}</p>`).join('')}</div>` : ''}
+    ${at.length ? `<h2 class="sub">${t('examples')}</h2>${at.length > 1 ? legend() : ''}<div class="pairs">${at.slice(0, 8).map(([r, a, b], i) => i < 2 ? `<div class="pair cl" data-i="${r}"><div class="side a">${coloured(r)}${phon(r) ? `<p class="ph" dir="ltr">${esc(phon(r))}</p>` : ''}</div><div class="side b">${kt(esc(K(r)), 'veil', 'p')}</div>${tools(plain(T(r)), { why: true })}</div>` : pair(r, { mark: [a, b] })).join('')}</div>` : ''}`;
 }
-/** The quick drill, used in lessons and on the Verbs screen */
-export function startDrill(box, verbsNow) {
-  const button = () => { box.innerHTML = btn(t('practise'), 'drill', 'line'); $('[data-act=drill]', box).onclick = play_; };
-  async function play_() {
-    requestAnimationFrame(() => box.parentElement.scrollIntoView({ block: 'start', behavior: 'smooth' }));
-    const r = await run(box, drill(verbsNow()), {}); if (!box.isConnected) return;
-    addXp(r.right * 5); box.innerHTML = `<p class="drres"><b>${t('result', { a: r.right, b: r.total })}</b> +${r.right * 5}</p>${btn(t('retry'), 'drill', 'line')}`; right($('.drres', box)); $('[data-act=drill]', box).onclick = play_;
-  }
-  button();
+const legend = () => '';
+export const wireGrammar = root => { $$('.cell', root).forEach(b => { b.onclick = () => play(b, b.dataset.say); }); };
+// ---------- verbs of a unit ----------
+export function unitVerbs(u) { const all = V.info().map((x, i) => [i, x]).filter(([, x]) => x[1] === u.lv).map(([i]) => i), n = units(u.lv).length; return all.slice(Math.round(all.length * u.n / n), Math.round(all.length * (u.n + 1) / n)); }
+export function verbRow(i) {
+  const a = V.list(state.target)[i], b = V.list(state.known)[i], id = V.info()[i][0], p = V.reading(state.target, a), s = V.pair(state.target, state.known, i, 'pres', '3m');
+  return `<article class="vrow"><header data-t="${esc(V.name(state.target, a))}" data-k="${esc(V.name(state.known, b))}" data-p="${esc(p)}" data-s="${esc(t('verb'))}"><div><a href="#verbs/${id}">${tt(esc(V.name(state.target, a)), 'tx', 'h3')}</a>${p ? `<p class="ph" dir="ltr">${esc(p)}</p>` : ''}</div>${kt(esc(V.name(state.known, b)), 'veil')}${tools(V.name(state.target, a), { say: false })}</header>${s?.T ? freePair({ t: s.T.t, r: s.T.r, k: s.K?.t }) : ''}</article>`;
 }
-
-function grammar(el, les) { el.innerHTML = `${rule('rule', note(les.id))}<h2 class="sub">${t('examples')}</h2><div class="pairs">${items(les, 'x').map(x => pair(x[1])).join('')}</div>`; }
-
-function dialogue(el, les) {
-  const roles = Object.fromEntries(items(les, 'r').map(x => [x[2], x[1]])), lines = items(les, 'd'); let run_ = 0;
-  el.innerHTML = `<div class="seg" role="group"><button type="button" class="on" data-r="">${t('readall')}</button>${Object.entries(roles).map(([r, i]) => `<button type="button" data-r="${r}">${t('role', { x: esc(K(i)) })}</button>`).join('')}</div>
-    <div class="chat">${lines.map(([, i, r]) => `<div class="msg ${r}" data-r="${r}"><p class="nm">${tt(esc(T(roles[r])))} <span class="kt">${esc(K(roles[r]))}</span></p>${pair(i, { cls: 'bub' })}<button type="button" class="cover">${t('yourline')}</button></div>`).join('')}</div>`;
-  const msgs = $$('.msg', el);
-  $$('.seg button', el).forEach(b => { b.onclick = () => {
-    $$('.seg button', el).forEach(x => x.classList.toggle('on', x === b)); msgs.forEach(m => m.classList.toggle('mine', m.dataset.r === b.dataset.r));
-    run_++; hush(); if (!b.dataset.r) playAll(run_);
-  }; });
-  $$('.cover', el).forEach(b => { b.onclick = () => { const m = b.parentElement; m.classList.remove('mine'); right($('.bub', m)); const nx = m.nextElementSibling; if (nx && !nx.classList.contains('mine')) play(null, T(+$('.pair', nx).dataset.i), 1, $('.tx', nx)); }; });
-  async function playAll(me) { for (const m of msgs) { if (me !== run_ || !m.isConnected) return; m.scrollIntoView({ block: 'center', behavior: 'smooth' }); if (!await play($('[data-act=hear]', m), T(+$('.pair', m).dataset.i), 1, $('.tx', m))) return; await new Promise(r => setTimeout(r, 300)); } }
-  return () => { run_++; };
-}
-
-function story(el, les) {
-  const lines = items(les, 's').map(x => x[1]);
-  // every word belongs to a numbered link; its partner in the other column carries the same number
-  const side = (i, code) => chunks(i, code).map(c => { const [, a, w, b] = c.s.match(/^([\s\p{P}]*)([\s\S]*?)([\s\p{P}]*)$/u); return `${esc(a)}${c.n && w ? w.split(/(\s+)/).map(x => /\S/.test(x) ? `<span class="wd" data-n="${c.n}">${esc(x)}</span>` : x).join('') : esc(w)}${esc(b)}`; }).join('');
-  el.innerHTML = `<p class="tip">${t('tapword')}</p><div class="pairs tale">${lines.map(i => { const p = pair(i, { html: side(i, state.target) }), k = esc(K(i)); return p.replace(`>${k}</p></div>`, () => `>${side(i, state.known)}</p></div>`); }).join('')}</div><div class="pop" role="dialog" aria-live="polite" hidden></div>`;
-  const pop = $('.pop', el); let now = null;
-  const close = () => { pop.hidden = true; $$('.wd.hit', el).forEach(w => w.classList.remove('hit')); now = null; };
-  el.addEventListener('click', async e => {
-    const w = e.target.closest('.side.a .wd'); if (!w) { if (!e.target.closest('.pop')) close(); return; }
-    const row = w.closest('.pair'), i = +row.dataset.i, n = +w.dataset.n, tx = linked(i, state.target, n), kx = linked(i, state.known, n) || K(i);
-    close(); now = w; $$(`.wd[data-n="${n}"]`, row).forEach(x => x.classList.add('hit'));
-    const was = inBank(tx); keep(tx, kx);
-    pop.innerHTML = `<div class="popin" data-t="${esc(tx)}" data-k="${esc(kx)}">${tt(esc(tx), 'tx', 'p')}${kt(esc(kx), '', 'p')}${tools(tx, false)}<button type="button" class="link" data-act="why" ${window.claude ? '' : 'hidden'}>${t('explain')}</button><div class="why" role="status"></div></div>`;
-    pop.hidden = false; const r = w.getBoundingClientRect(), b = el.getBoundingClientRect(), wide = Math.min(300, b.width);
-    pop.style.width = wide + 'px'; pop.style.left = Math.max(0, Math.min(r.left - b.left + r.width / 2 - wide / 2, b.width - wide)) + 'px'; pop.style.top = r.bottom - b.top + 10 + 'px';
-    gsap.from(pop.firstElementChild, { y: -8, scale: .92, transformOrigin: '50% 0', duration: .35, ease: 'back.out(2.2)', clearProps: 'transform' });
-    if (!was) gsap.fromTo($('[data-act=keep]', pop), { scale: .3 }, { scale: 1, duration: .7, delay: .15, ease: 'elastic.out(1.3,.4)' });
-    speak(tx);
-    $('[data-act=why]', pop).onclick = async ev => { const out = $('.why', pop); ev.target.hidden = true; out.textContent = t('thinking'); try { const a = await explainWord(tx, T(i)); if (!a) throw 0; out.innerHTML = `${a.base ? tt(esc(a.base)) + ' ' : ''}${kt(esc(a.text || ''))}`; } catch { out.textContent = t('aifail'); } };
-  });
-  const esc_ = e => { if (e.key === 'Escape') close(); }; document.addEventListener('keydown', esc_);
-  return () => document.removeEventListener('keydown', esc_);
-}
-
-function culture(el, les) {
-  const it = les.items, says = [], ways = [];
-  it.forEach((x, n) => { if (x[0] === 'p') says.push([x[1], it[n + 1][1]]); if (x[0] === 'f') ways.push([x[1], it[n + 1][1]]); });
-  el.innerHTML = `${rule('manners', note(les.id))}<div class="says">${says.map(([p, m]) => `<article>${pair(p, { cls: 'say' })}<h3>${t('means')}</h3>${pair(m, { cls: 'mean' })}</article>`).join('')}</div>
-    <div class="ways">${ways.map(([f, i]) => `<article><div class="way f"><h3>${t('formal')}</h3>${pair(f)}</div><div class="way i"><h3>${t('casual')}</h3>${pair(i)}</div></article>`).join('')}</div>`;
+// ---------- writing ----------
+export function writing(root, c) {
+  const w = map.write[c.rest], u = unitOf(c.rest), key = 'paralelo.draft.' + state.target + c.rest; let draft = ''; try { draft = sessionStorage.getItem(key) || ''; } catch { /* no storage: the draft lives only on the page */ }
+  const f = frame(root, { ...c, kind: 'write', name: t('write'), lead: esc(K(u.t)), body: `<div class="rulebox"><h2>${t('task')}</h2>${kt(esc(K(w.p)), '', 'p')}</div>
+    <h2 class="sub">${t('helpful')}</h2><div class="hints">${w.h.map(r => `<button type="button" class="hintb" data-r="${r}"><span>${tt(esc(T(r)))}${kt(esc(K(r)))}</span></button>`).join('')}</div>
+    <label class="paper"><span>${t('yourtext')}</span><textarea class="tt" lang="${target().code}" dir="${target().dir}" rows="7" spellcheck="true" placeholder="…">${esc(draft)}</textarea></label><p class="nt count"></p><div class="acts">${btn(t('compare'), 'compare', 'sun big', 'disabled')}</div><div class="after"></div>` });
+  const a = $('textarea', f.body), b = $('[data-act=compare]', f.body), cnt = $('.count', f.body), n = () => (a.value.match(/[^.!?。！？؟]+[.!?。！？؟]*/g) || []).filter(x => x.trim().length > 1).length;
+  const look = () => { try { sessionStorage.setItem(key, a.value); } catch { /* see above */ } const k = n(), low = a.value.toLowerCase(); cnt.textContent = t('sentences', { x: k, y: w.n }); b.disabled = a.value.trim().length < 3; $$('.hintb', f.body).forEach(x => x.classList.toggle('used', plain(T(+x.dataset.r)).toLowerCase().split(/[\s…]+/).filter(y => y.length > 2).slice(0, 2).every(y => low.includes(trim(y))) && a.value.length > 2)); };
+  a.oninput = look; look(); $$('.hintb', f.body).forEach(x => { x.onclick = () => { const s = plain(T(+x.dataset.r)).replace(/…/g, ' '); a.setRangeText(s, a.selectionStart, a.selectionEnd, 'end'); a.focus(); look(); }; });
+  b.onclick = async () => {
+    const box = $('.after', f.body); b.disabled = true; box.innerHTML = `<h2 class="sub">${t('model')}</h2><p class="tip">${t('modeltip')}</p><div class="pairs">${w.m.map(r => pair(r)).join('')}</div><div class="fixes"></div>${goQuiz(t('finish'))}`; arrive($$('.pair', box));
+    $('[data-act=quiz]', box).onclick = () => done(f, { ...c, score: Math.min(1, n() / w.n) });
+    if (await hasAi()) { const x = $('.fixes', box); x.innerHTML = `<p class="wait">${t('thinking')}</p>`; const r = await checkWriting(K(w.p), a.value, c.lv).catch(() => null); if (!box.isConnected) return; x.innerHTML = r ? `<h2 class="sub">${t('feedback')}</h2>${r.good ? kt(esc(r.good), 'lead', 'p') : ''}${(r.fixes || []).map(y => `<p class="fix"><span class="bad">${tt(esc(y.was))}</span> <span class="good">${tt(esc(y.better))}</span> ${kt(esc(y.why))}</p>`).join('')}${r.text ? freePair({ t: r.text }) : ''}` : `<p class="nt">${t('aifail')}</p>`; }
+  };
 }

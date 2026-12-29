@@ -1,71 +1,73 @@
-// Loads the course and the two language files in use, and hands out texts by number.
-// The same number is the same sentence in every language: that is how the two columns stay aligned.
+// Loads the course and hands out texts by number. The same number is the same sentence in every language:
+// that is how the two columns stay side by side. Files are fetched only when a screen needs them.
 import { state } from './store.js';
 
-export let map = { languages: [], lessons: [] };     // data/course.json
-const packs = {};                                    // data/<code>.json
-export const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+export let map = { languages: [], levels: [], words: [], topics: [], chunks: [], pairs: [], lib: [], role: [], write: {} };     // data/course.json
+export const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'], BIG = 10000;
+const files = {}, have = {};
+const get = f => files[f] ||= fetch(`data/${f}.json`).then(r => { if (!r.ok) throw new Error(`${f}: ${r.status}`); return r.json(); }).catch(e => { delete files[f]; throw e; });
+const keepAs = (key, f) => get(f).then(x => (have[key] = x));
 
-const get = async f => { const r = await fetch(`data/${f}.json`); if (!r.ok) throw new Error(`${f}: ${r.status}`); return r.json(); };
 export async function loadMap() { map = await get('course'); }
-export async function loadPack(code) { return packs[code] ||= await get(code); }
+export const loadUi = code => keepAs(`${code}/ui`, `${code}/ui`);
+/** texts of these chunks (names, dict, A1 ... C2, lib, talk) in both languages, with pronunciation and word links for the new one */
+export const need = (...chunks) => Promise.all(chunks.flatMap(c => [keepAs(`${state.known}/${c}`, `${state.known}/${c}`), keepAs(`${state.target}/${c}`, `${state.target}/${c}`), keepAs(`${state.target}/${c}.x`, `${state.target}/${c}.x`)]));
+/** what the lessons of these levels are made of */
+const lessons = {};
+export const needLevel = (...lv) => Promise.all(lv.map(async v => { await need(v); Object.assign(lessons, await get(`s/${v}`)); }));
+export const pairFile = async name => { const f = `${state.target}/${name}.${state.known}`; return keepAs(f, f).catch(() => (have[f] = [])); };       // grammar and sounds of the new language, explained in the known one
+export const pairData = name => have[`${state.target}/${name}.${state.known}`] || [];
 
 export const lang = code => map.languages.find(l => l.code === code);
 export const known = () => lang(state.known), target = () => lang(state.target);
-export const lesson = id => map.lessons.find(l => l.id === id);
-export const levelLessons = lv => map.lessons.filter(l => l.level === lv);
 
 // interface text in the language the learner speaks
 export function t(key, vars = {}) {
-  const s = packs[state.known]?.ui[key] ?? packs.en?.ui[key] ?? key;
+  const s = have[`${state.known}/ui`]?.[key] ?? have['en/ui']?.[key] ?? key;
   return s.replace(/\{(\w)\}/g, (_, k) => vars[k] ?? '');
 }
 
-// Texts carry light marks: digits link words in stories, [brackets] mark verb forms, U+200B separates Chinese words.
-export const clean = s => s.replace(/\d+/g, '').replace(/[\[\]\u200b]/g, '');
-export const T = i => clean(packs[state.target].text[i]);
-export const K = i => clean(packs[state.known].text[i]);
-export const P = i => packs[state.target].phon[i] || '';
-export const raw = i => packs[state.target].text[i];
-export const note = id => packs[state.known].notes[id]?.[state.target] ?? packs.en?.notes[id]?.[state.target] ?? '';
-export const letters = () => packs[state.target].script;
-export const verbTable = id => packs[state.target].verbs[id];
-export const verbName = (id, code = state.known) => packs[code].verbs[id]?.[0] ?? id;
-export const persons = () => packs[state.target].verbs.persons || [];
-export const VERBS = ['be', 'have', 'go', 'eat', 'speak', 'work', 'know', 'do', 'think', 'become', 'write', 'choose'];
-export const TENSES = ['present', 'past', 'future'];
+const chunk = (code, ref, x = '') => have[`${code}/${map.chunks[ref / BIG | 0]}${x}`];
+export const clean = s => (s || '').replace(/\u200b/g, '');
+export const raw = (ref, code = state.target) => chunk(code, ref)?.[ref % BIG] || '';
+export const T = ref => clean(raw(ref)), K = ref => clean(raw(ref, state.known));
+export const P = ref => { const p = chunk(state.target, ref, '.x')?.p[ref % BIG] || ''; return p; };
+export const links = ref => (chunk(state.target, ref, '.x')?.k[ref % BIG] || '').split(' ');
+/** numbers of the grammar points at work in a sentence */
+export const ruleNos = ref => (chunk(state.target, ref, '.x')?.g?.[ref % BIG] || '').split(' ').filter(Boolean).map(Number);
+export const items = id => lessons[id] || [];
 
-// "yo como", "j'ai", "у меня есть": person and form as you would say them
-export function withPerson(p, form) {
-  const code = state.target, who = p.split(' / ')[0], f = form.split(' / ')[0];
-  if (f === '—') return who;
-  if (code === 'fr' && who === 'je' && /^[aeiouéèêh]/i.test(f)) return `j'${f}`;
-  if (code === 'ru' && /^у /.test(f)) return f;
-  if (code === 'ar' && /عند/.test(f)) return f;
-  return `${who} ${f}`.replace(code === 'zh' ? ' ' : '\0', '');
+// ---- words ----
+/** the written words of a sentence; in Chinese the parts between invisible borders */
+export const splitWords = (s, code = state.target) => code === 'zh' ? s.split('\u200b') : s.split(' ');
+export const words = (ref, code = state.target) => splitWords(raw(ref, code), code);
+export const joiner = (code = state.target) => code === 'zh' ? '' : ' ';
+export const trim = s => s.replace(/^[\s\p{P}\p{S}]+|[\s\p{P}\p{S}]+$/gu, '');
+/** without remarks in brackets, for reading aloud and for exercises */
+export const plain = s => clean(s).replace(/\s*[(（][^)）]*[)）]/g, '').trim() || clean(s);
+export const first = s => plain(s).split(/\s*[,،、，]\s*/)[0];
+
+let slugs = null;
+export const wordRef = slug => { slugs ||= new Map(map.words.map((w, i) => [w[0], i])); const i = slugs.get(slug); return i === undefined ? -1 : BIG + i; };
+export const wordInfo = ref => map.words[ref - BIG];      // [slug, level, [groups], part of speech]
+/** words worth a flashcard: not articles, particles or endings */
+export const wordsOf = f => map.words.map((w, i) => [w, BIG + i]).filter(([w]) => f(w)).map(([, r]) => r);
+export const POS = { n: 'noun', N: 'name', v: 'verb', a: 'adj', d: 'adv', p: 'pron', P: 'pron', q: 'qword', t: 'det', r: 'prep', c: 'conj', x: 'part', i: 'intj', m: 'number', e: 'phrase' };
+
+// ---- units: the shared lessons plus what belongs to the new language alone ----
+export const units = lv => map.levels.find(l => l[0] === lv)[1];
+export const unitOf = id => { for (const [lv, us] of map.levels) { const n = us.findIndex(u => u.id === id); if (n >= 0) return { ...us[n], lv, n }; } };
+export const findLesson = id => { for (const [lv, us] of map.levels) for (const [n, u] of us.entries()) { const l = u.l.find(x => x[0] === id); if (l) return { id, kind: l[1], t: l[2], lv, u: u.id, n }; } };
+const share = (list, n, of) => list.slice(Math.round(list.length * n / of), Math.round(list.length * (n + 1) / of));
+export const unitGrammar = u => share(pairData('grammar').filter(g => g.lv === u.lv), u.n, units(u.lv).length);
+export const unitSounds = u => u.lv === 'A1' ? share(pairData('sounds'), u.n, Math.min(units('A1').length, Math.max(4, Math.ceil(pairData('sounds').length / 1.5)))) : [];
+/** the steps of a unit in the order they are taught: [{id, kind, title, sub, go}] */
+export function steps(u) {
+  const out = [], put = (id, kind, tt, kt) => out.push({ id, kind, tt, kt }), les = u.l.map(([id, kind, r]) => [id, kind, T(r), K(r)]);
+  for (const s of unitSounds(u)) put('s:' + s.id, 'sounds', '', s.t);
+  const g = unitGrammar(u).map(x => ['g:' + x.id, 'grammar', x.own || '', x.t]), rest = [...g.slice(0, 1), ['v:' + u.id, 'vkind', '', t('unitverbs')], ...g.slice(1)];
+  les.forEach((l, i) => { put(...l); if (rest[i]) put(...rest[i]); }); rest.slice(les.length).forEach(x => put(...x));
+  for (const r of map.role.filter(x => x.u === u.id)) put('r:' + r.id, 'role', T(r.t), K(r.t));
+  if (map.write[u.id]) put('w:' + u.id, 'write', '', t('write'));
+  put('t:' + u.id, 'test', '', t('unittest')); return out;
 }
-
-// Story sentence → [{n: link number or 0, s: text}] for one language
-export function chunks(i, code) {
-  const out = []; let n = 0;
-  for (const part of packs[code].text[i].split(/(\d+)/)) {
-    if (/^\d+$/.test(part)) n = +part; else if (part) out.push({ n, s: part });
-  }
-  return out;
-}
-export const linked = (i, code, n) => {
-  const found = chunks(i, code).filter(c => c.n === n).map(c => trim(c.s)).filter(Boolean);
-  return found.join(' … ');
-};
-export const trim = s => s.replace(/^[\s\p{P}]+|[\s\p{P}]+$/gu, '');
-
-// Sentence → words, also for Chinese (which has no spaces)
-export const words = i => clean(state.target === 'zh' ? raw(i).replace(/\u200b|\d+/g, ' ') : raw(i)).split(' ').reduce((a, w) => {
-  if (!w) return a;
-  if (!/[\p{L}\p{N}]/u.test(w) && a.length) a[a.length - 1] += w; else a.push(w);
-  return a;
-}, []);
-export const joiner = () => state.target === 'zh' ? '' : ' ';
-
-// All texts of one sort in a lesson: w words, s sentences ...
-export const items = (les, kinds) => les.items.filter(it => kinds.includes(it[0]));

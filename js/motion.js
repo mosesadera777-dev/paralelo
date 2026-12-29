@@ -39,18 +39,14 @@ export const blink = pair => { if (!calm()) gsap.to(pair.querySelectorAll('.ey')
 
 export const count = (el, to, from = 0) => { const o = { n: from }; return gsap.to(o, { n: to, duration: .9, ease: 'power2.out', onUpdate: () => { el.textContent = Math.round(o.n); } }); };
 
-/** Splits a line into words and lights each one up as the voice reaches it. Returns {at, stop}. */
+/** Lights up every word of a line as the voice reaches it. Returns {at, stop}. */
 export function follow(el, text) {
-  if (!el || el.querySelector('.wd') || !/\s/.test(text.trim())) return { at() {}, stop() {} };
-  const split = new SplitText(el, { type: 'words', wordsClass: 'sw' }), starts = []; let pos = 0;
-  for (const w of split.words) { const p = text.indexOf(w.textContent, pos); starts.push(p < 0 ? pos : p); pos = (p < 0 ? pos : p) + w.textContent.length; }
+  const wds = el ? [...el.querySelectorAll('.wd')] : []; if (wds.length < 2) return { at() {}, stop() {} };
+  const starts = []; let pos = 0;
+  for (const w of wds) { const s = w.textContent.trim(), p = text.indexOf(s, pos); starts.push(p < 0 ? pos : p); pos = (p < 0 ? pos : p) + s.length; }
   return {
-    at(ci) {
-      let k = starts.findLastIndex(s => s <= ci); if (k < 0) k = 0;
-      split.words.forEach((w, j) => w.classList.toggle('now', j === k));
-      gsap.fromTo(split.words[k], { y: 0 }, { y: -4, duration: .12, yoyo: true, repeat: 1 });
-    },
-    stop() { gsap.killTweensOf(split.words); split.revert(); },
+    at(ci) { let k = starts.findLastIndex(s => s <= ci); if (k < 0) k = 0; wds.forEach((w, j) => w.classList.toggle('now', j === k)); gsap.fromTo(wds[k], { y: 0 }, { y: -4, duration: .12, yoyo: true, repeat: 1, clearProps: 'transform' }); },
+    stop() { gsap.killTweensOf(wds); wds.forEach(w => { w.classList.remove('now'); w.style.transform = ''; }); },
   };
 }
 /** Grammar tips arrive word by word, fast enough not to be waited for. */

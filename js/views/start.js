@@ -1,6 +1,7 @@
 // First visit: choose the two languages, then a level (or take the test).
 import { state, course, save } from '../store.js';
-import { map, lang, t, loadPack, LEVELS } from '../content.js';
+import { map, lang, t, loadUi, LEVELS, need, needLevel } from '../content.js';
+import { loadVerbs } from '../word.js';
 import { $, $$, esc, btn, icon } from '../ui.js';
 import { gsap, scene, right, arrive, blink, calm } from '../motion.js';
 import { run, placement } from '../quiz.js';
@@ -14,7 +15,7 @@ export function start(root, { go }) {
   const list = (name, on) => `<div class="langs" role="radiogroup" aria-labelledby="h-${name}">${map.languages.map(x => `<button type="button" role="radio" class="lang ${x.code === on ? 'on' : ''}" aria-checked="${x.code === on}" data-${name}="${x.code}" lang="${x.code}">${x.name}</button>`).join('')}</div>`;
 
   async function languages(first) {
-    await loadPack(k); state.known = k; document.documentElement.lang = k; document.documentElement.dir = lang(k).dir;
+    await loadUi(k); state.known = k; document.documentElement.lang = k; document.documentElement.dir = lang(k).dir;
     stop(); root.innerHTML = `<div class="start"><header class="hero"><p class="logo"><i></i><i></i>Paralelo</p><div class="hellos">${bubble(k, 'para')}${bubble(l, 'lelo')}</div><h1>${t('tagline')}</h1></header>
       <div class="picks"><section class="pick k"><h2 id="h-k">${t('speak')}</h2>${list('k', k)}</section><section class="pick l"><h2 id="h-l">${t('learn')}</h2>${list('l', l)}<p class="soon">${t('monthly')}</p></section></div>
       <footer class="dock">${btn(t('next'), 'next', 'sun big')}</footer></div>`;
@@ -28,7 +29,7 @@ export function start(root, { go }) {
     $('[data-act=next]', root).onclick = async () => {
       const below = $('.pick.l .langs', root).getBoundingClientRect().bottom - $('.dock', root).getBoundingClientRect().top;
       if (below > 60 && !shown) { shown = true; $('.pick.l', root).scrollIntoView({ behavior: calm() ? 'auto' : 'smooth' }); return; }   // small phones: show the second choice first
-      state.target = l; save(); await loadPack(l); levels();
+      state.target = l; save(); levels(); need('names', 'dict').catch(() => {});
     };
   }
   async function choose(side, code) {                // picking the same language twice swaps the two
@@ -58,6 +59,7 @@ export function start(root, { go }) {
     stop(); stop = () => {};
     root.innerHTML = `<div class="lesson quizzing"><header class="bar"><button type="button" class="ic" data-act="back" aria-label="${t('back')}">${icon.close}</button><div class="twin"><i></i></div></header><div class="stage"></div></div>`;
     $('.bar [data-act=back]', root).onclick = () => levels();
+    $('.stage', root).innerHTML = `<p class="wait">${t('thinking')}</p>`; await Promise.all([need('names', 'dict'), needLevel('A1', 'A2', 'B1', 'B2', 'C1'), loadVerbs()]); if (!$('.quizzing', root)) return; $('.stage', root).innerHTML = '';
     const bar = $('.twin i', root), r = await run($('.stage', root), placement(), { again: false, feedback: false, onProgress: v => gsap.to(bar, { width: v * 100 + '%', duration: .4 }) });
     if (!root.isConnected || !$('.quizzing', root)) return;
     const n = r.answers.indexOf(false); levels(LEVELS[n < 0 ? 5 : n]);

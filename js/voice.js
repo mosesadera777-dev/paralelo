@@ -1,5 +1,5 @@
 // Speaking (speechSynthesis) and listening (SpeechRecognition), both built into the browser.
-import { target, clean } from './content.js';
+import { target, plain, clean } from './content.js';
 import { extra } from './store.js';
 
 const synth = window.speechSynthesis;
@@ -15,13 +15,22 @@ const voicesReady = () => new Promise(ok => {
   synth.addEventListener('voiceschanged', ok, { once: true }); setTimeout(ok, 700);
 });
 
-let stopLast = () => {};
-export function hush() { stopLast(); synth?.cancel(); }
+let stopLast = () => {}, queue = 0;
+export function hush() { queue++; stopLast(); synth?.cancel(); }
+/** reads several texts one after the other; each(i) is called before every text. Stops when anything else speaks. */
+export async function speakAll(texts, { rate = 1, each, gap = 350, code } = {}) {
+  hush(); let me = queue;
+  for (let i = 0; i < texts.length; i++) {
+    const line = each?.(i); const p = speak(texts[i], { rate, code: code?.(i) || target().speech, onWord: line?.at }); me = queue; const ok = await p; line?.stop?.();
+    if (!ok) return false; if (me !== queue) return true; await new Promise(r => setTimeout(r, gap)); if (me !== queue) return true;
+  }
+  return true;
+}
 
 /** Reads text aloud. rate 1 or 0.7. onWord(charIndex) follows along. Resolves true when it was spoken. */
 export async function speak(text, { rate = 1, code = target().speech, onWord } = {}) {
   hush(); await voicesReady();
-  const voice = voiceFor(code), say = clean(text);
+  const voice = voiceFor(code), say = plain(text);
   if (!synth || (!voice && synth.getVoices().length)) return speakWithClaude(say, code, rate);
   return new Promise(done => {
     const u = new SpeechSynthesisUtterance(say);
@@ -60,7 +69,7 @@ export function listen() {
 export const stopListening = () => recNow?.stop();
 
 // Compare what was heard with the line, word by word (character by character in Chinese)
-const plain = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u064b-\u0652\u0640]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي')
+const bare = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u064b-\u0652\u0640]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي')
   .replace(/ß/g, 'ss').replace(/œ/g, 'oe').replace(/[^\p{L}\p{N}\s]/gu, ' ').trim();
 export function distance(a, b) {
   let row = [...Array(b.length + 1).keys()];
@@ -69,9 +78,9 @@ export function distance(a, b) {
 }
 export function compare(line, heard) {
   const zh = target().code === 'zh', split = s => zh ? [...s].filter(c => /[\p{L}\p{N}]/u.test(c)) : s.split(/\s+/).filter(w => /[\p{L}\p{N}]/u.test(w));
-  const pool = split(zh ? heard : plain(heard)).map(plain);
+  const pool = split(zh ? heard : bare(heard)).map(bare);
   const marks = split(clean(line)).map(w => {
-    const p = plain(w).replace(/\s/g, ''), at = pool.findIndex(h => h === p || (!zh && p.length > 3 && distance(h, p) <= Math.floor(p.length / 4)));
+    const p = bare(w).replace(/\s/g, ''), at = pool.findIndex(h => h === p || (!zh && p.length > 3 && distance(h, p) <= Math.floor(p.length / 4)));
     if (at >= 0) pool.splice(at, 1);
     return { w, ok: at >= 0 };
   });

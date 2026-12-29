@@ -1,30 +1,35 @@
-// Starts the app and switches between screens. Each screen is a function (root, tools) that returns its own clean-up.
-import { state, save } from './store.js';
-import { loadMap, loadPack, lesson as find, lang, t } from './content.js';
+// Starts the app and switches between screens. The address decides: #path, #verbs/be, #library/kalinka, #a1-greet (a lesson), #g:es-ser (a step) ...
+// Each screen is a function (root, tools) that may return its own clean-up.
+import { state, save, isOld, upgrade } from './store.js';
+import { loadMap, loadUi, findLesson, lang, t } from './content.js';
 import { $, icon } from './ui.js';
 import { hush } from './voice.js';
+import { stopMusic } from './music.js';
 import { ScrollTrigger } from './motion.js';
 import { start } from './views/start.js';
 import { path } from './views/path.js';
 import { lesson } from './views/lesson.js';
-import { practise, words, verbsPage } from './views/pages.js';
+import { role } from './views/role.js';
+import { verbs } from './views/verbs.js';
+import { practise } from './views/practise.js';
+import { library } from './views/library.js';
+import { book } from './views/book.js';
 import { helper, you, setTheme } from './views/dialogs.js';
 
-const tabs = { path, practise, words, verbs: verbsPage };
+const tabs = { path, verbs, practise, library, book };
 let leave = () => {}, turn = 0;
 const go = name => { if (location.hash.slice(1) === name) show(); else location.hash = name; };
 
 async function show() {
-  const me = ++turn; let name = location.hash.slice(1); leave(); leave = () => {}; hush(); ScrollTrigger.getAll().forEach(s => s.kill());
-  if (!state.known || !state.target || !lang(state.known) || !lang(state.target)) name = 'start';
-  else await Promise.all([loadPack(state.known), loadPack(state.target)]);
-  if (me !== turn) return;
-  const main = $('#app'), les = find(name); if (name !== 'start' && !les && !tabs[name]) name = 'path';
-  const root = document.createElement('div'); main.replaceChildren(root); scrollTo(0, 0);
-  document.body.className = name === 'start' ? 'v-start' : les ? 'v-lesson' : 'v-tab';
-  if (name !== 'start') { document.documentElement.lang = state.known; document.documentElement.dir = lang(state.known).dir; nav(name); }
-  const tools = { go, id: name, refresh: show };
-  leave = (name === 'start' ? start : les ? lesson : tabs[name])(root, tools) || (() => {});
+  const me = ++turn; let name = location.hash.slice(1); leave(); leave = () => {}; hush(); stopMusic(); ScrollTrigger.getAll().forEach(s => s.kill());
+  if (!state.known || !state.target || !lang(state.known) || !lang(state.target)) name = 'start'; else await loadUi(state.known); if (me !== turn) return;
+  let [tab, ...sub] = name.split('/'); const step = findLesson(name) || /^[gvswtx]:/.test(name), talk = /^r:/.test(name); if (name !== 'start' && !step && !talk && !tabs[tab]) [tab, sub] = ['path', []];
+  const root = document.createElement('div'); $('#app').replaceChildren(root); scrollTo(0, 0); document.body.className = name === 'start' ? 'v-start' : step || talk ? 'v-lesson' : 'v-tab v-' + tab;
+  if (name !== 'start') { document.documentElement.lang = state.known; document.documentElement.dir = lang(state.known).dir; nav(tab); }
+  const tools = { go, id: name, sub: sub.length ? sub : null, refresh: show }, slow = setTimeout(() => { if (me === turn && !root.firstChild) root.innerHTML = '<div class="load" role="status"><i></i><i></i></div>'; }, 300);
+  try { const bye = await (name === 'start' ? start : talk ? role : step ? lesson : tabs[tab])(root, tools); $('.load', root)?.remove(); if (me === turn) leave = typeof bye === 'function' ? bye : () => {}; else if (typeof bye === 'function') bye(); }
+  catch (e) { console.error(e); if (me === turn) { root.innerHTML = `<div class="fail"><p>${t('loadfail')}</p><button type="button" class="btn">${t('retry')}</button></div>`; $('button', root).onclick = show; } } finally { clearTimeout(slow); }
+  if (me === turn && name !== 'start') { const h = document.body; h.classList.toggle('inlesson', !!$('.lesson', root)); }
 }
 
 function nav(now) {
@@ -36,4 +41,8 @@ function nav(now) {
 
 addEventListener('hashchange', show);
 setTheme(state.theme); save();
-loadMap().then(() => loadPack('en')).then(show).catch(() => { $('#app').innerHTML = '<p class="fail">The lessons did not load. Check your connection and reload the page.</p>'; });
+loadMap().then(() => loadUi('en')).then(async () => {
+  if (isOld()) upgrade(await fetch('data/v1.json').then(r => r.json()).catch(() => ({})));       // progress made with the first version
+  await show();
+}).catch(e => { console.error(e); $('#app').innerHTML = '<p class="fail">The lessons did not load. Check your connection and reload the page.</p>'; });
+
