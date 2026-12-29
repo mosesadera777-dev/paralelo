@@ -320,8 +320,8 @@ r *E* and, *mas* but, *ou* or, *porque* because, *então* so, *quando* when, *se
 b Careful with one letter: *mas* is “but”, *mais* “more”. *Por que* in two words asks, *porque* in one answers. | Одна буква меняет всё: *mas* — «но», *mais* — «больше». *Por que* раздельно — вопрос, *porque* слитно — ответ. | Ojo: *mas* es «pero», *mais* es «más». *Por que* separado pregunta; *porque* junto contesta. | Une lettre change tout : *mas* = mais, *mais* = plus. *Por que* en deux mots demande, *porque* en un mot répond. | Ein Buchstabe entscheidet: *mas* heißt „aber“, *mais* „mehr“. *Por que* getrennt fragt, *porque* zusammen antwortet. | 一个字母之差：*mas* 是“但是”，*mais* 是“更多”。*por que* 分开写用于提问，*porque* 连写用于回答。 | حرف واحد يغير المعنى: *mas* لكن، *mais* أكثر. و*por que* منفصلة للسؤال و*porque* متصلة للجواب. | -
 ! mais eu não quero > mas eu não quero
 ? _ [mas|ou|então|porque] _
-? [quando|se|enquanto&CONJ] _
-? [por que] _
+? [quando|enquanto] _
+? [^&se] _
 g mas|mais|e
 g porque|quando|então
 == fut B1 | falarei, falaria: will and would | falarei, falaria: будущее и «бы» | falarei, falaria: futuro y condicional | falarei, falaria : futur et conditionnel | falarei, falaria: werde und würde | falarei、falaria：将会与会 | falarei, falaria: المستقبل والشرط | Falarei, falaria: futuro e condicional
@@ -369,9 +369,9 @@ r *Que* is for people and things and never falls out: *o livro que comprei, a mu
 b After a preposition, people take *quem*: *o amigo com quem falei*; things *que* or *o qual*: *a casa em que moro, onde moro*. *O que* = what: *Não entendi o que ele disse*. | После предлога о людях — *quem*: *o amigo com quem falei*; о вещах — *que* или *o qual*: *a casa em que moro, onde moro*. *O que* = то, что: *Não entendi o que ele disse*. | Tras preposición, personas *quem*: *o amigo com quem falei*; cosas *que* u *o qual*: *a casa em que moro, onde moro*. *O que* = lo que: *Não entendi o que ele disse*. | Après une préposition, personnes *quem* : *o amigo com quem falei* ; choses *que* ou *o qual* : *a casa em que moro, onde moro*. *O que* = ce que : *Não entendi o que ele disse*. | Nach einer Präposition für Personen *quem*: *o amigo com quem falei*; für Dinge *que* oder *o qual*: *a casa em que moro, onde moro*. *O que* = was: *Não entendi o que ele disse*. | 介词后指人用 *quem*：*o amigo com quem falei*；指物用 *que* 或 *o qual*：*a casa em que moro, onde moro*。*o que* = 所……的：*Não entendi o que ele disse*。 | بعد حرف الجر للناس *quem*: *o amigo com quem falei*، وللأشياء *que* أو *o qual*: *a casa em que moro, onde moro*. و*o que* = ما: *Não entendi o que ele disse*. | -
 ! o amigo com que falei > o amigo com quem falei
 ? NOUN|NAME [que] _
-? [com|para|de|por|a|em quem] _
-? NOUN [em|com|de|por|sobre que]
-? [o que] VERB|PRON|NAME|DET
+? [com|para|de|por|a|em&!^ quem] _
+? NOUN&!medo|certeza|impressão|ideia|sensação|fato|notícia|esperança|desculpa|condição|prova|conclusão [em|com|de|por|sobre que]
+? [tudo|do|no|sobre o que] VERB|PRON|NAME|DET
 ? NOUN [onde] _
 ? [cujo|cuja|cujos|cujas] _
 g que|quem|onde
@@ -572,9 +572,10 @@ T {formal} | {casual}
 - não é? | *né?*
 - muito bom | *muito legal*
 - estou | *tô*
-? [tá|pra|pro|né|tô|cê|bora|legal|grana|puxa|ué|uai]
+? [tá|pra|pro|né|tô|cê|bora|grana|puxa|ué|uai]
 ? [ok|bacana|valeu|oi|opa|beleza]
 ? [saudade|saudades]
+? [muito|bem|super legal]
 x Come on, it's cool there! | Пошли, там классно! | ¡Vamos, que allí mola! | Allez, viens, c'est sympa là-bas ! | Komm, da ist es cool! | 走吧，那儿可好玩了！ | هيا، المكان رائع هناك! | Bora, lá é muito legal!
 x It's for me, right? | Это мне, да? | Es para mí, ¿no? | C'est pour moi, hein ? | Das ist für mich, oder? | 这是给我的，对吧？ | هذا لي، أليس كذلك؟ | É pra mim, né?
 == liter C2 | falara, houvera: the literary past | falara, houvera: книжное прошедшее | falara, houvera: el pasado literario | falara, houvera : le passé littéraire | falara, houvera: die literarische Vergangenheit | falara、houvera：文学过去时 | falara, houvera: ماضي الأدب | Falara, houvera: mais-que-perfeito simples

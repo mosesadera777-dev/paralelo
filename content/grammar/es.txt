@@ -29,7 +29,7 @@ T {sg} | {pl}
 - la ciudad | *las* ciudad*es*
 - el lápiz | *los* lápi*ces*
 ! los libro > los libros
-? [los|las|unos|unas] NOUN
+? [los|las|unos|unas] NOUN&!dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce
 g el|los
 g la|las
 == estar A1 | estar: where and how you are | estar: где и как вы | El verbo estar: dónde y cómo | estar : où l'on est, comment on va | estar: wo und wie man ist | estar：在哪里、状态如何 | estar: المكان والحال | estar: onde e como
@@ -176,8 +176,8 @@ T {person} | levantarse | {person} | levantarse
 - {2s} | *te* levantas | {2p} | *os* levantáis
 - {3s} | *se* levanta | {3p} | *se* levantan
 ! Levanto a las siete > Me levanto a las siete
-? [me|te|se|nos|os =levantar|=duchar|=acostar|=llamar|=vestir|=sentar|=dormir|=ir|=quedar|=sentir|=casar|=lavar|=despertar|=reír|=mudar]
-? [*arse|*erse|*irse|*arme|*erme|*irme|*arte|*erte|*irte|*arnos|*ernos|*irnos]
+? [me|te|se|nos|os&PRON =levantar|=duchar|=acostar|=llamar|=vestir|=sentar|=dormir|=ir|=quedar|=sentir|=casar|=lavar|=despertar|=reír|=mudar]
+? [VERB&VerbForm=Inf&*arse|*erse|*irse|*arme|*erme|*irme|*arte|*erte|*irte|*arnos|*ernos|*irnos]
 g me|te|se|nos|os
 == prog A2 | estoy hablando | estoy hablando | estoy hablando | estoy hablando | estoy hablando | estoy hablando | estoy hablando | estoy hablando
 r For what is going on right now: *estar* + *-ando* (for *-ar*) or *-iendo* (for *-er, -ir*): *Estoy comiendo*. | То, что идёт прямо сейчас: *estar* + *-ando* (для *-ar*) или *-iendo* (для *-er, -ir*): *Estoy comiendo*. | - | Ce qui est en cours : *estar* + *-ando* (*-ar*) ou *-iendo* (*-er, -ir*) : *Estoy comiendo* = « je suis en train de manger ». | Was gerade läuft: *estar* + *-ando* (bei *-ar*) oder *-iendo* (bei *-er, -ir*): *Estoy comiendo*, „ich esse gerade“. | 正在进行的事：*estar* + *-ando*（*-ar* 动词）或 *-iendo*（*-er, -ir* 动词）：*Estoy comiendo*。 | لما يحدث الآن: *estar* + *-ando* (مع *-ar*) أو *-iendo* (مع *-er, -ir*): *Estoy comiendo*. | O que está acontecendo: *estar* + *-ando* ou *-iendo*: *Estoy comiendo*. Atenção: *-iendo* para *-er* e *-ir*.
@@ -242,8 +242,8 @@ r Instead of repeating the thing, say *lo* or *la* before the verb: *¿Tienes el
 b They hang on to an infinitive and a command: *Quiero verlo. ¡Cómpralo!* Before a known person as object stands *a*: *Veo a Ana*. | К инфинитиву и приказу они прирастают: *Quiero verlo. ¡Cómpralo!* Перед человеком-дополнением нужен *a*: *Veo a Ana*. | - | Ils se collent à l'infinitif et à l'ordre : *Quiero verlo. ¡Cómpralo!* Devant une personne complément, on met *a* : *Veo a Ana*. | An Infinitiv und Befehl hängt man sie an: *Quiero verlo. ¡Cómpralo!* Vor Personen als Objekt steht *a*: *Veo a Ana*. | 连在不定式和命令式后面：*Quiero verlo. ¡Cómpralo!* 宾语是人时要加 *a*：*Veo a Ana*。 | تلتصق بالمصدر وبالأمر: *Quiero verlo. ¡Cómpralo!* وقبل الشخص المفعول به نضع *a*: *Veo a Ana*. | Colam-se ao infinitivo e à ordem: *Quiero verlo. ¡Cómpralo!* Antes de pessoa como objeto vai *a*: *Veo a Ana*.
 ! Tengo lo > Lo tengo
 ! Veo Ana > Veo a Ana
-? [lo|la|los|las&PRON VERB]
-? [*arlo|*erlo|*irlo|*arla|*erla|*irla|*arlos|*erlos|*irlos|*arlas]
+? [lo|la|los|las&PRON VERB&!siento]
+? [VERB&!Carlos&*arlo|*erlo|*irlo|*arla|*erla|*irla|*arlos|*erlos|*irlos|*arlas]
 ? =ver|=conocer|=llamar|=ayudar|=buscar|=visitar|=esperar|=encontrar|=invitar [a NAME|DET|PRON]
 g lo|la|los|las
 == le A2 | me lo da: to whom and what | me lo da: кому и что | me lo da: a quién y qué | me lo da : à qui et quoi | me lo da: wem und was | me lo da：给谁、给什么 | me lo da: لمن وماذا | me lo da: a quem e o quê
@@ -483,8 +483,8 @@ b *De haberlo sabido* = *si lo hubiera sabido*. *Una vez terminado el trabajo* �
 ! una caja conteniendo libros > una caja que contiene libros
 ? [al VERB&VerbForm=Inf]
 ? [a el VERB&VerbForm=Inf]
-? [^&VERB&VerbForm=Ger|VerbForm=Part] _
-? [VERB&VerbForm=Fin&!=estar&!=seguir VERB&VerbForm=Ger]
+? [^&VERB&*ando|*iendo|*yendo&!aprendo|entiendo|vendo|ando|mando _]
+? [VERB&VerbForm=Fin&!=estar&!=seguir&!=llevar&!=ir&!=continuar VERB&VerbForm=Ger]
 == neuterlo C1 | lo bueno, lo importante | lo bueno, lo importante | lo bueno, lo importante | lo bueno, lo importante | lo bueno, lo importante | lo bueno、lo importante | lo bueno, lo importante | lo bueno, lo importante
 r *Lo* + adjective turns a quality into an idea: *lo bueno* — the good thing, *lo importante* — what matters. | *Lo* + прилагательное превращает качество в понятие: *lo bueno* — «хорошее», *lo importante* — «важное, главное». | - | *Lo* + adjectif fait d'une qualité une idée : *lo bueno* = « ce qu'il y a de bien », *lo importante* = « l'important ». | *Lo* + Adjektiv macht aus einer Eigenschaft einen Gedanken: *lo bueno* „das Gute“, *lo importante* „das Wichtige“. | *lo* + 形容词把性质变成概念：*lo bueno* 好的地方，*lo importante* 重要的是。 | *lo* + صفة تحول الصفة إلى فكرة: *lo bueno* الجيد في الأمر، *lo importante* المهم. | *Lo* + adjetivo transforma qualidade em ideia: *lo bueno* “o bom”, *lo importante* “o importante”. *Lo* nunca vai com substantivo.
 b *Lo de ayer* — that business yesterday. *No sabes lo difícil que es* — you don't know how hard it is. | *Lo de ayer* — «то, что было вчера». *No sabes lo difícil que es* — «ты не представляешь, как это трудно». | - | *Lo de ayer* = « l'histoire d'hier ». *No sabes lo difícil que es* = « tu ne sais pas à quel point c'est difficile ». | *Lo de ayer*: „die Sache von gestern“. *No sabes lo difícil que es*: „du weißt nicht, wie schwer das ist“. | *lo de ayer* 昨天那件事。*No sabes lo difícil que es* 你不知道这有多难。 | *lo de ayer* ما حدث أمس. *No sabes lo difícil que es* لا تدري كم هو صعب. | *Lo de ayer*: “aquilo de ontem”. *No sabes lo difícil que es*: “você não sabe como é difícil”.
@@ -509,7 +509,7 @@ r *Ser* + *-ado/-ido* that agrees, with *por*: *La novela fue escrita por una mu
 b The event: *La puerta fue abierta*. The result: *La puerta está abierta*. In speech use *se abrió* or *abrieron*. | Событие: *La puerta fue abierta*. Результат: *La puerta está abierta*. В речи: *se abrió* или *abrieron*. | - | L'événement : *La puerta fue abierta*. Le résultat : *La puerta está abierta*. À l'oral : *se abrió* ou *abrieron*. | Vorgang: *La puerta fue abierta*. Ergebnis: *La puerta está abierta*. Gesprochen: *se abrió* oder *abrieron*. | 动作：*La puerta fue abierta*；结果：*La puerta está abierta*。口语说 *se abrió* 或 *abrieron*。 | الحدث: *La puerta fue abierta*. النتيجة: *La puerta está abierta*. وفي الكلام: *se abrió* أو *abrieron*. | O fato: *La puerta fue abierta*. O resultado: *La puerta está abierta*. Na fala: *se abrió* ou *abrieron*.
 ? [=ser VERB&VerbForm=Part]
 ? [=ser ADV VERB&VerbForm=Part]
-? [fue|fueron|sido|será|serán|ser|siendo ADJ&*ado|*ada|*ados|*adas|*ido|*ida|*idos|*idas|*cto|*cta|*rto|*rta|*sto|*sta]
+? [fue|fueron|sido|será|serán|ser|siendo ADJ&!tímidos|atendido&*ado|*ada|*ados|*adas|*ido|*ida|*idos|*idas|*cto|*cta|*rto|*rta|*sto|*sta]
 g fue|estuvo|está
 x The novel was written by a teacher. | Роман был написан учительницей. | La novela fue escrita por una maestra. | Le roman a été écrit par une institutrice. | Der Roman wurde von einer Lehrerin geschrieben. | 这部小说是一位女教师写的。 | كُتبت الرواية بقلم معلمة. | O romance foi escrito por uma professora.
 x The paintings were stolen on a winter night. | Картины были украдены зимней ночью. | Los cuadros fueron robados una noche de invierno. | Les tableaux ont été volés une nuit d'hiver. | Die Gemälde wurden in einer Winternacht gestohlen. | 这些画是在一个冬夜被偷走的。 | سُرقت اللوحات في ليلة شتاء. | Os quadros foram roubados numa noite de inverno.
@@ -517,10 +517,14 @@ x The law will be approved tomorrow. | Закон будет принят зав
 == cortesia C1 | Careful Spanish: quisiera, se diría | Осторожно: quisiera, se diría | Matizar: quisiera, se diría | Nuancer : quisiera, se diría | Vorsichtig: quisiera, se diría | 委婉表达：quisiera、se diría | التلطيف: quisiera, se diría | Suavizar: quisiera, se diría
 r Past and conditional take the edge off: *Quería preguntarle… Quisiera hablar con… Convendría esperar*. | Прошедшее и условное смягчают: *Quería preguntarle… Quisiera hablar con… Convendría esperar*. | - | Passé et conditionnel adoucissent : *Quería preguntarle… Quisiera hablar con… Convendría esperar*. | Vergangenheit und Konditional nehmen die Schärfe: *Quería preguntarle… Quisiera hablar con… Convendría esperar*. | 过去时和条件式让语气缓和：*Quería preguntarle… Quisiera hablar con… Convendría esperar*。 | الماضي والشرط يلطفان الكلام: *Quería preguntarle… Quisiera hablar con… Convendría esperar*. | O passado e o condicional suavizam: *Quería preguntarle… Quisiera hablar con… Convendría esperar*.
 b *Al parecer, según parece, en cierto modo, por así decirlo* leave a door open. *Se diría que* is “one would think that”. | *Al parecer, según parece, en cierto modo, por así decirlo* оставляют лазейку. *Se diría que* — «можно подумать, что». | - | *Al parecer, según parece, en cierto modo, por así decirlo* laissent une porte ouverte. *Se diría que* = « on dirait que ». | *Al parecer, según parece, en cierto modo, por así decirlo* lassen eine Tür offen. *Se diría que*: „man könnte meinen, dass“. | *al parecer, según parece, en cierto modo, por así decirlo* 留有余地。*se diría que* 是“人们会以为”。 | *al parecer, según parece, en cierto modo, por así decirlo* تترك الباب مفتوحًا. و*se diría que* «قد يظن المرء أن». | *Al parecer, según parece, en cierto modo, por así decirlo* deixam a porta aberta. *Se diría que* = “dir-se-ia que”.
-? [quisiera|quería|querría|debería|podría|convendría|sería] _
-? [al parecer]
+? [^&quisiera|quería|querría|convendría _]
+? [al|el parecer]
 ? [por así]
 ? [en cierto]
+x I'd like to ask you a question. | Я хотел бы задать вам вопрос. | Quisiera hacerle una pregunta. | Je voudrais vous poser une question. | Ich würde Ihnen gern eine Frage stellen. | 我想问您一个问题。 | أود أن أطرح عليك سؤالًا. | Eu gostaria de lhe fazer uma pergunta.
+x Apparently the meeting has been cancelled. | По-видимому, встречу отменили. | Al parecer, han cancelado la reunión. | Apparemment, la réunion a été annulée. | Anscheinend ist die Besprechung abgesagt worden. | 看来会议取消了。 | يبدو أن الاجتماع قد أُلغي. | Pelo visto, a reunião foi cancelada.
+x She is, so to speak, the soul of the company. | Она, так сказать, душа фирмы. | Ella es, por así decirlo, el alma de la empresa. | Elle est, pour ainsi dire, l'âme de l'entreprise. | Sie ist sozusagen die Seele der Firma. | 她可以说是公司的灵魂。 | هي، إن جاز التعبير، روح الشركة. | Ela é, por assim dizer, a alma da empresa.
+x In a way, you're right. | В каком-то смысле ты прав. | En cierto modo, tienes razón. | D'une certaine façon, tu as raison. | In gewisser Weise hast du recht. | 从某种意义上说，你是对的。 | أنت محق بطريقة ما. | De certa forma, você tem razão.
 == futprob C2 | Serán las ocho: guessing | Serán las ocho: догадка | Serán las ocho: conjetura | Serán las ocho : supposition | Serán las ocho: Vermutung | Serán las ocho：猜测 | Serán las ocho: التخمين | Serán las ocho: suposição
 r The future guesses about now, the conditional about then: *Serán las ocho* (it must be eight), *Serían las ocho* (it was probably eight). | Будущее гадает о настоящем, условное — о прошлом: *Serán las ocho* («часов восемь, наверное»), *Serían las ocho* («было, пожалуй, восемь»). | - | Le futur devine le présent, le conditionnel le passé : *Serán las ocho* (il doit être huit heures), *Serían las ocho* (il devait être huit heures). | Das Futur vermutet über jetzt, das Konditional über damals: *Serán las ocho* (es wird acht sein), *Serían las ocho* (es war wohl acht). | 将来时猜现在，条件式猜过去：*Serán las ocho*（大概八点了），*Serían las ocho*（当时大概八点）。 | المستقبل لتخمين الحاضر والشرط لتخمين الماضي: *Serán las ocho* لعلها الثامنة، *Serían las ocho* لعلها كانت الثامنة. | O futuro supõe sobre agora; o condicional, sobre então: *Serán las ocho* (devem ser oito), *Serían las ocho* (deviam ser oito).
 b *Habrá salido* — he has probably left. *Será muy listo, pero…* — he may be clever, but… | *Habrá salido* — «он, наверное, вышел». *Será muy listo, pero…* — «может, он и умён, но…» | - | *Habrá salido* = « il a dû sortir ». *Será muy listo, pero…* = « il est peut-être malin, mais… » | *Habrá salido*: „er wird weg sein“. *Será muy listo, pero…*: „er mag klug sein, aber …“ | *Habrá salido* 他大概出去了。*Será muy listo, pero…* 他也许很聪明，但是…… | *Habrá salido* لعله خرج. *Será muy listo, pero…* قد يكون ذكيًا لكن… | *Habrá salido*: “deve ter saído”. *Será muy listo, pero…*: “pode até ser esperto, mas…”
@@ -534,7 +538,7 @@ x He has probably forgotten about us. | Он, наверное, забыл о н
 r *Pues* gains time or draws a conclusion, *bueno* softens, *es que* excuses: *Es que no tengo tiempo* (“the thing is…”). | *Pues* даёт время или вывод («ну, так»), *bueno* смягчает, *es que* оправдывается: *Es que no tengo tiempo* («понимаешь, у меня нет времени»). | - | *Pues* gagne du temps ou conclut, *bueno* adoucit, *es que* s'excuse : *Es que no tengo tiempo* (« c'est que… »). | *Pues* gewinnt Zeit oder schließt („also“), *bueno* mildert, *es que* entschuldigt: *Es que no tengo tiempo* („es ist nämlich so …“). | *pues* 争取时间或引出结论，*bueno* 缓和语气，*es que* 解释理由：*Es que no tengo tiempo*（“是这样，我没时间”）。 | *pues* لكسب الوقت أو الاستنتاج، *bueno* للتلطيف، *es que* للاعتذار: *Es que no tengo tiempo* «الواقع أنني لا أملك وقتًا». | *Pues* ganha tempo ou conclui, *bueno* suaviza, *es que* justifica: *Es que no tengo tiempo* (“é que…”).
 b *O sea* rephrases, *de hecho* adds a proof, *por cierto* changes the subject, *desde luego* agrees. | *O sea* — «то есть», *de hecho* — «собственно, на деле», *por cierto* — «кстати», *desde luego* — «разумеется». | - | *O sea* reformule, *de hecho* apporte une preuve, *por cierto* change de sujet, *desde luego* approuve. | *O sea* „das heißt“, *de hecho* „tatsächlich“, *por cierto* „übrigens“, *desde luego* „natürlich“. | *o sea* 也就是说，*de hecho* 事实上，*por cierto* 顺便说一句，*desde luego* 当然。 | *o sea* أي، *de hecho* في الواقع، *por cierto* بالمناسبة، *desde luego* طبعًا. | *O sea* “ou seja”, *de hecho* “na verdade”, *por cierto* “a propósito”, *desde luego* “claro”.
 ? [pues|bueno]
-? [es que]
+? [^&es que]
 ? [o sea]
 ? [de hecho]
 ? [por cierto]

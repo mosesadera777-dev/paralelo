@@ -110,8 +110,9 @@ g could|can
 r - | *Some* — «немного, несколько» в утверждении, *any* — в вопросе и отрицании: *I have some bread. Do you have any milk?* | *Some* es «algo de, unos» al afirmar; *any*, al preguntar y negar: *I have some bread. Do you have any milk?* | *Some* = « du, de la, des » dans l'affirmation ; *any* dans la question et la négation : *I have some bread. Do you have any milk?* | *Some* heißt „etwas, ein paar“ in der Aussage, *any* steht in Frage und Verneinung: *I have some bread. Do you have any milk?* | 肯定句用 *some*（一些），疑问句和否定句用 *any*：*I have some bread. Do you have any milk?* | *some* تعني «بعض» في الإثبات، و*any* في السؤال والنفي: *I have some bread. Do you have any milk?* | *Some* é “um pouco de, alguns” na afirmação; *any*, na pergunta e na negação: *I have some bread. Do you have any milk?*
 b - | С тем, что считают, — *many*: *How many eggs?* С остальным — *much*: *How much milk?* *A lot of* подходит всегда. | Con lo que se cuenta, *many*: *How many eggs?* Con lo demás, *much*: *How much milk?* *A lot of* vale siempre. | Avec ce que l'on compte : *many*, *How many eggs?* Avec le reste : *much*, *How much milk?* *A lot of* va partout. | Bei Zählbarem steht *many*: *How many eggs?* Sonst *much*: *How much milk?* *A lot of* passt immer. | 可数的用 *many*：*How many eggs?* 不可数的用 *much*：*How much milk?* *a lot of* 都可以用。 | مع المعدود *many*: *How many eggs?* ومع غير المعدود *much*: *How much milk?* و*a lot of* تصلح دائمًا. | Com o que se conta, *many*: *How many eggs?* Com o resto, *much*: *How much milk?* *A lot of* serve sempre.
 ! How much eggs? > How many eggs?
-? [some|any|many|much]
+? [some|any|many|much NOUN]
 ? [a lot of]
+? how [much|many]
 g some|any
 g much|many
 == ing A1 | Right now: I am reading | Прямо сейчас: I am reading | Ahora mismo: I am reading | En ce moment : I am reading | Gerade jetzt: I am reading | 正在：I am reading | الآن: I am reading | Agora mesmo: I am reading
@@ -195,9 +196,9 @@ T  | + | ++
 - good | *better* | the *best*
 - bad | *worse* | the *worst*
 ! more cheap that > cheaper than
-? [Degree=Cmp]
+? [Degree=Cmp&!later|further]
 ? [Degree=Sup]
-? [as ADJ|ADV as]
+? [as ADJ|ADV&!far|soon|long|well as]
 ? [more|most|less ADJ]
 g than|as
 == must A2 | must, have to, should | must, have to, should | must, have to, should | must, have to, should | must, have to, should | must、have to、should | must وhave to وshould | must, have to, should
@@ -287,15 +288,15 @@ r - | «Который»: о людях — *who*, о вещах — *which*, *t
 b - | Если дальше стоит другое подлежащее, слово можно опустить: *the book I read*. *Where* — место, *whose* — «чей». | Si después viene otro sujeto, se puede omitir: *the book I read*. *Where* para lugares, *whose* es «cuyo». | Si un autre sujet suit, on peut l'omettre : *the book I read*. *Where* = lieu, *whose* = « dont le ». | Folgt ein anderes Subjekt, kann das Wort wegfallen: *the book I read*. *Where* für Orte, *whose* heißt „dessen, deren“. | 后面另有主语时可以省略：*the book I read*。*where* 指地点，*whose* 是“……的”。 | إذا جاء بعدها فاعل آخر جاز حذفها: *the book I read*. ولا نكرر الضمير كما في العربية. *where* للمكان و*whose* للملكية. | Se vem outro sujeito depois, pode-se omitir: *the book I read*. *Where* para lugares, *whose* é “cujo”.
 ! the book that I read it > the book that I read
 ! the man which called > the man who called
-? NOUN|NAME|PRON [who|which|whose|where] _
+? NOUN&!phone|sorry|minute|way|idea|clue|question [who|which|whose|where] _&!=do
 ? NOUN [that] PRON|VERB
 g who|which|where|whose
 == passive B1 | It was built in 1890 | It was built in 1890 | It was built in 1890 | It was built in 1890 | It was built in 1890 | It was built in 1890 | It was built in 1890 | It was built in 1890
 r - | Когда важно, что сделано, а не кем: *be* + третья форма: *The bridge was built in 1890*. | Cuando importa lo hecho y no quién: *be* + participio: *The bridge was built in 1890*, «se construyó». | Quand le résultat compte plus que l'auteur : *be* + participe : *The bridge was built in 1890*. L'anglais l'aime plus que le français. | Wichtig ist, was geschieht, nicht wer es tut: *be* + drittes Verb: *The bridge was built in 1890*, „wurde gebaut“. | 重点是事情而不是谁做的：*be* + 过去分词：*The bridge was built in 1890*。 | حين يهمنا الحدث لا الفاعل: *be* + التصريف الثالث: *The bridge was built in 1890* أي «بُني». | Quando importa o que foi feito, e não por quem: *be* + particípio: *The bridge was built in 1890*.
 b - | Время показывает *be*: *is built, was built, has been built, will be built*. Кто сделал — *by*: *by my father*. | El tiempo lo marca *be*: *is built, was built, has been built, will be built*. Quien lo hace va con *by*: *by my father*. | *Be* porte le temps : *is built, was built, has been built, will be built*. L'auteur vient avec *by* : *by my father*. | Die Zeit steckt in *be*: *is built, was built, has been built, will be built*. Wer es tut, steht mit *by*: *by my father*. | 时态体现在 *be* 上：*is built, was built, has been built, will be built*。做的人用 *by*：*by my father*。 | الزمن في *be*: *is built, was built, has been built, will be built*. ونذكر الفاعل بـ *by*: *by my father*. | O tempo está em *be*: *is built, was built, has been built, will be built*. O autor vem com *by*: *by my father*.
 ! It built in 1890 > It was built in 1890
-? [=be VERB&VerbForm=Part&Tense=Past]
-? [=be not|n't|ADV VERB&VerbForm=Part&Tense=Past]
+? [=be VERB&VerbForm=Part&Tense=Past&!used|gone|supposed|done]
+? [=be not|n't|ADV VERB&VerbForm=Part&Tense=Past&!used|gone|supposed|done]
 == reported B1 | He said that he was tired | He said that he was tired | He said that he was tired | He said that he was tired | He said that he was tired | He said that he was tired | He said that he was tired | He said that he was tired
 r - | После *said* время сдвигается назад: «I am tired» — *He said that he was tired*. По-русски время не меняется, по-английски меняется. | Tras *said* el tiempo da un paso atrás: “I am tired” pasa a *He said that he was tired*. | Après *said*, le temps recule d'un pas : « I am tired » devient *He said that he was tired*. | Nach *said* rückt die Zeit einen Schritt zurück: „I am tired“ wird zu *He said that he was tired*. | *said* 后面的时态往后退一步：“I am tired” 变成 *He said that he was tired*。 | بعد *said* يرجع الزمن خطوة إلى الوراء: «I am tired» تصبح *He said that he was tired*. | Depois de *said*, o tempo dá um passo atrás: “I am tired” vira *He said that he was tired*.
 b - | *Will* становится *would*, *can* — *could*. «Ли» — *if*: *She asked if I was ready*, без вопросительного порядка. *Tell* требует человека: *He told me*. | *Will* pasa a *would* y *can* a *could*. Preguntas con *if* y orden normal: *She asked if I was ready*. *Tell* necesita persona: *He told me*. | *Will* devient *would*, *can* devient *could*. Question avec *if*, sans inversion : *She asked if I was ready*. *Tell* exige une personne : *He told me*. | *Will* wird *would*, *can* wird *could*. „Ob“ heißt *if*, ohne Fragestellung: *She asked if I was ready*. *Tell* braucht eine Person: *He told me*. | *will* 变 *would*，*can* 变 *could*。转述问句用 *if*，语序不倒装：*She asked if I was ready*。*tell* 后面要有人：*He told me*。 | *will* تصبح *would* و*can* تصبح *could*. وللسؤال *if* بترتيب عادي: *She asked if I was ready*. و*tell* تحتاج إلى شخص: *He told me*. | *Will* vira *would* e *can* vira *could*. Pergunta com *if* e ordem normal: *She asked if I was ready*. *Tell* exige pessoa: *He told me*.
@@ -428,18 +429,19 @@ g seems|tends
 == short C2 | Leaving out: So do I. If so… | Опускаем лишнее: So do I | Lo que se omite: So do I | Omettre : So do I | Weglassen: So do I | 省略与替代：So do I | الحذف والاستعاضة: So do I | O que se omite: So do I
 r - | Повтор заменяют помощником: *She sings, and so do I. — I don't. — Neither do I*. | Para no repetir basta el auxiliar: *She sings, and so do I. — I don't. — Neither do I*. | Pour ne pas répéter, l'auxiliaire suffit : *She sings, and so do I. — I don't. — Neither do I*. | Statt zu wiederholen, genügt das Hilfsverb: *She sings, and so do I. — I don't. — Neither do I*. | 用助动词代替重复的部分：*She sings, and so do I. — I don't. — Neither do I*。 | بدل التكرار يكفي الفعل المساعد: *She sings, and so do I. — I don't. — Neither do I*. | Para não repetir, basta o auxiliar: *She sings, and so do I. — I don't. — Neither do I*.
 b - | *So* и *not* заменяют целую мысль: *I think so. I hope not. If so, call me*. *One* заменяет слово: *the red one*. | *So* y *not* sustituyen una idea entera: *I think so. I hope not. If so, call me*. *One* sustituye un nombre: *the red one*. | *So* et *not* remplacent toute une idée : *I think so. I hope not. If so, call me*. *One* remplace un nom : *the red one*. | *So* und *not* ersetzen einen ganzen Gedanken: *I think so. I hope not. If so, call me*. *One* ersetzt ein Nomen: *the red one*. | *so* 和 *not* 可以代替整个意思：*I think so. I hope not. If so, call me*。*one* 代替名词：*the red one*。 | *so* و*not* تعوضان فكرة كاملة: *I think so. I hope not. If so, call me*. و*one* تعوض اسمًا: *the red one*. | *So* e *not* substituem uma ideia inteira: *I think so. I hope not. If so, call me*. *One* substitui um nome: *the red one*.
-? [so|neither|nor =do|=be|=have|will|can|would PRON|DET]
+? [neither|nor =do|=be|=have|will|can|would PRON|DET]
 ? [=think|=hope|=suppose|=afraid|=say so|not&$]
 ? [PRON =do|=have|will|can|would&$]
 ? [PRON =do|=have|will|can|would n't|not&$]
 ? DET ADJ [one|ones]
 ? [^&if so]
+? [^&so =do|=be|=have|can PRON&$]
 x I don't believe a word of it, and neither does she. | Я не верю ни единому слову, и она тоже. | No me creo ni una palabra, y ella tampoco. | Je n'en crois pas un mot, et elle non plus. | Ich glaube kein Wort davon, und sie auch nicht. | 我一个字也不信，她也不信。 | لا أصدق كلمة من ذلك، ولا هي أيضًا. | Não acredito numa palavra disso, e ela também não.
 x Is he coming tonight? — I hope not. | Он сегодня вечером придёт? — Надеюсь, нет. | ¿Viene esta noche? — Espero que no. | Il vient ce soir ? — J'espère que non. | Kommt er heute Abend? — Hoffentlich nicht. | 他今晚来吗？——但愿不来。 | هل سيأتي الليلة؟ — آمل ألا يأتي. | Ele vem hoje à noite? — Espero que não.
 == fronting C2 | Moving the weight: This I know | Перенос акцента: This I know | Cambiar el foco: This I know | Déplacer l'accent : This I know | Das Gewicht verschieben: This I know | 前置强调：This I know | تغيير موضع التركيز: This I know | Mudar o foco: This I know
 r - | Порядок в английском твёрдый, поэтому любое слово, вынесенное вперёд, звучит сильно: *This I know. Gone are the days…* | El orden inglés es fijo; por eso lo que se adelanta suena con fuerza: *This I know. Gone are the days…* | L'ordre anglais étant fixe, tout mot avancé prend du poids : *This I know. Gone are the days…* | Die englische Wortstellung ist fest, deshalb bekommt alles Vorgezogene Gewicht: *This I know. Gone are the days…* | 英语语序固定，所以提前的成分特别有分量：*This I know. Gone are the days…* | الترتيب الإنجليزي ثابت، لذلك كل ما يتقدم يكتسب قوة: *This I know. Gone are the days…* | A ordem inglesa é fixa; por isso, o que vem antes ganha força: *This I know. Gone are the days…*
 b - | После места глагол может стоять перед подлежащим: *Under the table lay a letter*. Это приём рассказа, а не разговора. | Tras un lugar, el verbo puede ir antes del sujeto: *Under the table lay a letter*. Es propio de la narración. | Après un lieu, le verbe peut précéder le sujet : *Under the table lay a letter*. C'est un procédé de récit. | Nach einer Ortsangabe kann das Verb vor dem Subjekt stehen: *Under the table lay a letter*. So erzählt man, so redet man nicht. | 地点在句首时动词可以放在主语前：*Under the table lay a letter*。这是叙述的手法。 | بعد المكان قد يسبق الفعل الفاعل: *Under the table lay a letter*. هذا أسلوب السرد. | Depois de um lugar, o verbo pode vir antes do sujeito: *Under the table lay a letter*. É recurso de narração.
-? ^&under|in|on|behind|beneath|among|above .. NOUN [VERB&!=have&!=be DET NOUN|ADJ]
+? ^&under|behind|beneath|among|above .. NOUN [VERB&!=have&!=be DET NOUN|ADJ]
 ? ^&of|to|for .. [PRON would|had|could|have]
 ? [^&gone =be]
 x Under the last page lay a letter addressed to me. | Под последней страницей лежало письмо, адресованное мне. | Bajo la última página había una carta dirigida a mí. | Sous la dernière page se trouvait une lettre à mon nom. | Unter der letzten Seite lag ein Brief, der an mich gerichtet war. | 最后一页下面放着一封写给我的信。 | تحت الصفحة الأخيرة كانت رسالة موجهة إلي. | Sob a última página havia uma carta endereçada a mim.

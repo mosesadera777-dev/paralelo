@@ -7,7 +7,7 @@ T  | {m} | {f}
 - *le, la* | *le* livre | *la* maison
 - + a, e, i, o, u, h | *l'*ami | *l'*eau
 ! la ami > l'ami
-? [un|une&DET] NOUN|ADJ
+? [un|une&DET] NOUN|ADJ&!neuf|deux|trois|cinq|zéro
 ? [le|la|l'&DET] NOUN
 g un|une
 g le|la|l'
@@ -80,7 +80,7 @@ T ? | {meaning}
 ! Qu'est-ce que tu habites ? > Où habites-tu ?
 ? [est ce que|qu']
 ? [où|quand|comment|pourquoi|combien|qui|quel|quelle|quoi&QW]
-? VERB [-tu|-vous|-il|-elle|-on|-nous]
+? VERB&!dit|demanda|répondit|fit|expliqua|a|ajouta|cria [-tu|-vous|-il|-elle|-on|-nous]
 g où|quand|comment|combien
 g quel|quelle|quels|quelles
 == adj A1 | Adjectives: petit, petite | Прилагательные: petit, petite | Adjetivos: petit, petite | Les adjectifs : petit, petite | Adjektive: petit, petite | 形容词：petit、petite | الصفات: petit, petite | Adjetivos: petit, petite
@@ -244,8 +244,8 @@ T {person} | habiter | être
 - vous | habit*iez* | *étiez*
 - ils, elles | habit*aient* | *étaient*
 ! Quand j'ai été petit > Quand j'étais petit
-? [~impf.*]
-? [Tense=Imp&VerbForm=Fin&Mood=Ind]
+? [~impf.*&!as|a]
+? [Tense=Imp&VerbForm=Fin&Mood=Ind&!as|a|ai|ont]
 g était|est|étaient
 g avait|a|avaient
 == pcimpf A2 | Event or background? | Событие или фон? | ¿Suceso o fondo? | Passé composé ou imparfait ? | Ereignis oder Hintergrund? | 事件还是背景？ | حدث أم خلفية؟ | Fato ou pano de fundo?
@@ -500,14 +500,16 @@ b For what came before: *Ayant fini, elle sortit. Une fois arrivé, appelle*. *A
 ? [après avoir|être VERB]
 ? [une fois VERB]
 ? NOUN [VERB&*ant&VerbForm=Part&!gênant&!maintenant]
-? [^&VERB&VerbForm=Part&Tense=Past] _
+? [^&VERB&VerbForm=Part&Tense=Past&*é|*ée|*és|*ées|*i|*ie|*is|*ies|*ue|*ues|*us&!tu|su] _
+x Once they had arrived, they called their mother. | Приехав, они позвонили матери. | Una vez llegados, llamaron a su madre. | Une fois arrivés, ils ont appelé leur mère. | Kaum angekommen, riefen sie ihre Mutter an. | 到了以后，他们给妈妈打了电话。 | ما إن وصلوا حتى اتصلوا بأمهم. | Assim que chegaram, ligaram para a mãe.
+x Having no change, he paid by card. | Не имея мелочи, он заплатил картой. | Como no tenía cambio, pagó con tarjeta. | N'ayant pas de monnaie, il a payé par carte. | Da er kein Kleingeld hatte, zahlte er mit Karte. | 因为没有零钱，他刷了卡。 | لأنه لم يكن معه نقود صغيرة، دفع بالبطاقة. | Como não tinha trocado, pagou com cartão.
 == nominal C1 | Nouns instead of verbs | Существительные вместо глаголов | Nombres en vez de verbos | La nominalisation | Nomen statt Verben | 用名词代替动词 | الأسماء بدل الأفعال | Nomes em vez de verbos
 r Written French loves nouns: *Le train arrive* becomes *l'arrivée du train*; *on a construit* becomes *la construction*. | Письменный французский любит существительные: *Le train arrive* — *l'arrivée du train*; *on a construit* — *la construction*. | El francés escrito prefiere los nombres: *Le train arrive* pasa a *l'arrivée du train*; *on a construit*, a *la construction*. | - | Geschriebenes Französisch liebt Nomen: *Le train arrive* wird *l'arrivée du train*, *on a construit* wird *la construction*. | 书面法语喜欢名词：*Le train arrive* 变成 *l'arrivée du train*；*on a construit* 变成 *la construction*。 | الفرنسية المكتوبة تحب الأسماء: *Le train arrive* تصير *l'arrivée du train*، و*on a construit* تصير *la construction*. | O francês escrito gosta de nomes: *Le train arrive* vira *l'arrivée du train*; *on a construit*, *la construction*.
 b Families: *-tion* and *-ure* are feminine (*la création, la rupture*), *-ment* and *-age* masculine (*le changement, le passage*), *-té* feminine (*la beauté, la liberté*). | Семьи: *-tion, -ure* женского рода (*la création, la rupture*), *-ment, -age* мужского (*le changement, le passage*), *-té* женского (*la beauté, la liberté*). | Familias: *-tion* y *-ure* son femeninas (*la création, la rupture*), *-ment* y *-age* masculinas (*le changement, le passage*), *-té* femenina (*la beauté, la liberté*). | - | Familien: *-tion, -ure* weiblich (*la création, la rupture*), *-ment, -age* männlich (*le changement, le passage*), *-té* weiblich (*la beauté, la liberté*). | 词族：*-tion, -ure* 是阴性（*la création, la rupture*），*-ment, -age* 是阳性（*le changement, le passage*），*-té* 是阴性（*la beauté, la liberté*）。 | العائلات: *-tion, -ure* مؤنثة (*la création, la rupture*)، *-ment, -age* مذكرة (*le changement, le passage*)، *-té* مؤنثة (*la beauté, la liberté*). | Famílias: *-tion, -ure* femininas (*la création, la rupture*), *-ment, -age* masculinas (*le changement, le passage*), *-té* feminina (*la beauté, la liberté*).
 ? DET [NOUN&*tion|*tions&!station] _
-? DET [NOUN&*ure&!voiture&!heure&!nature&!mesure&!figure] _
-? DET [NOUN&*ment&!moment&!appartement&!bâtiment&!vêtement&!médicament] _
-? DET [NOUN&*té&!été&!côté&!société&!café&!thé] _
+? DET [NOUN&*ure&!voiture&!*heure&!nature&!mesure&!figure&!culture&!confiture&!ceinture&!littérature] _
+? DET [NOUN&*ment&!moment&!appartement&!bâtiment&!vêtement&!médicament&!sentiment&!instrument&!document&!gouvernement&!argument&!supplément&!élément] _
+? DET [NOUN&*té&!été&!côté&!société&!café&!thé&!vérité&!comité&!qualité&!unité&!traité&!santé&!moitié] _
 g le|la
 == ne C1 | A ne that says no “no” | Лишнее ne | Un ne que no niega | Le ne explétif | Ein ne ohne „nein“ | 不表示否定的 ne | ne زائدة لا تنفي | Um ne que não nega
 r In careful French a lone *ne* appears after *avant que, à moins que, de peur que* and comparisons: *plus tôt que je ne pensais*. It means nothing. | В книжном языке одинокое *ne* бывает после *avant que, à moins que, de peur que* и сравнений: *plus tôt que je ne pensais*. Оно ничего не значит. | En francés cuidado aparece un *ne* solo tras *avant que, à moins que, de peur que* y comparaciones: *plus tôt que je ne pensais*. No significa nada. | - | In gepflegtem Französisch steht nach *avant que, à moins que, de peur que* und Vergleichen ein einzelnes *ne*: *plus tôt que je ne pensais*. Es bedeutet nichts. | 讲究的法语在 *avant que, à moins que, de peur que* 和比较之后会有单独的 *ne*：*plus tôt que je ne pensais*。它没有意思。 | في الفرنسية الرفيعة تأتي *ne* وحدها بعد *avant que, à moins que, de peur que* والمقارنة: *plus tôt que je ne pensais*. ولا معنى لها. | No francês cuidado aparece um *ne* sozinho depois de *avant que, à moins que, de peur que* e comparações: *plus tôt que je ne pensais*. Não significa nada.

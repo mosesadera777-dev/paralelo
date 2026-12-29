@@ -398,7 +398,7 @@ r One person: *um … zu*: *Ich lerne Deutsch, um dort zu arbeiten*. Two people:
 b Same pattern: *ohne … zu* without doing, *statt … zu* instead of doing: *Er ging, ohne zu grüßen*. | Так же: *ohne … zu* — «не сделав», *statt … zu* — «вместо того чтобы»: *Er ging, ohne zu grüßen*. | Igual: *ohne … zu* sin hacer, *statt … zu* en vez de hacer: *Er ging, ohne zu grüßen*. | De même : *ohne … zu* sans faire, *statt … zu* au lieu de faire : *Er ging, ohne zu grüßen*. | - | 同样：*ohne … zu* 没有……就，*statt … zu* 不……反而：*Er ging, ohne zu grüßen*。 | وعلى المنوال نفسه: *ohne … zu* دون أن، *statt … zu* بدل أن: *Er ging, ohne zu grüßen*. | Igual: *ohne … zu* sem fazer, *statt … zu* em vez de fazer: *Er ging, ohne zu grüßen*.
 ! Ich lerne für dort arbeiten > Ich lerne, um dort zu arbeiten
 ? [um|ohne|statt|anstatt .. zu VERB]
-? [um|ohne|statt|anstatt .. *zu*&VERB&VerbForm=Inf&!zu*]
+? [um|ohne|statt|anstatt .. *zu*&VERB&VerbForm=Inf&!zu*&!abzulehnen]
 ? [damit&CONJ .. VERB&VerbForm=Fin]
 g um|damit|weil
 == werden B1 | Werden: three jobs | Werden: три роли | Werden: tres funciones | Werden : trois emplois | Werden: drei Aufgaben | werden：三种用法 | Werden: ثلاث وظائف | Werden: três funções
@@ -443,9 +443,9 @@ r With a modal: *Das muss gemacht werden*. More elegant: *Das lässt sich machen
 b *Man* is the simplest way: *Man kann das machen*. *Lassen* alone means “have something done”: *Ich lasse mir die Haare schneiden*. | *Man* — самый простой путь: *Man kann das machen*. Само *lassen* — «поручить другому»: *Ich lasse mir die Haare schneiden* («стригусь у парикмахера»). | *Man* es lo más sencillo: *Man kann das machen*. *Lassen* solo es «mandar hacer»: *Ich lasse mir die Haare schneiden*. | *Man* est le plus simple : *Man kann das machen*. *Lassen* seul = « faire faire » : *Ich lasse mir die Haare schneiden*. | - | 最简单用 *man*：*Man kann das machen*。单独的 *lassen* 是“请人做”：*Ich lasse mir die Haare schneiden*（我去理发）。 | الأبسط *man*: *Man kann das machen*. و*lassen* وحدها «يجعل غيره يفعل»: *Ich lasse mir die Haare schneiden* (أحلق عند الحلاق). | *Man* é o mais simples: *Man kann das machen*. *Lassen* sozinho é “mandar fazer”: *Ich lasse mir die Haare schneiden*.
 ? [=lassen sich .. VERB&VerbForm=Inf]
 ? [kann|muss|soll|darf|können|müssen|sollen|dürfen|konnte|musste|sollte .. VERB&VerbForm=Part werden]
-? [ADJ&*bar|*bare|*baren|*barer]
+? [ADJ&!wunderbar*&!dankbar*&!offenbar&!scheinbar*&!kostbar*&*bar|*bare|*baren|*barer]
 ? [man] _
-? [=lassen .. VERB&VerbForm=Inf]
+? [sich .. =lassen VERB&VerbForm=Inf]
 ? [ist|sind zu VERB]
 g lässt|wird|kann
 == obwohl B2 | obwohl, trotzdem, deshalb, sonst | obwohl, trotzdem, deshalb, sonst | obwohl, trotzdem, deshalb, sonst | obwohl, trotzdem, deshalb, sonst | Obwohl, trotzdem, deshalb, sonst | obwohl、trotzdem、deshalb、sonst | obwohl, trotzdem, deshalb, sonst | obwohl, trotzdem, deshalb, sonst
@@ -496,7 +496,7 @@ b Take the stem + *-e*: *er habe, er komme, er wisse, er könne*; only *sein* is
 ? er|sie|es|man [habe|könne|müsse|werde|wolle|solle|gebe|komme|wisse|gehe|stehe|dürfe|liege|bleibe|brauche|mache|sehe|finde|spreche|enthalte|koste|heiße] _&!ich
 ? [habe|könne|müsse|solle|wolle er|man|niemand|jemand]
 ? NOUN|NAME [habe|könne|müsse|werde|wolle|solle|gebe|komme|wisse|gehe|stehe|dürfe|liege|bleibe|brauche|mache|sehe|finde|spreche|enthalte|koste|heiße] _&!ich|mich|mir
-? [~k1.3*&!sei|geht|möge|habe|werde]
+? er|sie|es|man [~k1.3*&!sei|geht|möge|habe|werde|wähle|komme]
 g sei|ist|wäre
 g habe|hat|hätte
 == partadj B2 | die schlafende Katze, die gekochten Eier | die schlafende Katze, die gekochten Eier | die schlafende Katze, die gekochten Eier | die schlafende Katze, die gekochten Eier | Partizipien als Adjektive | die schlafende Katze、die gekochten Eier | die schlafende Katze, die gekochten Eier | die schlafende Katze, die gekochten Eier
@@ -568,7 +568,7 @@ r “As if”: *als ob* sends the verb to the end, *als* alone is followed by th
 b Literary German prefers the short forms without *würde*: *käme, ginge, ließe, wüsste, fände*. *Als dass* after *zu*: *Es ist zu spät, als dass wir noch gehen könnten*. | Литературный язык любит краткие формы без *würde*: *käme, ginge, ließe, wüsste, fände*. *Als dass* после *zu*: *Es ist zu spät, als dass wir noch gehen könnten*. | La lengua literaria prefiere las formas cortas sin *würde*: *käme, ginge, ließe, wüsste, fände*. *Als dass* tras *zu*: *Es ist zu spät, als dass wir noch gehen könnten*. | La langue littéraire préfère les formes courtes sans *würde* : *käme, ginge, ließe, wüsste, fände*. *Als dass* après *zu* : *Es ist zu spät, als dass wir noch gehen könnten*. | - | 文学语言喜欢不用 *würde* 的短形式：*käme, ginge, ließe, wüsste, fände*。*zu* 之后用 *als dass*：*Es ist zu spät, als dass wir noch gehen könnten*。 | لغة الأدب تفضل الصيغ القصيرة بلا *würde*: *käme, ginge, ließe, wüsste, fände*. و*als dass* بعد *zu*: *Es ist zu spät, als dass wir noch gehen könnten*. | A língua literária prefere as formas curtas sem *würde*: *käme, ginge, ließe, wüsste, fände*. *Als dass* depois de *zu*: *Es ist zu spät, als dass wir noch gehen könnten*.
 ? [als ob .. VERB&VerbForm=Fin]
 ? [als wäre|wären|hätte|hätten|sei|habe|könnte|gäbe|würde|käme|ginge]
-? [käme|kämen|ginge|ließe|ließen|wüsste|wüssten|fände|gäbe|bliebe|bräuchte|täte|stünde|läge|nähme|spräche]
+? [als .. käme|kämen|ließe|ließen|wüsste|wüssten|fände|bliebe|bräuchte|täte|stünde|läge|nähme|spräche]
 ? [als dass]
 x He behaves as if he were the boss. | Он ведёт себя так, будто он начальник. | Se comporta como si fuera el jefe. | Il se comporte comme s'il était le patron. | Er benimmt sich, als ob er der Chef wäre. | 他那样子，好像他是老板似的。 | يتصرف كأنه المدير. | Ele se comporta como se fosse o chefe.
 x It looked as if it were going to snow. | Казалось, вот-вот пойдёт снег. | Parecía que iba a nevar. | On aurait dit qu'il allait neiger. | Es sah aus, als würde es gleich schneien. | 看起来好像要下雪了。 | بدا كأن الثلج سيهطل. | Parecia que ia nevar.
