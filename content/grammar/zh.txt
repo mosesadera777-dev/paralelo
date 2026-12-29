@@ -1,0 +1,261 @@
+# Chinese, explained in the other seven languages
+== order A1 | Word order: who, when, where, what | Порядок слов: кто, когда, где, что | Orden: quién, cuándo, dónde, qué | L'ordre : qui, quand, où, quoi | Wortfolge: wer, wann, wo, was | 语序：谁、什么时候、在哪儿、做什么 | ترتيب الكلمات: من، متى، أين، ماذا | A ordem: quem, quando, onde, o quê
+r Subject, then time, then place, then the verb and its object: *我 明天 在家 看书* — I tomorrow at-home read-books. | Подлежащее, потом время, потом место, потом глагол и дополнение: *我 明天 在家 看书* — я завтра дома читаю. | Sujeto, luego tiempo, luego lugar, luego verbo y objeto: *我 明天 在家 看书*: yo mañana en-casa leo. | Sujet, puis temps, puis lieu, puis verbe et objet : *我 明天 在家 看书* : je demain à-la-maison lis. | Subjekt, dann Zeit, dann Ort, dann Verb und Objekt: *我 明天 在家 看书* — ich morgen zu Hause lese. | - | الفاعل ثم الزمن ثم المكان ثم الفعل ومفعوله: *我 明天 在家 看书* أنا غدًا في البيت أقرأ. | Sujeito, depois tempo, depois lugar, depois verbo e objeto: *我 明天 在家 看书*: eu amanhã em-casa leio.
+b Time and place stand before the verb, never at the end. Words never change: no endings, no cases, no plural, no conjugation. Order does all the work. | Время и место стоят перед глаголом, а не в конце. Слова не меняются: ни окончаний, ни падежей, ни спряжения. Всё решает порядок. | Tiempo y lugar van antes del verbo, nunca al final. Las palabras no cambian: ni terminaciones, ni género, ni conjugación. Todo depende del orden. | Temps et lieu se placent avant le verbe, jamais à la fin. Les mots ne changent pas : ni terminaisons, ni genre, ni conjugaison. Tout dépend de l'ordre. | Zeit und Ort stehen vor dem Verb, nie am Ende. Wörter ändern sich nicht: keine Endungen, keine Fälle, keine Konjugation. Alles hängt an der Reihenfolge. | - | الزمن والمكان قبل الفعل لا في الآخر. والكلمات لا تتغير: لا نهايات ولا إعراب ولا تصريف. الترتيب يفعل كل شيء. | Tempo e lugar vêm antes do verbo, nunca no fim. As palavras não mudam: nem terminações, nem gênero, nem conjugação. A ordem faz tudo.
+T {who} | {when} | {where} | {verb}
+- *我* | *明天* | *在家* | *看书*
+- *她* | *八点* | *在学校* | *上课*
+- *我们* | *晚上* | *在饭馆* | *吃饭*
+! 我看书在家 > 我在家看书
+! 我去北京明天 > 我明天去北京
+? [PRON|NAME @A .. VERB]
+? [@A PRON|NAME .. VERB]
+? [PRON|NAME|NOUN 在 .. VERB]
+== noconj A1 | One form for every person | Одна форма для всех лиц | Una sola forma para todos | Une seule forme pour tous | Eine Form für alle Personen | 动词不变形 | صيغة واحدة لكل الأشخاص | Uma só forma para todos
+r *我去, 你去, 他去, 我们去*: the verb stays the same for everybody. | *我去, 你去, 他去, 我们去*: глагол одинаков для всех. | *我去, 你去, 他去, 我们去*: el verbo es igual para todos. | *我去, 你去, 他去, 我们去* : le verbe est le même pour tous. | *我去, 你去, 他去, 我们去*: Das Verb bleibt für alle gleich. | - | *我去, 你去, 他去, 我们去*: الفعل واحد للجميع. | *我去, 你去, 他去, 我们去*: o verbo é igual para todos.
+b *们* makes people plural: *我们, 你们, 他们, 老师们*. Things have no plural: *一本书, 三本书*. *他, 她, 它* sound the same (tā). *您* is the polite “you”. | *们* — множественное число для людей: *我们, 你们, 他们, 老师们*. У вещей его нет: *一本书, 三本书*. *他, 她, 它* звучат одинаково (tā). *您* — вежливое «вы». | *们* hace plural a las personas: *我们, 你们, 他们, 老师们*. Las cosas no tienen plural: *一本书, 三本书*. *他, 她, 它* suenan igual (tā). *您* es «usted». | *们* met les personnes au pluriel : *我们, 你们, 他们, 老师们*. Les choses n'ont pas de pluriel : *一本书, 三本书*. *他, 她, 它* se disent pareil (tā). *您* = « vous » poli. | *们* macht bei Personen die Mehrzahl: *我们, 你们, 他们, 老师们*. Dinge haben keine: *一本书, 三本书*. *他, 她, 它* klingen gleich (tā). *您* ist „Sie“. | - | *们* لجمع الناس: *我们, 你们, 他们, 老师们*. والأشياء بلا جمع: *一本书, 三本书*. و*他, 她, 它* نطقها واحد (tā). و*您* للتأدب «حضرتك». | *们* faz o plural de pessoas: *我们, 你们, 他们, 老师们*. Coisas não têm plural: *一本书, 三本书*. *他, 她, 它* soam iguais (tā). *您* é “o senhor, a senhora”.
+T {sg} | {pl}
+- *我* | *我们*
+- *你* | *你们*
+- *他 · 她* | *他们 · 她们*
+- *您* | ~—
+! 三个朋友们 > 三个朋友
+? [我|你|他|她|您 VERB]
+? [我们|你们|他们|她们 .. VERB]
+? [*们&!我们|你们|他们|她们]
+g 我们|你们|他们
+== shi A1 | 是: A is B | 是: А — это Б | 是: A es B | 是 : A est B | 是: A ist B | 是：甲是乙 | 是: أ هو ب | 是: A é B
+r *是* joins two nouns: *我是老师. 今天是星期一*. Its “not” is *不是*. | *是* соединяет два существительных: *我是老师. 今天是星期一*. Отрицание — *不是*. | *是* une dos nombres: *我是老师. 今天是星期一*. La negación es *不是*. | *是* relie deux noms : *我是老师. 今天是星期一*. Négation : *不是*. | *是* verbindet zwei Nomen: *我是老师. 今天是星期一*. Verneint: *不是*. | - | *是* تربط اسمين: *我是老师. 今天是星期一*. ونفيها *不是*. | *是* liga dois nomes: *我是老师. 今天是星期一*. A negação é *不是*.
+b Not before adjectives: *她很漂亮*, not *她是漂亮*. For age and prices you can drop it: *我二十岁. 这个十块钱*. | Перед прилагательными не ставится: *她很漂亮*, а не *她是漂亮*. С возрастом и ценой можно опустить: *我二十岁. 这个十块钱*. | No va ante adjetivos: *她很漂亮*, no *她是漂亮*. Con edad y precio se puede omitir: *我二十岁. 这个十块钱*. | Pas devant un adjectif : *她很漂亮*, pas *她是漂亮*. Avec l'âge et le prix, on peut l'omettre : *我二十岁. 这个十块钱*. | Nicht vor Adjektiven: *她很漂亮*, nicht *她是漂亮*. Bei Alter und Preis fällt es weg: *我二十岁. 这个十块钱*. | - | لا تأتي قبل الصفات: *她很漂亮* لا *她是漂亮*. ويمكن حذفها مع العمر والسعر: *我二十岁. 这个十块钱*. | Não vem antes de adjetivos: *她很漂亮*, não *她是漂亮*. Com idade e preço pode cair: *我二十岁. 这个十块钱*.
+! 她是漂亮 > 她很漂亮
+? _ [是] _
+? [不 是]
+g 是|很|有
+== ma A1 | 吗 and question words | 吗 и вопросительные слова | 吗 y palabras interrogativas | 吗 et mots interrogatifs | 吗 und Fragewörter | 吗和疑问词 | 吗 وأدوات الاستفهام | 吗 e palavras interrogativas
+r Add *吗* to a statement and it is a yes-no question: *你是学生. — 你是学生吗?* The order stays. | Добавьте *吗* к утверждению — и получится вопрос «да/нет»: *你是学生. — 你是学生吗?* Порядок тот же. | Añade *吗* a una afirmación y ya es pregunta de sí o no: *你是学生. — 你是学生吗?* El orden no cambia. | Ajoute *吗* à une affirmation et c'est une question oui-non : *你是学生. — 你是学生吗?* L'ordre reste. | Hänge *吗* an einen Satz, und er wird zur Ja-Nein-Frage: *你是学生. — 你是学生吗?* Die Wortfolge bleibt. | - | أضف *吗* إلى الجملة الخبرية فتصير سؤال نعم/لا: *你是学生. — 你是学生吗?* والترتيب نفسه. | Junte *吗* a uma afirmação e vira pergunta de sim ou não: *你是学生. — 你是学生吗?* A ordem não muda.
+b Question words stand where the answer will stand: *你去哪儿? — 我去北京. 谁是老师? — 他是老师*. With them there is no *吗*. | Вопросительное слово стоит там, где будет ответ: *你去哪儿? — 我去北京. 谁是老师? — 他是老师*. С ним *吗* не нужно. | La palabra interrogativa va donde irá la respuesta: *你去哪儿? — 我去北京. 谁是老师? — 他是老师*. Con ella no hay *吗*. | Le mot interrogatif se met à la place de la réponse : *你去哪儿? — 我去北京. 谁是老师? — 他是老师*. Pas de *吗* avec lui. | Das Fragewort steht dort, wo die Antwort steht: *你去哪儿? — 我去北京. 谁是老师? — 他是老师*. Mit ihm kein *吗*. | - | كلمة الاستفهام في مكان الجواب: *你去哪儿? — 我去北京. 谁是老师? — 他是老师*. ومعها لا نستعمل *吗*. | A palavra interrogativa fica onde ficará a resposta: *你去哪儿? — 我去北京. 谁是老师? — 他是老师*. Com ela não há *吗*.
+T ? | {meaning}
+- *谁*? | ~{who}
+- *什么*? | ~{what}
+- *哪儿*? | ~{where}
+- *什么时候*? | ~{when}
+- *怎么*? | ~{how}
+! 你去哪儿吗? > 你去哪儿?
+! 什么你吃? > 你吃什么?
+? _ [吗&$]
+? [谁|什么|哪儿|哪里|怎么|哪|几|多少|为什么|什么时候|怎么样|多]
+g 吗|呢|吧
+g 谁|什么|哪儿
+== de A1 | 的: whose, what kind | 的: чей, какой | 的: de quién, qué tipo | 的 : à qui, quel | 的: wessen, was für ein | 的：谁的、什么样的 | 的: لمن وأي نوع | 的: de quem, que tipo
+r Everything that describes stands before the noun, tied on with *的*: *我的书, 红色的车*. | Всё описание стоит перед существительным и привязывается с *的*: *我的书, 红色的车*. | Todo lo que describe va antes del nombre, atado con *的*: *我的书, 红色的车*. | Tout ce qui décrit se met avant le nom, attaché par *的* : *我的书, 红色的车*. | Alles Beschreibende steht vor dem Nomen und wird mit *的* angehängt: *我的书, 红色的车*. | - | كل ما يصف يأتي قبل الاسم مربوطًا بـ *的*: *我的书, 红色的车*. | Tudo o que descreve vem antes do nome, preso com *的*: *我的书, 红色的车*.
+b Drop it for close people and fixed pairs: *我妈妈, 中国人, 热水*. The noun may be left out: *这是我的* — this is mine. | Опускается с близкими людьми и в готовых парах: *我妈妈, 中国人, 热水*. Слово можно не повторять: *这是我的* — это моё. | Se omite con la familia y en parejas fijas: *我妈妈, 中国人, 热水*. El nombre puede faltar: *这是我的*: es mío. | Il tombe avec les proches et dans les paires figées : *我妈妈, 中国人, 热水*. Le nom peut manquer : *这是我的* : c'est à moi. | Es entfällt bei Familie und festen Paaren: *我妈妈, 中国人, 热水*. Das Nomen darf fehlen: *这是我的* — das ist meins. | - | تُحذف مع الأقارب والتراكيب الثابتة: *我妈妈, 中国人, 热水*. ويمكن حذف الاسم: *这是我的* هذا لي. | Cai com pessoas próximas e pares fixos: *我妈妈, 中国人, 热水*. O nome pode faltar: *这是我的*: é meu.
+! 书我的 > 我的书
+? [PRON|NAME 的 NOUN]
+? [NOUN 的 NOUN]
+? [ADJ 的 NOUN]
+g 的|了|是
+== bu A1 | 不: not | 不: не | 不: no | 不 : ne … pas | 不: nicht | 不：否定 | 不: النفي | 不: não
+r *不* goes right before the verb or adjective: *我不喝咖啡. 今天不冷*. | *不* ставится прямо перед глаголом или прилагательным: *我不喝咖啡. 今天不冷*. | *不* va justo antes del verbo o adjetivo: *我不喝咖啡. 今天不冷*. | *不* se met juste avant le verbe ou l'adjectif : *我不喝咖啡. 今天不冷*. | *不* steht direkt vor dem Verb oder Adjektiv: *我不喝咖啡. 今天不冷*. | - | *不* قبل الفعل أو الصفة مباشرة: *我不喝咖啡. 今天不冷*. | *不* vem logo antes do verbo ou adjetivo: *我不喝咖啡. 今天不冷*.
+b Only *有* takes *没*: *没有*. Repeat with *不* in the middle to ask: *你去不去?* = *你去吗?* To say “no”, repeat the verb: *你喝吗? — 不喝*. | Только *有* берёт *没*: *没有*. Повтор с *不* посередине — вопрос: *你去不去?* = *你去吗?* Чтобы сказать «нет», повторите глагол: *你喝吗? — 不喝*. | Solo *有* lleva *没*: *没有*. Repite con *不* en medio para preguntar: *你去不去?* = *你去吗?* Para decir «no», repite el verbo: *你喝吗? — 不喝*. | Seul *有* prend *没* : *没有*. Répète avec *不* au milieu pour demander : *你去不去?* = *你去吗?* Pour dire « non », répète le verbe : *你喝吗? — 不喝*. | Nur *有* nimmt *没*: *没有*. Wiederhole mit *不* in der Mitte, um zu fragen: *你去不去?* = *你去吗?* Für „nein“ wiederhole das Verb: *你喝吗? — 不喝*. | - | *有* وحدها تأخذ *没*: *没有*. كرر الفعل و*不* في الوسط للسؤال: *你去不去?* = *你去吗?* ولقول «لا» كرر الفعل: *你喝吗? — 不喝*. | Só *有* leva *没*: *没有*. Repita com *不* no meio para perguntar: *你去不去?* = *你去吗?* Para dizer “não”, repita o verbo: *你喝吗? — 不喝*.
+! 我不有时间 > 我没有时间
+? [不 VERB|ADJ]
+? [不]
+g 不|没|别
+== you A1 | 有: to have, there is | 有: иметь, имеется | 有: tener, hay | 有 : avoir, il y a | 有: haben, es gibt | 有：拥有和存在 | 有: الملك والوجود | 有: ter, haver
+r *我有一个弟弟* — I have a younger brother. *桌子上有一本书* — on the table there is a book. | *我有一个弟弟* — у меня есть младший брат. *桌子上有一本书* — на столе есть книга. | *我有一个弟弟*: tengo un hermano menor. *桌子上有一本书*: sobre la mesa hay un libro. | *我有一个弟弟* : j'ai un petit frère. *桌子上有一本书* : sur la table il y a un livre. | *我有一个弟弟* — ich habe einen jüngeren Bruder. *桌子上有一本书* — auf dem Tisch ist ein Buch. | - | *我有一个弟弟* لي أخ أصغر. *桌子上有一本书* على الطاولة كتاب. | *我有一个弟弟*: tenho um irmão mais novo. *桌子上有一本书*: na mesa há um livro.
+b “Not have” is *没有* or just *没*: *我没有钱*. The place comes first: place + *有* + thing. For a known thing turn it round with *在*: *书在桌子上*. | «Нет» — *没有* или просто *没*: *我没有钱*. Сначала место: место + *有* + вещь. Об известной вещи наоборот, с *在*: *书在桌子上*. | «No tener» es *没有* o solo *没*: *我没有钱*. Primero el lugar: lugar + *有* + cosa. Para una cosa conocida, al revés con *在*: *书在桌子上*. | « Ne pas avoir » : *没有* ou *没* : *我没有钱*. Le lieu d'abord : lieu + *有* + chose. Pour une chose connue, l'inverse avec *在* : *书在桌子上*. | „Nicht haben“ ist *没有* oder nur *没*: *我没有钱*. Der Ort zuerst: Ort + *有* + Sache. Bei Bekanntem umgekehrt mit *在*: *书在桌子上*. | - | «ليس لدي» هي *没有* أو *没* فقط: *我没有钱*. المكان أولًا: المكان + *有* + الشيء. وللشيء المعروف بالعكس مع *在*: *书在桌子上*. | “Não ter” é *没有* ou só *没*: *我没有钱*. O lugar primeiro: lugar + *有* + coisa. Para algo conhecido, ao contrário com *在*: *书在桌子上*.
+! 不有 > 没有
+? [有] _
+? [没有 NOUN|ADJ|VERB]
+g 有|是|在
+g 没有|不|没
+== mw A1 | 一本书: measure words | 一本书: счётные слова | 一本书: los clasificadores | 一本书 : les classificateurs | 一本书: Zählwörter | 一本书：量词 | 一本书: كلمات العدّ | 一本书: classificadores
+r Between a number and a noun there is always a measure word: *三个人, 一本书, 两杯茶*. *个* fits most things. | Между числом и словом всегда стоит счётное слово: *三个人, 一本书, 两杯茶*. *个* подходит почти всегда. | Entre número y nombre va siempre un clasificador: *三个人, 一本书, 两杯茶*. *个* sirve para casi todo. | Entre un nombre et un nom, il y a toujours un classificateur : *三个人, 一本书, 两杯茶*. *个* convient presque toujours. | Zwischen Zahl und Nomen steht immer ein Zählwort: *三个人, 一本书, 两杯茶*. *个* passt fast immer. | - | بين العدد والاسم دائمًا كلمة عدّ: *三个人, 一本书, 两杯茶*. و*个* تناسب معظم الأشياء. | Entre número e nome há sempre um classificador: *三个人, 一本书, 两杯茶*. *个* serve para quase tudo.
+b “Two of something” is *两*, not *二*: *两个人*. Also with this and that: *这本书, 那个人*, and *几*: *几个人?* | «Две штуки» — *两*, а не *二*: *两个人*. Также с «этот, тот»: *这本书, 那个人* и *几*: *几个人?* | «Dos cosas» es *两*, no *二*: *两个人*. También con este y ese: *这本书, 那个人*, y con *几*: *几个人?* | « Deux choses » : *两*, pas *二* : *两个人*. Aussi avec ce et ça : *这本书, 那个人*, et *几* : *几个人?* | „Zwei Stück“ ist *两*, nicht *二*: *两个人*. Auch mit dieser und jener: *这本书, 那个人*, und *几*: *几个人?* | - | «اثنان من شيء» *两* لا *二*: *两个人*. وكذلك مع هذا وذاك: *这本书, 那个人* ومع *几*: *几个人?* | “Duas coisas” é *两*, não *二*: *两个人*. Também com este e aquele: *这本书, 那个人*, e com *几*: *几个人?*
+T {word} | {example}
+- *个* | 一*个*人
+- *本* | 一*本*书
+- *张* | 一*张*票
+- *杯* | 一*杯*茶
+- *件* | 一*件*衣服
+- *只* | 一*只*猫
+- *条* | 一*条*路
+- *辆* | 一*辆*车
+! 三人朋友 > 三个朋友
+! 二个人 > 两个人
+? [NUM 个|本|张|杯|件|只|条|辆|瓶|块|碗|把|双|位|家|间|口|封|座|棵|朵|台|套|份|片|头|匹|幅|首|支|盒|包|袋|层|群|对|次|种|门|节|场|部|顿|句] _
+? [这|那|哪|几 个|本|张|杯|件|只|条|辆|瓶|块|碗|把|双|位|家|间|封|座|棵|套|份|种|句|些]
+g 个|本|张
+g 件|条|只
+== zai A1 | 在: at, in | 在: в, на | 在: en | 在 : à, dans | 在: in, an, bei | 在：在哪儿 | 在: في | 在: em
+r *在* is “to be at”: *他在学校. 猫在桌子下面*. | *在* — «находиться»: *他在学校. 猫在桌子下面*. | *在* es «estar en»: *他在学校. 猫在桌子下面*. | *在* = « être à » : *他在学校. 猫在桌子下面*. | *在* heißt „sich befinden“: *他在学校. 猫在桌子下面*. | - | *在* بمعنى «موجود في»: *他在学校. 猫在桌子下面*. | *在* é “estar em”: *他在学校. 猫在桌子下面*.
+b Before another verb it says where: *我在北京工作*. On, in, under stand after the noun: *桌子上, 包里, 床下面*. | Перед другим глаголом говорит, где: *我在北京工作*. «На, в, под» стоят после слова: *桌子上, 包里, 床下面*. | Ante otro verbo dice dónde: *我在北京工作*. Sobre, dentro, debajo van detrás del nombre: *桌子上, 包里, 床下面*. | Devant un autre verbe, il dit où : *我在北京工作*. Sur, dans, sous se placent après le nom : *桌子上, 包里, 床下面*. | Vor einem anderen Verb sagt es, wo: *我在北京工作*. Auf, in, unter stehen hinter dem Nomen: *桌子上, 包里, 床下面*. | - | قبل فعل آخر تبين المكان: *我在北京工作*. و«على، في، تحت» بعد الاسم: *桌子上, 包里, 床下面*. | Antes de outro verbo diz onde: *我在北京工作*. Sobre, dentro, debaixo vêm depois do nome: *桌子上, 包里, 床下面*.
+T {word} | {example}
+- *上* | 桌子*上*
+- *里* | 包*里*
+- *下面* | 床*下面*
+- *旁边* | 学校*旁边*
+- *前面* | 门*前面*
+- *后面* | 车*后面*
+! 我工作在北京 > 我在北京工作
+? [在 .. 上|里|下|旁边|前面|后面|中间|对面|外面|里面|上面|下面]
+? _ [在 NOUN|NAME] VERB
+? NOUN|PRON|NAME [在] NOUN|NAME
+g 在|是|有
+== hen A1 | 很 + adjective | 很 + прилагательное | 很 + adjetivo | 很 + adjectif | 很 + Adjektiv | 很 + 形容词 | 很 + الصفة | 很 + adjetivo
+r An adjective is its own verb: *今天很热* — today (is) hot. *很* fills the gap; it hardly means “very” here. | Прилагательное само как глагол: *今天很热* — сегодня жарко. *很* просто заполняет место, «очень» почти не слышно. | El adjetivo hace de verbo: *今天很热*: hoy hace calor. *很* solo rellena; apenas significa «muy». | L'adjectif fait office de verbe : *今天很热* : il fait chaud aujourd'hui. *很* comble la place, sans vraiment dire « très ». | Das Adjektiv ist selbst das Verb: *今天很热* — heute ist es heiß. *很* füllt nur die Lücke und heißt kaum „sehr“. | - | الصفة تقوم مقام الفعل: *今天很热* الجو حار اليوم. و*很* تملأ الفراغ ولا تكاد تعني «جدًا». | O adjetivo é o próprio verbo: *今天很热*: hoje está quente. *很* só preenche; quase não significa “muito”.
+b Without *很* it sounds like a comparison: *今天热* (hotter than yesterday). Stronger: *非常热, 太热了, 真热!* Negative: *不热*. | Без *很* звучит как сравнение: *今天热* (жарче, чем вчера). Сильнее: *非常热, 太热了, 真热!* Отрицание: *不热*. | Sin *很* suena a comparación: *今天热* (más que ayer). Más fuerte: *非常热, 太热了, 真热!* Negación: *不热*. | Sans *很*, on entend une comparaison : *今天热* (plus qu'hier). Plus fort : *非常热, 太热了, 真热!* Négation : *不热*. | Ohne *很* klingt es wie ein Vergleich: *今天热* (heißer als gestern). Stärker: *非常热, 太热了, 真热!* Verneint: *不热*. | - | بلا *很* تبدو مقارنة: *今天热* (أحر من أمس). والأقوى: *非常热, 太热了, 真热!* والنفي: *不热*. | Sem *很* parece comparação: *今天热* (mais que ontem). Mais forte: *非常热, 太热了, 真热!* Negação: *不热*.
+! 今天是热 > 今天很热
+? [很|非常|真|太|特别|有点儿|有点|挺|最 ADJ]
+? [太 ADJ 了]
+g 很|是|不
+g 太|很|真
+== xiang A1 | 想, 要, 喜欢 | 想, 要, 喜欢 | 想, 要, 喜欢 | 想, 要, 喜欢 | 想, 要, 喜欢 | 想、要、喜欢 | 想, 要, 喜欢 | 想, 要, 喜欢
+r *想* + verb: would like to; *要*: want, going to; *喜欢*: like. *我想喝茶. 我要去北京. 我喜欢音乐*. | *想* + глагол — хотел бы; *要* — хочу, собираюсь; *喜欢* — нравится. *我想喝茶. 我要去北京. 我喜欢音乐*. | *想* + verbo: querría; *要*: quiero, voy a; *喜欢*: gustar. *我想喝茶. 我要去北京. 我喜欢音乐*. | *想* + verbe : j'aimerais ; *要* : je veux, je vais ; *喜欢* : aimer. *我想喝茶. 我要去北京. 我喜欢音乐*. | *想* + Verb: möchte; *要*: will, werde; *喜欢*: mögen. *我想喝茶. 我要去北京. 我喜欢音乐*. | - | *想* + فعل: أودّ؛ *要*: أريد، سوف؛ *喜欢*: أحب. *我想喝茶. 我要去北京. 我喜欢音乐*. | *想* + verbo: gostaria; *要*: quero, vou; *喜欢*: gostar. *我想喝茶. 我要去北京. 我喜欢音乐*.
+b *想* alone means “think” or “miss”: *我想你* — I miss you. *不想* don't want to, *不要* don't! When ordering: *我要一杯咖啡*. | *想* без глагола — «думать» или «скучать»: *我想你* — я скучаю. *不想* — не хочу, *不要* — не надо! При заказе: *我要一杯咖啡*. | *想* solo es «pensar» o «echar de menos»: *我想你*: te echo de menos. *不想* no quiero, *不要* ¡no! Al pedir: *我要一杯咖啡*. | *想* seul : « penser » ou « manquer » : *我想你* : tu me manques. *不想* je n'ai pas envie, *不要* non, ne fais pas ! Pour commander : *我要一杯咖啡*. | *想* allein heißt „denken“ oder „vermissen“: *我想你* — ich vermisse dich. *不想* will nicht, *不要* nicht! Beim Bestellen: *我要一杯咖啡*. | - | *想* وحدها «يفكر» أو «يشتاق»: *我想你* اشتقت إليك. *不想* لا أريد، *不要* لا تفعل! وعند الطلب: *我要一杯咖啡*. | *想* sozinho é “pensar” ou “ter saudade”: *我想你*: tenho saudade de você. *不想* não quero, *不要* não! Ao pedir: *我要一杯咖啡*.
+? [想 VERB]
+? [要 VERB]
+? [要 NUM|一]
+? [喜欢] _
+g 想|要|喜欢
+== neng A1 | 会, 能, 可以: can | 会, 能, 可以: мочь, уметь | 会, 能, 可以: poder, saber | 会, 能, 可以 : pouvoir, savoir | 会, 能, 可以: können, dürfen | 会、能、可以 | 会, 能, 可以: يستطيع ويجيد | 会, 能, 可以: poder, saber
+r *会*: have learned it. *能*: circumstances allow it. *可以*: permission. *我会游泳. 我今天不能来. 这儿可以拍照吗?* | *会* — научился. *能* — обстоятельства позволяют. *可以* — разрешено. *我会游泳. 我今天不能来. 这儿可以拍照吗?* | *会*: lo he aprendido. *能*: las circunstancias lo permiten. *可以*: permiso. *我会游泳. 我今天不能来. 这儿可以拍照吗?* | *会* : je l'ai appris. *能* : les circonstances le permettent. *可以* : permission. *我会游泳. 我今天不能来. 这儿可以拍照吗?* | *会*: gelernt. *能*: die Umstände erlauben es. *可以*: Erlaubnis. *我会游泳. 我今天不能来. 这儿可以拍照吗?* | - | *会* تعلمته. *能* الظروف تسمح. *可以* إذن. *我会游泳. 我今天不能来. 这儿可以拍照吗?* | *会*: aprendi. *能*: as circunstâncias permitem. *可以*: permissão. *我会游泳. 我今天不能来. 这儿可以拍照吗?*
+b *会* also says that something will probably happen: *明天会下雨*. Forbidden: *不能* or *不可以*. Must: *要, 得 (děi), 应该*. | *会* говорит и о вероятном будущем: *明天会下雨*. Нельзя: *不能* или *不可以*. Нужно: *要, 得 (děi), 应该*. | *会* también anuncia lo probable: *明天会下雨*. Prohibido: *不能* o *不可以*. Deber: *要, 得 (děi), 应该*. | *会* annonce aussi le probable : *明天会下雨*. Interdit : *不能* ou *不可以*. Devoir : *要, 得 (děi), 应该*. | *会* sagt auch, was wohl passieren wird: *明天会下雨*. Verboten: *不能* oder *不可以*. Müssen: *要, 得 (děi), 应该*. | - | *会* تقول أيضًا ما يُحتمل حدوثه: *明天会下雨*. ممنوع: *不能* أو *不可以*. ويجب: *要, 得 (děi), 应该*. | *会* também diz o que provavelmente acontecerá: *明天会下雨*. Proibido: *不能* ou *不可以*. Dever: *要, 得 (děi), 应该*.
+? [会 VERB]
+? [能 .. VERB]
+? [可以 .. VERB]
+? [应该|得&!@X VERB]
+g 会|能|可以
+== le A1 | 了: it's done, it's new | 了: сделано, изменилось | 了: hecho, cambio | 了 : c'est fait, c'est nouveau | 了: erledigt, neu | 了：完成和变化 | 了: تم، تغيّر | 了: feito, mudou
+r After the verb *了* says it is done: *我买了三本书*. At the end of the sentence it says that something is new: *下雨了* — it has started to rain. | После глагола *了* значит «сделано»: *我买了三本书*. В конце фразы — что-то изменилось: *下雨了* — пошёл дождь. | Tras el verbo, *了* dice que está hecho: *我买了三本书*. Al final de la frase dice que algo ha cambiado: *下雨了*: se ha puesto a llover. | Après le verbe, *了* dit que c'est fait : *我买了三本书*. En fin de phrase, qu'il y a du nouveau : *下雨了* : il se met à pleuvoir. | Nach dem Verb sagt *了*, dass es erledigt ist: *我买了三本书*. Am Satzende, dass etwas neu ist: *下雨了* — es regnet jetzt. | - | بعد الفعل تعني *了* أنه تم: *我买了三本书*. وفي آخر الجملة أن شيئًا تغيّر: *下雨了* بدأ المطر. | Depois do verbo, *了* diz que está feito: *我买了三本书*. No fim da frase, que algo mudou: *下雨了*: começou a chover.
+b It is not a past tense: *我以前很喜欢咖啡* has none. “Did not” is *没* + verb without *了*: *我没买*. | Это не прошедшее время: в *我以前很喜欢咖啡* его нет. «Не сделал» — *没* + глагол без *了*: *我没买*. | No es un pasado: *我以前很喜欢咖啡* no lo lleva. «No hice» es *没* + verbo sin *了*: *我没买*. | Ce n'est pas un passé : *我以前很喜欢咖啡* n'en a pas. « N'a pas fait » : *没* + verbe sans *了* : *我没买*. | Es ist keine Vergangenheit: *我以前很喜欢咖啡* hat keins. „Hat nicht“ ist *没* + Verb ohne *了*: *我没买*. | - | ليست زمنًا ماضيًا: *我以前很喜欢咖啡* بلا *了*. و«لم يفعل» *没* + الفعل بلا *了*: *我没买*. | Não é um passado: *我以前很喜欢咖啡* não o leva. “Não fez” é *没* + verbo sem *了*: *我没买*.
+! 我没买了 > 我没买
+? [VERB 了] _
+? [了&$]
+? [没 VERB]
+? [没有 VERB]
+g 了|过|着
+g 没|不|别
+== ye A1 | 也, 都, 呢, 吧 | 也, 都, 呢, 吧 | 也, 都, 呢, 吧 | 也, 都, 呢, 吧 | 也, 都, 呢, 吧 | 也、都、呢、吧 | 也, 都, 呢, 吧 | 也, 都, 呢, 吧
+r *也* also and *都* all stand before the verb: *我也去. 我们都是学生*. | *也* (тоже) и *都* (все) стоят перед глаголом: *我也去. 我们都是学生*. | *也* también y *都* todos van antes del verbo: *我也去. 我们都是学生*. | *也* aussi et *都* tous se placent avant le verbe : *我也去. 我们都是学生*. | *也* auch und *都* alle stehen vor dem Verb: *我也去. 我们都是学生*. | - | *也* أيضًا و*都* كلّ قبل الفعل: *我也去. 我们都是学生*. | *也* também e *都* todos vêm antes do verbo: *我也去. 我们都是学生*.
+b *呢* throws the question back: *我很好, 你呢?* *吧* suggests or guesses: *我们走吧! 你是医生吧?* Together: *也都*. | *呢* возвращает вопрос: *我很好, 你呢?* *吧* — предложение или догадка: *我们走吧! 你是医生吧?* Вместе: *也都*. | *呢* devuelve la pregunta: *我很好, 你呢?* *吧* propone o supone: *我们走吧! 你是医生吧?* Juntos: *也都*. | *呢* renvoie la question : *我很好, 你呢?* *吧* propose ou suppose : *我们走吧! 你是医生吧?* Ensemble : *也都*. | *呢* gibt die Frage zurück: *我很好, 你呢?* *吧* schlägt vor oder vermutet: *我们走吧! 你是医生吧?* Zusammen: *也都*. | - | *呢* ترد السؤال: *我很好, 你呢?* و*吧* تقترح أو تخمن: *我们走吧! 你是医生吧?* ومعًا: *也都*. | *呢* devolve a pergunta: *我很好, 你呢?* *吧* propõe ou supõe: *我们走吧! 你是医生吧?* Juntos: *也都*.
+! 也我去 > 我也去
+? _ [也] _
+? _ [都] _
+? _ [呢&$]
+? _ [吧&$]
+g 也|都|还
+g 呢|吧|吗
+== prog A2 | 在 + verb + 呢: right now | 在 + глагол + 呢: сейчас | 在 + verbo + 呢: ahora mismo | 在 + verbe + 呢 : en ce moment | 在 + Verb + 呢: gerade jetzt | 在 + 动词 + 呢：正在 | 在 + فعل + 呢: الآن | 在 + verbo + 呢: agora
+r *在* or *正在* before the verb: *我在吃饭. 她正在打电话呢*. | *在* или *正在* перед глаголом: *我在吃饭. 她正在打电话呢*. | *在* o *正在* ante el verbo: *我在吃饭. 她正在打电话呢*. | *在* ou *正在* devant le verbe : *我在吃饭. 她正在打电话呢*. | *在* oder *正在* vor dem Verb: *我在吃饭. 她正在打电话呢*. | - | *在* أو *正在* قبل الفعل: *我在吃饭. 她正在打电话呢*. | *在* ou *正在* antes do verbo: *我在吃饭. 她正在打电话呢*.
+b *呢* at the end alone can do it: *他睡觉呢*. It works for the past too: *昨天你来的时候, 我在洗澡*. | Хватает и одного *呢* в конце: *他睡觉呢*. Годится и для прошлого: *昨天你来的时候, 我在洗澡*. | Basta a veces *呢* al final: *他睡觉呢*. Vale también para el pasado: *昨天你来的时候, 我在洗澡*. | *呢* final suffit parfois : *他睡觉呢*. Cela marche aussi au passé : *昨天你来的时候, 我在洗澡*. | Manchmal reicht *呢* am Ende: *他睡觉呢*. Es gilt auch für die Vergangenheit: *昨天你来的时候, 我在洗澡*. | - | قد تكفي *呢* في الآخر: *他睡觉呢*. وتصلح للماضي أيضًا: *昨天你来的时候, 我在洗澡*. | Às vezes basta *呢* no fim: *他睡觉呢*. Vale também para o passado: *昨天你来的时候, 我在洗澡*.
+? [正在 .. VERB]
+? [正 .. VERB]
+? NOUN|PRON|NAME [在 VERB] _
+? [VERB .. 呢&$]
+g 在|了|过
+== guo A2 | 过: have you ever | 过: когда-нибудь | 过: alguna vez | 过 : déjà, un jour | 过: schon einmal | 过：经历 | 过: سبق أن | 过: alguma vez
+r Verb + *过* says you have had the experience: *我去过中国. 你吃过北京烤鸭吗?* | Глагол + *过* — был такой опыт: *我去过中国. 你吃过北京烤鸭吗?* | Verbo + *过* dice que tienes la experiencia: *我去过中国. 你吃过北京烤鸭吗?* | Verbe + *过* : on en a fait l'expérience : *我去过中国. 你吃过北京烤鸭吗?* | Verb + *过*: Man hat die Erfahrung gemacht: *我去过中国. 你吃过北京烤鸭吗?* | - | الفعل + *过* يعني أن لك هذه التجربة: *我去过中国. 你吃过北京烤鸭吗?* | Verbo + *过* diz que você já teve a experiência: *我去过中国. 你吃过北京烤鸭吗?*
+b Never: *没* + verb + *过*: *我没去过*. Compare: *他去了中国* — he went (and is there); *他去过中国* — he has been there. | Никогда: *没* + глагол + *过*: *我没去过*. Сравните: *他去了中国* — уехал; *他去过中国* — бывал. | Nunca: *没* + verbo + *过*: *我没去过*. Compara: *他去了中国* se fue; *他去过中国* ha estado allí. | Jamais : *没* + verbe + *过* : *我没去过*. Compare : *他去了中国* il est parti ; *他去过中国* il y est déjà allé. | Nie: *没* + Verb + *过*: *我没去过*. Vergleiche: *他去了中国* er ist hingefahren; *他去过中国* er war schon einmal dort. | - | أبدًا: *没* + الفعل + *过*: *我没去过*. قارن: *他去了中国* سافر، *他去过中国* سبق أن زارها. | Nunca: *没* + verbo + *过*: *我没去过*. Compare: *他去了中国* foi; *他去过中国* já esteve lá.
+? [VERB 过]
+? [没|没有 .. 过]
+g 过|了|着
+== change A2 | 了 at the end: a change | 了 в конце: перемена | 了 al final: un cambio | 了 en fin de phrase : un changement | 了 am Ende: eine Veränderung | 句末的了：变化 | 了 في الآخر: تغيّر | 了 no fim: uma mudança
+r *了* at the end says “now it is so”: *我饿了. 他会说中文了. 我不想去了* — I don't want to go any more. | *了* в конце — «теперь стало так»: *我饿了. 他会说中文了. 我不想去了* — я уже не хочу идти. | *了* al final dice «ahora ya es así»: *我饿了. 他会说中文了. 我不想去了*: ya no quiero ir. | *了* final dit « maintenant, c'est ainsi » : *我饿了. 他会说中文了. 我不想去了* : je n'ai plus envie d'y aller. | *了* am Ende heißt „jetzt ist es so“: *我饿了. 他会说中文了. 我不想去了* — ich will nicht mehr hin. | - | *了* في الآخر: «صار الأمر هكذا»: *我饿了. 他会说中文了. 我不想去了* لم أعد أريد الذهاب. | *了* no fim diz “agora é assim”: *我饿了. 他会说中文了. 我不想去了*: não quero mais ir.
+b Soon: *要 … 了, 快 … 了, 就要 … 了*: *火车要开了. 快下雨了*. Enough: *别说了! 够了!* | Скоро: *要 … 了, 快 … 了, 就要 … 了*: *火车要开了. 快下雨了*. Хватит: *别说了! 够了!* | Pronto: *要 … 了, 快 … 了, 就要 … 了*: *火车要开了. 快下雨了*. Basta: *别说了! 够了!* | Bientôt : *要 … 了, 快 … 了, 就要 … 了* : *火车要开了. 快下雨了*. Assez : *别说了! 够了!* | Bald: *要 … 了, 快 … 了, 就要 … 了*: *火车要开了. 快下雨了*. Genug: *别说了! 够了!* | - | قريبًا: *要 … 了, 快 … 了, 就要 … 了*: *火车要开了. 快下雨了*. وكفى: *别说了! 够了!* | Logo: *要 … 了, 快 … 了, 就要 … 了*: *火车要开了. 快下雨了*. Chega: *别说了! 够了!*
+? [ADJ 了&$]
+? [不 .. 了&$]
+? [快|就要|要 .. 了&$]
+? [别 .. 了&$]
+? [NOUN|NUM 了&$]
+== bi A2 | 比: more than | 比: сравнение | 比: más que | 比 : plus que | 比: mehr als | 比：比较 | 比: أكثر من | 比: mais que
+r A *比* B + adjective, without “more” and without *很*: *他比我高. 今天比昨天冷*. | А *比* Б + прилагательное, без «более» и без *很*: *他比我高. 今天比昨天冷*. | A *比* B + adjetivo, sin «más» ni *很*: *他比我高. 今天比昨天冷*. | A *比* B + adjectif, sans « plus » ni *很* : *他比我高. 今天比昨天冷*. | A *比* B + Adjektiv, ohne „mehr“ und ohne *很*: *他比我高. 今天比昨天冷*. | - | أ *比* ب + الصفة بلا «أكثر» وبلا *很*: *他比我高. 今天比昨天冷*. | A *比* B + adjetivo, sem “mais” e sem *很*: *他比我高. 今天比昨天冷*.
+b How much comes after: *高一点儿, 高得多, 高五厘米*. Less: *我没有他高*. The same: *我跟他一样高*. The most: *最高*. | Насколько — после: *高一点儿, 高得多, 高五厘米*. Меньше: *我没有他高*. Одинаково: *我跟他一样高*. Самый: *最高*. | Cuánto va detrás: *高一点儿, 高得多, 高五厘米*. Menos: *我没有他高*. Igual: *我跟他一样高*. El más: *最高*. | De combien, après : *高一点儿, 高得多, 高五厘米*. Moins : *我没有他高*. Pareil : *我跟他一样高*. Le plus : *最高*. | Wie viel, steht danach: *高一点儿, 高得多, 高五厘米*. Weniger: *我没有他高*. Gleich: *我跟他一样高*. Am meisten: *最高*. | - | المقدار بعد الصفة: *高一点儿, 高得多, 高五厘米*. أقل: *我没有他高*. مساوٍ: *我跟他一样高*. الأعلى: *最高*. | Quanto vem depois: *高一点儿, 高得多, 高五厘米*. Menos: *我没有他高*. Igual: *我跟他一样高*. O mais: *最高*.
+! 他比我很高 > 他比我高得多
+? [比 .. ADJ]
+? [比 .. VERB]
+? [跟|和 .. 一样]
+? [最 ADJ|VERB]
+g 比|跟|从
+== dura A2 | How long, how often | Как долго, сколько раз | Cuánto tiempo, cuántas veces | Combien de temps, combien de fois | Wie lange, wie oft | 时间长短和次数 | كم من الوقت وكم مرة | Quanto tempo, quantas vezes
+r A point in time stands before the verb, a length of time after it: *我八点睡觉. 我睡了八个小时*. | Момент — перед глаголом, длительность — после: *我八点睡觉. 我睡了八个小时*. | El momento va antes del verbo; la duración, después: *我八点睡觉. 我睡了八个小时*. | Le moment se place avant le verbe, la durée après : *我八点睡觉. 我睡了八个小时*. | Der Zeitpunkt steht vor dem Verb, die Dauer danach: *我八点睡觉. 我睡了八个小时*. | - | لحظة الزمن قبل الفعل ومدته بعده: *我八点睡觉. 我睡了八个小时*. | O momento vem antes do verbo; a duração, depois: *我八点睡觉. 我睡了八个小时*.
+b Times count the same way: *我去过两次. 看一下*. Two *了* mean it still goes on: *我学了三年中文了* — I've been learning for three years. | Так же «сколько раз»: *我去过两次. 看一下*. Два *了* — всё ещё длится: *我学了三年中文了* — учу уже три года. | Igual las veces: *我去过两次. 看一下*. Dos *了* dicen que aún sigue: *我学了三年中文了*: llevo tres años estudiando. | De même pour les fois : *我去过两次. 看一下*. Deux *了* : cela dure encore : *我学了三年中文了* : j'étudie depuis trois ans. | Ebenso „wie oft“: *我去过两次. 看一下*. Zwei *了*: Es dauert noch an: *我学了三年中文了* — ich lerne seit drei Jahren. | - | وكذلك عدد المرات: *我去过两次. 看一下*. و*了* مرتين تعني أن الأمر مستمر: *我学了三年中文了* أدرس منذ ثلاث سنوات. | O mesmo para as vezes: *我去过两次. 看一下*. Dois *了* dizem que continua: *我学了三年中文了*: estudo há três anos.
+! 我三年学了 > 我学了三年
+? [VERB .. NUM 天|年|分钟|小时|次|个|遍|周|星期|秒|月] _
+? [VERB 了 NUM .. 小时|分钟|天|年|次|月|星期]
+? [VERB 一下|一会儿]
+? [VERB .. NUM 次]
+== de2 A2 | 得: how well | 得: насколько хорошо | 得: qué tal | 得 : comment, à quel point | 得: wie gut | 得：做得怎么样 | 得: كيف يؤدي الفعل | 得: quão bem
+r To say how something is done, put *得* after the verb: *他说得很好. 你跑得真快!* | Чтобы сказать, как это делают, ставят *得* после глагола: *他说得很好. 你跑得真快!* | Para decir cómo se hace algo, *得* tras el verbo: *他说得很好. 你跑得真快!* | Pour dire comment on fait quelque chose, *得* après le verbe : *他说得很好. 你跑得真快!* | Wie jemand etwas tut, sagt *得* nach dem Verb: *他说得很好. 你跑得真快!* | - | لتقول كيف يُفعل الشيء ضع *得* بعد الفعل: *他说得很好. 你跑得真快!* | Para dizer como se faz algo, *得* depois do verbo: *他说得很好. 你跑得真快!*
+b With an object, name the verb twice: *他说中文说得很好*, or put the object first: *他中文说得很好*. Three words sound the same (de): *的* before a noun, *地* before a verb, *得* after a verb. | С дополнением глагол повторяют: *他说中文说得很好* или выносят дополнение: *他中文说得很好*. Три слова звучат одинаково (de): *的* перед существительным, *地* перед глаголом, *得* после глагола. | Con objeto se repite el verbo: *他说中文说得很好*, o el objeto va delante: *他中文说得很好*. Tres palabras suenan igual (de): *的* ante nombre, *地* ante verbo, *得* tras verbo. | Avec un objet, on répète le verbe : *他说中文说得很好*, ou on met l'objet d'abord : *他中文说得很好*. Trois mots se disent pareil (de) : *的* devant un nom, *地* devant un verbe, *得* après un verbe. | Mit Objekt nennt man das Verb zweimal: *他说中文说得很好*, oder das Objekt zuerst: *他中文说得很好*. Drei Wörter klingen gleich (de): *的* vor Nomen, *地* vor Verb, *得* nach Verb. | - | مع مفعول يُكرر الفعل: *他说中文说得很好* أو يتقدم المفعول: *他中文说得很好*. ثلاث كلمات نطقها واحد (de): *的* قبل الاسم و*地* قبل الفعل و*得* بعد الفعل. | Com objeto, repete-se o verbo: *他说中文说得很好*, ou o objeto vem antes: *他中文说得很好*. Três palavras soam iguais (de): *的* antes de nome, *地* antes de verbo, *得* depois de verbo.
+! 他很好说 > 他说得很好
+? [VERB 得 .. ADJ]
+? [VERB 得] _
+? [_ 地 VERB]
+g 得|的|地
+== laiqu A2 | 来 and 去: towards me, away | 来 и 去: ко мне и от меня | 来 y 去: hacia mí, hacia allá | 来 et 去 : vers moi, là-bas | 来 und 去: her und hin | 来和去：方向 | 来 و去: نحوي وبعيدًا | 来 e 去: para cá, para lá
+r Added to a verb of movement: *进来* come in, *出去* go out, *回来* come back, *上去* go up. *来* = towards the speaker. | При глаголах движения: *进来* войти сюда, *出去* выйти туда, *回来* вернуться, *上去* подняться. *来* = к говорящему. | Con verbos de movimiento: *进来* entrar aquí, *出去* salir allá, *回来* volver, *上去* subir. *来* = hacia quien habla. | Avec un verbe de mouvement : *进来* entrer (ici), *出去* sortir (là), *回来* revenir, *上去* monter. *来* = vers celui qui parle. | An Bewegungsverben: *进来* hereinkommen, *出去* hinausgehen, *回来* zurückkommen, *上去* hinaufgehen. *来* = zum Sprecher her. | - | مع أفعال الحركة: *进来* يدخل إلى هنا، *出去* يخرج، *回来* يعود، *上去* يصعد. *来* = نحو المتكلم. | Com verbos de movimento: *进来* entrar (cá), *出去* sair (lá), *回来* voltar, *上去* subir. *来* = na direção de quem fala.
+b A place goes in the middle: *回家去, 上楼来*. Things too: *带来* bring, *拿去* take away, *买来* buy and bring. | Место вставляется в середину: *回家去, 上楼来*. С вещами: *带来* принести, *拿去* унести, *买来* купить и принести. | El lugar va en medio: *回家去, 上楼来*. También cosas: *带来* traer, *拿去* llevarse, *买来* comprar y traer. | Le lieu se met au milieu : *回家去, 上楼来*. Aussi pour les choses : *带来* apporter, *拿去* emporter, *买来* acheter et apporter. | Ein Ort kommt in die Mitte: *回家去, 上楼来*. Auch Dinge: *带来* mitbringen, *拿去* wegnehmen, *买来* kaufen und bringen. | - | المكان في الوسط: *回家去, 上楼来*. وللأشياء أيضًا: *带来* يحضر، *拿去* يأخذ، *买来* يشتري ويحضر. | O lugar fica no meio: *回家去, 上楼来*. Coisas também: *带来* trazer, *拿去* levar, *买来* comprar e trazer.
+? [进来|出来|回来|上来|下来|过来|起来|带来|拿来|送来]
+? [进去|出去|回去|上去|下去|过去|带去|拿去]
+? [进|出|回|上|下|过|带|拿|送|跑|走|寄 来|去]
+g 来|去|到
+== yinwei A2 | 因为 … 所以, 虽然 … 但是 | 因为 … 所以, 虽然 … 但是 | 因为 … 所以, 虽然 … 但是 | 因为 … 所以, 虽然 … 但是 | 因为 … 所以, 虽然 … 但是 | 因为……所以、虽然……但是 | 因为 … 所以, 虽然 … 但是 | 因为 … 所以, 虽然 … 但是
+r Both halves are marked: *因为下雨, 所以我不去. 虽然很贵, 但是很好*. In English you would use only one. | Отмечены обе половины: *因为下雨, 所以我不去. 虽然很贵, 但是很好*. По-русски хватило бы одного слова. | Se marcan las dos mitades: *因为下雨, 所以我不去. 虽然很贵, 但是很好*. En español basta una sola palabra. | Les deux moitiés sont marquées : *因为下雨, 所以我不去. 虽然很贵, 但是很好*. En français, un seul mot suffit. | Beide Hälften sind markiert: *因为下雨, 所以我不去. 虽然很贵, 但是很好*. Im Deutschen reicht eins. | - | يُعلَّم النصفان: *因为下雨, 所以我不去. 虽然很贵, 但是很好*. وفي العربية تكفي كلمة واحدة. | As duas metades são marcadas: *因为下雨, 所以我不去. 虽然很贵, 但是很好*. Em português basta uma palavra.
+b In speech one half may drop out: *我不去, 因为下雨*. Others: *不过* but, *可是* but, *然后* then, *如果 … 就* if … then. | В речи одну часть можно опустить: *我不去, 因为下雨*. Другие: *不过, 可是* — но, *然后* — потом, *如果 … 就* — если … то. | Al hablar puede faltar una: *我不去, 因为下雨*. Otros: *不过, 可是* pero, *然后* luego, *如果 … 就* si … entonces. | À l'oral, l'une peut tomber : *我不去, 因为下雨*. Autres : *不过, 可是* mais, *然后* ensuite, *如果 … 就* si … alors. | Gesprochen darf eins fehlen: *我不去, 因为下雨*. Andere: *不过, 可是* aber, *然后* dann, *如果 … 就* wenn … dann. | - | في الكلام قد تُحذف واحدة: *我不去, 因为下雨*. وغيرها: *不过, 可是* لكن، *然后* ثم، *如果 … 就* إذا … فـ. | Na fala uma pode cair: *我不去, 因为下雨*. Outros: *不过, 可是* mas, *然后* depois, *如果 … 就* se … então.
+? [因为] _
+? [所以] _
+? [虽然] _
+? [但是|可是|不过] _
+? [然后] _
+g 因为|虽然|如果
+g 所以|但是|然后
+== shide A2 | 是 … 的: when, where, how it was | 是 … 的: когда, где, как это было | 是 … 的: cuándo, dónde, cómo fue | 是 … 的 : quand, où, comment | 是 … 的: wann, wo, wie es war | 是……的：强调 | 是 … 的: متى وأين وكيف كان | 是 … 的: quando, onde, como foi
+r The event is known; you ask about its time, place, way or person: *你是什么时候来的? 我是坐火车来的*. | Событие известно; спрашивают о времени, месте, способе, лице: *你是什么时候来的? 我是坐火车来的*. | El hecho ya se sabe; se pregunta cuándo, dónde, cómo, quién: *你是什么时候来的? 我是坐火车来的*. | Le fait est connu ; on demande quand, où, comment, qui : *你是什么时候来的? 我是坐火车来的*. | Das Ereignis ist bekannt; gefragt wird nach Zeit, Ort, Art, Person: *你是什么时候来的? 我是坐火车来的*. | - | الحدث معروف والسؤال عن زمانه ومكانه وطريقته وفاعله: *你是什么时候来的? 我是坐火车来的*. | O fato já é conhecido; pergunta-se quando, onde, como, quem: *你是什么时候来的? 我是坐火车来的*.
+b *是* stands before the part in the spotlight, *的* at the end. Only for what has already happened; not with *了*. Negative: *我不是一个人来的*. | *是* — перед выделенной частью, *的* — в конце. Только о том, что уже было; без *了*. Отрицание: *我不是一个人来的*. | *是* va ante lo que se destaca y *的* al final. Solo para lo ya ocurrido, sin *了*. Negación: *我不是一个人来的*. | *是* devant la partie mise en lumière, *的* à la fin. Seulement pour ce qui a déjà eu lieu, sans *了*. Négation : *我不是一个人来的*. | *是* vor dem betonten Teil, *的* am Ende. Nur für Geschehenes, nicht mit *了*. Verneint: *我不是一个人来的*. | - | *是* قبل الجزء المراد إبرازه و*的* في الآخر. لما حدث فقط وبلا *了*. والنفي: *我不是一个人来的*. | *是* antes da parte em destaque e *的* no fim. Só para o que já aconteceu, sem *了*. Negação: *我不是一个人来的*.
+! 我是昨天来了 > 我是昨天来的
+? [是 .. VERB .. 的&$]
+== yibian A2 | 一边 … 一边, 又 … 又 | 一边 … 一边, 又 … 又 | 一边 … 一边, 又 … 又 | 一边 … 一边, 又 … 又 | 一边 … 一边, 又 … 又 | 一边……一边、又……又 | 一边 … 一边, 又 … 又 | 一边 … 一边, 又 … 又
+r Two actions at once: *她一边做饭, 一边听音乐*. Two qualities together: *又便宜又好吃*. | Два действия сразу: *她一边做饭, 一边听音乐*. Два качества вместе: *又便宜又好吃*. | Dos acciones a la vez: *她一边做饭, 一边听音乐*. Dos cualidades juntas: *又便宜又好吃*. | Deux actions à la fois : *她一边做饭, 一边听音乐*. Deux qualités ensemble : *又便宜又好吃*. | Zwei Handlungen zugleich: *她一边做饭, 一边听音乐*. Zwei Eigenschaften zusammen: *又便宜又好吃*. | - | فعلان في وقت واحد: *她一边做饭, 一边听音乐*. وصفتان معًا: *又便宜又好吃*. | Duas ações ao mesmo tempo: *她一边做饭, 一边听音乐*. Duas qualidades juntas: *又便宜又好吃*.
+b As soon as: *一 … 就*: *我一到家就睡觉*. First, then: *先吃饭, 再喝茶*. | Как только: *一 … 就*: *我一到家就睡觉*. Сначала, потом: *先吃饭, 再喝茶*. | En cuanto: *一 … 就*: *我一到家就睡觉*. Primero, luego: *先吃饭, 再喝茶*. | Dès que : *一 … 就* : *我一到家就睡觉*. D'abord, ensuite : *先吃饭, 再喝茶*. | Sobald: *一 … 就*: *我一到家就睡觉*. Zuerst, dann: *先吃饭, 再喝茶*. | - | ما إن: *一 … 就*: *我一到家就睡觉*. أولًا ثم: *先吃饭, 再喝茶*. | Assim que: *一 … 就*: *我一到家就睡觉*. Primeiro, depois: *先吃饭, 再喝茶*.
+? [一边 .. 一边 VERB]
+? [又 ADJ .. 又 ADJ]
+? [一 VERB .. 就]
+? [先 .. 再]
+? [先 .. 然后]
+x She sings while she cooks. | Она поёт, пока готовит. | Canta mientras cocina. | Elle chante en cuisinant. | Sie singt beim Kochen. | 她一边做饭一边唱歌。 | تغني وهي تطبخ. | Ela canta enquanto cozinha. || tuḡannī wa-hiya taṭbuḫ.
+x This restaurant is cheap and good. | Этот ресторан и дешёвый, и вкусный. | Este restaurante es barato y bueno. | Ce restaurant est bon et pas cher. | Dieses Restaurant ist billig und gut. | 这家饭馆又便宜又好吃。 | هذا المطعم رخيص ولذيذ. | Este restaurante é barato e bom. || hādhā l-maṭʿam raḫīṣ wa-ladhīdh.
+x As soon as I get home, I take off my shoes. | Как только прихожу домой, снимаю обувь. | En cuanto llego a casa, me quito los zapatos. | Dès que j'arrive à la maison, j'enlève mes chaussures. | Sobald ich nach Hause komme, ziehe ich die Schuhe aus. | 我一到家就脱鞋。 | ما إن أصل إلى البيت حتى أخلع حذائي. | Assim que chego em casa, tiro os sapatos. || mā ʾin ʾaṣil ʾilā l-bayt ḥattā ʾaḫlaʿ ḥidhāʾī.
+x First eat, then drink your tea. | Сначала поешь, потом пей чай. | Primero come y luego tómate el té. | Mange d'abord, puis bois ton thé. | Iss zuerst, dann trink deinen Tee. | 先吃饭，再喝茶。 | كل أولًا ثم اشرب الشاي. | Primeiro coma, depois tome o chá. || kul ʾawwalan ṯumma šrab aš-šāy.
+== chong A2 | 看看, 试一试: a little try | 看看, 试一试: немножко | 看看, 试一试: un poquito | 看看, 试一试 : un petit peu | 看看, 试一试: mal kurz | 看看、试一试：动词重叠 | 看看, 试一试: قليلًا | 看看, 试一试: um pouquinho
+r Saying the verb twice makes it short and friendly: *看看* have a look, *等等* wait a moment, *试一试* give it a try. | Повтор глагола делает его коротким и дружеским: *看看* взгляни, *等等* подожди минутку, *试一试* попробуй. | Repetir el verbo lo hace breve y amable: *看看* echa un vistazo, *等等* espera un poco, *试一试* pruébalo. | Doubler le verbe le rend bref et aimable : *看看* jette un œil, *等等* attends un peu, *试一试* essaie donc. | Das doppelte Verb klingt kurz und freundlich: *看看* schau mal, *等等* warte kurz, *试一试* probier mal. | - | تكرار الفعل يجعله قصيرًا وودودًا: *看看* ألقِ نظرة، *等等* انتظر قليلًا، *试一试* جرّب. | Repetir o verbo deixa a ação breve e simpática: *看看* dê uma olhada, *等等* espere um pouco, *试一试* experimente.
+b Two-part verbs: *学习学习*, but verb + noun only the verb: *散散步, 聊聊天*. Adjectives become lively: *慢慢地, 高高兴兴, 红红的*. | Двусложные: *学习学习*, но в паре «глагол + имя» только глагол: *散散步, 聊聊天*. Прилагательные становятся живее: *慢慢地, 高高兴兴, 红红的*. | De dos sílabas: *学习学习*; en verbo + nombre, solo el verbo: *散散步, 聊聊天*. Los adjetivos cobran vida: *慢慢地, 高高兴兴, 红红的*. | À deux syllabes : *学习学习* ; dans verbe + nom, seulement le verbe : *散散步, 聊聊天*. Les adjectifs s'animent : *慢慢地, 高高兴兴, 红红的*. | Zweisilbige: *学习学习*, bei Verb + Nomen nur das Verb: *散散步, 聊聊天*. Adjektive werden lebendig: *慢慢地, 高高兴兴, 红红的*. | - | الأفعال من مقطعين: *学习学习*، وفي فعل + اسم يُكرر الفعل فقط: *散散步, 聊聊天*. والصفات تصير حية: *慢慢地, 高高兴兴, 红红的*. | De duas sílabas: *学习学习*; em verbo + nome, só o verbo: *散散步, 聊聊天*. Os adjetivos ganham vida: *慢慢地, 高高兴兴, 红红的*.
+? [看看|等等|想想|试试|听听|说说|问问|走走|谈谈|坐坐|聊聊|尝尝|笑笑|找找]
+? [看 看]
+? [试 一 试]
+? [慢慢|常常|好好|高高兴兴|静静|轻轻|刚刚|天天|人人|家家|年年|渐渐|偏偏]
+x Let me have a look. | Дай посмотрю. | Déjame ver. | Laisse-moi regarder. | Lass mich mal sehen. | 让我看看。 | دعني أرى. | Deixe-me ver. || daʿnī ʾarā.
+x Try it, it's delicious! | Попробуй, это вкусно! | ¡Pruébalo, está muy rico! | Goûte, c'est délicieux ! | Probier mal, es ist lecker! | 你尝尝，很好吃！ | ذقه، إنه لذيذ! | Prove, está uma delícia! || dhuqhu, ʾinnahu ladhīdh!
+x Take your time, there's no hurry. | Не торопись, спешить некуда. | Con calma, no hay prisa. | Prends ton temps, rien ne presse. | Lass dir Zeit, es eilt nicht. | 慢慢来，不着急。 | خذ وقتك، لا داعي للعجلة. | Com calma, não tem pressa. || ḫudh waqtak, lā dāʿī li-l-ʿaǧala.
+x Wait for me! | Подожди меня! | ¡Espérame! | Attends-moi ! | Warte auf mich! | 你等等我！ | انتظرني! | Espere por mim! || intaẓirnī!
+== cong A2 | 从, 到, 离, 往, 跟, 给 | 从, 到, 离, 往, 跟, 给 | 从, 到, 离, 往, 跟, 给 | 从, 到, 离, 往, 跟, 给 | 从, 到, 离, 往, 跟, 给 | 从、到、离、往、跟、给 | 从, 到, 离, 往, 跟, 给 | 从, 到, 离, 往, 跟, 给
+r These stand with their noun before the verb: *我从家出发* from, *往左拐* towards, *跟朋友去* with, *给妈妈打电话* to, for. | Стоят со своим словом перед глаголом: *我从家出发* — из, *往左拐* — в сторону, *跟朋友去* — с, *给妈妈打电话* — кому. | Van con su nombre antes del verbo: *我从家出发* desde, *往左拐* hacia, *跟朋友去* con, *给妈妈打电话* a, para. | Ils se placent avec leur nom avant le verbe : *我从家出发* de, *往左拐* vers, *跟朋友去* avec, *给妈妈打电话* à, pour. | Sie stehen mit ihrem Nomen vor dem Verb: *我从家出发* von, *往左拐* nach, *跟朋友去* mit, *给妈妈打电话* an, für. | - | تأتي مع اسمها قبل الفعل: *我从家出发* من، *往左拐* نحو، *跟朋友去* مع، *给妈妈打电话* لـ. | Vêm com o nome antes do verbo: *我从家出发* de, *往左拐* para, *跟朋友去* com, *给妈妈打电话* a, para.
+b From … to: *从九点到五点, 从北京到上海*. Distance between two places: *我家离学校很近* — my home is near the school. | От … до: *从九点到五点, 从北京到上海*. Расстояние: *我家离学校很近* — мой дом близко от школы. | Desde … hasta: *从九点到五点, 从北京到上海*. Distancia: *我家离学校很近*: mi casa está cerca de la escuela. | De … à : *从九点到五点, 从北京到上海*. Distance : *我家离学校很近* : ma maison est près de l'école. | Von … bis: *从九点到五点, 从北京到上海*. Entfernung: *我家离学校很近* — mein Haus ist nah an der Schule. | - | من … إلى: *从九点到五点, 从北京到上海*. والمسافة: *我家离学校很近* بيتي قريب من المدرسة. | De … a: *从九点到五点, 从北京到上海*. Distância: *我家离学校很近*: minha casa é perto da escola.
+! 我去跟朋友 > 我跟朋友去
+? [从 .. 到]
+? [从 .. VERB]
+? [离 .. 近|远|米|公里]
+? [往 _] VERB
+? [跟|和 NOUN|PRON|NAME] .. VERB
+? [给 NOUN|PRON|NAME] VERB
+g 从|离|往
+g 给|跟|对
+== qing A2 | 请 …, 别 …: asking and forbidding | 请 …, 别 …: просьбы и запреты | 请 …, 别 …: pedir y prohibir | 请 …, 别 … : demander et interdire | 请 …, 别 …: bitten und verbieten | 请……、别……：请求和禁止 | 请 …, 别 …: الطلب والنهي | 请 …, 别 …: pedir e proibir
+r The bare verb is already a command: *来! 看!* Polite: *请坐, 请进. 帮我拿一下, 好吗?* | Голый глагол уже приказ: *来! 看!* Вежливо: *请坐, 请进. 帮我拿一下, 好吗?* | El verbo solo ya es una orden: *来! 看!* Cortés: *请坐, 请进. 帮我拿一下, 好吗?* | Le verbe seul est déjà un ordre : *来! 看!* Poli : *请坐, 请进. 帮我拿一下, 好吗?* | Das bloße Verb ist schon ein Befehl: *来! 看!* Höflich: *请坐, 请进. 帮我拿一下, 好吗?* | - | الفعل وحده أمر: *来! 看!* وبأدب: *请坐, 请进. 帮我拿一下, 好吗?* | O verbo sozinho já é ordem: *来! 看!* Gentil: *请坐, 请进. 帮我拿一下, 好吗?*
+b “Don't”: *别* or *不要* + verb: *别担心! 不要迟到*. Softer with *一下* and *吧*: *等一下, 你说吧*. | Запрет: *别* или *不要* + глагол: *别担心! 不要迟到*. Мягче с *一下* и *吧*: *等一下, 你说吧*. | Prohibir: *别* o *不要* + verbo: *别担心! 不要迟到*. Más suave con *一下* y *吧*: *等一下, 你说吧*. | Interdire : *别* ou *不要* + verbe : *别担心! 不要迟到*. Plus doux avec *一下* et *吧* : *等一下, 你说吧*. | Verbieten: *别* oder *不要* + Verb: *别担心! 不要迟到*. Sanfter mit *一下* und *吧*: *等一下, 你说吧*. | - | النهي: *别* أو *不要* + الفعل: *别担心! 不要迟到*. وألطف مع *一下* و*吧*: *等一下, 你说吧*. | Proibir: *别* ou *不要* + verbo: *别担心! 不要迟到*. Mais suave com *一下* e *吧*: *等一下, 你说吧*.
+? [请 VERB]
+? [别 VERB]
+? [不要 VERB]
+? [VERB 一下]
+? [帮 PRON VERB]
+g 别|不|没

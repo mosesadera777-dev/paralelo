@@ -31,7 +31,7 @@ ART = {'en': {'the', 'a', 'an', 'to'}, 'es': {'el', 'la', 'los', 'las', 'un', 'u
 
 # ---------- reading the analysis ----------
 class Tok:
-    __slots__ = 'a b text lem pos f dep head word alt ref role form cause i'.split()
+    __slots__ = 'a b text lem pos f dep head word alt ref role form cause i seg quo bos eos'.split()
     def __init__(s, a, b, text, lem, pos, f, dep, head, i=-1): s.a, s.b, s.text, s.lem, s.pos, s.f, s.dep, s.head, s.i = a, b, text, lem, pos, f, dep, head, i; s.word = 0; s.alt = (); s.ref = None; s.role = s.form = s.cause = ''
 def feats(s): return dict(x.split('=', 1) for x in s.split('|') if '=' in x)
 def split(l, s): return s.split('\u200b' if l == 'zh' else ' ')
@@ -212,6 +212,11 @@ def run(G):
                     elif l == 'ar' and not x.alt and x.pos in 'tPcrxv' and (e < 0 or (rows[e][3] == 'P') != (x.pos == 'P')): pass
                     elif e >= 0 or x.pos in 'v?' or l in ('zh', 'ar') and (l == 'zh' or any(a[2] == 'verb' and ab(a[1]) == k[0] for a in x.alt)): out.append(([x], e, k))
         return out
+    PERSON = {'en': {'i', 'you', 'he', 'she', 'it', 'we', 'they'}, 'ru': {'я', 'ты', 'он', 'она', 'мы', 'вы', 'они'}, 'es': {'yo', 'tú', 'él', 'ella'}, 'fr': {'je', "j'", 'tu', 'il', 'elle', 'on', 'nous', 'vous', 'ils', 'elles'}, 'de': {'ich', 'du', 'er', 'es', 'wir', 'ihr'}, 'pt': {'eu', 'você', 'ele', 'ela'}}
+    def byform(l, w):
+        """the analyser knew no base form (posso, hast): the verb engine's own table does ; the easiest verb wins, whole phrases (zur Welt kommen) don't count"""
+        c = {int(x.split(' ')[0]) for x in syntax.table(l).get(w, ()) if x[0] != '='}
+        return min((i for i in c if not verbs[l][i].get('l')), default=None, key=lambda i: ('A1 A2 B1 B2 C1 C2'.split().index(vlv[i]), i))
     for c in CHUNKS:
         for l in CORE: K[l][c] = [''] * len(text[c][l]); TOK[l][c] = [[] for _ in text[c][l]]
         if c in ('names', 'dict'): continue
@@ -224,6 +229,7 @@ def run(G):
                     same = e >= 0 and rows[e][3] == got[0].pos or e < 0 and got[0].pos == 'v'; score = (round(votes[e] / (avail[e] + 1) + .12 * (len(got) - 1) + .15 * same, 1), sum(low(t.text) == w for t, w in zip(got, k)), votes[e], -lv(e))
                     for t in got:
                         if id(t) not in best or score > best[id(t)][0]: best[id(t)] = (score, e, got)
+                prev = None
                 for t in tk[l]:
                     if t.pos == '.' or not re.search(r'\w', t.text): continue
                     b = best.get(id(t))
@@ -232,6 +238,8 @@ def run(G):
                         t.pos = rows[b[1]][3] if rows[b[1]][3] in 'nadi' else 'i' if rows[b[1]][3] == 'e' else t.pos
                     total[l] += 1
                     if l == 'de' and t.a and t.text in ('Sie', 'Ihnen') and S[l][t.a - 2] not in '.!?„' and POLITE is not None: b = (0, POLITE, [t])
+                    if not b and l in ('en', 'ru', 'es', 'fr', 'de', 'pt') and (t.pos in 'v?' or t.pos in 'nat' and prev is not None and low(prev.text) in PERSON[l]) and (v := byform(l, low(t.text))) is not None: b = (0, -1 - v, [t]); t.lem = low(re.sub(r"^(se |s'|sich[³]? )", '', verbs[l][v]['v'].split('/')[0])); t.pos = 'v'
+                    prev = t
                     if b: t.ref = b[1]; hit[l] += 1
                     else: miss[l][(t.lem, t.pos)] += 1
                 syntax.roles(l, tk[l], S[l]); syntax.forms(l, tk[l]); K[l][c][n] = write(l, S[l], tk[l]); TOK[l][c][n] = tk[l]

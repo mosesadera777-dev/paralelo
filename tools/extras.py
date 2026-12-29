@@ -109,20 +109,30 @@ def trigger(s, where, bad):
         if w: items.append(w)
         if end: b = len(items) - 1
     return items, 0 if a is None else a, len(items) - 1 if b is None else b
-def test(t, q, i, n):
+def words(toks):
+    """the words of a text without its signs; each knows its sentence (seg), its place in quotes (quo) and whether it starts or ends a sentence"""
+    out = []; seg = quo = 0
+    for t in toks:
+        if t.pos != '.': t.seg, t.quo = seg, quo; out.append(t)
+        elif re.fullmatch(r'[.?!…:;。？！：；؟؛]+', t.text): seg += bool(out and out[-1].seg == seg)
+        elif t.text and t.text[0] in '"«»“”„《》「」': quo += 1
+    for i, t in enumerate(out): t.bos = i == 0 or out[i - 1].seg != t.seg; t.eos = i == len(out) - 1 or out[i + 1].seg != t.seg
+    return out
+def test(t, q):
     for part in q.split('&'):
         neg = part.startswith('!') and len(part) > 1; part = part[neg:]
-        if any(one(t, x, i, n) for x in part.split('|')) == neg: return False
+        if any(one(t, x) for x in part.split('|')) == neg: return False
     return True
-def one(t, x, i, n):
+def one(t, x):
     if x == '_': return True
     if x in POSN: return t.pos in POSN[x]
-    if x[0] == '=': return low(t.lem) == x[1:] or any(low(a[1]) == x[1:] for a in t.alt[:1])
+    if x[0] == '=': y = x[1:].lower(); return low(t.lem) == y or any(low(a[1]) == y for a in t.alt[:1])
     if x[0] == '~': return re.fullmatch(x[1:].replace('.', r'\.').replace('*', '.*'), t.form or '') is not None
     if x[0] == '@': return (t.role or '') == x[1:]
-    if x == '^': return i == 0
-    if x == '$': return i == n - 1
+    if x == '^': return t.bos
+    if x == '$': return t.eos
     if '=' in x[1:]: k, v = x.split('=', 1); g = t.f.get(k, ''); return v in g.split(',') or v == '*' and g != ''
+    x = x.lower()
     if x[0] == '*' and x[-1] == '*' and len(x) > 2: return x[1:-1] in low(t.text)
     if x[0] == '*': return low(t.text).endswith(x[1:])
     if x[-1] == '*': return low(t.text).startswith(x[:-1])
@@ -134,8 +144,12 @@ def find(trig, toks):
     q, a, b = trig; n = len(toks)
     def go(k, i, got):
         if k == len(q): return got
-        if q[k] == '..': return next((r for j in range(i, min(n, i + 7) + 1) if (r := go(k + 1, j, got + [None]))), None)
-        if i < n and test(toks[i], q[k], i, n): return go(k + 1, i + 1, got + [toks[i]])
+        if q[k] == '..':
+            for j in range(i, min(n, i + 8)):
+                if toks[j].seg != toks[i - 1].seg or toks[j].quo != toks[i - 1].quo: return None
+                if (r := go(k + 1, j, got + [None])): return r
+            return None
+        if i < n and (not got or toks[i].seg == toks[i - 1].seg) and test(toks[i], q[k]): return go(k + 1, i + 1, got + [toks[i]])
         return None
     for i in range(n):
         if (got := go(0, i, [])):
@@ -156,10 +170,10 @@ def rules(B, TOK):
         for c in CHUNKS:
             if c in ('names', 'dict'): continue
             for n, toks in enumerate(TOK[l][c]):
-                t = [x for x in toks if x.pos != '.']; mine = []
+                t = words(toks); mine = []
                 for gi, g in enumerate(G):
-                    for q in g['q']:
-                        if (h := find(q, t)): mine.append(gi); hits[gi].append((c, n, *h, len(t))); break
+                    for qi, q in enumerate(g['q']):
+                        if (h := find(q, t)): mine.append(gi); hits[gi].append((c, n, *h, len(t), qi)); break
                 R[c][n] = mine
         rare = {gi: len(h) for gi, h in enumerate(hits)}
         for c in R: R[c] = [' '.join(map(str, sorted(x, key=lambda gi: (rare[gi], gi))[:8])) if x else '' for x in R[c]]
@@ -167,12 +181,14 @@ def rules(B, TOK):
         for gi, g in enumerate(G):
             own = {B['CHUNKS'].index(g['lv']) * BIG + (x % BIG) for x in g['x']}; at = LEVELS.index(g['lv']); size = {'A1': 6, 'A2': 8, 'B1': 10, 'B2': 13, 'C1': 16, 'C2': 18}[g['lv']]
             rank = lambda h: (CHUNKS.index(h[0]) * BIG + h[1] not in own, h[0] in ('lib', 'talk'), abs(LEVELS.index(h[0]) - at) * 3 if h[0] in LEVELS else 9, (h[0] in LEVELS and LEVELS.index(h[0]) > at) * 6, abs(h[4] - size))
-            best, seen = [], set()
+            best, seen, lines = [], set(), defaultdict(list)
             for h in sorted(hits[gi], key=lambda h: (rank(h)[0], sum(rank(h)[1:]))):
                 key = B['text'][h[0]][l][h[1]]
-                if key in seen or h[4] > size * 2 and len(best) > 2: continue
-                seen.add(key); best.append([CHUNKS.index(h[0]) * BIG + h[1], h[2], h[3]])
-                if len(best) == 12: break
+                if key in seen or h[4] > size * 2 and len(seen) > 2: continue
+                seen.add(key); lines[-1 if not rank(h)[0] else h[5]].append([CHUNKS.index(h[0]) * BIG + h[1], h[2], h[3]])
+            best = lines.pop(-1, [])          # own examples first, then in turn from every trigger line
+            for turn in range(12): best += [lines[q][turn] for q in sorted(lines) if turn < len(lines[q])]
+            del best[12:]
             found = {b[0] for b in best}
             for x in sorted(own - found): bad(f'grammar/{l} {g["id"]}: own example does not fit the trigger:', B['text'][g['lv']][l][x % BIG])
             if len(best) < 4: few[l].append(f'{g["id"]} {len(best)}')

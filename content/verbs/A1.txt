@@ -30,7 +30,7 @@ a | sleep :: well | спать/поспать :: хорошо | dormir :: bien |
 a | get up :: early | вставать/встать :: рано | levantarse :: temprano | se lever :: tôt | aufstehen :: früh | 起|床 :: <早 | نهض aa nuhūḍ :: مبكرًا=mubakkiran | levantar-se :: cedo
 v | go :: to school | идти/пойти :: в школу | ir :: a la escuela | aller :: à l'école | gehen :: in die Schule | 去 :: 学校 | ذهب aa dhahāb :: إلى المدرسة=ilā l-madrasa | ir :: à escola
 v | travel :: by train | ехать/поехать :: на поезде | viajar :: en tren | voyager :: en train | fahren :: mit dem Zug | 坐 :: 火车 | سافر safar :: بالقطار=bi-l-qiṭār | viajar :: de trem
-v | come :: here | приходить/прийти :: сюда | venir :: aquí | venir :: ici | herkommen | 来 :: 这里 | جاء majīʾ :: إلى هنا=ilā hunā | vir :: aqui
+v | come :: here | приходить/прийти :: сюда | venir :: aquí | venir :: ici | kommen :: hierher | 来 :: 这里 | جاء majīʾ :: إلى هنا=ilā hunā | vir :: aqui
 v | go out | выходить/выйти :: на улицу | salir | sortir | hinausgehen | 出|门 | خرج au khurūj :: إلى الشارع=ilā sh-shāriʿ | sair
 v x | arrive :: at the station | приезжать/приехать :: на вокзал | llegar :: a la estación | arriver :: à la gare | ankommen :: am Bahnhof | 到 :: 车站 | وصل ai wuṣūl :: إلى المحطة=ilā l-maḥaṭṭa | chegar :: à estação
 v | go for a walk :: in the park | гулять/погулять :: в парке | pasear :: por el parque | se promener :: dans le parc | spazieren gehen :: im Park | 散|步 :: <在公园 | تنزه :: في الحديقة=fī l-ḥadīqa | passear :: no parque

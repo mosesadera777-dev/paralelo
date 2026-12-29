@@ -42,7 +42,7 @@ T {person} | estar | {person} | estar
 ! Soy en casa > Estoy en casa
 ! Soy cansado > Estoy cansado
 ? [=estar] ADJ|ADV|PREP
-? QW [=estar]
+? @Q [=estar]
 g soy|estoy
 g eres|estás
 g es|está
@@ -51,7 +51,7 @@ g son|están
 r The ending already says who, so *yo, tú, él* are usually left out: *Hablo español* is “I speak Spanish”. | Окончание уже показывает лицо, поэтому *yo, tú, él* обычно не говорят: *Hablo español* — «я говорю по-испански». | - | La terminaison dit déjà qui parle : on omet *yo, tú, él* : *Hablo español* = « je parle espagnol ». | Die Endung sagt schon, wer es ist, deshalb lässt man *yo, tú, él* meist weg: *Hablo español* heißt „ich spreche Spanisch“. | 词尾已经表明是谁，所以通常不说 *yo, tú, él*：*Hablo español* 就是“我说西班牙语”。 | النهاية تدل على الفاعل، كما في العربية، فنحذف *yo, tú, él*: *Hablo español* أي «أتكلم الإسبانية». | A terminação já diz quem é, por isso *yo, tú, él* quase sempre se omitem, mais do que no Brasil: *Hablo español*.
 b You say the pronoun for contrast: *Yo trabajo y tú duermes*. *Usted* is the polite “you” and goes with the he-form: *¿Usted habla inglés?* | Местоимение нужно для контраста: *Yo trabajo y tú duermes*. *Usted* — вежливое «вы» с формой «он»: *¿Usted habla inglés?* | - | Le pronom sert au contraste : *Yo trabajo y tú duermes*. *Usted* est le « vous » poli, avec la forme de « il » : *¿Usted habla inglés?* | Man sagt das Pronomen nur zur Betonung: *Yo trabajo y tú duermes*. *Usted* ist das höfliche „Sie“ und steht mit der er-Form: *¿Usted habla inglés?* | 只有对比时才说代词：*Yo trabajo y tú duermes*。*usted* 是“您”，用第三人称单数：*¿Usted habla inglés?* | نذكر الضمير للمقابلة: *Yo trabajo y tú duermes*. و*usted* للمخاطبة المهذبة مع صيغة الغائب: *¿Usted habla inglés?* | O pronome serve para contrastar: *Yo trabajo y tú duermes*. *Usted* é o “senhor” educado; entre amigos se diz *tú*.
 ! Yo hablo español y yo vivo aquí > Hablo español y vivo aquí
-? ^&~pres.1s|~pres.1p|~pres.2s [_]
+? [^&~pres.1s|~pres.1p|~pres.2s]
 ? ^&no [~pres.1s|~pres.1p|~pres.2s]
 ? [usted|ustedes]
 == verbar A1 | Verbs in -ar | Глаголы на -ar | Verbos en -ar | Verbes en -ar | Verben auf -ar | -ar 动词 | أفعال -ar | Verbos em -ar
@@ -117,7 +117,7 @@ T  | {m} | {f}
 - -e | un coche verd*e* | una casa verd*e*
 ! la casa blanco > la casa blanca
 ! un rojo coche > un coche rojo
-? NOUN [ADJ]
+? DET NOUN [ADJ]
 ? [buen|buena|gran|mal|mala] NOUN
 g blanco|blanca|blancos|blancas
 g bueno|buena|buen
@@ -244,7 +244,7 @@ b They hang on to an infinitive and a command: *Quiero verlo. ¡Cómpralo!* Befo
 ! Veo Ana > Veo a Ana
 ? [lo|la|los|las&PRON VERB]
 ? [*arlo|*erlo|*irlo|*arla|*erla|*irla|*arlos|*erlos|*irlos|*arlas]
-? VERB [a NAME]
+? =ver|=conocer|=llamar|=ayudar|=buscar|=visitar|=esperar|=encontrar|=invitar [a NAME|DET|PRON]
 g lo|la|los|las
 == le A2 | me lo da: to whom and what | me lo da: кому и что | me lo da: a quién y qué | me lo da : à qui et quoi | me lo da: wem und was | me lo da：给谁、给什么 | me lo da: لمن وماذا | me lo da: a quem e o quê
 r “To whom” is *me, te, le, nos, os, les*, and it stands before “what”: *Me lo da*, “he gives it to me”. | «Кому» — *me, te, le, nos, os, les*, и оно стоит перед «что»: *Me lo da* — «он мне это даёт». | - | « À qui » : *me, te, le, nos, os, les*, toujours avant « quoi » : *Me lo da* = « il me le donne ». | „Wem“ heißt *me, te, le, nos, os, les* und steht vor „was“: *Me lo da*, „er gibt es mir“. | “给谁”是 *me, te, le, nos, os, les*，放在“什么”前面：*Me lo da*，“他把它给我”。 | «لمن» هي *me, te, le, nos, os, les* وتأتي قبل «ماذا»: *Me lo da* أي «يعطيني إياه». | “A quem” é *me, te, le, nos, os, les*, sempre antes de “o quê”: *Me lo da* = “ele me dá isso”.
@@ -299,7 +299,7 @@ r *Y* and, *pero* but, *porque* because, *así que* so, *cuando* when, *si* if, 
 b *Y* becomes *e* before an i-sound: *padre e hijo*; *o* becomes *u* before o: *siete u ocho*. After a “no”, “but rather” is *sino*: *No es rojo, sino azul*. | *Y* перед звуком «и» становится *e*: *padre e hijo*; *o* перед «о» — *u*: *siete u ocho*. После отрицания «а» — это *sino*: *No es rojo, sino azul*. | - | *Y* devient *e* devant un son i : *padre e hijo* ; *o* devient *u* devant o : *siete u ocho*. Après une négation, « mais » = *sino* : *No es rojo, sino azul*. | *Y* wird vor einem i-Laut zu *e*: *padre e hijo*; *o* vor o zu *u*: *siete u ocho*. „Sondern“ heißt *sino*: *No es rojo, sino azul*. | *y* 在 i 音前变成 *e*：*padre e hijo*；*o* 在 o 音前变成 *u*：*siete u ocho*。“不是……而是”用 *sino*：*No es rojo, sino azul*。 | *y* تصير *e* قبل صوت i: *padre e hijo*، و*o* تصير *u* قبل o: *siete u ocho*. وبعد النفي «بل» هي *sino*: *No es rojo, sino azul*. | *Y* vira *e* antes de som de i: *padre e hijo*; *o* vira *u* antes de o: *siete u ocho*. Depois de negação, “mas sim” é *sino*: *No es rojo, sino azul*.
 ! No es rojo, pero azul > No es rojo, sino azul
 ? _ [pero|porque|sino|mientras|aunque] _
-? [cuando|si]&CONJ _
+? [cuando|si&CONJ] _
 ? [así que]
 g y|pero|porque|sino
 g si|cuando|porque
@@ -342,7 +342,8 @@ g haga|hace
 r After wishes, feelings and requests about someone else comes *que* + the other mood: *Quiero que vengas. Me alegro de que estés aquí*. | После желаний, чувств и просьб о другом человеке — *que* + субхунтив: *Quiero que vengas* («хочу, чтобы ты пришёл»). *Me alegro de que estés aquí*. | - | Après un souhait, un sentiment ou une demande visant autrui : *que* + subjonctif : *Quiero que vengas. Me alegro de que estés aquí*. | Nach Wünschen, Gefühlen und Bitten an andere folgt *que* + Subjuntivo: *Quiero que vengas* („ich will, dass du kommst“). *Me alegro de que estés aquí*. | 对别人的愿望、情感、请求后面用 *que* + 虚拟式：*Quiero que vengas. Me alegro de que estés aquí*。 | بعد الرغبة والشعور والطلب تجاه شخص آخر: *que* + هذه الصيغة: *Quiero que vengas* أي «أريد أن تأتي». *Me alegro de que estés aquí*. | Depois de desejo, sentimento ou pedido a outra pessoa: *que* + subjuntivo: *Quiero que vengas. Me alegro de que estés aquí*.
 b If it is the same person, use the infinitive: *Quiero venir*. *Ojalá* (I hope) and *es importante que, es una pena que* also need it. | Если действует тот же человек, хватит инфинитива: *Quiero venir*. То же после *ojalá* (вот бы), *es importante que, es una pena que*. | - | Si la personne est la même, infinitif : *Quiero venir*. De même après *ojalá* (pourvu que), *es importante que, es una pena que*. | Ist es dieselbe Person, steht der Infinitiv: *Quiero venir*. Ebenso nach *ojalá* (hoffentlich), *es importante que, es una pena que*. | 同一个人时用不定式：*Quiero venir*。*ojalá*（但愿）、*es importante que, es una pena que* 之后也用虚拟式。 | إذا كان الفاعل واحدًا نستخدم المصدر: *Quiero venir*. وكذلك بعد *ojalá* (كلمة من «إن شاء الله») و*es importante que, es una pena que*. | Se a pessoa é a mesma, infinitivo: *Quiero venir*. Também depois de *ojalá* (tomara que), *es importante que, es una pena que*.
 ! Quiero que yo voy > Quiero ir
-? [=querer|=esperar|=pedir|=desear|=preferir|=necesitar|=sentir|=alegrar|=rogar|=temer|=recomendar|=sugerir|=aconsejar .. que .. Mood=Sub]
+? [=querer|=esperar|=pedir|=desear|=preferir|=necesitar|=sentir|=alegrar|=rogar|=temer|=recomendar|=sugerir|=aconsejar que .. Mood=Sub]
+? [=querer|=alegrar|=miedo|=asegurar de que .. Mood=Sub]
 ? [ojalá .. Mood=Sub]
 ? [es ADJ|DET .. que .. Mood=Sub]
 == cuando B1 | cuando vengas, para que veas | cuando vengas, para que veas | cuando vengas, para que veas | cuando vengas, para que veas | cuando vengas, para que veas | cuando vengas, para que veas | cuando vengas, para que veas | cuando vengas, para que veas
@@ -383,8 +384,12 @@ b Pronouns follow a “do” and precede a “don't”: *Siéntese. No se siente
 ! ¡No tócalo! > ¡No lo toques!
 ? ^&no [~subj.*|~impn.*]
 ? ^&no me|te|se|lo|la|le|os [~subj.*|~impn.*]
-? ^&~imp.3m [_]
-? ^&*ese|*eme|*ame|*enos&VERB [_]
+? ^&no me|te|se lo|la|los|las [~subj.*|~impn.*]
+? [^&~imp.3m|~subj.3m] _
+? [^&siéntese|dígame|perdone|espere|pase|rellene|vuelva|mire|oiga|gire|tome|firme|siga|disculpe|sírvase|deme|póngase|cállese] _
+x Sit down, please. | Садитесь, пожалуйста. | Siéntese, por favor. | Asseyez-vous, s'il vous plaît. | Setzen Sie sich bitte. | 请坐。 | تفضل بالجلوس من فضلك. | Sente-se, por favor.
+x Don't touch it, it's hot. | Не трогайте, горячо. | No lo toque, está caliente. | N'y touchez pas, c'est chaud. | Fassen Sie das nicht an, es ist heiß. | 别碰，很烫。 | لا تلمسه، إنه ساخن. | Não toque nisso, está quente.
+x Don't tell anyone. | Никому не говори. | No se lo digas a nadie. | Ne le dis à personne. | Sag es niemandem. | 别告诉任何人。 | لا تخبر أحدًا. | Não conte a ninguém.
 == serestar B1 | es aburrido, está aburrido | es aburrido и está aburrido | es aburrido, está aburrido | es aburrido, está aburrido | es aburrido, está aburrido | es aburrido 和 está aburrido | es aburrido وestá aburrido | es aburrido, está aburrido
 r Some adjectives change their meaning: *es aburrido* — he is boring, *está aburrido* — he is bored. | Некоторые прилагательные меняют смысл: *es aburrido* — он скучный, *está aburrido* — ему скучно. | - | Certains adjectifs changent de sens : *es aburrido* = il est ennuyeux, *está aburrido* = il s'ennuie. | Manche Adjektive ändern den Sinn: *es aburrido* er ist langweilig, *está aburrido* er langweilt sich. | 有些形容词意思不同：*es aburrido* 他很无聊（没趣），*está aburrido* 他觉得无聊。 | بعض الصفات يتغير معناها: *es aburrido* ممل، *está aburrido* يشعر بالملل. | Alguns adjetivos mudam de sentido: *es aburrido* é chato, *está aburrido* está entediado.
 b A result takes *estar*: *La puerta está abierta*. An event takes place with *ser*: *La fiesta es en mi casa*. | Результат — *estar*: *La puerta está abierta*. Событие «происходит» с *ser*: *La fiesta es en mi casa*. | - | Un résultat prend *estar* : *La puerta está abierta*. Un événement a lieu avec *ser* : *La fiesta es en mi casa*. | Ein Ergebnis steht mit *estar*: *La puerta está abierta*. Eine Veranstaltung findet mit *ser* statt: *La fiesta es en mi casa*. | 结果状态用 *estar*：*La puerta está abierta*。活动在某处举行用 *ser*：*La fiesta es en mi casa*。 | للنتيجة *estar*: *La puerta está abierta*. وللحدث الذي يقام في مكان *ser*: *La fiesta es en mi casa*. | Resultado com *estar*: *La puerta está abierta*. Evento acontece com *ser*: *La fiesta es en mi casa*.
@@ -416,8 +421,8 @@ g iría|voy
 == dijo B2 | Dijo que… Preguntó si… | Dijo que… Preguntó si… | Dijo que… Preguntó si… | Dijo que… Preguntó si… | Dijo que… Preguntó si… | Dijo que… Preguntó si… | Dijo que… Preguntó si… | Dijo que… Preguntó si…
 r After *dijo que* the tenses step back: “Estoy cansado” becomes *Dijo que estaba cansado*. | После *dijo que* времена сдвигаются назад: «Estoy cansado» — *Dijo que estaba cansado*. | - | Après *dijo que*, les temps reculent, comme en français : « Estoy cansado » → *Dijo que estaba cansado*. | Nach *dijo que* rücken die Zeiten zurück: „Estoy cansado“ wird *Dijo que estaba cansado*. | *dijo que* 后时态往后退：“Estoy cansado” 变成 *Dijo que estaba cansado*。 | بعد *dijo que* ترجع الأزمنة إلى الوراء: «Estoy cansado» تصير *Dijo que estaba cansado*. | Depois de *dijo que*, os tempos recuam: “Estoy cansado” vira *Dijo que estaba cansado*.
 b Future becomes *-ría*: *Dijo que vendría*. “Whether” is *si*. An order takes the other mood: *Me dijo que viniera*. | Будущее переходит в *-ría*: *Dijo que vendría*. «Ли» — *si*. Приказ — субхунтив: *Me dijo que viniera*. | - | Le futur devient *-ría* : *Dijo que vendría*. Un ordre passe au subjonctif : *Me dijo que viniera*. | Futur wird zu *-ría*: *Dijo que vendría*. „Ob“ heißt *si*. Ein Befehl steht im Subjuntivo: *Me dijo que viniera*. | 将来变成 *-ría*：*Dijo que vendría*。“是否”用 *si*。命令用虚拟式：*Me dijo que viniera*。 | المستقبل يصير *-ría*: *Dijo que vendría*. و«هل» هي *si*. والأمر بالصيغة الأخرى: *Me dijo que viniera*. | O futuro vira *-ría*: *Dijo que vendría*. A ordem vai no subjuntivo: *Me dijo que viniera*.
-? [dijo|dijeron|dije|contó|explicó|respondió|contestó|anunció|decía .. que .. _]
-? [preguntó|preguntaron|pregunté .. si|qué|cuándo|dónde|por]
+? [dijo|dijeron|dije|contó|explicó|respondió|contestó|anunció|decía|creía|pensó|pensaba|prometió que] _
+? [preguntó|preguntaron|pregunté|preguntaba|pregunta si|qué|cuándo|dónde|cómo] _
 g estaba|está|esté
 g vendría|vendrá|venga
 == nocreo B2 | No creo que sea | No creo que sea | No creo que sea | No creo que sea | No creo que sea | No creo que sea | No creo que sea | No creo que sea
@@ -426,8 +431,11 @@ b *Es verdad que viene*, but *No es verdad que venga. Dudo que venga*. With *qui
 ! No creo que es verdad > No creo que sea verdad
 ? [no =creer|=pensar|=parecer|=significar|=saber .. que .. Mood=Sub]
 ? [=dudar .. que .. Mood=Sub]
-? [quizás|quizá|tal .. Mood=Sub]
+? [quizás|quizá .. Mood=Sub]
+? [tal vez .. Mood=Sub]
 g sea|es
+x I don't think it's true. | Не думаю, что это правда. | No creo que sea verdad. | Je ne crois pas que ce soit vrai. | Ich glaube nicht, dass das wahr ist. | 我不认为这是真的。 | لا أعتقد أن هذا صحيح. | Não acho que seja verdade.
+x I doubt that he will arrive on time. | Сомневаюсь, что он приедет вовремя. | Dudo que llegue a tiempo. | Je doute qu'il arrive à l'heure. | Ich bezweifle, dass er pünktlich kommt. | 我怀疑他能不能准时到。 | أشك في أن يصل في الوقت المناسب. | Duvido que ele chegue na hora.
 == haya B2 | que haya venido | que haya venido | que haya venido | que haya venido | que haya venido | que haya venido | que haya venido | que haya venido
 r For something already past inside a wish or doubt: *haya* + *-ado/-ido*: *Me alegro de que hayas venido*. | О том, что уже произошло, внутри чувства или сомнения: *haya* + *-ado/-ido*: *Me alegro de que hayas venido*. | - | Pour un fait déjà passé après un sentiment ou un doute : *haya* + *-ado/-ido* : *Me alegro de que hayas venido*. | Für schon Vergangenes nach Gefühl oder Zweifel: *haya* + *-ado/-ido*: *Me alegro de que hayas venido*. | 情感或怀疑的内容已经发生时用 *haya* + *-ado/-ido*：*Me alegro de que hayas venido*。 | لما حدث فعلًا بعد شعور أو شك: *haya* + *-ado/-ido*: *Me alegro de que hayas venido*. | Para algo já passado depois de sentimento ou dúvida: *haya* + *-ado/-ido*: *Me alegro de que hayas venido*.
 b Further back, and for regrets, *hubiera* + *-ado/-ido*: *Ojalá hubiera estudiado más*. | Ещё раньше и для сожалений — *hubiera* + *-ado/-ido*: *Ojalá hubiera estudiado más*. | - | Plus loin dans le passé et pour le regret : *hubiera* + *-ado/-ido* : *Ojalá hubiera estudiado más*. | Weiter zurück und für Bedauern: *hubiera* + *-ado/-ido*: *Ojalá hubiera estudiado más*. | 更早的过去或表示遗憾用 *hubiera* + *-ado/-ido*：*Ojalá hubiera estudiado más*。 | لما هو أبعد وللندم: *hubiera* + *-ado/-ido*: *Ojalá hubiera estudiado más*. | Mais atrás e para o arrependimento: *hubiera* + *-ado/-ido*: *Ojalá hubiera estudiado más*.
@@ -463,8 +471,9 @@ g aunque|sin embargo|porque
 == relsubj C1 | busco a alguien que sepa | busco a alguien que sepa | busco a alguien que sepa | busco a alguien que sepa | busco a alguien que sepa | busco a alguien que sepa | busco a alguien que sepa | busco a alguien que sepa
 r If you know the person: *Conozco a alguien que sabe ruso*. If you are still looking: *Busco a alguien que sepa ruso*. | Если человек известен: *Conozco a alguien que sabe ruso*. Если вы его ещё ищете: *Busco a alguien que sepa ruso*. | - | La personne existe : *Conozco a alguien que sabe ruso*. On la cherche encore : *Busco a alguien que sepa ruso*. | Die Person ist bekannt: *Conozco a alguien que sabe ruso*. Man sucht sie noch: *Busco a alguien que sepa ruso*. | 认识这个人：*Conozco a alguien que sabe ruso*；还在找：*Busco a alguien que sepa ruso*。 | الشخص معروف: *Conozco a alguien que sabe ruso*. وما زلنا نبحث عنه: *Busco a alguien que sepa ruso*. | A pessoa existe: *Conozco a alguien que sabe ruso*. Ainda se procura: *Busco a alguien que sepa ruso*.
 b The same after “nobody” and “nothing”: *No hay nadie que lo entienda*. *Quienquiera que sea*, whoever it may be. | Так же после «никто» и «ничего»: *No hay nadie que lo entienda*. *Quienquiera que sea* — кто бы это ни был. | - | De même après « personne » et « rien » : *No hay nadie que lo entienda*. *Quienquiera que sea* = qui que ce soit. | Ebenso nach „niemand“ und „nichts“: *No hay nadie que lo entienda*. *Quienquiera que sea*: wer auch immer. | “没有人”“没有什么”之后也一样：*No hay nadie que lo entienda*。*quienquiera que sea* 不管是谁。 | وكذلك بعد «لا أحد» و«لا شيء»: *No hay nadie que lo entienda*. *Quienquiera que sea* كائنًا من كان. | O mesmo depois de “ninguém” e “nada”: *No hay nadie que lo entienda*. *Quienquiera que sea*: seja quem for.
-? [NOUN|alguien|algo|nadie|nada|uno que ~subj.*|~subi.*]
+? [NOUN|alguien|algo|nadie|nada|uno que ~subj.*|~subi.*|Mood=Sub]
 ? [NOUN|alguien|algo|nadie|nada|uno que no|me|te|se|lo|la|le|nos ~subj.*|~subi.*]
+? [alguien que sepa]
 x We're looking for someone who knows how to work calmly. | Мы ищем человека, который умеет работать спокойно. | Buscamos a alguien que sepa trabajar con calma. | Nous cherchons quelqu'un qui sache travailler dans le calme. | Wir suchen jemanden, der ruhig arbeiten kann. | 我们在找一个能沉着工作的人。 | نبحث عن شخص يعرف كيف يعمل بهدوء. | Procuramos alguém que saiba trabalhar com calma.
 x I don't know anyone who cooks better. | Я не знаю никого, кто готовил бы лучше. | No conozco a nadie que cocine mejor. | Je ne connais personne qui cuisine mieux. | Ich kenne niemanden, der besser kocht. | 我没见过谁做饭比这更好。 | لا أعرف أحدًا يطبخ أفضل من ذلك. | Não conheço ninguém que cozinhe melhor.
 g sepa|sabe
@@ -474,7 +483,7 @@ b *De haberlo sabido* = *si lo hubiera sabido*. *Una vez terminado el trabajo* �
 ! una caja conteniendo libros > una caja que contiene libros
 ? [al VERB&VerbForm=Inf]
 ? [a el VERB&VerbForm=Inf]
-? ^&VERB&VerbForm=Ger|VerbForm=Part [_]
+? [^&VERB&VerbForm=Ger|VerbForm=Part] _
 ? [VERB&VerbForm=Fin&!=estar&!=seguir VERB&VerbForm=Ger]
 == neuterlo C1 | lo bueno, lo importante | lo bueno, lo importante | lo bueno, lo importante | lo bueno, lo importante | lo bueno, lo importante | lo bueno、lo importante | lo bueno, lo importante | lo bueno, lo importante
 r *Lo* + adjective turns a quality into an idea: *lo bueno* — the good thing, *lo importante* — what matters. | *Lo* + прилагательное превращает качество в понятие: *lo bueno* — «хорошее», *lo importante* — «важное, главное». | - | *Lo* + adjectif fait d'une qualité une idée : *lo bueno* = « ce qu'il y a de bien », *lo importante* = « l'important ». | *Lo* + Adjektiv macht aus einer Eigenschaft einen Gedanken: *lo bueno* „das Gute“, *lo importante* „das Wichtige“. | *lo* + 形容词把性质变成概念：*lo bueno* 好的地方，*lo importante* 重要的是。 | *lo* + صفة تحول الصفة إلى فكرة: *lo bueno* الجيد في الأمر، *lo importante* المهم. | *Lo* + adjetivo transforma qualidade em ideia: *lo bueno* “o bom”, *lo importante* “o importante”. *Lo* nunca vai com substantivo.
@@ -490,7 +499,9 @@ r If the object comes first, a pronoun must repeat it: *A Ana la vi ayer. El lib
 b This moves the weight of the sentence, just as the voice does. In much of Spain *le* is also used for a man: *A Juan le vi ayer*. | Так переносится акцент фразы. Во многих районах Испании о мужчине говорят и *le*: *A Juan le vi ayer*. | - | On déplace ainsi le poids de la phrase. En Espagne, on dit souvent *le* pour un homme : *A Juan le vi ayer*. | So verschiebt man das Gewicht des Satzes. In großen Teilen Spaniens sagt man bei Männern auch *le*: *A Juan le vi ayer*. | 这样可以移动句子的重点。西班牙许多地方指男性时也用 *le*：*A Juan le vi ayer*。 | هكذا ننقل ثقل الجملة. وفي أنحاء من إسبانيا يُقال *le* للرجل: *A Juan le vi ayer*. | Assim se muda o peso da frase. Em boa parte da Espanha se usa *le* para homem: *A Juan le vi ayer*.
 ? ^&a _ [lo|la|los|las|le|les] VERB
 ? ^&a _ _ [lo|la|los|las|le|les] VERB
-? ^&el|la|los|las|eso|esto .. [lo|la|los|las&PRON VERB PRON|ADV|PREP]
+? ^&el|la|los|las NOUN [lo|la|los|las&PRON] VERB
+? eso|esto|todo no|ya|también|siempre [lo] VERB
+? eso|esto|todo [lo] VERB
 x That nobody knows. | Этого никто не знает. | Eso no lo sabe nadie. | Ça, personne ne le sait. | Das weiß niemand. | 这个谁都不知道。 | هذا لا يعرفه أحد. | Isso ninguém sabe.
 x My grandmother I see every Sunday. | Бабушку я вижу каждое воскресенье. | A mi abuela la veo todos los domingos. | Ma grand-mère, je la vois tous les dimanches. | Meine Oma sehe ich jeden Sonntag. | 我奶奶，我每个星期天都去看她。 | جدتي أراها كل يوم أحد. | A minha avó eu vejo todo domingo.
 == pasiva C1 | fue escrito: the formal passive | fue escrito: книжный пассив | fue escrito: la pasiva | fue escrito : le passif soutenu | fue escrito: das förmliche Passiv | fue escrito：正式被动 | fue escrito: المبني للمجهول الرسمي | fue escrito: a passiva formal
@@ -498,7 +509,11 @@ r *Ser* + *-ado/-ido* that agrees, with *por*: *La novela fue escrita por una mu
 b The event: *La puerta fue abierta*. The result: *La puerta está abierta*. In speech use *se abrió* or *abrieron*. | Событие: *La puerta fue abierta*. Результат: *La puerta está abierta*. В речи: *se abrió* или *abrieron*. | - | L'événement : *La puerta fue abierta*. Le résultat : *La puerta está abierta*. À l'oral : *se abrió* ou *abrieron*. | Vorgang: *La puerta fue abierta*. Ergebnis: *La puerta está abierta*. Gesprochen: *se abrió* oder *abrieron*. | 动作：*La puerta fue abierta*；结果：*La puerta está abierta*。口语说 *se abrió* 或 *abrieron*。 | الحدث: *La puerta fue abierta*. النتيجة: *La puerta está abierta*. وفي الكلام: *se abrió* أو *abrieron*. | O fato: *La puerta fue abierta*. O resultado: *La puerta está abierta*. Na fala: *se abrió* ou *abrieron*.
 ? [=ser VERB&VerbForm=Part]
 ? [=ser ADV VERB&VerbForm=Part]
+? [fue|fueron|sido|será|serán|ser|siendo ADJ&*ado|*ada|*ados|*adas|*ido|*ida|*idos|*idas|*cto|*cta|*rto|*rta|*sto|*sta]
 g fue|estuvo|está
+x The novel was written by a teacher. | Роман был написан учительницей. | La novela fue escrita por una maestra. | Le roman a été écrit par une institutrice. | Der Roman wurde von einer Lehrerin geschrieben. | 这部小说是一位女教师写的。 | كُتبت الرواية بقلم معلمة. | O romance foi escrito por uma professora.
+x The paintings were stolen on a winter night. | Картины были украдены зимней ночью. | Los cuadros fueron robados una noche de invierno. | Les tableaux ont été volés une nuit d'hiver. | Die Gemälde wurden in einer Winternacht gestohlen. | 这些画是在一个冬夜被偷走的。 | سُرقت اللوحات في ليلة شتاء. | Os quadros foram roubados numa noite de inverno.
+x The law will be approved tomorrow. | Закон будет принят завтра. | La ley será aprobada mañana. | La loi sera adoptée demain. | Das Gesetz wird morgen verabschiedet. | 这项法律明天将获得通过。 | سيُعتمد القانون غدًا. | A lei será aprovada amanhã.
 == cortesia C1 | Careful Spanish: quisiera, se diría | Осторожно: quisiera, se diría | Matizar: quisiera, se diría | Nuancer : quisiera, se diría | Vorsichtig: quisiera, se diría | 委婉表达：quisiera、se diría | التلطيف: quisiera, se diría | Suavizar: quisiera, se diría
 r Past and conditional take the edge off: *Quería preguntarle… Quisiera hablar con… Convendría esperar*. | Прошедшее и условное смягчают: *Quería preguntarle… Quisiera hablar con… Convendría esperar*. | - | Passé et conditionnel adoucissent : *Quería preguntarle… Quisiera hablar con… Convendría esperar*. | Vergangenheit und Konditional nehmen die Schärfe: *Quería preguntarle… Quisiera hablar con… Convendría esperar*. | 过去时和条件式让语气缓和：*Quería preguntarle… Quisiera hablar con… Convendría esperar*。 | الماضي والشرط يلطفان الكلام: *Quería preguntarle… Quisiera hablar con… Convendría esperar*. | O passado e o condicional suavizam: *Quería preguntarle… Quisiera hablar con… Convendría esperar*.
 b *Al parecer, según parece, en cierto modo, por así decirlo* leave a door open. *Se diría que* is “one would think that”. | *Al parecer, según parece, en cierto modo, por así decirlo* оставляют лазейку. *Se diría que* — «можно подумать, что». | - | *Al parecer, según parece, en cierto modo, por así decirlo* laissent une porte ouverte. *Se diría que* = « on dirait que ». | *Al parecer, según parece, en cierto modo, por así decirlo* lassen eine Tür offen. *Se diría que*: „man könnte meinen, dass“. | *al parecer, según parece, en cierto modo, por así decirlo* 留有余地。*se diría que* 是“人们会以为”。 | *al parecer, según parece, en cierto modo, por así decirlo* تترك الباب مفتوحًا. و*se diría que* «قد يظن المرء أن». | *Al parecer, según parece, en cierto modo, por así decirlo* deixam a porta aberta. *Se diría que* = “dir-se-ia que”.
@@ -510,8 +525,8 @@ b *Al parecer, según parece, en cierto modo, por así decirlo* leave a door ope
 r The future guesses about now, the conditional about then: *Serán las ocho* (it must be eight), *Serían las ocho* (it was probably eight). | Будущее гадает о настоящем, условное — о прошлом: *Serán las ocho* («часов восемь, наверное»), *Serían las ocho* («было, пожалуй, восемь»). | - | Le futur devine le présent, le conditionnel le passé : *Serán las ocho* (il doit être huit heures), *Serían las ocho* (il devait être huit heures). | Das Futur vermutet über jetzt, das Konditional über damals: *Serán las ocho* (es wird acht sein), *Serían las ocho* (es war wohl acht). | 将来时猜现在，条件式猜过去：*Serán las ocho*（大概八点了），*Serían las ocho*（当时大概八点）。 | المستقبل لتخمين الحاضر والشرط لتخمين الماضي: *Serán las ocho* لعلها الثامنة، *Serían las ocho* لعلها كانت الثامنة. | O futuro supõe sobre agora; o condicional, sobre então: *Serán las ocho* (devem ser oito), *Serían las ocho* (deviam ser oito).
 b *Habrá salido* — he has probably left. *Será muy listo, pero…* — he may be clever, but… | *Habrá salido* — «он, наверное, вышел». *Será muy listo, pero…* — «может, он и умён, но…» | - | *Habrá salido* = « il a dû sortir ». *Será muy listo, pero…* = « il est peut-être malin, mais… » | *Habrá salido*: „er wird weg sein“. *Será muy listo, pero…*: „er mag klug sein, aber …“ | *Habrá salido* 他大概出去了。*Será muy listo, pero…* 他也许很聪明，但是…… | *Habrá salido* لعله خرج. *Será muy listo, pero…* قد يكون ذكيًا لكن… | *Habrá salido*: “deve ter saído”. *Será muy listo, pero…*: “pode até ser esperto, mas…”
 ? ^&qué|quién|dónde|cómo [~fut.*]
-? [habrá|habrán|habrás|habría VERB&VerbForm=Part]
-? ^&serán|serían|será|sería [_]
+? [habrá|habrán|habrás|habré VERB&VerbForm=Part]
+? [^&serán|serían|será|sería] _
 x Where can my key be? | Где же мой ключ? | ¿Dónde estará mi llave? | Où peut bien être ma clé ? | Wo ist wohl mein Schlüssel? | 我的钥匙会在哪儿呢？ | أين مفتاحي يا ترى؟ | Onde será que está a minha chave?
 x It must have been three in the morning when the phone rang. | Было, наверное, три часа ночи, когда зазвонил телефон. | Serían las tres de la madrugada cuando sonó el teléfono. | Il devait être trois heures du matin quand le téléphone a sonné. | Es war wohl drei Uhr nachts, als das Telefon klingelte. | 电话响的时候大概是凌晨三点。 | لعلها كانت الثالثة فجرًا حين رن الهاتف. | Deviam ser três da madrugada quando o telefone tocou.
 x He has probably forgotten about us. | Он, наверное, забыл о нас. | Se habrá olvidado de nosotros. | Il nous a sans doute oubliés. | Er wird uns vergessen haben. | 他大概把我们忘了。 | لعله نسينا. | Ele deve ter se esquecido de nós.

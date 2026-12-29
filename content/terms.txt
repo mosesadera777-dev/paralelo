@@ -20,6 +20,7 @@ yes = yes | да | sí | oui | ja | 是 | نعم | sim
 no = not | не | no | pas | nicht | 不 | لا | não
 ask = question | вопрос | pregunta | question | Frage | 问句 | سؤال | pergunta
 who = who | кто | quién | qui | wer | 谁 | مَن | quem
+whom = whom | кого | a quién | qui | wen | 谁 | مَن | quem
 what = what | что | qué | quoi | was | 什么 | ماذا | o quê
 where = where | где | dónde | où | wo | 哪里 | أين | onde
 to = where to | куда | adónde | vers où | wohin | 去哪里 | إلى أين | para onde

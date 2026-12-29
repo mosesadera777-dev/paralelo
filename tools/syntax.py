@@ -134,6 +134,9 @@ def forms(l, toks):
             if c:
                 b = max(c, key=fit); t.form = b[1] + ('.' + b[2] if b[2] and b[1] not in ('part', 'inf') else '')
                 if fit(b) < 0 and b[1] not in ('inf', 'part'): t.form = ''
+            vf = t.f.get('VerbForm', ''); pas = next((x for x in aux if x.dep in ('auxpass', 'aux:pass') or l == 'de' and x is h and x.lem == 'werden'), None) if vf == 'Part' else None
+            if pas is not None: t.form = 'pass' + ('.' + p if p else '')                      # was built, wurde gebaut, fue construido
+            elif l == 'de' and vf in ('Part', 'Inf') and t.form.split('.')[0] in ('pres', 'prt', 'imp', 'k1') and len(group) > 1: t.form = vf.lower()
             if not t.form: t.form = {'Inf': 'inf', 'Part': 'part', 'Ger': 'ger', 'Conv': 'ger'}.get(t.f.get('VerbForm', ''), '')
             if subj is not None and t.form and '.' in t.form: t.cause = f'c{subj.word}'
             for x in aux:
