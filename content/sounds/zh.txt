@@ -109,9 +109,9 @@ T {part} | {meaning} | {example}
 - 木 | {tree} | *树*、*桌*、*椅*
 - 讠 | {to-speak} | *说*、*话*、*语*
 - 扌 | {hand} | *打*、*拉*、*推*
-- 灬 | {fire} | *热*、*点*、*熟*
+- 灬=huǒ | {fire} | *热*、*点*、*熟*
 - 饣 | {to-eat} | *饭*、*饿*、*饱*
-- 艹 | {flower} | *花*、*草*、*茶*
+- 艹=cǎo | {flower} | *花*、*草*、*茶*
 b And the sound part: all of these share *青*, and all of them sound like it: *请=qǐng*, *情=qíng*, *清=qīng*, *晴=qíng*. | А вот звуковая часть: во всех есть *青*, и все звучат похоже: *请*, *情*, *清*, *晴*. | Y la parte del sonido: todos estos llevan *青* y todos suenan parecido: *请*, *情*, *清*, *晴*. | Et la partie du son : tous contiennent *青*, et tous lui ressemblent à l'oreille : *请*, *情*, *清*, *晴*. | Und der Klangteil: In allen steckt *青*, und alle klingen ähnlich: *请*, *情*, *清*, *晴*. | - | أما جزء الصوت: فكلها تحتوي على *青* وكلها تُنطق مثلها تقريبًا: *请*، *情*، *清*، *晴*. | E a parte do som: todos têm *青*, e todos soam parecido: *请*, *情*, *清*, *晴*.
 s The boss drinks tea by the river. | Хозяин пьёт чай у реки. | El jefe toma té junto al río. | Le patron boit du thé au bord de la rivière. | Der Chef trinkt am Fluss Tee. | 老板在河边喝茶。 | المدير يشرب الشاي بجانب النهر. | O chefe toma chá à beira do rio. || al-mudīr yashrab ash-shāy bi-jānib an-nahr.
 

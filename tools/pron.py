@@ -12,7 +12,7 @@ ZH_FIX = """喜欢 xǐ huan|入行 rù háng|睡不着 shuì bu zháo|扫地 sǎ
 看看 kàn kan|等等 děng deng|想想 xiǎng xiang|说说 shuō shuo|聊聊 liáo liao|试试 shì shi|听听 tīng ting|尝尝 cháng chang|问问 wèn wen|走走 zǒu zou|坐坐 zuò zuo|谈谈 tán tan|哥哥 gē ge|妹妹 mèi mei|姑姑 gū gu|叔叔 shū shu|婶婶 shěn shen|舅舅 jiù jiu|宝宝 bǎo bao|星星 xīng xing|娃娃 wá wa
 肚子 dù zi|照片 zhào piàn|用处 yòng chù|冠词 guàn cí|定冠词 dìng guàn cí|切成 qiē chéng|当回事 dàng huí shì|多长时间 duō cháng shí jiān|长时间 cháng shí jiān|大学生 dà xué shēng|有时候 yǒu shí hou|什么时候 shén me shí hou|小时候 xiǎo shí hou|早上好 zǎo shang hǎo|晚上好 wǎn shang hǎo|打招呼 dǎ zhāo hu|称呼 chēng hu|抽屉 chōu ti|帐篷 zhàng peng|合同 hé tong|应付 yìng fu|啰唆 luō suo|苗条 miáo tiao|底下 dǐ xia|里边 lǐ bian|外边 wài bian|那边 nà bian|这边 zhè bian|左边 zuǒ bian|右边 yòu bian|旁边 páng biān|老实 lǎo shi|部分 bù fen|困难 kùn nan|爱人 ài ren|福气 fú qi|快活 kuài huo|指甲 zhǐ jia|价钱 jià qian|任务 rèn wu|大拇指 dà mu zhǐ|玻璃杯 bō li bēi|妻子 qī zi|别人 bié ren
 对不起 duì bu qǐ|差不多 chà bu duō|听不懂 tīng bu dǒng|看不懂 kàn bu dǒng|听不清 tīng bu qīng|看不惯 kàn bu guàn|舍不得 shě bu de|经不起 jīng bu qǐ|行不通 xíng bu tōng|意想不到 yì xiǎng bu dào|要不是 yào bu shì|拿不准 ná bu zhǔn|帮不了 bāng bu liǎo|忘不了 wàng bu liǎo|受不了 shòu bu liǎo|买不起 mǎi bu qǐ|算不上 suàn bu shàng|来不及 lái bu jí|了不起 liǎo bu qǐ|用不着 yòng bu zháo|笑一笑 xiào yi xiào|试一试 shì yi shì|想一想 xiǎng yi xiǎng|听一听 tīng yi tīng|看一看 kàn yi kàn|学生证 xué sheng zhèng|待会儿 dāi huì r|外甥 wài sheng|灯笼 dēng long|散散步 sàn san bù|聊聊天 liáo liao tiān|点点头 diǎn dian tóu|摇摇头 yáo yao tóu|帮帮我 bāng bang wǒ|兼得 jiān dé|说得好 shuō de hǎo|变得 biàn de|一会儿 yí huì r|长长的 cháng cháng de|人不可貌相 rén bù kě mào xiàng|兄弟 xiōng di|嗓子 sǎng zi|孩子 hái zi|妻子 qī zi|客户 kè hù|故事 gù shi|地方 dì fang|认识 rèn shi|漂亮 piào liang|便宜 pián yi|麻烦 má fan"""
-ZH_SPLIT = '我 穷|我 读|人 会|这 是|真 让人|不 做好|好 几天|我 弟弟|还 什么|太 牛 了|太 好 了|太 重|太 小|太 早|新 手机|没 睡好|睡 得|张开 嘴|很 吃|讲 价|有 机油|大 房子|才 会|才 明白|会 想|别 算|旧 墙|堵 墙|两 晚|开 了 门|笑 了 起来|从 那 以后|两 天|两 年'.split('|')
+ZH_SPLIT = '我 穷|买 马|我 读|人 会|这 是|真 让人|不 做好|好 几天|我 弟弟|还 什么|太 牛 了|太 好 了|太 重|太 小|太 早|新 手机|没 睡好|睡 得|张开 嘴|很 吃|讲 价|有 机油|大 房子|才 会|才 明白|会 想|别 算|旧 墙|堵 墙|两 晚|开 了 门|笑 了 起来|从 那 以后|两 天|两 年'.split('|')
 ZH_JOIN = '道过歉 合上 听一听 还回去 还长 时长 长达 十一 这儿 白白地 长长的 人不可貌相 一座 一只 一杯 一块 一个 一本 一条 一把 一位 一次 一句 一支 一部 一堵 这只 弄丢 喝着 笑着 坐着'.split()
 ZH_APART = {x.replace(' ', ''): x.split() for x in ('喝 水|喝 咖啡|多 喝 水|我 想 订|非常 感谢|要 点|再 要|太 重|太 好|太 小|太 牛|很 小|很 甜|很 晚|没 睡|真 会|祝 您|我 会|打 电话|去 看 房|'
     '只 在|吃 药|在 家|做 饭|不 包|拿 错|拿 走|带 回|带 上|有 虫|小 房子|小 杯|走 路|签 两年|认真 对待|竞争 对手|待 在 家里|晚 一点|总 有 一天|面 对 面|那样 的话|吃 了|去 了|喝 了|不 到|会 学|会 说|脑子 里|花园 里|书 里|夜 里').split('|')}
@@ -147,5 +147,5 @@ def ipa(voice, lines):
     def one(s):
         if not s: return ''
         r = subprocess.run(['espeak-ng', '-q', '--ipa', '-v', voice, s], capture_output=True, text=True).stdout
-        r = ' '.join(_place(w) for w in re.sub(r'\(.*?\)', '', r).split()); return f'/{r}/' if r else ''
+        r = ' '.join(_place(w) for w in re.sub(r'\(.*?\)', '', r).split()); return f"/{r.replace('ɐ', 'ə') if voice.startswith('en') else r}/" if r else ''
     with ThreadPoolExecutor(8) as ex: return list(ex.map(one, lines))

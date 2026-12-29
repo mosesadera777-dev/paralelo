@@ -18,7 +18,7 @@ SRC, OUT, CACHE = ROOT / 'content', ROOT / 'data', ROOT / 'tools' / '.cache'
 CORE = 'en ru es fr de zh ar pt'.split(); LEVELS = 'A1 A2 B1 B2 C1 C2'.split()
 CHUNKS = ['names', 'dict', *LEVELS, 'lib', 'talk']; BIG = 10000
 META = {  # native name, direction, speech tag, espeak voice (None = pronunciation comes from elsewhere)
-    'en': ('English', 'ltr', 'en-US', 'en-us', 'Hello'), 'ru': ('Русский', 'ltr', 'ru-RU', None, 'Привет'),
+    'en': ('English', 'ltr', 'en-GB', 'en-gb-x-rp', 'Hello'), 'ru': ('Русский', 'ltr', 'ru-RU', None, 'Привет'),
     'es': ('Español', 'ltr', 'es-ES', 'es', 'Hola'), 'fr': ('Français', 'ltr', 'fr-FR', 'fr', 'Salut'),
     'de': ('Deutsch', 'ltr', 'de-DE', 'de', 'Hallo'), 'zh': ('中文', 'ltr', 'zh-CN', None, '你好'),
     'ar': ('العربية', 'rtl', 'ar-SA', None, 'مرحبًا'), 'pt': ('Português', 'ltr', 'pt-BR', 'pt-br', 'Olá')}
@@ -132,7 +132,7 @@ for s in every('ru'):
     if s not in ru: ru[s] = pron.marks(pron.accent(s))
 keep(); phon['ru'] = {s: ru[s] for s in every('ru')}
 for l in ('en', 'es', 'fr', 'de', 'pt'):
-    d, keep = cached(f'ipa-{l}-{stamp}'); new = [s for s in every(l) if s not in d]; d.update(zip(new, pron.ipa(META[l][3], [plain(s) for s in new]))); keep(); phon[l] = d
+    d, keep = cached(f'ipa-{META[l][3]}-{stamp}'); new = [s for s in every(l) if s not in d]; d.update(zip(new, pron.ipa(META[l][3], [plain(s) for s in new]))); keep(); phon[l] = d
 
 # ---------- 6. what every word is: dictionary entry, form, job in the sentence ----------
 import gloss

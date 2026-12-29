@@ -215,7 +215,7 @@ a.st:hover span { text-decoration: underline; text-decoration-color: var(--sun);
 .head { padding-block: 30px 24px } .head .tt { color: var(--lt) } .head .kt { color: var(--kt); font-size: 1.25rem; margin-top: 4px } .head h1.kt { font-size: clamp(2rem, 1.3rem + 3vw, 3.25rem); margin: 0; color: var(--ink) } .head .lead { margin-top: 6px } .head .kind { color: var(--soft) } .body > .lead { max-width: 62ch } .body > .lead + .nt { margin-top: 4px } .body > :is(.lead, .nt) + .talkbar { margin-top: 18px }
 .body { position: relative }
 .goquiz { padding: 44px 0 72px; display: grid; justify-items: center }
-.pairs { display: grid; gap: 10px }
+.pairs { display: grid; gap: 10px } .pairs + .gp { margin-top: 22px }
 .pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; gap: 4px 24px; align-items: center; background: var(--card); border-radius: var(--bub-l); padding: 12px 10px 12px 22px; font-size: 1.1875rem; line-height: 1.45; position: relative; --o: 0px }
 [dir=rtl] .pair { padding: 12px 22px 12px 10px }
 .pair .tt { color: var(--lt); font-weight: 500 } .pair .kt { color: var(--kt) } .pair .side.b { border-inline-start: 1.5px solid var(--rule); padding-inline-start: 24px; align-self: stretch; display: flex; align-items: center }
@@ -228,7 +228,7 @@ a.st:hover span { text-decoration: underline; text-decoration-color: var(--sun);
   .pair, [dir=rtl] .pair { grid-template-columns: minmax(0, 1fr); padding: 14px 18px 4px; gap: 6px }
   .pair .side.b { border-inline-start: 0; padding: 0 } .pair > .tools { margin-inline: -12px; justify-content: space-between; border-top: 1.5px solid var(--rule) }
 }
-.rulebox { background: var(--k); color: var(--on-k); border-radius: var(--bub-r); padding: 22px 26px 26px; margin-bottom: 20px; font-size: 1.1875rem; line-height: 1.55 } .rulebox h2 { font-size: 1.125rem; margin-bottom: 8px } .rulebox p { max-width: 68ch }
+.rulebox { background: var(--k); color: var(--on-k); border-radius: var(--bub-r); padding: 22px 26px 26px; margin-bottom: 20px; font-size: 1.1875rem; line-height: 1.55 } .rulebox h2 { font-size: 1.125rem; margin-bottom: 8px } .rulebox p { max-width: 68ch } .rulebox .rp { color: inherit; opacity: .82 }
 .tip { color: var(--soft); margin-bottom: 14px }
 
 .glyphs { display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: 10px }
