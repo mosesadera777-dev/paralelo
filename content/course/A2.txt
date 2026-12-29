@@ -1,0 +1,114 @@
+# Units of level A2. One line = one item in all eight languages: en | ru | es | fr | de | zh | ar | pt || Arabic in Latin letters (A1, A2)
+# == unit | title   goal | what you can do then   @ kind id = a lesson (deck, dialogue, story, culture; bank = sentences for examples and quizzes)
+# t = title  w = word  s = sentence  r A = who speaks  d A = what they say  q + / q - = true or false?  p = saying  m = its meaning  f / i = formal / casual
+
+== a2u1 | On the way | В пути | De camino | En route | Unterwegs | 在路上 | في الطريق | A caminho
+goal | I can buy a ticket and ask when and from where a train leaves. | Я умею купить билет и спросить, когда и откуда отправляется поезд. | Sé comprar un billete y preguntar cuándo y de dónde sale un tren. | Je sais acheter un billet et demander quand et d'où part un train. | Ich kann eine Fahrkarte kaufen und fragen, wann und wo ein Zug abfährt. | 我会买票，也会问火车几点、从哪里开。 | أستطيع شراء تذكرة والسؤال متى ومن أين ينطلق القطار. | Sei comprar uma passagem e perguntar quando e de onde sai um trem.
+@ deck a2-travel
+t | Travel | Путешествия | Viajar | Voyager | Reisen | 旅行 | السفر | Viajar
+w the ticket | билет | el billete | le billet | die Fahrkarte | 票 | التذكرة | a passagem || at-tadhkira
+w the train | поезд | el tren | le train | der Zug | 火车 | القطار | o trem || al-qiṭār
+w the airport | аэропорт | el aeropuerto | l'aéroport | der Flughafen | 机场 | المطار | o aeroporto || al-maṭār
+w the hotel | гостиница | el hotel | l'hôtel | das Hotel | 酒店 | الفندق | o hotel || al-funduq
+w the passport | паспорт | el pasaporte | le passeport | der Reisepass | 护照 | جواز السفر | o passaporte || jawāz as-safar
+w the map | карта | el mapa | la carte | die Landkarte | 地图 | الخريطة | o mapa || al-kharīṭa
+w the street | улица | la calle | la rue | die Straße | 街道 | الشارع | a rua || ash-shāriʿ
+w the station | вокзал | la estación | la gare | der Bahnhof | 车站 | المحطة | a estação || al-maḥaṭṭa
+w the suitcase | чемодан | la maleta | la valise | der Koffer | 行李箱 | الحقيبة | a mala || al-ḥaqība
+w the beach | пляж | la playa | la plage | der Strand | 海滩 | الشاطئ | a praia || ash-shāṭiʾ
+w to book | бронировать | reservar | réserver | buchen | 预订 | يحجز | reservar || yaḥjiz
+w late | поздно | tarde | tard | spät | 晚 | متأخر | tarde || mutaʾakhkhir
+s I would like to book a room for two nights. | Я хочу забронировать номер на две ночи. | Quiero reservar una habitación para dos noches. | Je voudrais réserver une chambre pour deux nuits. | Ich möchte ein Zimmer für zwei Nächte buchen. | 我想订一个房间，住两晚。 | أريد أن أحجز غرفة لليلتين. | Eu gostaria de reservar um quarto para duas noites. || urīd an aḥjiz ghurfa li-laylatayn.
+s The train leaves at half past seven. | Поезд отходит в половине восьмого. | El tren sale a las siete y media. | Le train part à sept heures et demie. | Der Zug fährt um halb acht ab. | 火车七点半出发。 | يغادر القطار في السابعة والنصف. | O trem sai às sete e meia. || yughādir al-qiṭār fī s-sābiʿa wa-n-niṣf.
+s My suitcase is too heavy. | Мой чемодан слишком тяжёлый. | Mi maleta pesa demasiado. | Ma valise est trop lourde. | Mein Koffer ist zu schwer. | 我的行李箱太重了。 | حقيبتي ثقيلة جدًا. | A minha mala está pesada demais. || ḥaqībatī thaqīla jiddan.
+@ story a2-story
+t | The wrong suitcase | Чужой чемодан | La maleta equivocada | La mauvaise valise | Der falsche Koffer | 拿错的行李箱 | الحقيبة الخطأ | A mala errada
+s Omar came home from the airport late at night. | Омар приехал домой из аэропорта поздно ночью. | Omar llegó a casa del aeropuerto tarde por la noche. | Omar est rentré chez lui de l'aéroport tard dans la nuit. | Omar kam spät in der Nacht vom Flughafen nach Hause. | 奥马尔夜里很晚从机场回到家。 | وصل عمر إلى البيت من المطار متأخرًا في الليل. | Omar chegou em casa do aeroporto tarde da noite. || waṣala ʿUmar ilā l-bayt min al-maṭār mutaʾakhkhiran fī l-layl.
+s He was tired and wanted to sleep. | Он устал и хотел спать. | Estaba cansado y quería dormir. | Il était fatigué et voulait dormir. | Er war müde und wollte schlafen. | 他很累，想睡觉。 | كان متعبًا وأراد أن ينام. | Ele estava cansado e queria dormir. || kāna mutʿaban wa-arāda an yanām.
+s He opened his suitcase and looked inside. | Он открыл свой чемодан и заглянул внутрь. | Abrió su maleta y miró dentro. | Il a ouvert sa valise et a regardé à l'intérieur. | Er öffnete seinen Koffer und schaute hinein. | 他打开自己的行李箱，看了看里面。 | فتح حقيبته ونظر في داخلها. | Ele abriu sua mala e olhou dentro. || fataḥa ḥaqībatahu wa-naẓara fī dākhilihā.
+s There were no shirts, only books and a long red dress. | Рубашек не было, только книги и длинное красное платье. | No había camisas, solo libros y un vestido rojo largo. | Il n'y avait pas de chemises, seulement des livres et une longue robe rouge. | Es gab keine Hemden, nur Bücher und ein langes rotes Kleid. | 没有衬衫，只有书和一条长长的红裙子。 | لم تكن هناك قمصان، فقط كتب وفستان أحمر طويل. | Não havia camisas, só livros e um vestido vermelho comprido. || lam takun hunāka qumṣān, faqaṭ kutub wa-fustān aḥmar ṭawīl.
+s "This is not my suitcase!" he said. | «Это не мой чемодан!» — сказал он. | «¡Esta no es mi maleta!», dijo. | « Ce n'est pas ma valise ! », a-t-il dit. | „Das ist nicht mein Koffer!“, sagte er. | “这不是我的行李箱！”他说。 | «هذه ليست حقيبتي!» قال. | "Esta não é a minha mala!", disse ele. || "hādhihi laysat ḥaqībatī!" qāla.
+s Inside one book he found a phone number. | В одной книге он нашёл номер телефона. | Dentro de un libro encontró un número de teléfono. | Dans un des livres, il a trouvé un numéro de téléphone. | In einem Buch fand er eine Telefonnummer. | 在一本书里他找到了一个电话号码。 | في داخل أحد الكتب وجد رقم هاتف. | Dentro de um livro ele encontrou um número de telefone. || fī dākhil aḥad al-kutub wajada raqm hātif.
+s He called, and a woman answered. | Он позвонил, и ответила женщина. | Llamó y contestó una mujer. | Il a appelé et une femme a répondu. | Er rief an, und eine Frau antwortete. | 他打了电话，一个女人接了。 | اتصل فأجابت امرأة. | Ele ligou, e uma mulher atendeu. || ittaṣala fa-ajābat imraʾa.
+s "I have your shirts," she laughed, "and they are very small!" | «У меня ваши рубашки, — засмеялась она, — и они очень маленькие!» | «Tengo sus camisas», se rio ella, «¡y son muy pequeñas!». | « J'ai vos chemises, a-t-elle ri, et elles sont très petites ! » | „Ich habe Ihre Hemden“, lachte sie, „und sie sind sehr klein!“ | “您的衬衫在我这儿，”她笑着说，“它们太小了！” | «قمصانك عندي»، ضحكت، «وهي صغيرة جدًا!» | "Estou com as suas camisas", ela riu, "e elas são muito pequenas!" || "qumṣānuka ʿindī", ḍaḥikat, "wa-hiya ṣaghīra jiddan!"
+s The next day they drank coffee together, and each took the right suitcase home. | На следующий день они выпили кофе вместе, и каждый унёс домой свой чемодан. | Al día siguiente tomaron café juntos, y cada uno se llevó a casa la maleta correcta. | Le lendemain, ils ont bu un café ensemble, et chacun a rapporté la bonne valise à la maison. | Am nächsten Tag tranken sie zusammen Kaffee, und jeder nahm den richtigen Koffer mit nach Hause. | 第二天，他们一起喝了咖啡，每个人都把自己的行李箱带回了家。 | في اليوم التالي شربا القهوة معًا، وكل واحد أخذ الحقيبة الصحيحة إلى البيت. | No dia seguinte eles tomaram café juntos, e cada um levou a mala certa para casa. || fī l-yawm at-tālī sharibā l-qahwa maʿan, wa-kull wāḥid akhadha l-ḥaqība aṣ-ṣaḥīḥa ilā l-bayt.
+
+== a2u2 | At the hotel | В отеле | En el hotel | À l'hôtel | Im Hotel | 在酒店 | في الفندق | No hotel
+goal | I can book a room, check in and say what is wrong. | Я умею забронировать номер, заселиться и сказать, что не в порядке. | Sé reservar una habitación, registrarme y decir qué no funciona. | Je sais réserver une chambre, arriver à l'hôtel et signaler un problème. | Ich kann ein Zimmer buchen, einchecken und sagen, was nicht funktioniert. | 我会订房、办理入住，也会说哪里有问题。 | أستطيع حجز غرفة وتسجيل الوصول وقول ما لا يعمل. | Sei reservar um quarto, fazer o check-in e dizer o que não funciona.
+
+== a2u3 | Body and health | Тело и здоровье | Cuerpo y salud | Corps et santé | Körper und Gesundheit | 身体与健康 | الجسم والصحة | Corpo e saúde
+goal | I can say what hurts and understand the doctor's advice. | Я умею сказать, что болит, и понять совет врача. | Sé decir qué me duele y entender los consejos del médico. | Je sais dire où j'ai mal et comprendre les conseils du médecin. | Ich kann sagen, was mir wehtut, und den Rat des Arztes verstehen. | 我会说哪里疼，也听得懂医生的建议。 | أستطيع أن أقول ماذا يؤلمني وأن أفهم نصيحة الطبيب. | Sei dizer onde dói e entender os conselhos do médico.
+@ deck a2-health
+t | Body and health | Тело и здоровье | Cuerpo y salud | Corps et santé | Körper und Gesundheit | 身体与健康 | الجسم والصحة | Corpo e saúde
+w the head | голова | la cabeza | la tête | der Kopf | 头 | الرأس | a cabeça || ar-raʾs
+w the hand | рука | la mano | la main | die Hand | 手 | اليد | a mão || al-yad
+w the eye | глаз | el ojo | l'œil | das Auge | 眼睛 | العين | o olho || al-ʿayn
+w the stomach | живот | el estómago | le ventre | der Bauch | 肚子 | البطن | a barriga || al-baṭn
+w the back | спина | la espalda | le dos | der Rücken | 背 | الظهر | as costas || aẓ-ẓahr
+w the tooth | зуб | el diente | la dent | der Zahn | 牙齿 | السن | o dente || as-sinn
+w the fever | температура | la fiebre | la fièvre | das Fieber | 发烧 | الحمى | a febre || al-ḥummā
+w the pain | боль | el dolor | la douleur | der Schmerz | 疼痛 | الألم | a dor || al-alam
+w the medicine | лекарство | la medicina | le médicament | das Medikament | 药 | الدواء | o remédio || ad-dawāʾ
+w the pharmacy | аптека | la farmacia | la pharmacie | die Apotheke | 药店 | الصيدلية | a farmácia || aṣ-ṣaydaliyya
+w ill | больной | enfermo | malade | krank | 生病的 | مريض | doente || marīḍ
+w healthy | здоровый | sano | en bonne santé | gesund | 健康的 | سليم | saudável || salīm
+s My back hurts. | У меня болит спина. | Me duele la espalda. | J'ai mal au dos. | Mir tut der Rücken weh. | 我背疼。 | ظهري يؤلمني. | Estou com dor nas costas. || ẓahrī yuʾlimunī.
+s The pharmacy is open until ten. | Аптека работает до десяти. | La farmacia está abierta hasta las diez. | La pharmacie est ouverte jusqu'à dix heures. | Die Apotheke ist bis zehn Uhr geöffnet. | 药店开到十点。 | الصيدلية مفتوحة حتى العاشرة. | A farmácia fica aberta até as dez. || aṣ-ṣaydaliyya maftūḥa ḥattā l-ʿāshira.
+s Take this medicine after dinner. | Примите это лекарство после ужина. | Tome esta medicina después de cenar. | Prenez ce médicament après le dîner. | Nehmen Sie dieses Medikament nach dem Abendessen. | 这个药晚饭后吃。 | خذ هذا الدواء بعد العشاء. | Tome este remédio depois do jantar. || khudh hādhā d-dawāʾ baʿda l-ʿashāʾ.
+@ dialogue a2-doctor
+t | At the doctor's | У врача | En el médico | Chez le médecin | Beim Arzt | 看医生 | عند الطبيب | No médico
+r A | Doctor | Врач | Médica | Médecin | Ärztin | 医生 | الطبيبة | Médica
+r B | Omar | Омар | Omar | Omar | Omar | 奥马尔 | عمر | Omar
+d A What's the matter? | Что вас беспокоит? | ¿Qué le pasa? | Qu'est-ce qui vous arrive ? | Was fehlt Ihnen? | 您哪里不舒服？ | ما المشكلة؟ | O que você está sentindo? || mā l-mushkila?
+d B I have had a headache for two days. | У меня два дня болит голова. | Me duele la cabeza desde hace dos días. | J'ai mal à la tête depuis deux jours. | Ich habe seit zwei Tagen Kopfschmerzen. | 我头疼两天了。 | رأسي يؤلمني منذ يومين. | Estou com dor de cabeça há dois dias. || raʾsī yuʾlimunī mundhu yawmayn.
+d A Do you have a fever? | У вас есть температура? | ¿Tiene fiebre? | Vous avez de la fièvre ? | Haben Sie Fieber? | 您发烧吗？ | هل لديك حمى؟ | Você está com febre? || hal ladayka ḥummā?
+d B Yes, a little. And my throat hurts. | Да, небольшая. И горло болит. | Sí, un poco. Y me duele la garganta. | Oui, un peu. Et j'ai mal à la gorge. | Ja, ein bisschen. Und mein Hals tut weh. | 有一点。嗓子也疼。 | نعم، قليلًا. وحلقي يؤلمني. | Sim, um pouco. E a garganta dói. || naʿam, qalīlan. wa-ḥalqī yuʾlimunī.
+d A Open your mouth, please. It's only a cold. | Откройте рот, пожалуйста. Это просто простуда. | Abra la boca, por favor. Es solo un resfriado. | Ouvrez la bouche, s'il vous plaît. Ce n'est qu'un rhume. | Machen Sie bitte den Mund auf. Das ist nur eine Erkältung. | 请张开嘴。只是感冒。 | افتح فمك من فضلك. إنه مجرد زكام. | Abra a boca, por favor. É só um resfriado. || iftaḥ famak min faḍlik. innahu mujarrad zukām.
+d B Do I need medicine? | Мне нужно лекарство? | ¿Necesito medicina? | J'ai besoin d'un médicament ? | Brauche ich ein Medikament? | 我需要吃药吗？ | هل أحتاج إلى دواء؟ | Eu preciso de remédio? || hal aḥtāj ilā dawāʾ?
+d A Rest for two days and drink a lot of water. | Отдохните два дня и пейте много воды. | Descanse dos días y beba mucha agua. | Reposez-vous deux jours et buvez beaucoup d'eau. | Ruhen Sie sich zwei Tage aus und trinken Sie viel Wasser. | 休息两天，多喝水。 | استرح يومين واشرب كثيرًا من الماء. | Descanse dois dias e beba muita água. || istariḥ yawmayn wa-shrab kathīran min al-māʾ.
+d B Thank you, doctor. I feel better already. | Спасибо, доктор. Мне уже лучше. | Gracias, doctora. Ya me siento mejor. | Merci, docteur. Je me sens déjà mieux. | Danke, Frau Doktor. Es geht mir schon besser. | 谢谢医生。我已经好多了。 | شكرًا يا دكتورة. أشعر بتحسن بالفعل. | Obrigado, doutora. Já me sinto melhor. || shukran yā duktūra. ashʿur bi-taḥassun bi-l-fiʿl.
+
+== a2u4 | At the market | На рынке | En el mercado | Au marché | Auf dem Markt | 在市场 | في السوق | Na feira
+goal | I can shop for food, ask for amounts and follow a recipe. | Я умею покупать продукты, называть количество и готовить по рецепту. | Sé comprar comida, pedir cantidades y seguir una receta. | Je sais faire les courses, demander des quantités et suivre une recette. | Ich kann Lebensmittel einkaufen, Mengen nennen und nach Rezept kochen. | 我会买菜、说数量，也会照着菜谱做饭。 | أستطيع شراء الطعام وطلب الكميات واتباع وصفة. | Sei comprar comida, pedir quantidades e seguir uma receita.
+@ dialogue a2-market
+t | A good price | Хорошая цена | Un buen precio | Un bon prix | Ein guter Preis | 讨价还价 | سعر جيد | Um bom preço
+r A | Seller | Продавец | Vendedor | Vendeur | Verkäufer | 摊主 | البائع | Vendedor
+r B | Sofia | София | Sofía | Sofia | Sofia | 索菲亚 | صوفيا | Sofia
+d B How much are these oranges? | Сколько стоят эти апельсины? | ¿A cuánto están estas naranjas? | Combien coûtent ces oranges ? | Was kosten diese Orangen? | 这些橙子怎么卖？ | بكم هذا البرتقال؟ | Quanto custam estas laranjas? || bi-kam hādhā l-burtuqāl?
+d A Three euros a kilo. They're very sweet. | Три евро за килограмм. Они очень сладкие. | Tres euros el kilo. Son muy dulces. | Trois euros le kilo. Elles sont très sucrées. | Drei Euro das Kilo. Sie sind sehr süß. | 一公斤三欧元。很甜的。 | ثلاثة يورو للكيلو. إنه حلو جدًا. | Três euros o quilo. São muito doces. || thalāthat yūrū li-l-kīlū. innahu ḥulw jiddan.
+d B That's a bit expensive. Can you give me a better price? | Дороговато. Можно подешевле? | Es un poco caro. ¿Me hace un mejor precio? | C'est un peu cher. Vous pouvez me faire un meilleur prix ? | Das ist etwas teuer. Können Sie mir einen besseren Preis machen? | 有点贵。能便宜一点吗？ | هذا غالٍ قليلًا. هل يمكنك أن تعطيني سعرًا أفضل؟ | Está um pouco caro. Você pode fazer um preço melhor? || hādhā ghālin qalīlan. hal yumkinuka an tuʿṭīnī siʿran afḍal?
+d A For two kilos, five euros. | За два килограмма пять евро. | Por dos kilos, cinco euros. | Pour deux kilos, cinq euros. | Für zwei Kilo fünf Euro. | 两公斤五欧元。 | خمسة يورو لكيلوين. | Por dois quilos, cinco euros. || khamsat yūrū li-kīluwayn.
+d B Four euros and I'll take them. | Четыре евро, и я беру. | Cuatro euros y me las llevo. | Quatre euros et je les prends. | Vier Euro, und ich nehme sie. | 四欧元我就买。 | أربعة يورو وآخذه. | Quatro euros e eu levo. || arbaʿat yūrū wa-ākhudhuh.
+d A You are good at this! All right. | Умеете вы торговаться! Ладно. | ¡Qué bien negocia usted! De acuerdo. | Vous savez négocier ! D'accord. | Sie können gut handeln! Na gut. | 您真会讲价！好吧。 | أنتِ ماهرة في المساومة! حسنًا. | Você sabe negociar! Tudo bem. || anti māhira fī l-musāwama! ḥasanan.
+d B Great. Could I have a bag, please? | Отлично. Можно пакет, пожалуйста? | Genial. ¿Me da una bolsa, por favor? | Super. Je peux avoir un sac, s'il vous plaît ? | Super. Kann ich bitte eine Tüte haben? | 太好了。能给我一个袋子吗？ | رائع. هل يمكنني الحصول على كيس من فضلك؟ | Ótimo. Pode me dar uma sacola, por favor? || rāʾiʿ. hal yumkinunī l-ḥuṣūl ʿalā kīs min faḍlik?
+d A Of course. Come back soon! | Конечно. Приходите ещё! | Claro. ¡Vuelva pronto! | Bien sûr. À bientôt ! | Natürlich. Bis bald! | 当然。欢迎再来！ | بالطبع. نراكِ قريبًا! | Claro. Volte sempre! || bi-ṭ-ṭabʿ. narāki qarīban!
+
+== a2u5 | Yesterday | Вчера | Ayer | Hier | Gestern | 昨天 | أمس | Ontem
+goal | I can tell what I did yesterday and last weekend. | Я умею рассказать, что делал вчера и в прошлые выходные. | Sé contar qué hice ayer y el fin de semana pasado. | Je sais raconter ce que j'ai fait hier et le week-end dernier. | Ich kann erzählen, was ich gestern und am letzten Wochenende gemacht habe. | 我会讲昨天和上个周末做了什么。 | أستطيع أن أحكي ماذا فعلت أمس وفي نهاية الأسبوع الماضي. | Sei contar o que fiz ontem e no fim de semana passado.
+@ bank a2-verbs
+s I go to work on foot. | Я иду на работу пешком. | Voy al trabajo a pie. | Je vais au travail à pied. | Ich gehe zu Fuß zur Arbeit. | 我走路去上班。 | أذهب إلى العمل مشيًا. | Eu vou ao trabalho a pé. || adhhab ilā l-ʿamal mashyan.
+s On Sunday we went to the market. | В воскресенье мы пошли на рынок. | El domingo fuimos al mercado. | Dimanche, nous sommes allés au marché. | Am Sonntag sind wir zum Markt gegangen. | 星期天我们去了市场。 | يوم الأحد ذهبنا إلى السوق. | No domingo nós fomos à feira. || yawm al-aḥad dhahabnā ilā s-sūq.
+s Tomorrow she will go to the park. | Завтра она пойдёт в парк. | Mañana ella irá al parque. | Demain, elle ira au parc. | Morgen wird sie in den Park gehen. | 明天她会去公园。 | غدًا ستذهب إلى الحديقة. | Amanhã ela irá ao parque. || ghadan sa-tadhhab ilā l-ḥadīqa.
+s My son eats everything. | Мой сын ест всё. | Mi hijo come de todo. | Mon fils mange de tout. | Mein Sohn isst alles. | 我儿子什么都吃。 | ابني يأكل كل شيء. | Meu filho come de tudo. || ibnī yaʾkul kull shayʾ.
+s You ate my chocolate! | Ты съел мой шоколад! | ¡Comiste mi chocolate! | Tu as mangé mon chocolat ! | Du hast meine Schokolade gegessen! | 你吃了我的巧克力！ | أكلتَ الشوكولاتة الخاصة بي! | Você comeu meu chocolate! || akalta sh-shūkūlāta al-khāṣṣa bī!
+s Today we will eat at a restaurant. | Сегодня мы будем есть в ресторане. | Hoy comeremos en un restaurante. | Aujourd'hui, nous mangerons au restaurant. | Heute werden wir im Restaurant essen. | 今天我们会在饭馆吃。 | اليوم سنأكل في مطعم. | Hoje nós vamos comer em um restaurante. || al-yawm sa-naʾkul fī maṭʿam.
+@ bank a2-past
+s Yesterday I bought a new phone. | Вчера я купил новый телефон. | Ayer compré un teléfono nuevo. | Hier, j'ai acheté un nouveau téléphone. | Gestern habe ich ein neues Handy gekauft. | 昨天我买了一部新手机。 | اشتريت هاتفًا جديدًا أمس. | Ontem eu comprei um celular novo. || ishtaraytu hātifan jadīdan ams.
+s We didn't sleep well. | Мы плохо спали. | No dormimos bien. | Nous n'avons pas bien dormi. | Wir haben nicht gut geschlafen. | 我们没睡好。 | لم ننم جيدًا. | Nós não dormimos bem. || lam nanam jayyidan.
+s Did you see the film? | Ты видел этот фильм? | ¿Viste la película? | Tu as vu le film ? | Hast du den Film gesehen? | 你看了那部电影吗？ | هل شاهدت الفيلم؟ | Você viu o filme? || hal shāhadta l-fīlm?
+s They lived in Paris for two years. | Они жили в Париже два года. | Vivieron en París dos años. | Ils ont habité à Paris pendant deux ans. | Sie haben zwei Jahre in Paris gewohnt. | 他们在巴黎住了两年。 | عاشوا في باريس سنتين. | Eles moraram em Paris por dois anos. || ʿāshū fī Bārīs sanatayn.
+
+== a2u6 | Plans and invitations | Планы и приглашения | Planes e invitaciones | Projets et invitations | Pläne und Einladungen | 计划与邀请 | خطط ودعوات | Planos e convites
+goal | I can invite someone, accept, say no politely and make a plan. | Я умею приглашать, соглашаться, вежливо отказываться и договариваться. | Sé invitar, aceptar, decir que no con cortesía y quedar con alguien. | Je sais inviter, accepter, refuser poliment et fixer un rendez-vous. | Ich kann jemanden einladen, zusagen, höflich absagen und mich verabreden. | 我会邀请别人、接受、礼貌地拒绝，也会约时间。 | أستطيع أن أدعو وأقبل وأعتذر بأدب وأتفق على موعد. | Sei convidar, aceitar, recusar com educação e combinar um encontro.
+
+== a2u7 | People | Люди | Personas | Les gens | Menschen | 人们 | الناس | Pessoas
+goal | I can describe what people look like and what they are like. | Я умею описывать внешность и характер людей. | Sé describir cómo son las personas por fuera y por dentro. | Je sais décrire le physique et le caractère des gens. | Ich kann das Aussehen und den Charakter von Menschen beschreiben. | 我会描述人的外貌和性格。 | أستطيع وصف شكل الناس وطباعهم. | Sei descrever a aparência e o jeito das pessoas.
+
+== a2u8 | Work and school | Работа и учёба | Trabajo y estudios | Travail et études | Arbeit und Schule | 工作与学习 | العمل والدراسة | Trabalho e estudos
+goal | I can talk about my job, my studies and my working day. | Я умею рассказать о работе, учёбе и рабочем дне. | Sé hablar de mi trabajo, mis estudios y mi jornada. | Je sais parler de mon travail, de mes études et de ma journée. | Ich kann über meine Arbeit, meine Ausbildung und meinen Arbeitstag sprechen. | 我会谈工作、学习和一天的安排。 | أستطيع التحدث عن عملي ودراستي ويوم عملي. | Sei falar do meu trabalho, dos meus estudos e do meu dia.
+
+== a2u9 | Nature and weather | Природа и погода | Naturaleza y tiempo | Nature et météo | Natur und Wetter | 自然与天气 | الطبيعة والطقس | Natureza e tempo
+goal | I can talk about the weather, the seasons and a day outdoors. | Я умею говорить о погоде, временах года и дне на природе. | Sé hablar del tiempo, las estaciones y un día al aire libre. | Je sais parler du temps, des saisons et d'une journée dehors. | Ich kann über das Wetter, die Jahreszeiten und einen Tag im Freien sprechen. | 我会谈天气、季节和户外的一天。 | أستطيع التحدث عن الطقس والفصول ويوم في الهواء الطلق. | Sei falar do tempo, das estações e de um dia ao ar livre.
+
+== a2u10 | Getting things done | Нужные дела | Hacer gestiones | Faire ses démarches | Etwas erledigen | 办事 | إنجاز المعاملات | Resolver coisas
+goal | I can manage at the bank, at the post office and on the phone. | Я справлюсь в банке, на почте и по телефону. | Sé arreglármelas en el banco, en correos y por teléfono. | Je sais me débrouiller à la banque, à la poste et au téléphone. | Ich komme auf der Bank, bei der Post und am Telefon zurecht. | 我能在银行、邮局和电话里把事情办好。 | أستطيع تدبير أموري في البنك والبريد وعلى الهاتف. | Sei me virar no banco, no correio e ao telefone.

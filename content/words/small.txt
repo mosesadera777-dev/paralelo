@@ -1,0 +1,257 @@
+# Small words: the glue of every sentence. First letter = part of speech (t article or determiner, P personal pronoun, p other pronoun, q question word,
+# r preposition, c linking word, d adverb, x particle, i exclamation). Several forms in one cell are separated by commas.
+# A cell in brackets is an explanation: that language has no such word.   en | ru | es | fr | de | zh | ar | pt || Arabic in Latin letters
+== articles A1 | Articles and pointing words | Артикли и указательные слова | Artículos y demostrativos | Articles et démonstratifs | Artikel und Demonstrativwörter | 冠词与指示词 | أدوات التعريف والإشارة | Artigos e demonstrativos
+t the | (артикль: известный предмет) | el, la, los, las | le, la, l', les | der, die, das | （定冠词，特指） | الـ | o, a, os, as || al-
+t a, an | (артикль: какой-то один) | un, una | un, une | ein, eine | 一个 | (لا أداة للنكرة) | um, uma
+t some (after "I'd like") | (артикль: немного, несколько) | (sin artículo) | du, de la, des | (ohne Artikel) | 一些、一点 | (لا أداة للنكرة) | (sem artigo)
+t this | этот, эта, это | este, esta, esto | ce, cet, cette, ceci | dieser, diese, dieses, das | 这, 这个 | هذا, هذه | este, esta, isto || hādhā, hādhihi
+t that | тот, та, то | ese, esa, eso, aquel, aquella, aquello | ce, cette, cela, ça | jener, das | 那, 那个 | ذلك, تلك | esse, essa, isso, aquele, aquela, aquilo || dhālika, tilka
+t these | эти | estos, estas | ces | diese | 这些 | هؤلاء, هذه | estes, estas || hāʾulāʾi, hādhihi
+t those | те | esos, esas, aquellos, aquellas | ces | jene | 那些 | أولئك, تلك | esses, essas, aqueles, aquelas || ulāʾika, tilka
+p here is, this is | вот, это | aquí está, he aquí | voici, voilà | hier ist, das ist | 这是, 这就是 | ها هو, هذا هو | aqui está, eis || hā huwa, hādhā huwa
+p what, which (linking) | что | lo que | ce qui, ce que | was | 所, 的 | ما | o que || mā
+== persons A1 | I, you, he, she | Я, ты, он, она | Yo, tú, él, ella | Moi, toi, lui, elle | Ich, du, er, sie | 人称代词 | الضمائر | Eu, você, ele, ela
+P I | я | yo | je, j', moi | ich | 我 | أنا | eu || anā
+P you | ты | tú | tu, toi | du | 你 | أنت | você, tu || anta, anti
+P you (polite) | вы | usted | vous | Sie | 您 | حضرتك, أنت | o senhor, a senhora || ḥaḍratak, anta
+P he | он | él | il | er | 他 | هو | ele || huwa
+P she | она | ella | elle | sie | 她 | هي | ela || hiya
+P it | оно, это | (no se dice), ello | il, elle, ce, c', ça | es | 它 | هو, هي | ele, ela, isso || huwa, hiya
+P we | мы | nosotros, nosotras | nous, on | wir | 我们, 咱们 | نحن | nós, a gente || naḥnu
+P you (all) | вы | vosotros, vosotras, ustedes | vous | ihr | 你们 | أنتم, أنتن | vocês || antum, antunna
+P they | они | ellos, ellas | ils, elles | sie | 他们, 她们, 它们 | هم, هن | eles, elas || hum, hunna
+P people, one (in general) | (люди вообще) | uno, se | on, l'on | man, einen, einem | 人, 人们 | المرء | a gente, se || al-marʾ
+P me | меня, мне, мной, мною | me, mí | me, m', moi | mich, mir | 我 | ـني, ـي | me, mim || -nī, -ī
+P you (to you) | тебя, тебе, тобой | te, ti | te, t', toi | dich, dir | 你 | ـك | te, ti, você || -ka, -ki
+P you (to you, polite) | вас, вам, вами | le, la, lo, usted | vous | Sie, Ihnen | 您 | ـك, ـكم | o, a, lhe, o senhor, a senhora || -ka, -kum
+P him | его, ему, им, него, нему, ним, нём | lo, le, él | le, l', lui | ihn, ihm | 他 | ـه | o, lo, no, lhe, ele || -hu
+P her | её, ей, ею, неё, ней | la, le, ella | la, l', lui, elle | sie, ihr | 她 | ـها | a, la, na, lhe, ela || -hā
+P it (that thing) | его, её, это | lo, la | le, la, l' | es, ihn, sie | 它 | ـه, ـها | o, a, lo, la, isso || -hu, -hā
+P us | нас, нам, нами | nos, nosotros, nosotras | nous | uns | 我们, 咱们 | ـنا | nos, nós, a gente || -nā
+P you (to you all) | вас, вам, вами | os, les, vosotros | vous | euch | 你们 | ـكم | vocês, os, as, lhes || -kum
+P them | их, им, ими, них, ним, ними | los, las, les, ellos, ellas | les, leur, eux, elles | sie, ihnen | 他们, 她们, 它们 | ـهم, ـهن, ـها | os, as, los, las, lhes, eles, elas || -hum, -hunna, -hā
+P oneself | себя, себе, собой, собою | se, sí | se, s', soi | sich | 自己 | نفس | se, si || nafs
+P (points back to the same person) | (-ся в глаголе) | se, me, te, nos, os | se, s', me, m', te, t', nous, vous | sich, mich, mir, dich, dir, uns, euch | （同一个人） | (يعود على الشخص نفسه) | se, me, te, nos
+p myself, yourself, himself, herself, themselves, itself, ourselves | сам, сама, сами, само | mismo, misma, mismos, solo, sola | moi-même, toi-même, lui-même, elle-même, eux-mêmes, soi-même, seul | selbst, selber | 自己 | نفس, بنفس | mesmo, mesma, próprio || nafs, bi-nafs
+t my | мой, моя, моё, мои | mi, mis, mío | mon, ma, mes | mein, meine | 我的, 我 | ـي | meu, minha || -ī
+t your | твой, твоя, твоё, твои | tu, tus, tuyo | ton, ta, tes | dein, deine | 你的, 你 | ـك | seu, sua, teu, tua || -ka, -ki
+t your (polite) | ваш, ваша, ваше, ваши | su, sus, suyo | votre, vos | Ihr, Ihre | 您的, 您 | ـك, ـكم | seu, sua || -ka, -kum
+t his | его, свой | su, sus, suyo | son, sa, ses | sein, seine | 他的, 他 | ـه | seu, sua, dele || -hu
+t her (belonging to her) | её, свой | su, sus, suyo | son, sa, ses | ihr, ihre | 她的, 她 | ـها | seu, sua, dela || -hā
+t its | его, её, свой | su, sus | son, sa, ses | sein, ihr | 它的 | ـه, ـها | seu, sua || -hu, -hā
+t our | наш, наша, наше, наши, свой | nuestro, nuestra | notre, nos | unser, unsere | 我们的, 我们 | ـنا | nosso, nossa || -nā
+t your (of you all) | ваш, ваша, ваше, ваши | vuestro, vuestra, su | votre, vos | euer, eure | 你们的 | ـكم | seu, sua, de vocês || -kum
+t their | их, свой | su, sus, suyo | leur, leurs | ihr, ihre | 他们的, 他们 | ـهم, ـهن | seu, sua, deles, delas || -hum, -hunna
+t one's own | свой, собственный | propio, su | propre | eigen, eigener | 自己的 | خاص, الخاص | próprio, seu || khāṣṣ
+p mine | мой, моя, моё | mío, mía | le mien, la mienne, à moi | meiner, meins | 我的 | لي | meu, minha || lī
+== questions A1 | Question words | Вопросительные слова | Palabras para preguntar | Les mots pour questionner | Fragewörter | 疑问词 | أدوات الاستفهام | Palavras para perguntar
+q who | кто, кого, кому, кем, ком | quién, quiénes | qui | wer, wen, wem | 谁 | من | quem || man
+q what | что, чего, чему, чем, чём | qué | quoi, que, qu', qu'est-ce que, qu'est-ce qui | was | 什么 | ما, ماذا | o que, que || mā, mādhā
+q which, what kind of | какой, какая, какое, какие, который | cuál, cuáles, qué | quel, quelle, lequel | welcher, welche, was für ein | 哪, 哪个, 什么, 什么样的 | أي, أية | qual, quais, que || ayy, ayya
+q where | где | dónde | où | wo | 哪里, 哪儿 | أين | onde || ayna
+q where to | куда | adónde, a dónde | où | wohin | 去哪里, 去哪儿, 哪里, 哪儿 | إلى أين | aonde, para onde || ilā ayna
+q where from | откуда | de dónde | d'où | woher | 从哪里, 哪里, 哪儿 | من أين | de onde || min ayna
+q when | когда | cuándo | quand | wann | 什么时候, 几点 | متى | quando || matā
+q what time | во сколько, который час | qué hora, a qué hora | quelle heure, à quelle heure | wie spät, wie viel Uhr, um wie viel Uhr | 几点 | كم الساعة, في أي ساعة | que horas, a que horas || kam as-sāʿa, fī ayyi sāʿa
+q why | почему, зачем, отчего | por qué | pourquoi | warum, wieso, weshalb | 为什么 | لماذا, لم | por que, por quê || limādhā, lima
+q how | как | cómo | comment | wie | 怎么, 怎么样, 如何, 怎样 | كيف | como || kayfa
+q how much, how many | сколько | cuánto, cuánta, cuántos, cuántas | combien, combien de | wie viel, wie viele | 多少, 几 | كم | quanto, quanta, quantos, quantas || kam
+q how long | как долго, сколько времени | cuánto tiempo, desde cuándo | combien de temps, depuis quand, depuis combien de temps | wie lange, seit wann | 多久, 多长时间 | كم من الوقت, منذ متى | quanto tempo, há quanto tempo || kam mina l-waqt, mundhu matā
+q how often | как часто, сколько раз | cada cuánto, con qué frecuencia | combien de fois | wie oft | 多久一次, 几次 | كم مرة | com que frequência, quantas vezes || kam marra
+q whose | чей, чья, чьё, чьи | de quién | à qui | wessen | 谁的 | لمن | de quem || li-man
+x (makes a yes-no question) | ли | (solo la entonación) | est-ce que, -t-il, est-ce qu' | (nur Wortstellung) | 吗 | هل, أ | (só a entonação), será que || hal, a-
+== quantity A1 | How much, how many | Сколько | Cuánto y cuántos | Combien | Wie viel und wie viele | 数量词 | الكمية | Quanto e quantos
+t all | весь, вся, всё, все | todo, toda, todos, todas | tout, toute, tous, toutes | all, alle, ganz | 所有, 所有的, 全, 都 | كل, جميع | todo, toda, todos, todas || kull, jamīʿ
+p everything | всё | todo | tout | alles | 一切, 什么都, 都 | كل شيء | tudo || kull shayʾ
+p everyone, everybody | все, всякий, каждый | todos, todo el mundo | tout le monde, tous, chacun | alle, jeder | 大家, 每个人, 所有人, 人人 | الجميع | todo mundo, todos || al-jamīʿ
+t every, each | каждый, каждая, каждое | cada | chaque, chacun | jeder, jede, jedes | 每, 每个 | كل | cada || kull
+p something, anything | что-то, что-нибудь, кое-что, что-либо | algo | quelque chose | etwas, was | 什么, 点什么, 一些东西, 东西 | شيء | algo, alguma coisa || shayʾ
+p nothing, not anything | ничего, ничто, ничем | nada | rien | nichts | 什么都没有, 什么也没有, 没什么, 什么都, 什么也 | لا شيء, أي شيء | nada || lā shayʾ, ayy shayʾ
+p someone, somebody, anyone, anybody | кто-то, кто-нибудь | alguien | quelqu'un | jemand | 有人, 某人, 谁, 别人 | أحد, شخص | alguém || aḥad, shakhṣ
+p nobody, no one | никто, никого, никому | nadie, ninguno | personne, aucun | niemand, keiner | 没有人, 没人, 谁都不, 谁也 | لا أحد, أحد | ninguém || lā aḥad, aḥad
+p somewhere, anywhere | где-то, где-нибудь, куда-нибудь | en algún lugar, algún lugar | quelque part | irgendwo, irgendwohin | 某个地方, 什么地方 | مكان ما | em algum lugar || makān mā
+p nowhere | нигде, никуда | en ningún sitio, ninguna parte | nulle part | nirgendwo, nirgends | 哪儿都不, 哪里都 | لا مكان | em lugar nenhum || lā makān
+t some | некоторые, какой-то, какие-то | alguno, algún, alguna, algunos, algunas, unos, unas | quelque, quelques, certain, certains | einige, manche, mancher | 一些, 有些, 有的, 某些 | بعض | algum, alguma, alguns, algumas, uns || baʿḍ
+t any | любой, какой-нибудь, всякий | cualquier, cualquiera | n'importe quel, tout | irgendein, jeder, beliebig | 任何, 随便 | أي | qualquer || ayy
+t no, not any | никакой, ни один | ningún, ninguno, ninguna | aucun, aucune, pas de, pas d' | kein, keine | 没有, 一个也没有, 没有任何 | لا, أي | nenhum, nenhuma || lā, ayy
+t much, a lot | много | mucho, mucha | beaucoup, beaucoup de, beaucoup d' | viel, vieles, eine Menge | 很多, 许多, 多 | كثير, كثيرا, الكثير | muito, muita || kathīr, kathīran
+t many | много, многие | muchos, muchas | beaucoup, beaucoup de, nombreux, nombreuses | viele, vieler | 很多, 许多, 好多 | كثير, العديد, كثير من | muitos, muitas || kathīr, al-ʿadīd
+t little, few | мало, немногие | poco, poca, pocos, pocas | peu, peu de | wenig, wenige | 少, 很少, 不多 | قليل | pouco, pouca, poucos, poucas || qalīl
+d a little, a bit | немного, чуть-чуть, чуть | un poco, poco, algo | un peu, un peu de | ein bisschen, ein wenig, bisschen, etwas | 一点, 一点儿, 有点, 有点儿, 有一点 | قليلا, بعض الشيء, القليل | um pouco, pouco || qalīlan, al-qalīl
+t several | несколько | varios, varias, unos cuantos | plusieurs | mehrere, ein paar | 几个, 好几个, 几 | عدة, بضع, بضعة | vários, várias, alguns || ʿidda, biḍʿ
+t other, another | другой, другая, другое, другие | otro, otra, otros, otras, demás | autre, autres | ander, anderer, andere, anderes | 别的, 其他, 另, 另一个, 另外, 其他人 | آخر, أخرى, آخرون | outro, outra, outros, outras || ākhar, ukhrā
+t the same | тот же, такой же, одинаковый, то же | mismo, misma, mismos, igual | même, mêmes, pareil | gleich, selbe, derselbe, dieselbe, dasselbe | 一样, 同样, 同一, 同一个, 一样的 | نفس, ذات | mesmo, mesma, igual || nafs, dhāt
+t such | такой, такая, такое, такие | tal, tales | tel, telle, pareil | solch, solcher, so ein | 这样, 这样的, 这种, 那样的, 那种 | مثل هذا, كهذا | tal, tais || mithl hādhā
+t both | оба, обе | ambos, ambas, los dos, las dos | les deux, tous les deux | beide, beides | 两个都, 都, 双方 | كلا, كلتا, كلاهما | ambos, ambas, os dois, as duas || kilā, kiltā
+d enough | достаточно, хватает | bastante, suficiente, basta | assez, assez de, suffisamment | genug, genügend | 够, 足够 | كاف, بما يكفي, كفاية | bastante, suficiente || kāfin, bi-mā yakfī
+d more | больше, более, ещё | más | plus, davantage, plus de | mehr | 更, 更多, 多, 再 | أكثر, المزيد | mais || akthar, al-mazīd
+d less, fewer | меньше, менее | menos | moins, moins de | weniger | 少, 更少, 不那么 | أقل | menos || aqall
+d most, the most | самый, самая, самое, больше всего, большинство | el más, la más, más, la mayoría | le plus, la plus, la plupart | am meisten, die meisten, meiste, meisten | 最, 大多数 | الأكثر, معظم, أكثر | o mais, a mais, mais, a maioria || al-akthar, muʿẓam
+t whole | целый, весь | entero, todo | entier, tout | ganz | 整, 整个, 一整天 | كامل, كله | inteiro, todo || kāmil
+t half | половина, пол, полтора | medio, media, mitad | demi, demie, moitié | halb, Hälfte, halbe | 半, 一半 | نصف | meio, meia, metade || niṣf
+== prepositions A1 | Where, when, with whom | Предлоги | Preposiciones | Prépositions | Präpositionen | 介词与方位词 | حروف الجر والظروف | Preposições
+r in | в, во | en, dentro de | dans, en, à | in | 在, 里, 里面, 中 | في | em, dentro de || fī
+r in (a language, a way) | на, по | en | en | auf | 用, 以 | بـ | em || bi-
+r at | в, на, у, при | en, a | à, chez | in, an, bei, zu | 在 | في, عند, بـ | em, a || fī, ʿinda
+r on | на | en, sobre, encima de | sur, à | auf, an | 上, 在, 上面 | على, فوق | em, sobre, em cima de || ʿalā
+r on (a day) | в, во | el, los | le | am, an | 在 | في, يوم | em, no || fī, yawm
+r at (a time) | в | a | à | um | 在 | في | a, às || fī
+r to | в, во, на, к, ко | a, hacia | à, vers, en, chez, jusqu'à | zu, nach, in, an | 到, 去, 向, 往, 给 | إلى, لـ | a, para || ilā, li-
+r from | из, от, с, со, у | de, desde | de, d', depuis | von, aus, ab | 从, 离, 来自 | من | de, desde || min
+r of | (родительный падеж) | de | de, d' | von, aus | 的 | من, (الإضافة) | de || min
+r with | с, со | con | avec | mit | 和, 跟, 与, 带 | مع, بـ | com || maʿa, bi-
+r with (a tool) | (творительный падеж) | con | avec, à, de | mit | 用, 拿 | بـ | com, de || bi-
+r without | без | sin, sin que | sans | ohne | 没有, 没, 不, 无 | بدون, بلا, دون, من دون | sem || bi-dūn, bi-lā, dūna
+r for | для, за, на | para, por | pour | für | 给, 为, 为了, 对 | لـ, من أجل | para, por || li-, min ajl
+r for (a length of time) | (винительный падеж), в течение, уже | durante, desde hace, por | pendant, depuis, pour, durant | lang, seit, für | （时间长短） | لمدة, منذ, طوال | por, durante, há || li-muddat, mundhu, ṭiwāla
+r by, by means of | на, по, (творительный падеж) | en, por, con | en, par, à | mit, per, mit dem | 坐, 用, 靠, 通过 | بـ, عن طريق | de, por, com || bi-, ʿan ṭarīq
+r by (who did it) | (творительный падеж) | por | par | von, durch | 被, 由 | من قبل, على يد | por || min qibal, ʿalā yad
+r about, on the subject of | о, об, обо, про | sobre, de, acerca de | de, sur, à propos de, au sujet de | über, von, um | 关于, 对, 谈 | عن, حول, بشأن | sobre, de, a respeito de || ʿan, ḥawla, bi-shaʾn
+d about, roughly | около, примерно, приблизительно, где-то | unos, unas, más o menos, aproximadamente, alrededor de, casi | environ, à peu près, vers | etwa, ungefähr, rund, circa, gegen | 大约, 大概, 左右, 差不多, 约 | حوالي, تقريبا, نحو | uns, umas, mais ou menos, cerca de, por volta de || ḥawālay, taqrīban, naḥwa
+r under | под | debajo de, bajo | sous, au-dessous de | unter | 下面, 下, 底下 | تحت | embaixo de, debaixo de, sob || taḥta
+r over, above | над, выше | encima de, sobre, por encima de | au-dessus de, au-dessus, sur | über, oberhalb | 上面, 上方, 之上 | فوق | acima de, em cima de, sobre || fawqa
+r between | между | entre | entre | zwischen | 之间, 中间, 间 | بين | entre || bayna
+r among | среди, из | entre, de | parmi, entre | unter, zwischen | 当中, 其中, 之中 | بين, من بين | entre || bayna, min bayni
+r behind | за, сзади, позади | detrás de, detrás, tras | derrière | hinter | 后面, 后, 背后 | خلف, وراء | atrás de, atrás || khalfa, warāʾa
+r in front of | перед, напротив | delante de, enfrente de, frente a | devant, en face de | vor, gegenüber | 前面, 前, 对面 | أمام | na frente de, em frente a, diante de || amāma
+r next to, beside | рядом с, рядом | junto a, al lado de, al lado | à côté de, à côté | neben, nebenan | 旁边, 旁, 隔壁 | بجانب, بجوار, إلى جانب | ao lado de, ao lado || bi-jānib, bi-jiwār
+r near | около, у, близко, недалеко | cerca de, cerca | près de, près | in der Nähe, nahe, nah, bei | 附近, 旁边, 近 | قرب, بالقرب من, قريب من | perto de, perto || qurba, bi-l-qurb min
+r through | через, сквозь | por, a través de | à travers, par | durch | 穿过, 通过, 透过 | عبر, من خلال | através de, por || ʿabra, min khilāl
+r along | вдоль, по | por, a lo largo de | le long de, sur | entlang, an | 沿着, 沿 | على طول | ao longo de, por || ʿalā ṭūl
+r across, on the other side | через, на другой стороне | al otro lado, enfrente | de l'autre côté, en face | über, gegenüber, auf der anderen Seite | 对面, 过 | عبر, على الجانب الآخر | do outro lado, em frente || ʿabra
+r around | вокруг, по | alrededor de, por | autour de, autour | um, herum | 周围, 绕 | حول | em volta de, ao redor de || ḥawla
+r during | во время, в течение, за | durante | pendant, durant | während | 期间, 时, 中 | خلال, أثناء | durante || khilāla, athnāʾa
+r before | до, перед, раньше, прежде | antes de, antes, ante | avant, avant de | vor, vorher, bevor | 以前, 之前, 前, 先 | قبل, من قبل | antes de, antes || qabla
+r after | после, через | después de, después, tras | après | nach, nachdem, nachher | 以后, 之后, 后 | بعد | depois de, depois, após || baʿda
+r in (after that time) | через | en, dentro de | dans | in | 后, 以后, 之后 | بعد, خلال | em, daqui a || baʿda, khilāla
+r since | с, со, с тех пор, с тех пор как | desde, desde hace, desde que | depuis, depuis que | seit, seitdem | 自从, 从, 以来 | منذ, منذ أن | desde, desde que, há || mundhu
+d ago | назад, тому назад | hace | il y a | vor | 以前, 前, 之前 | قبل, منذ | há, atrás || qabla, mundhu
+r until, till, up to | до, пока | hasta, hasta que | jusqu'à, jusque, jusqu' | bis | 到, 直到, 为止 | حتى, إلى | até, até que || ḥattā, ilā
+r against | против, о | contra | contre | gegen | 反对, 对, 靠 | ضد | contra || ḍidda
+r towards | к, навстречу, по направлению к | hacia | vers, envers | gegenüber, auf, in Richtung | 向, 朝, 往, 对 | نحو, تجاه | em direção a, para || naḥwa, tujāha
+r because of | из-за, благодаря | por, a causa de, gracias a | à cause de, grâce à | wegen, dank | 因为, 由于 | بسبب, بفضل | por causa de, por, graças a || bi-sabab, bi-faḍl
+r instead of, instead | вместо, вместо этого | en vez de, en lugar de | au lieu de, à la place | statt, anstatt, stattdessen | 而不是, 代替 | بدلا من, بدل | em vez de, em lugar de || badalan min
+r despite, in spite of | несмотря на, вопреки | a pesar de | malgré, en dépit de | trotz | 尽管, 不顾 | رغم, على الرغم من, بالرغم من | apesar de || raghma, ʿalā r-raghm min
+r except, apart from | кроме, помимо | excepto, menos, salvo, aparte de | sauf, à part, excepté | außer, bis auf | 除了, 以外 | إلا, ما عدا, باستثناء, سوى | exceto, menos, fora, além de || illā, mā ʿadā
+r according to | по, согласно, судя по | según, de acuerdo con | selon, d'après | laut, nach, gemäß, zufolge | 根据, 据, 按照 | حسب, وفقا لـ, بحسب | segundo, de acordo com, conforme || ḥasaba, wafqan li-
+r like, similar to | как, словно, вроде | como, igual que | comme | wie | 像, 跟, 如, 似的 | مثل, كـ | como, feito || mithla, ka-
+r as (in the role of) | как, в качестве | como, de | comme, en tant que, en | als | 作为, 当 | كـ, بصفة | como || ka-, bi-ṣifat
+c than | чем | que, de | que, de | als | 比 | من | que, do que, de || min
+r per | в, за | por, al, a la | par | pro, am, im | 每 | في, لكل | por, ao || fī, li-kull
+d inside | внутри, внутрь | dentro, adentro | dedans, à l'intérieur | drinnen, innen, hinein | 里面, 里, 里边 | في الداخل, داخل | dentro, lá dentro || fī d-dākhil, dākhil
+d outside, out | снаружи, на улице, наружу | fuera, afuera | dehors, à l'extérieur | draußen, außerhalb, raus, hinaus | 外面, 外, 外边 | في الخارج, خارج | fora, lá fora || fī l-khārij, khārija
+d up, upstairs | вверх, наверх, наверху | arriba, hacia arriba | en haut, vers le haut | oben, nach oben, hinauf, hoch | 上, 楼上, 上面 | أعلى, فوق | para cima, em cima, lá em cima || aʿlā, fawqa
+d down, downstairs | вниз, внизу | abajo, hacia abajo | en bas, vers le bas | unten, nach unten, hinunter, runter | 下, 楼下, 下面 | أسفل, تحت | para baixo, embaixo, lá embaixo || asfal, taḥta
+d back | назад, обратно | atrás, de vuelta, hacia atrás | en arrière, de retour | zurück | 回, 回来, 回去 | إلى الوراء, عائدا | de volta, para trás || ilā l-warāʾ
+d away, off | прочь, далеко, долой | fuera, lejos | loin, au loin | weg, fort, ab | 走, 开, 掉 | بعيدا | embora, longe || baʿīdan
+d straight on | прямо | todo recto, recto, derecho | tout droit | geradeaus | 一直, 直 | مباشرة, إلى الأمام | reto, em frente || mubāsharatan
+d on the left, left | слева, налево, левый | a la izquierda, izquierda, izquierdo | à gauche, gauche | links, nach links, linke | 左边, 左, 左转 | على اليسار, يسار, يسارا | à esquerda, esquerda, esquerdo || ʿalā l-yasār, yasār
+d on the right, right | справа, направо, правый | a la derecha, derecha, derecho | à droite, droite, droit | rechts, nach rechts, rechte | 右边, 右, 右转 | على اليمين, يمين, يمينا | à direita, direita, direito || ʿalā l-yamīn, yamīn
+== linking A1 | Linking words | Союзы и связки | Palabras de enlace | Mots de liaison | Bindewörter | 连词 | أدوات الربط | Palavras de ligação
+c and | и, а, да | y, e | et | und | 和, 而, 与, 并, 以及 | و | e || wa-
+c and (while, whereas) | а | y, en cambio | et, tandis que | und | 而, 呢 | و, أما | e, já || wa-, ammā
+c or | или, либо | o, u | ou | oder | 或, 或者, 还是 | أو, أم | ou || aw, am
+c but | но, а, однако, зато | pero, sino, mas | mais | aber, sondern, doch | 但, 但是, 不过, 可是, 可, 而是 | لكن, ولكن, بل | mas, porém, e sim || lākin, wa-lākin, bal
+c because | потому что, так как, ведь | porque, ya que, pues | parce que, car, puisque, parce qu' | weil, denn, da | 因为 | لأن, لأنه, لأنها | porque, pois, já que || li-anna
+c so, that is why | поэтому, так что, вот почему | así que, por eso, entonces | alors, donc, c'est pourquoi, du coup | also, deshalb, darum, daher, deswegen | 所以, 因此, 于是, 就 | لذلك, لذا, فـ, إذن | então, por isso, portanto, assim || li-dhālika, li-dhā, fa-
+c if | если | si | si, s' | wenn, falls | 如果, 要是, 假如, 的话 | إذا, لو, إن | se || idhā, law, in
+c whether, if (in a question) | ли | si | si, s' | ob | 是否, 是不是, 有没有 | إذا كان, إن كان, هل, ما إذا | se || idhā kāna, hal
+c when (at that moment) | когда | cuando, al | quand, lorsque, lorsqu' | als, wenn | 的时候, 当, 时, 时候 | عندما, حين, حينما, لما | quando || ʿindamā, ḥīna
+c while | пока, в то время как, тогда как | mientras | pendant que, tandis que, alors que, pendant qu' | während, solange | 一边, 当, 同时, 而 | بينما | enquanto || baynamā
+c that (she says that…) | что, чтобы | que | que, qu' | dass, daß | （不翻译） | أن, إن, أنه, أنها | que || anna, inna, an
+p who, which, that (linking) | который, которая, которое, которые, кто | que, quien, quienes, el cual, donde | qui, que, qu', dont, lequel, laquelle, où | der, die, das, den, dem, deren, dessen, welcher, wo | 的 | الذي, التي, الذين, من | que, quem, o qual, onde, cujo || alladhī, allatī, alladhīna
+c in order to, so that | чтобы, для того чтобы | para, para que, a fin de | pour, pour que, afin de, afin que | um, damit, um zu | 为了, 以便, 来, 好 | لكي, كي, حتى, لـ, من أجل أن | para, para que, a fim de || li-kay, kay, ḥattā, li-
+c although, though | хотя, хоть | aunque, a pesar de que | bien que, même si, quoique | obwohl, obgleich, auch wenn | 虽然, 尽管 | رغم أن, مع أن, على الرغم من أن | embora, apesar de que, ainda que || raghma anna, maʿa anna
+c even if | даже если | aunque, incluso si, aun si | même si | auch wenn, selbst wenn | 即使, 就算, 哪怕 | حتى لو, حتى وإن | mesmo que, mesmo se, nem que || ḥattā law
+d however, still | однако, тем не менее, всё-таки | sin embargo, no obstante, con todo | cependant, pourtant, toutefois, néanmoins, quand même | jedoch, dennoch, trotzdem, allerdings | 然而, 不过, 但, 还是 | ومع ذلك, غير أن, مع ذلك, إلا أن | no entanto, porém, contudo, mesmo assim || wa-maʿa dhālika, ghayra anna
+d therefore, consequently | следовательно, поэтому, итак | por lo tanto, por tanto, por consiguiente | par conséquent, donc, ainsi | folglich, daher, somit, infolgedessen | 因此, 因而, 从而 | وبالتالي, بالتالي, لذا | portanto, por conseguinte, logo || wa-bi-t-tālī, li-dhā
+c neither, nor, not … either | ни, и не, тоже не | ni, tampoco | ni, non plus | weder, noch, auch nicht | 也不, 也没, 既不 | ولا, لا | nem, também não || wa-lā, lā
+c as if | как будто, словно, будто | como si | comme si | als ob, als wenn, als | 好像, 仿佛, 似乎 | كأن, وكأن | como se || kaʾanna
+c as soon as, once | как только, едва | en cuanto, tan pronto como, una vez que | dès que, aussitôt que, une fois que | sobald, kaum | 一, 等 | حالما, ما إن, بمجرد أن | assim que, logo que, uma vez que || ḥālamā, mā in
+c unless | если не, если только не | a menos que, a no ser que | à moins que, sauf si | es sei denn, außer wenn | 除非 | إلا إذا, ما لم | a não ser que, a menos que || illā idhā, mā lam
+c as, since | так как, поскольку, раз | como, ya que, puesto que | comme, puisque, étant donné que | da, weil | 既然, 由于 | بما أن, إذ, حيث | como, já que, uma vez que || bi-mā anna, idh
+c as … as, how much | так же, столько же | tan, tanto, como | aussi, autant, que | so, genauso, wie, ebenso | 一样, 跟, 那么 | مثل, بقدر | tão, tanto, quanto || mithla, bi-qadr
+c the more … the more | чем, тем | cuanto más, más | plus | je, desto, umso | 越, 越来越 | كلما | quanto mais, mais || kullamā
+d for example | например | por ejemplo | par exemple | zum Beispiel | 例如, 比如, 比如说 | مثلا, على سبيل المثال | por exemplo || mathalan
+== adverbs A1 | Yes, no, very, already | Да, нет, очень, уже | Sí, no, muy, ya | Oui, non, très, déjà | Ja, nein, sehr, schon | 副词与语气词 | الظروف والأدوات | Sim, não, muito, já
+x yes | да | sí | oui, si | ja, doch | 是, 是的, 对, 有, 好 | نعم, أجل, بلى | sim || naʿam, ajal, balā
+x no | нет | no | non | nein | 不, 不是, 没有 | لا, كلا | não || lā, kallā
+x not | не, нет | no | ne, n', pas, non | nicht | 不, 没, 没有, 不是, 未 | لا, ليس, لم, لن, ما, ليست, لست, غير | não || lā, laysa, lam, lan, mā
+x don't! | не, нельзя, не надо | no | ne, n', pas | nicht | 别, 不要, 不用 | لا | não || lā
+d very | очень, весьма, сильно | muy, mucho | très, bien | sehr, ganz | 很, 非常, 十分, 真, 好 | جدا, للغاية | muito, bem || jiddan, li-l-ghāya
+d too, too much | слишком, чересчур | demasiado, demasiada, demasiados | trop, trop de | zu, zu viel, allzu | 太, 过于 | أكثر من اللازم, جدا, للغاية | demais, muito, demasiado || akthar mina l-lāzim, jiddan
+d also, too | тоже, также, и | también | aussi, également | auch, ebenfalls | 也, 还 | أيضا, كذلك | também || ayḍan, ka-dhālika
+d only | только, лишь, всего | solo, sólo, solamente, únicamente, nada más | seulement, que, seul | nur, erst, bloß, lediglich | 只, 只有, 才, 仅, 只是 | فقط, إلا, سوى, مجرد | só, somente, apenas || faqaṭ, illā, siwā
+d just, simply | просто, прямо | simplemente, justo, solo | juste, simplement | einfach, nur, eben, gerade | 就, 只是, 简单 | فقط, ببساطة, مجرد | só, simplesmente, bem || faqaṭ, bi-basāṭa
+d just now | только что, сейчас | ahora mismo, recién, acabar de | à l'instant, venir de | gerade, eben, soeben | 刚, 刚刚, 刚才, 正 | للتو, منذ قليل | agora mesmo, acabar de, agora há pouco || li-t-taww
+d even | даже, и | incluso, hasta, aun, ni siquiera, siquiera | même | sogar, selbst, nicht einmal, auch | 甚至, 连, 也 | حتى | até, mesmo, nem || ḥattā
+d still | ещё, всё ещё, по-прежнему | todavía, aún, seguir | encore, toujours | noch, immer noch | 还, 仍然, 还是, 依然, 还在 | ما زال, لا يزال, بعد, ما زالت, لا تزال | ainda, continuar || mā zāla, lā yazāl, baʿdu
+d already, yet | уже, ещё | ya, todavía, aún | déjà, encore | schon, bereits, noch | 已经, 已, 还, 都 | بالفعل, قد, لقد, بعد | já, ainda || bi-l-fiʿl, qad
+d no longer, any more | больше, уже | ya, más | plus | mehr, nicht mehr | 不再, 再也不, 再 | لم يعد, بعد الآن | mais, não mais || lam yaʿud, baʿda l-ān
+d again, once more | снова, опять, ещё раз, вновь | otra vez, de nuevo, nuevamente | encore, de nouveau, à nouveau, encore une fois | wieder, noch einmal, nochmal, erneut | 再, 又, 重新, 再一次, 一遍 | مرة أخرى, من جديد, مجددا, ثانية | de novo, outra vez, novamente, mais uma vez || marra ukhrā, min jadīd, mujaddadan
+d always | всегда, постоянно | siempre | toujours | immer, stets | 总是, 一直, 永远, 总 | دائما | sempre || dāʾiman
+d never | никогда, ни разу | nunca, jamás | jamais | nie, niemals | 从不, 从来, 从来不, 从来没, 永远不, 从未 | أبدا, قط | nunca, jamais || abadan, qaṭṭu
+d ever | когда-нибудь, когда-либо | alguna vez, nunca | jamais, déjà | je, jemals, schon einmal, schon mal | 过, 曾经 | من قبل, قط, يوما | alguma vez, já || min qablu, qaṭṭu
+d often | часто | a menudo, muchas veces, con frecuencia | souvent, fréquemment | oft, häufig | 常常, 经常, 常 | غالبا, كثيرا ما, كثيرا | muitas vezes, com frequência, sempre || ghāliban, kathīran mā
+d sometimes | иногда, порой | a veces, algunas veces | parfois, quelquefois, des fois | manchmal, ab und zu | 有时候, 有时 | أحيانا | às vezes, de vez em quando || aḥyānan
+d usually, normally | обычно, как правило | normalmente, por lo general, generalmente | d'habitude, normalement, en général | normalerweise, gewöhnlich, meistens, meist | 通常, 平时, 一般 | عادة | normalmente, geralmente, costumar || ʿādatan
+d rarely | редко | rara vez, casi nunca, pocas veces | rarement | selten | 很少, 难得 | نادرا | raramente, quase nunca || nādiran
+d now | сейчас, теперь | ahora | maintenant, désormais | jetzt, nun | 现在, 如今 | الآن | agora || al-ān
+d then, next, after that | потом, затем, после этого, дальше | luego, después, entonces | puis, ensuite, après | dann, danach, anschließend, nachher | 然后, 后来, 接着, 再, 就 | ثم, بعد ذلك, بعدها | depois, então, em seguida || thumma, baʿda dhālika
+d then, in that case | тогда, значит, в таком случае | entonces, pues | alors, dans ce cas | dann, also | 那, 那么, 那就 | إذن, إذا | então, nesse caso || idhan
+d then, at that time | тогда, в то время | entonces, en aquel entonces | alors, à l'époque | damals, da | 当时, 那时, 那时候 | آنذاك, حينها, عندئذ | na época, então || ānadhāk, ḥīnahā
+d here | здесь, тут, сюда | aquí, acá | ici, là | hier, hierher, her, da | 这里, 这儿 | هنا | aqui, cá || hunā
+d there | там, туда | allí, ahí, allá | là, là-bas, y | dort, da, dorthin, dahin | 那里, 那儿, 那边 | هناك, هنالك | ali, lá, aí || hunāka
+d everywhere | везде, повсюду, всюду | en todas partes, por todas partes | partout | überall | 到处, 处处, 哪里都 | في كل مكان | em toda parte, por toda parte, em todo lugar || fī kulli makān
+d soon | скоро, вскоре | pronto, dentro de poco | bientôt | bald, demnächst | 快, 很快, 不久, 快要 | قريبا, عما قريب | logo, em breve || qarīban
+d at once, right away | сразу, немедленно, сейчас же | enseguida, inmediatamente, ahora mismo | tout de suite, aussitôt, immédiatement | sofort, gleich, sogleich | 马上, 立刻, 立即 | فورا, حالا, على الفور | imediatamente, já, logo, na hora || fawran, ḥālan
+d suddenly | вдруг, внезапно | de repente, de pronto | soudain, tout à coup, soudainement | plötzlich, auf einmal | 突然, 忽然 | فجأة | de repente || fajʾatan
+d first, at first | сначала, сперва, во-первых | primero, al principio | d'abord, au début | zuerst, zunächst, erst | 先, 首先, 起初 | أولا, في البداية, في البدء | primeiro, no começo, no início || awwalan, fī l-bidāya
+d finally, at last, in the end | наконец, в конце концов | por fin, finalmente, al final | enfin, finalement, à la fin | endlich, schließlich, am Ende, zum Schluss | 终于, 最后, 最终 | أخيرا, في النهاية | finalmente, enfim, no fim, por fim || akhīran, fī n-nihāya
+d maybe, perhaps | может быть, возможно, наверное | quizá, quizás, tal vez, a lo mejor | peut-être | vielleicht | 也许, 可能, 或许 | ربما, لعل, قد | talvez, quem sabe || rubbamā, laʿalla
+d probably | наверное, вероятно | probablemente, seguramente | probablement, sans doute | wahrscheinlich, wohl | 大概, 可能, 恐怕 | على الأرجح, غالبا | provavelmente || ʿalā l-arjaḥ
+d of course | конечно, разумеется | claro, por supuesto, desde luego | bien sûr, évidemment, bien entendu | natürlich, selbstverständlich | 当然 | طبعا, بالطبع, بالتأكيد | claro, é claro, com certeza || ṭabʿan, bi-ṭ-ṭabʿ
+d really, truly | действительно, правда, по-настоящему | de verdad, realmente, en serio | vraiment, réellement | wirklich, echt, tatsächlich | 真, 真的, 确实, 真正 | حقا, فعلا, بالفعل | realmente, mesmo, de verdade || ḥaqqan, fiʿlan
+d almost, nearly | почти, чуть не | casi | presque | fast, beinahe | 差不多, 几乎, 差点 | تقريبا, كاد, يكاد | quase || taqrīban, kāda
+d quite, rather, pretty | довольно, вполне | bastante | assez, plutôt | ziemlich, recht, ganz | 挺, 相当, 比较 | إلى حد ما, نوعا ما | bastante, bem || ilā ḥaddin mā
+d so, that much | так, настолько, такой | tan, tanto, así de | si, tellement, tant, aussi | so, dermaßen | 那么, 这么, 太, 如此 | هكذا, إلى هذا الحد, جدا | tão, tanto || hākadhā, ilā hādhā l-ḥadd
+d so, like this, this way | так, вот так, таким образом | así, de esta manera | ainsi, comme ça, de cette façon | so, auf diese Weise | 这样, 那样, 这么 | هكذا, بهذه الطريقة, كذلك | assim, desse jeito || hākadhā, bi-hādhihi ṭ-ṭarīqa
+d better | лучше, лучший | mejor, mejores | mieux, meilleur, meilleure | besser, lieber | 更好, 好一点, 好一些 | أفضل, أحسن, خير | melhor, melhores || afḍal, aḥsan
+d best | лучше всего, лучший, самый лучший | el mejor, la mejor, lo mejor, mejor | le meilleur, la meilleure, le mieux | am besten, beste, bester, besten | 最好 | الأفضل, أفضل, الأحسن | o melhor, a melhor, melhor || al-afḍal, afḍal
+d worse, worst | хуже, худший | peor, peores | pire, moins bien, plus mal | schlechter, schlimmer, schlimmste | 更糟, 更坏, 最糟, 更差 | أسوأ, الأسوأ | pior, piores || aswaʾ
+d together | вместе | juntos, juntas, junto, juntos, a la vez | ensemble | zusammen, gemeinsam, miteinander | 一起, 一块儿, 共同 | معا, سويا | juntos, juntas, junto || maʿan, sawiyyan
+d alone | один, одна, одни, в одиночку | solo, sola, solos | seul, seule | allein, alleine | 一个人, 独自, 单独 | وحد, وحيد, بمفرد | sozinho, sozinha, só || waḥda, waḥīd
+d well | хорошо, как следует | bien | bien | gut, wohl | 好, 很好, 得好 | جيدا, بخير, حسنا, بشكل جيد | bem || jayyidan, bi-khayr, ḥasanan
+d exactly | точно, именно, ровно | exactamente, justo, precisamente, en punto | exactement, justement, précisément, pile | genau, exakt | 正好, 正是, 准确, 正, 刚好 | تماما, بالضبط, بالتحديد | exatamente, justamente, em ponto || tamāman, bi-ḍ-ḍabṭ
+d at least | хотя бы, по крайней мере, минимум | al menos, por lo menos | au moins, du moins | wenigstens, mindestens, zumindest | 至少, 起码 | على الأقل | pelo menos, ao menos || ʿalā l-aqall
+d especially | особенно, в особенности | sobre todo, especialmente | surtout, particulièrement | besonders, vor allem | 特别, 尤其, 尤其是 | خاصة, خصوصا, لا سيما | principalmente, especialmente, sobretudo || khāṣṣatan, khuṣūṣan
+d otherwise | иначе, а то | si no, de lo contrario | sinon, autrement | sonst, andernfalls | 否则, 不然 | وإلا | senão, caso contrário || wa-illā
+d instead, on the contrary | наоборот, напротив | al contrario, en cambio | au contraire, en revanche | im Gegenteil, dagegen, hingegen | 相反, 反而 | على العكس, بالعكس | ao contrário, em compensação || ʿalā l-ʿaks
+d by the way | кстати, между прочим | por cierto, a propósito | au fait, d'ailleurs, à propos | übrigens | 顺便说一下, 对了 | بالمناسبة | aliás, a propósito || bi-l-munāsaba
+i well, so | ну, итак, что ж | bueno, pues | eh bien, bon, ben | na, na ja, nun, also | 嗯, 那, 好吧 | حسنا, طيب | bom, bem, então || ḥasanan, ṭayyib
+i oh | ой, ах, о | ah, ay, oh | oh, ah | oh, ach | 哦, 啊, 哎呀 | آه, أوه | ah, oh, ai || āh
+i come on, let's | давай, давайте, пойдём | vamos, venga, anda | allez, allons | komm, los, lass uns | 走吧, 来, 加油 | هيا, هيا بنا, دعنا | vamos, vai, anda || hayyā, hayyā binā
+== helpers A1 | Helper words without a translation | Слова-помощники без перевода | Palabras auxiliares sin traducción | Mots-outils sans traduction | Hilfswörter ohne Übersetzung | 没有对应词的助词 | كلمات مساعدة بلا ترجمة | Palavras auxiliares sem tradução
+x 's | (кого? чего? — родительный падеж) | de (Ana) | de (Anna) | von, Annas | 的 | (الإضافة) | de (Ana)
+x to (before a verb) | (стоит перед глаголом: to go) | (va delante del verbo: to go) | (devant le verbe : to go) | zu | （放在动词前：to go） | أن | (antes do verbo: to go) || an
+v do, does, did (helper) | (помогает строить вопрос и отрицание) | (ayuda a preguntar y a negar) | (aide à poser une question et à nier) | (hilft bei Fragen und Verneinungen) | （帮助提问和否定） | (تساعد في السؤال والنفي) | (ajuda a perguntar e a negar)
+v will (future) | буду, будет, будем, будут, будешь | (futuro: hablaré) | (futur : je parlerai) | werden, wird | 会, 将, 将要 | سـ, سوف | (futuro: vou falar) || sa-, sawfa
+v would | бы, б | (condicional: hablaría) | (conditionnel : je parlerais) | würde, würden, würdest | 会, 就会 | (أسلوب الشرط), لـ | (condicional: falaria)
+x (the thing has happened, or something is new) | (прошедшее время, новая ситуация) | (acción terminada o situación nueva) | (action terminée ou situation nouvelle) | (Handlung ist geschehen oder etwas ist neu) | 了 | (حدث الفعل أو تغير الوضع) | (ação concluída ou situação nova)
+x (links a description to a noun) | (связывает описание со словом) | (une la descripción al nombre) | (relie la description au nom) | (verbindet Beschreibung und Nomen) | 的 | (تربط الوصف بالاسم) | (liga a descrição ao substantivo)
+x (and what about …?; softens a question) | (а …?; смягчает вопрос) | (¿y …?; suaviza la pregunta) | (et … ?; adoucit la question) | (und …?; macht die Frage weicher) | 呢 | (وماذا عن…؟ تلطف السؤال) | (e …?; suaviza a pergunta)
+x (suggests: let's …, or guesses: … right?) | (предлагает или предполагает: давай, наверное) | (propone o supone: vamos a, ¿no?) | (propose ou suppose : allons, non ?) | (schlägt vor oder vermutet: lass uns, oder?) | 吧 | (اقتراح أو تخمين: هيا، أليس كذلك؟) | (propõe ou supõe: vamos, né?)
+x (the state goes on) | (состояние продолжается) | (el estado continúa) | (l'état continue) | (der Zustand dauert an) | 着 | (الحالة مستمرة) | (o estado continua)
+x (says how something is done) | (показывает, как делают) | (dice cómo se hace algo) | (dit comment on fait quelque chose) | (sagt, wie etwas getan wird) | 得 | (تبين كيف يحدث الفعل) | (diz como se faz algo)
+x (turns a word into "-ly") | (делает наречие: -о) | (forma el adverbio: -mente) | (forme l'adverbe : -ment) | (macht ein Adverb) | 地 | (تصنع الحال) | (forma o advérbio: -mente)
+x (puts the thing before the verb) | (ставит предмет перед глаголом) | (pone el objeto antes del verbo) | (place l'objet avant le verbe) | (stellt das Objekt vor das Verb) | 把 | (تقدم المفعول على الفعل) | (põe o objeto antes do verbo)
+x (makes a group of people) | (много людей: -и, -ы) | (plural de personas) | (pluriel de personnes) | (Mehrzahl von Personen) | 们 | (جمع للأشخاص) | (plural de pessoas)
+x (counting word: stands between number and noun) | (счётное слово между числом и предметом) | (clasificador entre número y nombre) | (classificateur entre nombre et nom) | (Zählwort zwischen Zahl und Nomen) | 个, 位, 只, 本, 件, 张, 条, 杯, 家, 辆, 双, 块, 把, 座, 部, 句, 封, 间, 份, 种, 次, 名, 支, 台, 棵, 群, 段, 片, 幅, 首, 层, 顿, 场, 瓶, 碗, 套 | (كلمة عد بين الرقم والاسم) | (classificador entre número e nome)
+x (stresses a word: exactly, surely) | же, ведь, уж, вот, -то | (da énfasis), pues, sí que | (insiste sur le mot), donc, bien | doch, ja, eben, halt, denn, mal, schon | 啊, 呀, 嘛 | (للتوكيد), إن, قد, لقد | (dá ênfase), é que || inna, qad, la-qad
+x (calls someone) | (обращение) | (para llamar a alguien) | (pour appeler quelqu'un) | (Anrede) | （称呼） | يا, أيها | (para chamar alguém), ó || yā, ayyuhā
+x let, may | пусть, пускай | que | que, qu' | soll, sollen | 让 | لـ, دع | que || li-, daʿ
+p of it, some of it | этого, их, из них | (de ello) | en, d'en | davon, welche | 其中的 | منه, منها | disso, dele || minhu, minhā
+p to it, there | туда, на это | (a ello) | y | daran, darauf, dorthin | 那儿 | إليه, عليه | nisso, lá || ilayhi, ʿalayhi
+x (before a person as object) | (винительный падеж) | a | (sans mot) | (Akkusativ) | （人作宾语时） | (المفعول به) | a, (sem palavra)
+x if only, may it be | лишь бы, хоть бы, только бы | ojalá, ojalá que | si seulement, pourvu que | wenn doch, hoffentlich | 但愿, 要是…就好了 | ليت, عسى, لو | tomara, tomara que, oxalá || layta, ʿasā
