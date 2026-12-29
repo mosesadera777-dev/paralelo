@@ -1,0 +1,222 @@
+== a1u6 | At home | Дома | En casa | À la maison | Zu Hause | 在家里 | في البيت | Em casa
+goal | I can describe my home and say where things are. | Я умею описать свой дом и сказать, где что лежит. | Sé describir mi casa y decir dónde están las cosas. | Je sais décrire mon logement et dire où sont les choses. | Ich kann mein Zuhause beschreiben und sagen, wo etwas ist. | 我会描述自己的家，也会说东西在哪里。 | أستطيع أن أصف بيتي وأقول أين توجد الأشياء. | Sei descrever minha casa e dizer onde estão as coisas.
+@ deck a1-home
+t | Rooms and things | Комнаты и вещи | Habitaciones y cosas | Les pièces et les objets | Zimmer und Dinge | 房间和物品 | الغرف والأشياء | Cômodos e coisas
+w the room | комната | la habitación | la pièce | das Zimmer | 房间 | الغرفة | o quarto || al-ghurfa
+w the kitchen | кухня | la cocina | la cuisine | die Küche | 厨房 | المطبخ | a cozinha || al-maṭbakh
+w the bathroom | ванная | el cuarto de baño | la salle de bains | das Badezimmer | 浴室 | الحمام | o banheiro || al-ḥammām
+w the door | дверь | la puerta | la porte | die Tür | 门 | الباب | a porta || al-bāb
+w the window | окно | la ventana | la fenêtre | das Fenster | 窗户 | النافذة | a janela || an-nāfidha
+w the table | стол | la mesa | la table | der Tisch | 桌子 | الطاولة | a mesa || aṭ-ṭāwila
+w the chair | стул | la silla | la chaise | der Stuhl | 椅子 | الكرسي | a cadeira || al-kursī
+w the bed | кровать | la cama | le lit | das Bett | 床 | السرير | a cama || as-sarīr
+w the lamp | лампа | la lámpara | la lampe | die Lampe | 灯 | المصباح | a lâmpada || al-miṣbāḥ
+w the key | ключ | la llave | la clé | der Schlüssel | 钥匙 | المفتاح | a chave || al-miftāḥ
+w the phone | телефон | el teléfono | le téléphone | das Telefon | 电话 | الهاتف | o telefone || al-hātif
+w the book | книга | el libro | le livre | das Buch | 书 | الكتاب | o livro || al-kitāb
+w the garden | сад | el jardín | le jardin | der Garten | 花园 | الحديقة | o jardim || al-ḥadīqa
+s The key is on the table. | Ключ на столе. | La llave está en la mesa. | La clé est sur la table. | Der Schlüssel ist auf dem Tisch. | 钥匙在桌子上。 | المفتاح على الطاولة. | A chave está em cima da mesa. || al-miftāḥ ʿalā ṭ-ṭāwila.
+s The cat is under the bed. | Кошка под кроватью. | El gato está debajo de la cama. | Le chat est sous le lit. | Die Katze ist unter dem Bett. | 猫在床下面。 | القطة تحت السرير. | O gato está embaixo da cama. || al-qiṭṭa taḥta s-sarīr.
+s The lamp is next to the window. | Лампа рядом с окном. | La lámpara está al lado de la ventana. | La lampe est à côté de la fenêtre. | Die Lampe steht neben dem Fenster. | 灯在窗户旁边。 | المصباح بجانب النافذة. | A lâmpada está ao lado da janela. || al-miṣbāḥ bi-jānib an-nāfidha.
+s There are four chairs in the kitchen. | На кухне четыре стула. | En la cocina hay cuatro sillas. | Il y a quatre chaises dans la cuisine. | In der Küche gibt es vier Stühle. | 厨房里有四把椅子。 | في المطبخ أربعة كراسي. | Há quatro cadeiras na cozinha. || fī l-maṭbakh arbaʿat karāsī.
+s Please close the door. | Закрой дверь, пожалуйста. | Cierra la puerta, por favor. | Ferme la porte, s'il te plaît. | Mach bitte die Tür zu. | 请关门。 | أغلق الباب من فضلك. | Feche a porta, por favor. || aghliq al-bāb min faḍlik.
+@ use a1-world
+@ dialogue a1-keys
+t | Where are my keys? | Где мои ключи? | ¿Dónde están mis llaves? | Où sont mes clés ? | Wo sind meine Schlüssel? | 我的钥匙呢？ | أين مفاتيحي؟ | Onde estão minhas chaves?
+r A | Daniel | Даниэль | Daniel | Daniel | Daniel | 丹尼尔 | دانيال | Daniel
+r B | Sofia | София | Sofía | Sofia | Sofia | 索菲亚 | صوفيا | Sofia
+d A Sofia, where are my keys? | София, где мои ключи? | Sofía, ¿dónde están mis llaves? | Sofia, où sont mes clés ? | Sofia, wo sind meine Schlüssel? | 索菲亚，我的钥匙在哪里？ | صوفيا، أين مفاتيحي؟ | Sofia, onde estão minhas chaves? || Ṣūfiyā, ayna mafātīḥī?
+d B I don't know. Aren't they on the table? | Не знаю. Разве они не на столе? | No sé. ¿No están en la mesa? | Je ne sais pas. Elles ne sont pas sur la table ? | Ich weiß nicht. Sind sie nicht auf dem Tisch? | 不知道。不在桌子上吗？ | لا أعرف. أليست على الطاولة؟ | Não sei. Não estão na mesa? || lā aʿrif. a-laysat ʿalā ṭ-ṭāwila?
+d A No, there's only a book and a cup there. | Нет, там только книга и чашка. | No, ahí solo hay un libro y una taza. | Non, il y a seulement un livre et une tasse. | Nein, da sind nur ein Buch und eine Tasse. | 不在，那里只有一本书和一个杯子。 | لا، هناك كتاب وكوب فقط. | Não, lá só tem um livro e uma xícara. || lā, hunāka kitāb wa-kūb faqaṭ.
+d B Look in your jacket. | Посмотри в куртке. | Mira en tu chaqueta. | Regarde dans ta veste. | Schau in deiner Jacke nach. | 看看你的外套里。 | انظر في سترتك. | Olhe na sua jaqueta. || unẓur fī sutratik.
+d A They aren't there either. And I'm already late! | Там их тоже нет. А я уже опаздываю! | Tampoco están ahí. ¡Y ya llego tarde! | Elles n'y sont pas non plus. Et je suis déjà en retard ! | Da sind sie auch nicht. Und ich bin schon spät dran! | 也不在里面。我已经要迟到了！ | ليست هناك أيضًا. وأنا متأخر! | Também não estão lá. E já estou atrasado! || laysat hunāka ayḍan. wa-anā mutaʾakhkhir!
+d B Wait. What does the cat have there? | Подожди. Что это там у кошки? | Espera. ¿Qué tiene ahí el gato? | Attends. Qu'est-ce que le chat a là ? | Warte mal. Was hat die Katze da? | 等一下。猫那儿有什么？ | انتظر. ماذا عند القطة هناك؟ | Espere. O que o gato tem ali? || intaẓir. mādhā ʿinda l-qiṭṭa hunāka?
+d A My keys! They're under the cat! | Мои ключи! Они под кошкой! | ¡Mis llaves! ¡Están debajo del gato! | Mes clés ! Elles sont sous le chat ! | Meine Schlüssel! Sie sind unter der Katze! | 我的钥匙！在猫的身子下面！ | مفاتيحي! إنها تحت القطة! | Minhas chaves! Estão embaixo do gato! || mafātīḥī! innahā taḥta l-qiṭṭa!
+d B She doesn't want you to go. | Она не хочет, чтобы ты уходил. | No quiere que te vayas. | Il ne veut pas que tu partes. | Sie will nicht, dass du gehst. | 它不想让你走。 | إنها لا تريد أن تذهب. | Ele não quer que você vá embora. || innahā lā turīd an tadhhab.
+@ story a1-story
+
+== a1u7 | Food and drink | Еда и напитки | Comida y bebida | Manger et boire | Essen und Trinken | 吃喝 | الطعام والشراب | Comida e bebida
+goal | I can order in a café and say what I like. | Я умею сделать заказ в кафе и сказать, что мне нравится. | Sé pedir en una cafetería y decir lo que me gusta. | Je sais commander au café et dire ce que j'aime. | Ich kann im Café bestellen und sagen, was ich mag. | 我会在咖啡馆点东西，也会说自己喜欢什么。 | أستطيع أن أطلب في المقهى وأقول ما أحب. | Sei fazer um pedido no café e dizer do que gosto.
+@ use a1-food
+@ deck a1-taste
+t | Taste and table | Вкус и стол | Sabores y mesa | Le goût et la table | Geschmack und Tisch | 口味与餐桌 | المذاق والمائدة | Sabores e mesa
+w to eat | есть | comer | manger | essen | 吃 | يأكل | comer || yaʾkul
+w to drink | пить | beber | boire | trinken | 喝 | يشرب | beber || yashrab
+w to like | нравиться | gustar | aimer | mögen | 喜欢 | يحب | gostar || yuḥibb
+w to want | хотеть | querer | vouloir | wollen | 想要 | يريد | querer || yurīd
+w hungry | голодный | hambriento | affamé | hungrig | 饿 | جائع | faminto || jāʾiʿ
+w sweet | сладкий | dulce | sucré | süß | 甜 | حلو | doce || ḥulw
+w hot | горячий | caliente | chaud | heiß | 热 | ساخن | quente || sākhin
+w cold | холодный | frío | froid | kalt | 冷 | بارد | frio || bārid
+w the cup | чашка | la taza | la tasse | die Tasse | 杯子 | الكوب | a xícara || al-kūb
+w the glass | стакан | el vaso | le verre | das Glas | 玻璃杯 | الكأس | o copo || al-kaʾs
+w the lunch | обед | la comida | le déjeuner | das Mittagessen | 午饭 | الغداء | o almoço || al-ghadāʾ
+w the dinner | ужин | la cena | le dîner | das Abendessen | 晚饭 | العشاء | o jantar || al-ʿashāʾ
+w the bill | счёт | la cuenta | l'addition | die Rechnung | 账单 | الحساب | a conta || al-ḥisāb
+s I'm hungry. I want to eat something. | Я голоден. Я хочу что-нибудь съесть. | Tengo hambre. Quiero comer algo. | J'ai faim. Je veux manger quelque chose. | Ich habe Hunger. Ich will etwas essen. | 我饿了，想吃点儿东西。 | أنا جائع. أريد أن آكل شيئًا. | Estou com fome. Quero comer alguma coisa. || anā jāʾiʿ. urīd an ākul shayʾan.
+s I like tea, but I don't like coffee. | Мне нравится чай, но не нравится кофе. | Me gusta el té, pero no me gusta el café. | J'aime le thé, mais je n'aime pas le café. | Ich mag Tee, aber ich mag keinen Kaffee. | 我喜欢茶，但不喜欢咖啡。 | أحب الشاي، لكنني لا أحب القهوة. | Gosto de chá, mas não gosto de café. || uḥibb ash-shāy, lākinnanī lā uḥibb al-qahwa.
+s Do you want a glass of water? | Хочешь стакан воды? | ¿Quieres un vaso de agua? | Tu veux un verre d'eau ? | Willst du ein Glas Wasser? | 你要一杯水吗？ | هل تريد كأسًا من الماء؟ | Você quer um copo de água? || hal turīd kaʾsan min al-māʾ?
+s The soup is too hot. | Суп слишком горячий. | La sopa está demasiado caliente. | La soupe est trop chaude. | Die Suppe ist zu heiß. | 汤太烫了。 | الحساء ساخن جدًا. | A sopa está quente demais. || al-ḥisāʾ sākhin jiddan.
+s The bill, please! | Счёт, пожалуйста! | ¡La cuenta, por favor! | L'addition, s'il vous plaît ! | Die Rechnung, bitte! | 请结账！ | الحساب من فضلك! | A conta, por favor! || al-ḥisāb min faḍlik!
+@ use a1-cafe
+@ story a1-breakfast
+t | Breakfast around the world | Завтрак в разных странах | El desayuno en el mundo | Le petit déjeuner dans le monde | Frühstück rund um die Welt | 世界各地的早餐 | الفطور حول العالم | Café da manhã pelo mundo
+s What do people eat in the morning? | Что люди едят утром? | ¿Qué come la gente por la mañana? | Que mangent les gens le matin ? | Was essen die Menschen am Morgen? | 人们早上吃什么？ | ماذا يأكل الناس في الصباح؟ | O que as pessoas comem de manhã? || mādhā yaʾkul an-nās fī ṣ-ṣabāḥ?
+s In Germany many people eat bread with cheese or jam. | В Германии многие едят хлеб с сыром или вареньем. | En Alemania mucha gente come pan con queso o mermelada. | En Allemagne, beaucoup de gens mangent du pain avec du fromage ou de la confiture. | In Deutschland essen viele Leute Brot mit Käse oder Marmelade. | 在德国，很多人吃面包配奶酪或果酱。 | في ألمانيا يأكل كثير من الناس الخبز مع الجبن أو المربى. | Na Alemanha muita gente come pão com queijo ou geleia. || fī Almāniyā yaʾkul kathīr min an-nās al-khubz maʿa l-jubn aw al-murabbā.
+s In China people often eat hot soup with noodles. | В Китае часто едят горячий суп с лапшой. | En China se come a menudo sopa caliente con fideos. | En Chine, on mange souvent une soupe chaude avec des nouilles. | In China isst man oft eine heiße Suppe mit Nudeln. | 在中国，人们常吃热汤面。 | في الصين يأكل الناس كثيرًا حساءً ساخنًا مع المعكرونة. | Na China as pessoas costumam comer sopa quente com macarrão. || fī ṣ-Ṣīn yaʾkul an-nās kathīran ḥisāʾan sākhinan maʿa l-maʿkarūna.
+s In Egypt beans are very popular. | В Египте очень популярны бобы. | En Egipto las habas son muy populares. | En Égypte, les fèves sont très populaires. | In Ägypten sind Bohnen sehr beliebt. | 在埃及，豆子很受欢迎。 | في مصر الفول محبوب جدًا. | No Egito, a fava é muito popular. || fī Miṣr al-fūl maḥbūb jiddan.
+s In Brazil people drink coffee with milk and eat fruit. | В Бразилии пьют кофе с молоком и едят фрукты. | En Brasil la gente toma café con leche y come fruta. | Au Brésil, on boit du café au lait et on mange des fruits. | In Brasilien trinkt man Milchkaffee und isst Obst. | 在巴西，人们喝加奶的咖啡，吃水果。 | في البرازيل يشرب الناس القهوة مع الحليب ويأكلون الفاكهة. | No Brasil as pessoas tomam café com leite e comem frutas. || fī l-Barāzīl yashrab an-nās al-qahwa maʿa l-ḥalīb wa-yaʾkulūn al-fākiha.
+s In Kenya people like sweet tea with milk. | В Кении любят сладкий чай с молоком. | En Kenia gusta el té dulce con leche. | Au Kenya, on aime le thé au lait sucré. | In Kenia mag man süßen Tee mit Milch. | 在肯尼亚，人们喜欢加奶的甜茶。 | في كينيا يحب الناس الشاي الحلو مع الحليب. | No Quênia as pessoas gostam de chá doce com leite. || fī Kīniyā yuḥibb an-nās ash-shāy al-ḥulw maʿa l-ḥalīb.
+s In France some people only have a coffee. | Во Франции некоторые пьют только кофе. | En Francia algunos solo toman un café. | En France, certains prennent seulement un café. | In Frankreich trinken manche nur einen Kaffee. | 在法国，有些人只喝一杯咖啡。 | في فرنسا يشرب بعض الناس القهوة فقط. | Na França, algumas pessoas só tomam um café. || fī Faransā yashrab baʿḍ an-nās al-qahwa faqaṭ.
+s And what do you eat in the morning? | А что ешь утром ты? | ¿Y tú qué comes por la mañana? | Et toi, que manges-tu le matin ? | Und was isst du am Morgen? | 你早上吃什么呢？ | وأنت، ماذا تأكل في الصباح؟ | E você, o que come de manhã? || wa-anta, mādhā taʾkul fī ṣ-ṣabāḥ?
+q + In China people often eat soup in the morning. | В Китае утром часто едят суп. | En China se come a menudo sopa por la mañana. | En Chine, on mange souvent de la soupe le matin. | In China isst man am Morgen oft Suppe. | 在中国，人们早上常喝汤。 | في الصين يأكل الناس الحساء كثيرًا في الصباح. | Na China as pessoas costumam comer sopa de manhã. || fī ṣ-Ṣīn yaʾkul an-nās al-ḥisāʾ kathīran fī ṣ-ṣabāḥ.
+q - In Kenya people drink tea without milk. | В Кении пьют чай без молока. | En Kenia se toma el té sin leche. | Au Kenya, on boit le thé sans lait. | In Kenia trinkt man Tee ohne Milch. | 在肯尼亚，人们喝不加奶的茶。 | في كينيا يشرب الناس الشاي بدون حليب. | No Quênia as pessoas tomam chá sem leite. || fī Kīniyā yashrab an-nās ash-shāy bi-dūn ḥalīb.
+q + Beans are popular in Egypt. | В Египте популярны бобы. | Las habas son populares en Egipto. | Les fèves sont populaires en Égypte. | In Ägypten sind Bohnen beliebt. | 豆子在埃及很受欢迎。 | الفول محبوب في مصر. | A fava é popular no Egito. || al-fūl maḥbūb fī Miṣr.
+
+== a1u8 | My day | Мой день | Mi día | Ma journée | Mein Tag | 我的一天 | يومي | Meu dia
+goal | I can describe my day and say how often I do things. | Я умею описать свой день и сказать, как часто я что-то делаю. | Sé describir mi día y decir con qué frecuencia hago las cosas. | Je sais décrire ma journée et dire à quelle fréquence je fais les choses. | Ich kann meinen Tag beschreiben und sagen, wie oft ich etwas tue. | 我会描述自己的一天，也会说做事的频率。 | أستطيع أن أصف يومي وأقول كم مرة أفعل الأشياء. | Sei descrever meu dia e dizer com que frequência faço as coisas.
+@ deck a1-day
+t | What I do every day | Что я делаю каждый день | Lo que hago cada día | Ce que je fais chaque jour | Was ich jeden Tag mache | 我每天做的事 | ما أفعله كل يوم | O que eu faço todo dia
+w to get up | вставать | levantarse | se lever | aufstehen | 起床 | يستيقظ | levantar-se || yastayqiẓ
+w to wash | мыть | lavar | laver | waschen | 洗 | يغسل | lavar || yaghsil
+w to go | идти | ir | aller | gehen | 去 | يذهب | ir || yadhhab
+w to come home | приходить домой | volver a casa | rentrer à la maison | nach Hause kommen | 回家 | يعود إلى البيت | voltar para casa || yaʿūd ilā l-bayt
+w to cook | готовить | cocinar | cuisiner | kochen | 做饭 | يطبخ | cozinhar || yaṭbukh
+w to read | читать | leer | lire | lesen | 看书 | يقرأ | ler || yaqraʾ
+w to listen | слушать | escuchar | écouter | hören | 听 | يستمع | escutar || yastamiʿ
+w to watch | смотреть | ver | regarder | ansehen | 看 | يشاهد | assistir || yushāhid
+w to sleep | спать | dormir | dormir | schlafen | 睡觉 | ينام | dormir || yanām
+w always | всегда | siempre | toujours | immer | 总是 | دائمًا | sempre || dāʾiman
+w often | часто | a menudo | souvent | oft | 常常 | غالبًا | muitas vezes || ghāliban
+w sometimes | иногда | a veces | parfois | manchmal | 有时候 | أحيانًا | às vezes || aḥyānan
+w never | никогда | nunca | jamais | nie | 从不 | أبدًا | nunca || abadan
+s I get up at seven o'clock. | Я встаю в семь часов. | Me levanto a las siete. | Je me lève à sept heures. | Ich stehe um sieben Uhr auf. | 我七点起床。 | أستيقظ في الساعة السابعة. | Eu me levanto às sete horas. || astayqiẓ fī s-sāʿa s-sābiʿa.
+s He never has breakfast. | Он никогда не завтракает. | Él nunca desayuna. | Il ne prend jamais de petit déjeuner. | Er frühstückt nie. | 他从来不吃早饭。 | هو لا يتناول الفطور أبدًا. | Ele nunca toma café da manhã. || huwa lā yatanāwal al-faṭūr abadan.
+s Sometimes we go to the cinema. | Иногда мы ходим в кино. | A veces vamos al cine. | Parfois, nous allons au cinéma. | Manchmal gehen wir ins Kino. | 我们有时候去看电影。 | أحيانًا نذهب إلى السينما. | Às vezes vamos ao cinema. || aḥyānan nadhhab ilā s-sīnamā.
+s She is reading a book now. | Она сейчас читает книгу. | Ella está leyendo un libro ahora. | Elle est en train de lire un livre. | Sie liest gerade ein Buch. | 她正在看书。 | هي تقرأ كتابًا الآن. | Ela está lendo um livro agora. || hiya taqraʾ kitāban al-ān.
+s I can cook, but I can't sing. | Я умею готовить, но не умею петь. | Sé cocinar, pero no sé cantar. | Je sais cuisiner, mais je ne sais pas chanter. | Ich kann kochen, aber ich kann nicht singen. | 我会做饭，但是不会唱歌。 | أستطيع أن أطبخ، لكنني لا أستطيع أن أغني. | Sei cozinhar, mas não sei cantar. || astaṭīʿ an aṭbukh, lākinnanī lā astaṭīʿ an ughannī.
+@ bank a1-no
+@ dialogue a1-routine
+t | A typical day | Обычный день | Un día normal | Une journée normale | Ein ganz normaler Tag | 平常的一天 | يوم عادي | Um dia comum
+r A | Nina | Нина | Nina | Nina | Nina | 妮娜 | نينا | Nina
+r B | Daniel | Даниэль | Daniel | Daniel | Daniel | 丹尼尔 | دانيال | Daniel
+d A What time do you get up? | Во сколько ты встаёшь? | ¿A qué hora te levantas? | Tu te lèves à quelle heure ? | Wann stehst du auf? | 你几点起床？ | في أي ساعة تستيقظ؟ | A que horas você se levanta? || fī ayyi sāʿa tastayqiẓ?
+d B At five. I'm a baker. | В пять. Я пекарь. | A las cinco. Soy panadero. | À cinq heures. Je suis boulanger. | Um fünf. Ich bin Bäcker. | 五点。我是面包师。 | في الخامسة. أنا خباز. | Às cinco. Sou padeiro. || fī l-khāmisa. anā khabbāz.
+d A At five! And when do you go to bed? | В пять! А когда ты ложишься спать? | ¡A las cinco! ¿Y cuándo te acuestas? | À cinq heures ! Et tu te couches quand ? | Um fünf! Und wann gehst du ins Bett? | 五点！那你几点睡觉？ | في الخامسة! ومتى تنام؟ | Às cinco! E quando você vai dormir? || fī l-khāmisa! wa-matā tanām?
+d B Usually at nine. My children go to bed later than I do. | Обычно в девять. Мои дети ложатся позже меня. | Normalmente a las nueve. Mis hijos se acuestan más tarde que yo. | D'habitude à neuf heures. Mes enfants se couchent plus tard que moi. | Meistens um neun. Meine Kinder gehen später ins Bett als ich. | 一般九点。我的孩子睡得比我晚。 | عادةً في التاسعة. أطفالي ينامون بعدي. | Geralmente às nove. Meus filhos vão dormir mais tarde que eu. || ʿādatan fī t-tāsiʿa. aṭfālī yanāmūn baʿdī.
+d A Do you like your work? | Тебе нравится твоя работа? | ¿Te gusta tu trabajo? | Tu aimes ton travail ? | Magst du deine Arbeit? | 你喜欢你的工作吗？ | هل تحب عملك؟ | Você gosta do seu trabalho? || hal tuḥibb ʿamalaka?
+d B Very much. In the morning the whole street smells of bread. | Очень. Утром вся улица пахнет хлебом. | Mucho. Por la mañana toda la calle huele a pan. | Beaucoup. Le matin, toute la rue sent le pain. | Sehr. Am Morgen riecht die ganze Straße nach Brot. | 非常喜欢。早上整条街都是面包的香味。 | كثيرًا. في الصباح تفوح رائحة الخبز في الشارع كله. | Muito. De manhã a rua inteira cheira a pão. || kathīran. fī ṣ-ṣabāḥ tafūḥ rāʾiḥat al-khubz fī sh-shāriʿ kullihi.
+d A And what do you do in the afternoon? | А что ты делаешь днём? | ¿Y qué haces por la tarde? | Et qu'est-ce que tu fais l'après-midi ? | Und was machst du am Nachmittag? | 那你下午做什么？ | وماذا تفعل بعد الظهر؟ | E o que você faz à tarde? || wa-mādhā tafʿal baʿda ẓ-ẓuhr?
+d B I sleep for an hour, and then I play with my children. | Я сплю час, а потом играю с детьми. | Duermo una hora y luego juego con mis hijos. | Je dors une heure, puis je joue avec mes enfants. | Ich schlafe eine Stunde, und dann spiele ich mit meinen Kindern. | 我睡一个小时，然后跟孩子们玩。 | أنام ساعة ثم ألعب مع أطفالي. | Durmo uma hora e depois brinco com meus filhos. || anām sāʿa thumma alʿab maʿa aṭfālī.
+@ story a1-night
+t | The night bus | Ночной автобус | El autobús nocturno | Le bus de nuit | Der Nachtbus | 夜班公交车 | حافلة الليل | O ônibus noturno
+s Leila works when other people sleep. | Лейла работает, когда другие спят. | Leila trabaja cuando los demás duermen. | Leïla travaille quand les autres dorment. | Leila arbeitet, wenn die anderen schlafen. | 别人睡觉的时候，莱拉在工作。 | ليلى تعمل عندما ينام الآخرون. | Leila trabalha quando os outros dormem. || Laylā taʿmal ʿindamā yanām al-ākharūn.
+s She drives a bus at night. | Она водит ночной автобус. | Conduce un autobús por la noche. | Elle conduit un bus la nuit. | Sie fährt nachts einen Bus. | 她晚上开公交车。 | تقود حافلة في الليل. | Ela dirige um ônibus à noite. || taqūd ḥāfila fī l-layl.
+s At ten o'clock she drinks a big cup of tea and goes to work. | В десять часов она пьёт большую чашку чая и идёт на работу. | A las diez toma una taza grande de té y va a trabajar. | À dix heures, elle boit une grande tasse de thé et va au travail. | Um zehn Uhr trinkt sie eine große Tasse Tee und geht zur Arbeit. | 十点，她喝一大杯茶，然后去上班。 | في الساعة العاشرة تشرب كوبًا كبيرًا من الشاي وتذهب إلى العمل. | Às dez horas ela toma uma xícara grande de chá e vai para o trabalho. || fī s-sāʿa l-ʿāshira tashrab kūban kabīran min ash-shāy wa-tadhhab ilā l-ʿamal.
+s At night the streets are quiet. | Ночью улицы тихие. | Por la noche las calles están tranquilas. | La nuit, les rues sont calmes. | In der Nacht sind die Straßen ruhig. | 夜里，街道很安静。 | في الليل تكون الشوارع هادئة. | À noite as ruas são tranquilas. || fī l-layl takūn ash-shawāriʿ hādiʾa.
+s She knows many of the people on the bus. | Она знает многих людей в автобусе. | Conoce a muchas de las personas del autobús. | Elle connaît beaucoup de gens dans le bus. | Sie kennt viele Leute im Bus. | 她认识车上的很多人。 | تعرف كثيرًا من الناس في الحافلة. | Ela conhece muitas das pessoas no ônibus. || taʿrif kathīran min an-nās fī l-ḥāfila.
+s There is a nurse, a musician and an old man who can't sleep. | Там медсестра, музыкант и старик, который не может уснуть. | Hay una enfermera, un músico y un anciano que no puede dormir. | Il y a une infirmière, un musicien et un vieil homme qui ne peut pas dormir. | Da sind eine Krankenschwester, ein Musiker und ein alter Mann, der nicht schlafen kann. | 有一位护士、一位音乐家和一位睡不着的老人。 | هناك ممرضة وموسيقي ورجل عجوز لا يستطيع النوم. | Tem uma enfermeira, um músico e um senhor que não consegue dormir. || hunāka mumarriḍa wa-mūsīqī wa-rajul ʿajūz lā yastaṭīʿ an-nawm.
+s At six in the morning she comes home and has dinner. | В шесть утра она приходит домой и ужинает. | A las seis de la mañana vuelve a casa y cena. | À six heures du matin, elle rentre chez elle et dîne. | Um sechs Uhr morgens kommt sie nach Hause und isst zu Abend. | 早上六点，她回到家，吃晚饭。 | في السادسة صباحًا تعود إلى البيت وتتناول العشاء. | Às seis da manhã ela volta para casa e janta. || fī s-sādisa ṣabāḥan taʿūd ilā l-bayt wa-tatanāwal al-ʿashāʾ.
+s Then the sun rises, and Leila says: "Good night!" | Потом встаёт солнце, и Лейла говорит: «Спокойной ночи!» | Luego sale el sol y Leila dice: «¡Buenas noches!» | Puis le soleil se lève, et Leïla dit : « Bonne nuit ! » | Dann geht die Sonne auf, und Leila sagt: „Gute Nacht!“ | 然后太阳升起来了，莱拉说：“晚安！” | ثم تشرق الشمس وتقول ليلى: «تصبحون على خير!» | Então o sol nasce, e Leila diz: "Boa noite!" || thumma tushriq ash-shams wa-taqūl Laylā: "tuṣbiḥūn ʿalā khayr!"
+q + Leila drives a bus. | Лейла водит автобус. | Leila conduce un autobús. | Leïla conduit un bus. | Leila fährt einen Bus. | 莱拉开公交车。 | ليلى تقود حافلة. | Leila dirige um ônibus. || Laylā taqūd ḥāfila.
+q - At night the streets are loud. | Ночью улицы шумные. | Por la noche las calles son ruidosas. | La nuit, les rues sont bruyantes. | In der Nacht sind die Straßen laut. | 夜里，街道很吵。 | في الليل تكون الشوارع صاخبة. | À noite as ruas são barulhentas. || fī l-layl takūn ash-shawāriʿ ṣākhiba.
+q + She has dinner at six in the morning. | Она ужинает в шесть утра. | Cena a las seis de la mañana. | Elle dîne à six heures du matin. | Sie isst um sechs Uhr morgens zu Abend. | 她早上六点吃晚饭。 | تتناول العشاء في السادسة صباحًا. | Ela janta às seis da manhã. || tatanāwal al-ʿashāʾ fī s-sādisa ṣabāḥan.
+
+== a1u9 | Around town | В городе | Por la ciudad | En ville | In der Stadt | 在城里 | في المدينة | Pela cidade
+goal | I can ask the way and understand directions. | Я умею спросить дорогу и понять ответ. | Sé preguntar el camino y entender las indicaciones. | Je sais demander mon chemin et comprendre les indications. | Ich kann nach dem Weg fragen und die Antwort verstehen. | 我会问路，也听得懂别人指路。 | أستطيع أن أسأل عن الطريق وأفهم الإرشادات. | Sei perguntar o caminho e entender as indicações.
+@ deck a1-town
+t | Places and directions | Места и направления | Lugares y direcciones | Lieux et directions | Orte und Richtungen | 地点与方向 | الأماكن والاتجاهات | Lugares e direções
+w the shop | магазин | la tienda | le magasin | das Geschäft | 商店 | المتجر | a loja || al-matjar
+w the bank | банк | el banco | la banque | die Bank | 银行 | البنك | o banco || al-bank
+w the post office | почта | la oficina de correos | la poste | die Post | 邮局 | مكتب البريد | o correio || maktab al-barīd
+w the school | школа | la escuela | l'école | die Schule | 学校 | المدرسة | a escola || al-madrasa
+w the hospital | больница | el hospital | l'hôpital | das Krankenhaus | 医院 | المستشفى | o hospital || al-mustashfā
+w the park | парк | el parque | le parc | der Park | 公园 | المتنزه | o parque || al-mutanazzah
+w the bus | автобус | el autobús | le bus | der Bus | 公交车 | الحافلة | o ônibus || al-ḥāfila
+w the car | машина | el coche | la voiture | das Auto | 汽车 | السيارة | o carro || as-sayyāra
+w the bridge | мост | el puente | le pont | die Brücke | 桥 | الجسر | a ponte || al-jisr
+w left | налево | a la izquierda | à gauche | links | 左边 | يسارًا | à esquerda || yasāran
+w right | направо | a la derecha | à droite | rechts | 右边 | يمينًا | à direita || yamīnan
+w straight ahead | прямо | todo recto | tout droit | geradeaus | 一直走 | إلى الأمام | em frente || ilā l-amām
+w near | близко | cerca | près | nah | 近 | قريب | perto || qarīb
+w far | далеко | lejos | loin | weit | 远 | بعيد | longe || baʿīd
+s Turn right at the bridge. | У моста поверните направо. | En el puente gire a la derecha. | Tournez à droite au pont. | Biegen Sie an der Brücke rechts ab. | 在桥那儿右转。 | انعطف يمينًا عند الجسر. | Vire à direita na ponte. || inʿaṭif yamīnan ʿinda l-jisr.
+s The bank is opposite the park. | Банк напротив парка. | El banco está enfrente del parque. | La banque est en face du parc. | Die Bank ist gegenüber dem Park. | 银行在公园对面。 | البنك مقابل المتنزه. | O banco fica em frente ao parque. || al-bank muqābil al-mutanazzah.
+s We go to school by bus. | Мы ездим в школу на автобусе. | Vamos a la escuela en autobús. | Nous allons à l'école en bus. | Wir fahren mit dem Bus zur Schule. | 我们坐公交车去学校。 | نذهب إلى المدرسة بالحافلة. | Vamos para a escola de ônibus. || nadhhab ilā l-madrasa bi-l-ḥāfila.
+s Is there a post office near here? | Здесь поблизости есть почта? | ¿Hay una oficina de correos cerca de aquí? | Il y a une poste près d'ici ? | Gibt es hier in der Nähe eine Post? | 这附近有邮局吗？ | هل يوجد مكتب بريد قريب من هنا؟ | Tem um correio aqui perto? || hal yūjad maktab barīd qarīb min hunā?
+s How long does it take on foot? | Сколько идти пешком? | ¿Cuánto se tarda a pie? | Combien de temps faut-il à pied ? | Wie lange dauert es zu Fuß? | 走路要多长时间？ | كم يستغرق ذلك مشيًا؟ | Quanto tempo leva a pé? || kam yastaghriq dhālik mashyan?
+@ dialogue a1-way
+t | Asking the way | Как пройти? | Preguntar el camino | Demander son chemin | Nach dem Weg fragen | 问路 | السؤال عن الطريق | Perguntando o caminho
+r A | Mei | Мэй | Mei | Mei | Mei | 小梅 | مي | Mei
+r B | Woman | Женщина | Mujer | Femme | Frau | 女士 | سيدة | Mulher
+d A Excuse me, how do I get to the museum? | Извините, как пройти к музею? | Perdone, ¿cómo llego al museo? | Excusez-moi, pour aller au musée ? | Entschuldigung, wie komme ich zum Museum? | 请问，去博物馆怎么走？ | المعذرة، كيف أصل إلى المتحف؟ | Com licença, como chego ao museu? || al-maʿdhira, kayfa aṣil ilā l-matḥaf?
+d B Go straight ahead as far as the bridge. | Идите прямо до моста. | Siga todo recto hasta el puente. | Allez tout droit jusqu'au pont. | Gehen Sie geradeaus bis zur Brücke. | 一直走，走到桥那儿。 | اذهبي إلى الأمام حتى الجسر. | Siga em frente até a ponte. || idhhabī ilā l-amām ḥattā l-jisr.
+d A And then? | А потом? | ¿Y después? | Et après ? | Und dann? | 然后呢？ | وبعد ذلك؟ | E depois? || wa-baʿda dhālik?
+d B Then turn left. The museum is next to the big hotel. | Потом поверните налево. Музей рядом с большой гостиницей. | Después gire a la izquierda. El museo está al lado del hotel grande. | Ensuite, tournez à gauche. Le musée est à côté du grand hôtel. | Dann biegen Sie links ab. Das Museum ist neben dem großen Hotel. | 然后左转。博物馆在大酒店旁边。 | ثم انعطفي يسارًا. المتحف بجانب الفندق الكبير. | Depois vire à esquerda. O museu fica ao lado do hotel grande. || thumma nʿaṭifī yasāran. al-matḥaf bi-jānib al-funduq al-kabīr.
+d A Is it far? | Это далеко? | ¿Está lejos? | C'est loin ? | Ist es weit? | 远吗？ | هل هو بعيد؟ | É longe? || hal huwa baʿīd?
+d B No, about ten minutes on foot. | Нет, минут десять пешком. | No, unos diez minutos a pie. | Non, environ dix minutes à pied. | Nein, ungefähr zehn Minuten zu Fuß. | 不远，走路大概十分钟。 | لا، حوالي عشر دقائق مشيًا. | Não, uns dez minutos a pé. || lā, ḥawālay ʿashr daqāʾiq mashyan.
+d A Is the museum open today? | Музей сегодня открыт? | ¿El museo está abierto hoy? | Le musée est ouvert aujourd'hui ? | Hat das Museum heute geöffnet? | 博物馆今天开门吗？ | هل المتحف مفتوح اليوم؟ | O museu está aberto hoje? || hal al-matḥaf maftūḥ al-yawm?
+d B Yes, until six. And today it's free! | Да, до шести. И сегодня вход бесплатный! | Sí, hasta las seis. ¡Y hoy es gratis! | Oui, jusqu'à dix-huit heures. Et aujourd'hui, c'est gratuit ! | Ja, bis sechs. Und heute ist der Eintritt frei! | 开，开到六点。而且今天免费！ | نعم، حتى السادسة. والدخول مجاني اليوم! | Sim, até as seis. E hoje é grátis! || naʿam, ḥattā s-sādisa. wa-d-dukhūl majjānī l-yawm!
+@ story a1-saturday
+t | A Saturday in the city | Суббота в городе | Un sábado en la ciudad | Un samedi en ville | Ein Samstag in der Stadt | 城里的星期六 | يوم سبت في المدينة | Um sábado na cidade
+s It is Saturday, and Mei has a free day. | Сегодня суббота, и у Мэй свободный день. | Es sábado y Mei tiene el día libre. | C'est samedi, et Mei a une journée libre. | Es ist Samstag, und Mei hat einen freien Tag. | 今天是星期六，小梅休息一天。 | اليوم السبت، ومي لديها يوم عطلة. | É sábado, e Mei tem o dia livre. || al-yawm as-sabt, wa-May ladayhā yawm ʿuṭla.
+s First she goes to the market and buys apples. | Сначала она идёт на рынок и покупает яблоки. | Primero va al mercado y compra manzanas. | D'abord, elle va au marché et achète des pommes. | Zuerst geht sie auf den Markt und kauft Äpfel. | 她先去市场买苹果。 | أولًا تذهب إلى السوق وتشتري التفاح. | Primeiro ela vai à feira e compra maçãs. || awwalan tadhhab ilā s-sūq wa-tashtarī t-tuffāḥ.
+s Then she walks through the park to the museum. | Потом она идёт через парк в музей. | Después camina por el parque hasta el museo. | Puis elle traverse le parc à pied jusqu'au musée. | Dann geht sie zu Fuß durch den Park zum Museum. | 然后她穿过公园，走路去博物馆。 | ثم تمشي عبر المتنزه إلى المتحف. | Depois ela atravessa o parque a pé até o museu. || thumma tamshī ʿabra l-mutanazzah ilā l-matḥaf.
+s There are many old pictures and only a few visitors. | Там много старых картин и мало посетителей. | Hay muchos cuadros antiguos y pocos visitantes. | Il y a beaucoup de vieux tableaux et peu de visiteurs. | Dort gibt es viele alte Bilder und nur wenige Besucher. | 那里有很多老画，参观的人很少。 | هناك لوحات قديمة كثيرة وزوار قليلون. | Há muitos quadros antigos e poucos visitantes. || hunāka lawḥāt qadīma kathīra wa-zuwwār qalīlūn.
+s One picture shows a market with red apples. | На одной картине рынок и красные яблоки. | Un cuadro muestra un mercado con manzanas rojas. | Un tableau montre un marché avec des pommes rouges. | Ein Bild zeigt einen Markt mit roten Äpfeln. | 有一幅画上是一个市场，有红红的苹果。 | تُظهر إحدى اللوحات سوقًا فيه تفاح أحمر. | Um quadro mostra uma feira com maçãs vermelhas. || tuẓhir iḥdā l-lawḥāt sūqan fīhi tuffāḥ aḥmar.
+s Mei looks into her bag and laughs. | Мэй смотрит в свою сумку и смеётся. | Mei mira en su bolsa y se ríe. | Mei regarde dans son sac et rit. | Mei schaut in ihre Tasche und lacht. | 小梅看看自己的包，笑了。 | تنظر مي في حقيبتها وتضحك. | Mei olha para dentro da bolsa e ri. || tanẓur May fī ḥaqībatihā wa-taḍḥak.
+s "The market is still the same," she thinks. | «Рынок всё тот же», — думает она. | «El mercado sigue igual», piensa. | « Le marché est toujours le même », pense-t-elle. | „Der Markt ist immer noch derselbe“, denkt sie. | “市场还是老样子。”她想。 | «السوق ما زال كما هو»، تفكر في نفسها. | "A feira continua a mesma", ela pensa. || "as-sūq mā zāla kamā huwa", tufakkir fī nafsihā.
+s In front of the museum she sits in the sun and eats an apple. | Перед музеем она сидит на солнце и ест яблоко. | Delante del museo se sienta al sol y come una manzana. | Devant le musée, elle s'assoit au soleil et mange une pomme. | Vor dem Museum sitzt sie in der Sonne und isst einen Apfel. | 她坐在博物馆前面晒太阳，吃了一个苹果。 | أمام المتحف تجلس في الشمس وتأكل تفاحة. | Na frente do museu ela se senta ao sol e come uma maçã. || amāma l-matḥaf tajlis fī sh-shams wa-taʾkul tuffāḥa.
+q + Mei buys apples at the market. | Мэй покупает яблоки на рынке. | Mei compra manzanas en el mercado. | Mei achète des pommes au marché. | Mei kauft Äpfel auf dem Markt. | 小梅在市场买苹果。 | تشتري مي التفاح من السوق. | Mei compra maçãs na feira. || tashtarī May at-tuffāḥ min as-sūq.
+q - There are many visitors in the museum. | В музее много посетителей. | En el museo hay muchos visitantes. | Il y a beaucoup de visiteurs au musée. | Im Museum gibt es viele Besucher. | 博物馆里参观的人很多。 | هناك زوار كثيرون في المتحف. | Há muitos visitantes no museu. || hunāka zuwwār kathīrūn fī l-matḥaf.
+q - Mei goes to the museum by bus. | Мэй едет в музей на автобусе. | Mei va al museo en autobús. | Mei va au musée en bus. | Mei fährt mit dem Bus zum Museum. | 小梅坐公交车去博物馆。 | تذهب مي إلى المتحف بالحافلة. | Mei vai ao museu de ônibus. || tadhhab May ilā l-matḥaf bi-l-ḥāfila.
+
+== a1u10 | Clothes and colours | Одежда и цвета | Ropa y colores | Vêtements et couleurs | Kleidung und Farben | 衣服与颜色 | الملابس والألوان | Roupas e cores
+goal | I can buy clothes and talk about colours, sizes and prices. | Я умею покупать одежду и говорить о цветах, размерах и ценах. | Sé comprar ropa y hablar de colores, tallas y precios. | Je sais acheter des vêtements et parler de couleurs, de tailles et de prix. | Ich kann Kleidung kaufen und über Farben, Größen und Preise sprechen. | 我会买衣服，也会谈颜色、尺码和价格。 | أستطيع أن أشتري الملابس وأتحدث عن الألوان والمقاسات والأسعار. | Sei comprar roupas e falar de cores, tamanhos e preços.
+@ deck a1-clothes
+t | What are you wearing? | Во что ты одет? | ¿Qué llevas puesto? | Qu'est-ce que tu portes ? | Was trägst du? | 你穿什么？ | ماذا ترتدي؟ | O que você está vestindo?
+w the shirt | рубашка | la camisa | la chemise | das Hemd | 衬衫 | القميص | a camisa || al-qamīṣ
+w the trousers | брюки | los pantalones | le pantalon | die Hose | 裤子 | البنطلون | a calça || al-banṭalūn
+w the dress | платье | el vestido | la robe | das Kleid | 连衣裙 | الفستان | o vestido || al-fustān
+w the jacket | куртка | la chaqueta | la veste | die Jacke | 外套 | السترة | a jaqueta || as-sutra
+w the shoes | туфли | los zapatos | les chaussures | die Schuhe | 鞋子 | الحذاء | os sapatos || al-ḥidhāʾ
+w the hat | шляпа | el sombrero | le chapeau | der Hut | 帽子 | القبعة | o chapéu || al-qubbaʿa
+w red | красный | rojo | rouge | rot | 红色 | أحمر | vermelho || aḥmar
+w blue | синий | azul | bleu | blau | 蓝色 | أزرق | azul || azraq
+w green | зелёный | verde | vert | grün | 绿色 | أخضر | verde || akhḍar
+w yellow | жёлтый | amarillo | jaune | gelb | 黄色 | أصفر | amarelo || aṣfar
+w black | чёрный | negro | noir | schwarz | 黑色 | أسود | preto || aswad
+w white | белый | blanco | blanc | weiß | 白色 | أبيض | branco || abyaḍ
+w cheap | дешёвый | barato | bon marché | billig | 便宜 | رخيص | barato || rakhīṣ
+w expensive | дорогой | caro | cher | teuer | 贵 | غالٍ | caro || ghālin
+w to buy | покупать | comprar | acheter | kaufen | 买 | يشتري | comprar || yashtarī
+s The red dress is very beautiful. | Красное платье очень красивое. | El vestido rojo es muy bonito. | La robe rouge est très belle. | Das rote Kleid ist sehr schön. | 红色的连衣裙很漂亮。 | الفستان الأحمر جميل جدًا. | O vestido vermelho é muito bonito. || al-fustān al-aḥmar jamīl jiddan.
+s These shoes are too small. | Эти туфли слишком маленькие. | Estos zapatos son demasiado pequeños. | Ces chaussures sont trop petites. | Diese Schuhe sind zu klein. | 这双鞋太小了。 | هذا الحذاء صغير جدًا. | Estes sapatos são pequenos demais. || hādhā l-ḥidhāʾ ṣaghīr jiddan.
+s He is wearing a white shirt and black trousers. | На нём белая рубашка и чёрные брюки. | Lleva una camisa blanca y pantalones negros. | Il porte une chemise blanche et un pantalon noir. | Er trägt ein weißes Hemd und eine schwarze Hose. | 他穿着白衬衫和黑裤子。 | يرتدي قميصًا أبيض وبنطلونًا أسود. | Ele está usando uma camisa branca e uma calça preta. || yartadī qamīṣan abyaḍ wa-banṭalūnan aswad.
+s I'm going to buy a new jacket tomorrow. | Завтра я куплю новую куртку. | Mañana voy a comprar una chaqueta nueva. | Demain, je vais acheter une nouvelle veste. | Morgen kaufe ich eine neue Jacke. | 明天我要买一件新外套。 | سأشتري سترة جديدة غدًا. | Amanhã vou comprar uma jaqueta nova. || sa-ashtarī sutra jadīda ghadan.
+s Whose hat is this? | Чья это шляпа? | ¿De quién es este sombrero? | À qui est ce chapeau ? | Wem gehört dieser Hut? | 这是谁的帽子？ | لمن هذه القبعة؟ | De quem é este chapéu? || li-man hādhihi l-qubbaʿa?
+@ dialogue a1-shop
+t | In the clothes shop | В магазине одежды | En la tienda de ropa | Au magasin de vêtements | Im Kleidergeschäft | 在服装店 | في متجر الملابس | Na loja de roupas
+r A | Shop assistant | Продавщица | Dependienta | Vendeuse | Verkäuferin | 店员 | البائعة | Vendedora
+r B | Omar | Омар | Omar | Omar | Omar | 奥马尔 | عمر | Omar
+d A Hello! Can I help you? | Здравствуйте! Вам помочь? | ¡Hola! ¿Puedo ayudarle? | Bonjour ! Je peux vous aider ? | Guten Tag! Kann ich Ihnen helfen? | 您好！需要帮忙吗？ | أهلًا! هل يمكنني مساعدتك؟ | Olá! Posso ajudar? || ahlan! hal yumkinunī musāʿadatuka?
+d B Yes, I'm looking for a jacket for the winter. | Да, я ищу куртку на зиму. | Sí, busco una chaqueta para el invierno. | Oui, je cherche une veste pour l'hiver. | Ja, ich suche eine Jacke für den Winter. | 是的，我想找一件冬天穿的外套。 | نعم، أبحث عن سترة للشتاء. | Sim, estou procurando uma jaqueta para o inverno. || naʿam, abḥath ʿan sutra li-sh-shitāʾ.
+d A What colour would you like? | Какого цвета? | ¿De qué color la quiere? | De quelle couleur ? | Welche Farbe möchten Sie? | 您想要什么颜色？ | أي لون تريد؟ | De que cor você quer? || ayya lawn turīd?
+d B Blue or black. Not too expensive, please. | Синюю или чёрную. И не очень дорогую, пожалуйста. | Azul o negra. No muy cara, por favor. | Bleue ou noire. Pas trop chère, s'il vous plaît. | Blau oder schwarz. Nicht zu teuer, bitte. | 蓝色或者黑色。不要太贵的。 | أزرق أو أسود. وليست غالية جدًا من فضلك. | Azul ou preta. Não muito cara, por favor. || azraq aw aswad. wa-laysat ghāliya jiddan min faḍlik.
+d A This blue one costs sixty euros. Would you like to try it on? | Вот эта синяя стоит шестьдесят евро. Хотите примерить? | Esta azul cuesta sesenta euros. ¿Quiere probársela? | Cette veste bleue coûte soixante euros. Vous voulez l'essayer ? | Diese blaue kostet sechzig Euro. Möchten Sie sie anprobieren? | 这件蓝色的六十欧元。您要试穿吗？ | هذه الزرقاء بستين يورو. هل تريد أن تجربها؟ | Esta azul custa sessenta euros. Quer experimentar? || hādhihi z-zarqāʾ bi-sittīn yūrū. hal turīd an tujarribahā?
+d B Yes, please. Hmm, it's too big. Do you have it in a smaller size? | Да, пожалуйста. Хм, она велика. Есть размер поменьше? | Sí, por favor. Mmm, me queda grande. ¿La tiene en una talla más pequeña? | Oui, merci. Hum, elle est trop grande. Vous l'avez en plus petit ? | Ja, gern. Hm, sie ist zu groß. Haben Sie sie eine Nummer kleiner? | 好的。嗯，太大了。有小一号的吗？ | نعم من فضلك. همم، إنها كبيرة جدًا. هل لديكم مقاس أصغر؟ | Quero, sim. Hum, está grande demais. Tem um tamanho menor? || naʿam min faḍlik. hmm, innahā kabīra jiddan. hal ladaykum maqās aṣghar?
+d A Here you are. This one fits you very well! | Вот, пожалуйста. Эта вам очень идёт! | Aquí tiene. ¡Esta le queda muy bien! | Voilà. Celle-ci vous va très bien ! | Bitte schön. Die steht Ihnen sehr gut! | 给您。这件很合身！ | تفضل. هذه تناسبك جدًا! | Aqui está. Esta ficou ótima em você! || tafaḍḍal. hādhihi tunāsibuka jiddan!
+d B Good, I'll take it. Can I pay by card? | Хорошо, беру. Можно заплатить картой? | Bien, me la llevo. ¿Puedo pagar con tarjeta? | Bien, je la prends. Je peux payer par carte ? | Gut, ich nehme sie. Kann ich mit Karte zahlen? | 好，我要这件。可以刷卡吗？ | حسنًا، سآخذها. هل يمكنني الدفع بالبطاقة؟ | Ótimo, vou levar. Posso pagar com cartão? || ḥasanan, sa-ākhudhuhā. hal yumkinunī d-dafʿ bi-l-biṭāqa?
+@ story a1-jacket
+t | The red jacket | Красная куртка | La chaqueta roja | La veste rouge | Die rote Jacke | 红外套 | السترة الحمراء | A jaqueta vermelha
+s Sofia has a red jacket. | У Софии есть красная куртка. | Sofía tiene una chaqueta roja. | Sofia a une veste rouge. | Sofia hat eine rote Jacke. | 索菲亚有一件红外套。 | صوفيا لديها سترة حمراء. | Sofia tem uma jaqueta vermelha. || Ṣūfiyā ladayhā sutra ḥamrāʾ.
+s The jacket is old, but she loves it. | Куртка старая, но София её любит. | La chaqueta es vieja, pero a ella le encanta. | La veste est vieille, mais elle l'adore. | Die Jacke ist alt, aber sie liebt sie. | 外套很旧，可是她非常喜欢。 | السترة قديمة، لكنها تحبها. | A jaqueta é velha, mas ela adora. || as-sutra qadīma, lākinnahā tuḥibbuhā.
+s "Buy a new one!" says her sister. | «Купи новую!» — говорит её сестра. | «¡Cómprate una nueva!», le dice su hermana. | « Achète-en une nouvelle ! » dit sa sœur. | „Kauf dir eine neue!“, sagt ihre Schwester. | “买件新的吧！”她姐姐说。 | «اشتري سترة جديدة!» تقول أختها. | "Compre uma nova!", diz a irmã dela. || "ishtarī sutra jadīda!" taqūl ukhtuhā.
+s They go to a big shop together. | Они вместе идут в большой магазин. | Van juntas a una tienda grande. | Elles vont ensemble dans un grand magasin. | Sie gehen zusammen in ein großes Geschäft. | 她们一起去了一家大商店。 | تذهبان معًا إلى متجر كبير. | Elas vão juntas a uma loja grande. || tadhhabān maʿan ilā matjar kabīr.
+s Sofia tries on a green jacket, a white one and a yellow one. | София примеряет зелёную куртку, белую и жёлтую. | Sofía se prueba una chaqueta verde, una blanca y una amarilla. | Sofia essaie une veste verte, une blanche et une jaune. | Sofia probiert eine grüne, eine weiße und eine gelbe Jacke an. | 索菲亚试了一件绿的、一件白的和一件黄的。 | تجرب صوفيا سترة خضراء وأخرى بيضاء وأخرى صفراء. | Sofia experimenta uma jaqueta verde, uma branca e uma amarela. || tujarrib Ṣūfiyā sutra khaḍrāʾ wa-ukhrā bayḍāʾ wa-ukhrā ṣafrāʾ.
+s They are all beautiful and all very expensive. | Все они красивые и все очень дорогие. | Todas son bonitas y todas son muy caras. | Elles sont toutes belles et toutes très chères. | Sie sind alle schön und alle sehr teuer. | 都很漂亮，也都很贵。 | كلها جميلة وكلها غالية جدًا. | São todas bonitas e todas muito caras. || kulluhā jamīla wa-kulluhā ghāliya jiddan.
+s At home she puts on the red jacket again. | Дома она снова надевает красную куртку. | En casa vuelve a ponerse la chaqueta roja. | À la maison, elle remet la veste rouge. | Zu Hause zieht sie wieder die rote Jacke an. | 回到家，她又穿上了那件红外套。 | في البيت ترتدي السترة الحمراء مرة أخرى. | Em casa ela veste de novo a jaqueta vermelha. || fī l-bayt tartadī s-sutra l-ḥamrāʾ marratan ukhrā.
+s In the pocket she finds twenty euros! | В кармане она находит двадцать евро! | ¡En el bolsillo encuentra veinte euros! | Dans la poche, elle trouve vingt euros ! | In der Tasche findet sie zwanzig Euro! | 她在口袋里发现了二十欧元！ | في الجيب تجد عشرين يورو! | No bolso ela encontra vinte euros! || fī l-jayb tajid ʿishrīn yūrū!
+q + Sofia's jacket is old. | Куртка Софии старая. | La chaqueta de Sofía es vieja. | La veste de Sofia est vieille. | Sofias Jacke ist alt. | 索菲亚的外套很旧。 | سترة صوفيا قديمة. | A jaqueta da Sofia é velha. || sutrat Ṣūfiyā qadīma.
+q - Sofia buys a green jacket. | София покупает зелёную куртку. | Sofía compra una chaqueta verde. | Sofia achète une veste verte. | Sofia kauft eine grüne Jacke. | 索菲亚买了一件绿外套。 | تشتري صوفيا سترة خضراء. | Sofia compra uma jaqueta verde. || tashtarī Ṣūfiyā sutra khaḍrāʾ.
+q + She finds money in the pocket. | Она находит деньги в кармане. | Encuentra dinero en el bolsillo. | Elle trouve de l'argent dans la poche. | Sie findet Geld in der Tasche. | 她在口袋里发现了钱。 | تجد نقودًا في الجيب. | Ela encontra dinheiro no bolso. || tajid nuqūdan fī l-jayb.

@@ -1,0 +1,130 @@
+m | must :: leave | должен :: уйти | deber :: salir | devoir :: partir | müssen>dürfen :: gehen | 必须 :: 走 | وجب_على wujūb :: الذهاب=adh-dhahāb | dever :: sair
+m | have to :: work | <приходиться/прийтись~n :: работать | tener_que :: trabajar | être_oblig{é|ée|és} :: de travailler | müssen :: arbeiten | 得 :: 工作 | تعيّن_على taʿayyun :: العمل=al-ʿamal | ter_que :: trabalhar
+v | walk :: through the city | ходить/походить :: по городу | caminar :: por la ciudad | marcher :: dans la ville | laufen (zu Fuß gehen) :: durch die Stadt | 走 :: <在城里 | مشى ai mashy :: في المدينة=fī l-madīna | caminhar :: pela cidade
+v | come back :: home | возвращаться/вернуться :: домой | volver :: a casa | rentrer :: à la maison | zurückkommen :: nach Hause | 回|家 | عاد au ʿawda :: إلى البيت=ilā l-bayt | voltar :: para casa
+v | enter :: the room | входить/войти :: в комнату | entrar :: en la habitación | entrer :: dans la chambre | hineingehen :: in das Zimmer | 走进 :: 房间 | دخل au dukhūl :: الغرفة=al-ghurfa | entrar :: no quarto
+v | leave :: the country | покидать/покинуть :: страну | abandonar :: el país | quitter :: le pays | verlassen :: das Land | 离开 :: 这个国家 | غادر :: البلد=al-balad | deixar :: o país
+v | fly :: to Berlin | лететь/полететь :: в Берлин | volar :: a Berlín | voler (en avion) :: vers Berlin | fliegen :: nach Berlin | 飞 :: 柏林 | طار ai ṭayarān :: إلى برلين=ilā barlīn | voar :: para Berlim
+v | drive :: the car | водить/повести :: машину | conducir :: el coche | conduire :: la voiture | fahren (ein Auto) :: das Auto | 开|车 | قاد au qiyāda :: السيارة=as-sayyāra | dirigir :: o carro
+v | get on :: the train | садиться/сесть (в транспорт) :: в поезд | subir :: al tren | monter :: dans le train | einsteigen :: in den Zug | 上 :: 火车 | ركب ia rukūb :: القطار=al-qiṭār | entrar (num transporte) :: no trem
+v | get off :: the train | выходить/выйти (из транспорта) :: из поезда | bajar :: del tren | descendre :: =du train | aussteigen :: aus dem Zug | 下 :: 火车 | نزل ai nuzūl :: من القطار=min al-qiṭār | descer :: do trem
+v | stop :: at the corner | останавливаться/остановиться :: на углу | pararse :: en la esquina | s'arrêter :: au coin de la rue | anhalten :: an der Ecke | 停 :: 在路口 | توقف :: عند الزاوية=ʿinda z-zāwiya | parar :: na esquina
+v | turn :: left | поворачивать/повернуть :: налево | girar :: a la izquierda | tourner :: à gauche | abbiegen :: nach links | 拐 :: <向左 | انعطف :: يسارًا=yasāran | virar :: à esquerda
+v | follow :: the guide | следовать/последовать :: за гидом | seguir :: al guía | suivre :: le guide | folgen :: dem Führer | 跟着 :: 导游 | تبع ia tabaʿ :: المرشد=al-murshid | seguir :: o guia
+v x | get lost :: in the city | теряться/потеряться :: в городе | perderse :: en la ciudad | se perdre :: dans la ville | sich verlaufen :: in der Stadt | 迷|路 :: <在城里 | ضاع ai ḍayāʿ :: في المدينة=fī l-madīna | perder-se :: na cidade
+a P | visit :: the museum | посещать/посетить :: музей | visitar :: el museo | visiter :: le musée | besuchen :: das Museum | 参观 :: 博物馆 | زار au ziyāra :: المتحف=al-matḥaf | visitar :: o museu
+a P | book :: the room | бронировать/забронировать :: номер | reservar :: la habitación | réserver :: la chambre | buchen :: das Zimmer | 预订>订好 :: 房间 | حجز ai ḥajz :: الغرفة=al-ghurfa | reservar :: o quarto
+a P | order :: the pizza | заказывать/заказать :: пиццу | pedir :: la pizza | commander :: la pizza | bestellen :: die Pizza | 点>点好 :: 比萨 | طلب au ṭalab :: البيتزا~f=al-bītzā | pedir :: a pizza
+a P | sell :: the house | продавать/продать :: дом | vender :: la casa | vendre :: la maison | verkaufen :: das Haus | 卖>卖掉 :: 房子 | باع ai bayʿ :: البيت=al-bayt | vender :: a casa
+a P | choose :: the present | выбирать/выбрать :: подарок | elegir :: el regalo | choisir :: le cadeau | aussuchen :: das Geschenk | 选>选好 :: 礼物 | اختار :: الهدية=al-hadiyya | escolher :: o presente
+a P | try on :: the shirt | примерять/примерить :: рубашку | probarse :: la camisa | essayer (un vêtement) :: la chemise | anprobieren :: das Hemd | 试穿 :: 衬衫 | جرّب tajriba :: القميص=al-qamīṣ | experimentar :: a camisa
+a P | check :: the address | проверять/проверить :: адрес | comprobar :: la dirección | vérifier :: l'adresse~f | prüfen :: die Adresse | 检查 :: 地址 | راجع :: العنوان=al-ʿunwān | verificar :: o endereço
+a P | change :: the plan | менять/изменить :: план | cambiar :: el plan | changer :: le plan | ändern :: den Plan | 改变 :: 计划 | غيّر :: الخطة=al-khuṭṭa | mudar :: o plano
+a P | explain :: the rule | объяснять/объяснить :: правило | explicar :: la regla | expliquer :: la règle | erklären :: die Regel | 解释 :: 这条规则 | شرح aa sharḥ :: القاعدة=al-qāʿida | explicar :: a regra
+a P | teach :: the language | преподавать/преподать :: язык | enseñar :: el idioma | enseigner :: la langue | unterrichten :: die Sprache | 教 :: 这门语言 | علّم :: اللغة=al-lugha | ensinar :: a língua
+s | remember :: this day | помнить/вспомнить :: этот день | recordar :: este día | se souvenir :: de ce jour | sich erinnern :: an diesen Tag | 记得 :: 这一天 | تذكر :: هذا اليوم=hādha l-yawm | lembrar :: este dia
+a x | forget :: the password | забывать/забыть :: пароль | olvidar :: la contraseña | oublier :: le mot de passe | vergessen :: das Passwort | 忘记 :: 密码 | نسي ia nisyān :: كلمة السر=kalimat as-sirr | esquecer :: a senha
+a P x | lose :: the ticket | терять/потерять :: билет | perder :: el billete | perdre :: le billet | verlieren :: die Fahrkarte | 弄丢 :: 票 | أضاع :: التذكرة=at-tadhkira | perder :: a passagem
+a P x | break :: the glass | разбивать/разбить :: стакан | romper :: el vaso | casser :: le verre | zerbrechen :: das Glas | 打破>被打破 :: 杯子 | كسر ai kasr :: الكأس~f=al-kaʾs | quebrar :: o copo
+a P | repair :: the car | ремонтировать/отремонтировать :: машину | reparar :: el coche | réparer :: la voiture | reparieren :: das Auto | 修理>修好 :: 车 | أصلح :: السيارة=as-sayyāra | consertar :: o carro
+a P | build :: the bridge | строить/построить :: мост | construir :: el puente | construire :: le pont | bauen :: die Brücke | 建造>建好 :: 这座桥 | بنى ai bināʾ :: الجسر=al-jisr | construir :: a ponte
+a P | paint :: the wall | красить/покрасить :: стену | pintar :: la pared | peindre :: le mur | streichen :: die Wand | 刷>刷好 :: 墙 | دهن au dahn :: الجدار=al-jidār | pintar :: a parede
+a P | draw :: the house | рисовать/нарисовать :: дом | dibujar :: la casa | dessiner :: la maison | zeichnen :: das Haus | 画>画好 :: 房子 | رسم au rasm :: البيت=al-bayt | desenhar :: a casa
+a P | cut :: the bread | резать/нарезать :: хлеб | cortar :: el pan | couper :: le pain | schneiden :: das Brot | 切>切好 :: 面包 | قطع aa qaṭʿ :: الخبز=al-khubz | cortar :: o pão
+a P | clean :: the kitchen | убирать/убрать :: кухню | limpiar :: la cocina | nettoyer :: la cuisine | putzen :: die Küche | 打扫>打扫好 :: 厨房 | نظّف :: المطبخ=al-maṭbakh | limpar :: a cozinha
+a | have a shower | принимать/принять_душ | ducharse | se doucher | sich duschen | 洗|澡 | استحم | tomar_banho
+a | get dressed | одеваться/одеться | vestirse | s'habiller | sich anziehen | 穿|衣服 | لبس ia lubs :: الثياب=ath-thiyāb | vestir-se
+a | wake up | просыпаться/проснуться | despertarse | se réveiller | aufwachen | 醒来 | استيقظ | acordar
+a | rest | отдыхать/отдохнуть | descansar | se reposer | sich ausruhen | 休息 | استراح | descansar
+a | go to bed | ложиться/лечь :: спать | acostarse | se coucher | gehen_ins Bett | 上|床 :: 睡觉 | ذهب aa dhahāb :: إلى السرير=ilā s-sarīr | deitar-se
+a | hurry :: home | спешить/поспешить :: домой | apresurarse :: a volver | se dépêcher :: de rentrer | sich beeilen :: nach Hause zu kommen | 赶 :: 回家 | أسرع :: إلى البيت=ilā l-bayt | apressar-se :: para voltar
+s | stay :: at home | оставаться/остаться :: дома | quedarse :: en casa | rester :: à la maison | bleiben :: zu Hause | 待 :: 在家 | بقي ia baqāʾ :: في البيت=fī l-bayt | ficar :: em casa
+s e | stand :: at the door | стоять/постоять :: у двери | estar_de pie :: en la puerta | se tenir :: devant la porte | stehen :: an der Tür | 站 :: 在门口 | وقف ai wuqūf :: عند الباب=ʿinda l-bāb | ficar_de pé :: na porta
+s e | lie :: on the sofa | лежать/полежать :: на диване | estar_tumbad{o|a|os} :: en el sofá | être_allongé{|e|s} :: sur le canapé | liegen :: auf dem Sofa | 躺 :: 在沙发上 | استلقى :: على الأريكة=ʿalā l-arīka | estar_deitad{o|a|os} :: no sofá
+a | smile :: at the child | улыбаться/улыбнуться :: ребёнку | sonreír :: al niño | sourire :: à l'enfant | zulächeln :: dem Kind | 微笑 :: <对孩子 | ابتسم :: للطفل=li-ṭ-ṭifl | sorrir :: para a criança
+a | laugh :: at the joke | смеяться/посмеяться :: над шуткой | reírse :: del chiste | rire :: =de la blague | lachen :: über den Witz | 笑 :: <对着孩子 | ضحك ia ḍaḥik :: على النكتة=ʿalā n-nukta | rir :: da piada
+a | cry :: at the cinema | плакать/заплакать :: в кино | llorar :: en el cine | pleurer :: au cinéma | weinen :: im Kino | 哭 :: <在电影院 | بكى ai bukāʾ :: في السينما=fī s-sīnimā | chorar :: no cinema
+s | hope :: for a miracle | надеяться/понадеяться :: на чудо | esperar (algo bueno) :: un milagro | espérer :: un miracle | hoffen :: auf ein Wunder | 希望 :: 有奇迹 | أمل au amal :: في معجزة=fī muʿjiza | ter_esperança :: num milagre
+s | believe :: this story | верить/поверить :: этой истории | creer :: esta historia | croire :: cette histoire | glauben :: diese Geschichte | 相信 :: 这个故事 | صدّق :: هذه القصة=hādhihi l-qiṣṣa | acreditar :: nesta história
+s | hate :: the cold | ненавидеть/возненавидеть :: холод | odiar :: el frío | détester :: le froid | hassen :: die Kälte | 讨厌 :: 寒冷的天气 | كره ia kurh :: البرد=al-bard | odiar :: o frio
+s | prefer :: the train | предпочитать/предпочесть :: поезд | preferir :: el tren | préférer :: le train | bevorzugen :: den Zug | 更喜欢 :: 火车 | فضّل :: القطار=al-qiṭār | preferir :: o trem
+s | be afraid :: of the dog | бояться :: собаки | tener_miedo :: al perro | avoir_peur :: du chien | haben_Angst~f :: vor dem Hund | 怕 :: 狗 | خاف khawf :: من الكلب=min al-kalb | ter_medo :: do cachorro
+s | be hungry | <хотеться/захотеться~n :: есть | tener_hambre | avoir_faim | haben_Hunger~m | 饿 | جاع au jūʿ | estar_com fome
+s | be called :: Max | <<звать~p :: Макс | llamarse :: Max | s'appeler :: Max | heißen :: Max~x | 叫 :: 马克斯 | كان kawn (اسمه) :: ^{اسمي|اسمك|اسمه|اسمها|اسمنا|اسمكم|اسمهم}={ismī|ismuk|ismuh|ismuhā|ismunā|ismukum|ismuhum}^ماكس=māks | chamar-se :: Max
+s | belong :: to the family | принадлежать :: семье | pertenecer :: a la familia | appartenir :: à la famille | gehören :: der Familie | 属于 :: 这个家 | انتمى :: إلى العائلة=ilā l-ʿāʾila | pertencer :: à família
+s | look (tired) :: tired | выглядеть :: {усталым|усталой|усталыми} | parecer :: {cansado|cansada|cansados} | avoir_l'air :: {fatigué|fatiguée|fatigués} | aussehen :: müde | 显得 :: 很累 | بدا au budūw :: {متعبًا|متعبة|متعبين}={mutʿaban|mutʿaba|mutʿabīn} | parecer :: {cansado|cansada|cansados}
+w | snow | идти/пойти :: снег | nevar | neiger | schneien | 下|雪 | أثلج | nevar
+a | invite :: the neighbours | приглашать/пригласить :: соседей | invitar :: a los vecinos | inviter :: les voisins | einladen :: die Nachbarn | 邀请 :: 邻居 | دعا au daʿwa :: الجيران=al-jīrān | convidar :: os vizinhos
+a | celebrate :: the birthday | праздновать/отпраздновать :: день рождения | celebrar :: el cumpleaños | fêter :: l'anniversaire | feiern :: den Geburtstag | 庆祝 :: 生日 | احتفل :: بعيد الميلاد=bi-ʿīd al-mīlād | comemorar :: o aniversário
+a | make friends :: with the neighbours | дружить/подружиться :: с соседями | hacerse_amigo :: de los vecinos | se lier_d'amitié :: avec les voisins | sich anfreunden :: mit den Nachbarn | 交|朋友 :: <跟邻居 | صادق :: الجيران=al-jīrān | fazer_amizade :: com os vizinhos
+a | get married | вступать/вступить_в брак | casarse | se marier | heiraten | 结|婚 | تزوج | casar-se
+a | play (music) :: the guitar | играть/сыграть :: на гитаре | tocar :: la guitarra | jouer (d'un instrument) :: =de la guitare | spielen (ein Instrument) :: Gitarre~f | 弹 :: 吉他 | عزف ai ʿazf :: على الغيتار=ʿalā l-ghītār | tocar :: violão
+a | travel around :: the world | путешествовать :: по миру | viajar (por) :: por el mundo | parcourir :: le monde | reisen :: durch die Welt | 旅行 :: <在世界各地 | تجول :: في العالم=fī l-ʿālam | percorrer :: o mundo
+a P | photograph :: the bridge | фотографировать/сфотографировать :: мост | fotografiar :: el puente | photographier :: le pont | fotografieren :: die Brücke | 拍>拍好 :: 桥 | صوّر :: الجسر=al-jisr | fotografar :: a ponte
+a | practise :: every word | упражняться/поупражняться :: в чтении | practicar :: cada palabra | s'exercer :: à lire | üben :: jedes Wort | 练习 :: 每个词 | تدرّب :: على القراءة=ʿalā l-qirāʾa | praticar :: cada palavra
+a P | translate :: the text | переводить/перевести :: текст | traducir :: el texto | traduire :: le texte | übersetzen :: den Text | 翻译>翻译好 :: 这篇文章 | ترجم tarjama :: النص=an-naṣṣ | traduzir :: o texto
+a P | correct :: the mistake | исправлять/исправить :: ошибку | corregir :: el error | corriger :: l'erreur~f | korrigieren :: den Fehler | 改正 :: 错误 | صحّح :: الخطأ=al-khaṭaʾ | corrigir :: o erro
+a P | count :: the money | считать/посчитать :: деньги | contar :: el dinero | compter :: l'argent | zählen :: das Geld | 数>数好 :: 钱 | عدّ au ʿadd :: المال=al-māl | contar :: o dinheiro
+a P | save (money) :: the money | копить/накопить :: деньги | ahorrar :: el dinero | économiser :: l'argent | sparen :: das Geld | 存 :: 钱 | ادّخر :: المال=al-māl | economizar :: o dinheiro
+a | spend :: money | тратить/потратить :: деньги | gastar :: dinero | dépenser :: de l'argent | ausgeben :: Geld~n | 花 :: 钱 | أنفق :: المال=al-māl | gastar :: dinheiro
+a P | borrow :: the book | одалживать/одолжить :: книгу | tomar_prestado :: el libro | emprunter :: le livre | ausleihen :: das Buch | 借>借到 :: 书 | استعار :: الكتاب=al-kitāb | pegar_emprestado :: o livro
+a P | give back :: the book | возвращать/вернуть :: книгу | devolver :: el libro | rendre :: le livre | zurückgeben :: das Buch | 还 :: 书 | أعاد :: الكتاب=al-kitāb | devolver :: o livro
+a | exchange :: money | обменивать/обменять :: деньги | cambiar (dinero) :: dinero | échanger :: de l'argent | wechseln :: Geld~n | 换 :: 钱 | صرف ai ṣarf :: النقود=an-nuqūd | trocar :: dinheiro
+a P | receive :: the letter | получать/получить :: письмо | recibir :: la carta | recevoir :: la lettre | bekommen :: den Brief | 收到 :: 信 | تلقى talaqqī :: الرسالة=ar-risāla | receber :: a carta
+a | make :: a cake | делать/сделать :: торт | hacer :: un pastel | faire :: un gâteau | machen :: einen Kuchen | 做 (制作) :: 蛋糕 | صنع aa ṣunʿ :: كعكة=kaʿka | fazer :: um bolo
+a P | turn on :: the light | включать/включить :: свет | encender :: la luz | allumer :: la lumière | anmachen :: das Licht | 开 :: 灯 | شغّل :: الضوء=aḍ-ḍawʾ | acender :: a luz
+a P | turn off :: the light | выключать/выключить :: свет | apagar :: la luz | éteindre :: la lumière | ausmachen :: das Licht | 关掉 :: 灯 | أطفأ :: الضوء=aḍ-ḍawʾ | apagar :: a luz
+a | throw :: the ball | бросать/бросить :: мяч | lanzar :: la pelota | lancer :: la balle | werfen :: den Ball | 扔 :: 球 | رمى ai ramy :: الكرة=al-kura | jogar (atirar) :: a bola
+a | catch :: the ball | ловить/поймать :: мяч | atrapar :: la pelota | attraper :: la balle | fangen :: den Ball | 接 :: 球 | أمسك :: الكرة=al-kura | pegar (agarrar) :: a bola
+a | jump :: into the water | прыгать/прыгнуть :: в воду | saltar :: al agua | sauter :: dans l'eau | springen :: ins Wasser | 跳 :: 进水里 | قفز ai qafz :: في الماء=fī l-māʾ | pular :: na água
+v x | fall :: down the stairs | падать/упасть :: с лестницы | caerse :: por la escalera | tomber :: dans l'escalier | fallen :: von der Treppe | 摔 :: 下楼梯 | سقط au suqūṭ :: من السلم=min as-sullam | cair :: da escada
+a P | carry :: the suitcase | нести/понести :: чемодан | cargar :: la maleta | porter (un objet) :: la valise | tragen (einen Gegenstand) :: den Koffer | 提 :: 箱子 | حمل ai ḥaml :: الحقيبة=al-ḥaqība | carregar :: a mala
+a | push :: the door | толкать/толкнуть :: дверь | empujar :: la puerta | pousser :: la porte | drücken :: gegen die Tür | 推 :: 门 | دفع aa dafʿ :: الباب=al-bāb | empurrar :: a porta
+a | pull :: the rope | тянуть/потянуть :: верёвку | tirar :: de la cuerda | tirer :: la corde | ziehen :: an dem Seil | 拉 :: 绳子 | سحب aa saḥb :: الحبل=al-ḥabl | puxar :: a corda
+a | feed :: the cat | кормить/покормить :: кошку | dar_de comer :: al gato | nourrir :: le chat | füttern :: die Katze | 喂 :: 猫 | أطعم :: القطة=al-qiṭṭa | alimentar :: o gato
+a P | plant :: the tree | сажать/посадить :: дерево | plantar :: el árbol | planter :: l'arbre | pflanzen :: den Baum | 种>种好 :: 树 | زرع aa zarʿ :: الشجرة=ash-shajara | plantar :: a árvore
+s | hurt (ache) :: ^{my|your|his|her|our|your|their} head^ | <<болеть/заболеть :: голова | <doler :: la cabeza | avoir_mal :: à la tête | <wehtun :: der Kopf | 头|疼 | <آلم :: {رأسي|رأسك|رأسه|رأسها|رأسنا|رأسكم|رأسهم}={raʾsī|raʾsuk|raʾsuh|raʾsuhā|raʾsunā|raʾsukum|raʾsuhum} | ter_dor :: de cabeça
+a | smoke | курить/закурить | fumar | fumer | rauchen | 抽|烟 | دخّن | fumar
+a P | take (medicine) :: the medicine | принимать/принять :: лекарство | tomar (un medicamento) :: la medicina | prendre (un médicament) :: le médicament | einnehmen :: das Medikament | 吃 (药) :: 药 | تناول :: الدواء=ad-dawāʾ | tomar :: o remédio
+a | camp :: by the lake | жить_в палатке :: у озера | acampar :: junto al lago | camper :: au bord du lac | zelten :: am See | 露营 :: <在湖边 | خيّم :: عند البحيرة=ʿinda l-buḥayra | acampar :: perto do lago
+a P | pack :: the suitcase | собирать/собрать :: чемодан | preparar :: la maleta | préparer :: la valise | packen :: den Koffer | 收拾>收拾好 :: 行李 | حزم ai ḥazm :: الحقيبة=al-ḥaqība | arrumar :: a mala
+a | happen :: ^this^ | происходить/произойти :: ^это~n^ | ocurrir :: ^esto^ | arriver (se passer) :: ^cela^ | geschehen :: ^das^ | 发生 :: ^这件事^ | حدث au ḥudūth :: ^هذا=hādhā^ | acontecer :: ^isto^
+s | mean :: ^this^ a lot | значить :: ^это~n^ много | significar :: ^esto^ mucho | signifier :: ^cela^ beaucoup | bedeuten :: ^das^ viel | 意味着 :: ^这^很多 | عنى ai ʿināya :: ^هذا=hādhā^الكثير=al-kathīr | significar :: ^isto^ muito
+a | try :: to help | пытаться/попытаться :: помочь | intentar :: ayudar | essayer (de) :: d'aider | versuchen :: zu helfen | 试着 :: 帮忙 | حاول :: المساعدة=al-musāʿada | tentar :: ajudar
+a P | taste :: the soup | пробовать/попробовать (на вкус) :: суп | probar :: la sopa | goûter :: la soupe | probieren :: die Suppe | 尝 :: 汤 | تذوق :: الحساء=al-ḥasāʾ | provar :: a sopa
+s | smell :: the flowers | чувствовать/почувствовать :: запах | oler :: las flores | sentir :: les fleurs | riechen :: an den Blumen | 闻到 :: 花香 | شمّ ia shamm :: الزهور=az-zuhūr | cheirar :: as flores
+a | touch :: the wall | трогать/тронуть :: стену | tocar (con la mano) :: la pared | toucher :: le mur | anfassen :: die Wand | 摸 :: 墙 | لمس ai lams :: الجدار=al-jidār | tocar (com a mão) :: na parede
+s | feel :: good | чувствовать/почувствовать_себя :: хорошо | sentirse :: bien | se sentir :: bien | sich fühlen :: gut | 感到 :: 很舒服 | شعر au shuʿūr :: بالراحة=bi-r-rāḥa | sentir-se :: bem
+a | go shopping | ходить/сходить :: за покупками | ir_de compras | faire_les courses | gehen_einkaufen | 去 :: 买东西 | تسوّق | fazer_compras
+a | begin (by itself) :: ^the film^ | начинаться/начаться :: ^фильм^ | empezar (algo) :: ^la película~f^ | commencer (tout seul) :: ^le film^ | anfangen :: ^der Film^ | 开始 (自己) :: ^电影^ | بدأ aa badʾ :: ^الفيلم=al-fīlm^ | começar (sozinho) :: ^o filme^
+a | lend :: the money to the neighbour | одалживать/одолжить :: деньги соседу | prestar :: +le el dinero al vecino | prêter :: l'argent au voisin | leihen (jemandem) :: dem Nachbarn das Geld | 借 (给别人) :: <把钱~给邻居 | أعار :: المال للجار=al-māl li-l-jār | emprestar :: o dinheiro ao vizinho
+a x | become :: {a teacher|a teacher|teachers} | становиться/стать :: {учителем|учительницей|учителями} | hacerse :: {profesor|profesora|profesores} | devenir :: {professeur|professeure|professeurs} | werden :: {Lehrer~m|Lehrerin~f|Lehrer~p} | 成为 :: 老师 | أصبح :: {معلّمًا|معلّمةً|معلّمين}={muʿalliman|muʿallimatan|muʿallimīn} | tornar-se :: {professor|professora|professores}
+a x | fall asleep | засыпать/заснуть | dormirse | s'endormir | einschlafen | 睡着 | غفا au ghafw | adormecer
+a P | tidy up :: the room | убирать/убрать (комнату) :: комнату | ordenar :: la habitación | ranger :: la chambre | aufräumen :: das Zimmer | 收拾>收拾好 :: 房间 | رتّب :: الغرفة=al-ghurfa | arrumar :: o quarto
+a | lay (the table) :: the table | накрывать/накрыть :: на стол | poner (la mesa) :: la mesa | mettre (la table) :: la table | decken :: den Tisch | 摆 :: 餐具 | جهّز :: المائدة=al-māʾida | pôr (a mesa) :: a mesa
+a | brush :: {my|your|his|her|our|your|their} teeth | чистить/почистить :: зубы | cepillarse :: los dientes | se brosser :: les dents | sich³ putzen :: die Zähne | 刷|牙 | غسل ai ghasl (الأسنان) :: {أسناني|أسنانك|أسنانه|أسنانها|أسناننا|أسنانكم|أسنانهم}={asnānī|asnānak|asnānah|asnānahā|asnānanā|asnānakum|asnānahum} | escovar :: os dentes
+a | shave | бриться/побриться | afeitarse | se raser | sich rasieren | 刮|胡子 | حلق ai ḥalq | barbear-se
+a | call back :: the customer | перезванивать/перезвонить :: клиенту | devolver_la llamada :: +le al cliente | rappeler :: le client | zurückrufen :: den Kunden | 回|电话 :: <给客户 | عاود :: الاتصال بالعميل=al-ittiṣāl bi-l-ʿamīl | ligar_de volta :: para o cliente
+a P | guess :: the word | угадывать/угадать :: слово | adivinar :: la palabra | deviner :: le mot | erraten :: das Wort | 猜>猜出来 :: 这个词 | خمّن :: الكلمة=al-kalima | adivinhar :: a palavra
+s | be interested :: in history | интересоваться/заинтересоваться :: историей | interesarse :: por la historia | s'intéresser :: à l'histoire | sich interessieren :: für Geschichte | 感兴趣 :: <对历史 | اهتمّ :: بالتاريخ=bi-t-tārīkh | interessar-se :: por história
+a | disturb :: the neighbours | мешать/помешать :: соседям | molestar :: a los vecinos | déranger :: les voisins | stören :: die Nachbarn | 打扰 :: 邻居 | أزعج :: الجيران=al-jīrān | incomodar :: os vizinhos
+s | last :: ^the film^ two hours | длиться/продлиться :: ^фильм^ два часа | durar :: ^la película~f^ dos horas | durer :: ^le film^ deux heures | dauern :: ^der Film^ zwei Stunden | 持续 :: ^电影^两个小时 | استغرق :: ^الفيلم=al-fīlm^ساعتين=sāʿatayn | durar :: ^o filme^ duas horas
+a P | lock :: the door | запирать/запереть :: дверь | cerrar_con llave :: la puerta | fermer_à clé :: la porte | abschließen :: die Tür | 锁>锁好 :: 门 | أقفل :: الباب=al-bāb | trancar :: a porta
+v | ride (a bike) :: a bike | кататься/покататься :: на велосипеде | montar :: en bici | faire (du vélo) :: du vélo | Rad fahren | 骑 :: 自行车 | ركب ia rukūb (دراجة) :: الدراجة=ad-darrāja | pedalar :: no parque
+a | water :: the plants | поливать/полить :: растения | regar :: las plantas | arroser :: les plantes | gießen :: die Pflanzen | 浇|水 :: <给植物 | سقى ai saqy :: النباتات=an-nabātāt | regar :: as plantas
+v | land :: ^the plane^ | приземляться/приземлиться :: ^самолёт^ | aterrizar :: ^el avión^ | atterrir :: ^l'avion~m^ | landen :: ^das Flugzeug^ | 降落 :: ^飞机^ | هبط ai hubūṭ :: ^الطائرة=aṭ-ṭāʾira^ | aterrissar :: ^o avião^
+v | take off :: ^the plane^ | взлетать/взлететь :: ^самолёт^ | despegar :: ^el avión^ | décoller :: ^l'avion~m^ | abheben :: ^das Flugzeug^ | 起飞 :: ^飞机^ | أقلع (طار) :: ^الطائرة=aṭ-ṭāʾira^ | decolar :: ^o avião^
+v | depart :: ^the train^ from the station | отправляться/отправиться :: ^поезд^ от станции | partir :: ^el tren^ de la estación | partir (en voyage) :: ^le train^ =de la gare | abfahren :: ^der Zug^ vom Bahnhof | 开走 :: ^火车^<从车站 | انطلق :: ^القطار=al-qiṭār^من المحطة=min al-maḥaṭṭa | partir :: ^o trem^ da estação
+s | work (function) :: ^the lift^ | работать (действовать) :: ^лифт^ | funcionar :: ^el ascensor^ | fonctionner :: ^l'ascenseur~m^ | funktionieren :: ^der Aufzug^ | 运行 :: ^电梯^ | اشتغل :: ^المصعد=al-miṣʿad^ | funcionar :: ^o elevador^
+a | hold :: the umbrella | держать/подержать :: зонт | sostener :: el paraguas | tenir :: le parapluie | halten (in der Hand) :: den Schirm | 拿 (在手里) :: 着伞 | أمسك :: بالمظلة=bi-l-miẓalla | segurar :: o guarda-chuva
+a | point :: at the map | показывать/показать_пальцем :: на карту | señalar :: el mapa | montrer_du doigt :: la carte | zeigen (mit dem Finger) :: auf die Karte | 指 :: 着地图 | أشار :: إلى الخريطة=ilā l-kharīṭa | apontar :: para o mapa
+a | nod | кивать/кивнуть | asentir | hocher_la tête | nicken | 点|头 | أومأ | assentir
+a | let go :: of the rope | отпускать/отпустить :: верёвку | soltar :: la cuerda | lâcher :: la corde | loslassen :: das Seil | 放开 :: 绳子 | أفلت :: الحبل=al-ḥabl | soltar :: a corda
+a | get changed | переодеваться/переодеться | cambiarse | se changer | sich umziehen | 换|衣服 | بدّل :: {ملابسي|ملابسك|ملابسه|ملابسها|ملابسنا|ملابسكم|ملابسهم}={malābisī|malābisak|malābisah|malābisahā|malābisanā|malābisakum|malābisahum} | trocar-se
+a | take off (clothes) :: the coat | снимать/снять (одежду) :: пальто | quitarse :: el abrigo | enlever :: le manteau | ausziehen :: den Mantel | 脱 :: 大衣 | خلع aa khalʿ :: المعطف=al-miʿṭaf | tirar (a roupa) :: o casaco
+a | wake :: the child | будить/разбудить :: ребёнка | despertar :: al niño | réveiller :: l'enfant | wecken :: das Kind | 叫醒 :: 孩子 | أيقظ :: الطفل=aṭ-ṭifl | acordar (alguém) :: a criança
+s e | sit :: on the bench | сидеть/посидеть :: на скамейке | estar_sentad{o|a|os} :: en el banco | être_assis{|e|} :: sur le banc | sitzen :: auf der Bank | 坐 (着) :: 在长椅上 | جلس ai julūs (على شيء) :: على المقعد=ʿalā l-maqʿad | estar_sentad{o|a|os} :: no banco
+v | rise :: ^the sun^ | всходить/взойти :: ^солнце^ | salir (el sol) :: ^el sol^ | se lever (le soleil) :: ^le soleil^ | aufgehen :: ^die Sonne^ | 升起 :: ^太阳^ | أشرق :: ^الشمس~f=ash-shams^ | nascer (o sol) :: ^o sol^
+a P | press :: the button | нажимать/нажать (кнопку) :: кнопку | apretar :: el botón | presser :: le bouton | drücken :: den Knopf | 按 :: 按钮 | ضغط aa ḍaghṭ :: الزر=az-zirr | apertar :: o botão
+a P | iron :: the shirt | гладить/погладить :: рубашку | planchar :: la camisa | repasser :: la chemise | bügeln :: das Hemd | 熨>熨好 :: 衬衫 | كوى ai kayy :: القميص=al-qamīṣ | passar (a ferro) :: a camisa
+a P | sweep :: the floor | подметать/подмести :: пол | barrer :: el suelo | balayer :: le sol | fegen :: den Boden | 扫>扫干净 :: 地 | كنس au kans :: الأرض~f=al-arḍ | varrer :: o chão
