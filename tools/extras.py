@@ -62,7 +62,7 @@ def read(B):
         G = grammar[l] = []; g = None; ids = set()
         for x in lines(f'grammar/{l}.txt'):
             if x.startswith('== '):
-                h, r = head(x[3:]); i, lv = h.split(); where = f'grammar/{l} {i}'; g = {'id': i, 'lv': lv, 't': eight(r, where), 'r': None, 'b': [], 'tb': [], 'no': [], 'g': [], 'q': [], 'x': [], 'own': ''}; G.append(g)
+                h, r = head(x[3:]); i, lv = h.split(); where = f'grammar/{l} {i}'; T8 = eight(r, where); g = {'id': i, 'lv': lv, 't': T8, 'r': None, 'b': [], 'tb': [], 'no': [], 'g': [], 'q': [], 'x': [], 'own': T8[CORE.index(l)]}; G.append(g)
                 if i in ids: bad(where, 'twice')
                 ids.add(i); continue
             k, _, r = x.partition(' ')
