@@ -297,7 +297,7 @@ w the expression | выражение | la expresión | l'expression | der Ausdr
 w the loanword | заимствованное слово | el préstamo lingüístico | l'emprunt linguistique | das Lehnwort | 外来词 | الكلمة الدخيلة | o estrangeirismo
 w the heritage | наследие | el patrimonio | le patrimoine | das Erbe | 遗产 | التراث | o patrimônio
 w the homeland | родина | la patria | la patrie | die Heimat | 故乡 | الوطن | a terra natal
-w the belonging | принадлежность | la pertenencia | l'appartenance | die Zugehörigkeit | 归属感 | الانتماء | o pertencimento
+w belonging | принадлежность | la pertenencia | l'appartenance | die Zugehörigkeit | 归属感 | الانتماء | o pertencimento
 w bilingual | двуязычный | bilingüe | bilingue | zweisprachig | 双语 | ثنائي اللغة | bilíngue
 w fluent | беглый | fluido | courant | fließend | 流利 | طليق | fluente
 w to translate | переводить | traducir | traduire | übersetzen | 翻译 | يترجم | traduzir
