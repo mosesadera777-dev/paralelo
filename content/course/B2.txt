@@ -331,7 +331,7 @@ w the victim | жертва | la víctima | la victime | das Opfer | 受害者 |
 w the witness | свидетель | el testigo | le témoin | der Zeuge | 证人 | الشاهد | a testemunha
 w the fine | штраф | la multa | l'amende | das Bußgeld | 罚款 | الغرامة | a multa
 w the prison | тюрьма | la cárcel | la prison | das Gefängnis | 监狱 | السجن | a prisão
-w the right | право | el derecho | le droit | das Recht | 权利 | الحق | o direito
+w human rights | права человека | los derechos humanos | les droits de l'homme | die Menschenrechte | 人权 | حقوق الإنسان | os direitos humanos
 w the duty | обязанность | el deber | le devoir | die Pflicht | 义务 | الواجب | o dever
 w the decision | решение | la decisión | la décision | die Entscheidung | 决定 | القرار | a decisão
 w guilty | виновный | culpable | coupable | schuldig | 有罪 | مذنب | culpado
