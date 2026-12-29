@@ -237,7 +237,7 @@ T  | *wo?* | *wohin?*
 - das Haus | *im* Haus | *ins* Haus
 - der Tisch | *auf dem* Tisch | *auf den* Tisch
 ! Ich gehe im Park (Ziel) > Ich gehe in den Park
-? [in|an|auf|über|unter|vor|hinter|neben|zwischen&PREP DET NOUN]
+? [in|an|auf|unter|vor|hinter|neben|zwischen&PREP DET NOUN&!Namen|Reihe|Woche|Monat|Jahr|Tag|Samstag|Sonntag|Montag|Dienstag|Mittwoch|Donnerstag|Freitag|Morgen|Abend|Frühling|Sommer|Herbst|Winter|Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember|Stunde|Minuten|Jahren|Tagen|Wochen]
 g in|auf|an|unter
 == weil A2 | weil, dass: the verb goes to the end | weil, dass: глагол в конец | weil, dass: el verbo al final | weil, dass : le verbe à la fin | Weil, dass: das Verb am Ende | weil、dass：动词到句末 | weil, dass: الفعل في الآخر | weil, dass: o verbo no fim
 r After *weil* (because), *dass* (that), *ob* (whether) the verb waits for the end: *Ich bleibe hier, weil ich müde bin*. | После *weil* (потому что), *dass* (что), *ob* (ли) глагол уходит в самый конец: *Ich bleibe hier, weil ich müde bin*. | Tras *weil* (porque), *dass* (que), *ob* (si) el verbo va al final: *Ich bleibe hier, weil ich müde bin*. | Après *weil* (parce que), *dass* (que), *ob* (si), le verbe va à la fin : *Ich bleibe hier, weil ich müde bin*. | - | *weil*（因为）、*dass*（引导宾语从句）、*ob*（是否）后，动词放到最后：*Ich bleibe hier, weil ich müde bin*。 | بعد *weil* (لأن) و*dass* (أن) و*ob* (هل) ينتقل الفعل إلى الآخر: *Ich bleibe hier, weil ich müde bin*. | Depois de *weil* (porque), *dass* (que), *ob* (se), o verbo vai para o fim: *Ich bleibe hier, weil ich müde bin*.
@@ -298,8 +298,8 @@ T  | *der, die, das* | *ein, eine*
 - {whom} | den gut*en* Wein | einen gut*en* Wein
 - {pl} | die gut*en* Bücher | gut*e* Bücher
 ! ein gute Buch > ein gutes Buch
-? [DET&Case=Nom ADJ NOUN]
-? [DET&Case=Acc ADJ NOUN]
+? [DET&Case=Nom ADJ&!bisschen|paar NOUN]
+? [DET&Case=Acc ADJ&!bisschen|paar NOUN]
 ? [^&ADJ&*e|*er|*es|*en NOUN]
 g gute|guter|gutes|guten
 g neue|neuer|neues|neuen
@@ -414,7 +414,7 @@ g werde|wirst|wird|werden
 r Many verbs own a preposition; learn them together: *warten auf, denken an, sich freuen auf, sprechen über, sich interessieren für*. | У многих глаголов свой предлог, учите их вместе: *warten auf, denken an, sich freuen auf, sprechen über, sich interessieren für*. | Muchos verbos tienen su preposición; apréndelos juntos: *warten auf, denken an, sich freuen auf, sprechen über, sich interessieren für*. | Beaucoup de verbes ont leur préposition ; apprends-les ensemble : *warten auf, denken an, sich freuen auf, sprechen über, sich interessieren für*. | - | 许多动词有固定介词，要一起记：*warten auf, denken an, sich freuen auf, sprechen über, sich interessieren für*。 | لأفعال كثيرة حرف جر ثابت، احفظهما معًا: *warten auf, denken an, sich freuen auf, sprechen über, sich interessieren für*. | Muitos verbos têm a sua preposição; aprenda-os juntos: *warten auf, denken an, sich freuen auf, sprechen über, sich interessieren für*.
 b For things say *da-* and *wo-*: *Ich warte darauf. Worauf wartest du?* For people keep the two words: *Ich warte auf ihn. Auf wen wartest du?* | О вещах — *da-* и *wo-*: *Ich warte darauf. Worauf wartest du?* О людях — два слова: *Ich warte auf ihn. Auf wen wartest du?* | Para cosas, *da-* y *wo-*: *Ich warte darauf. Worauf wartest du?* Para personas, dos palabras: *Ich warte auf ihn. Auf wen wartest du?* | Pour les choses, *da-* et *wo-* : *Ich warte darauf. Worauf wartest du?* Pour les personnes, deux mots : *Ich warte auf ihn. Auf wen wartest du?* | - | 指事物用 *da-* 和 *wo-*：*Ich warte darauf. Worauf wartest du?* 指人仍用两个词：*Ich warte auf ihn. Auf wen wartest du?* | للأشياء *da-* و*wo-*: *Ich warte darauf. Worauf wartest du?* وللناس كلمتان: *Ich warte auf ihn. Auf wen wartest du?* | Para coisas, *da-* e *wo-*: *Ich warte darauf. Worauf wartest du?* Para pessoas, duas palavras: *Ich warte auf ihn. Auf wen wartest du?*
 ! Ich warte für den Bus > Ich warte auf den Bus
-? [darauf|daran|darüber|dafür|davon|damit|dagegen|dabei|dazu|darum|danach|davor|daraus|darin|dadurch&!CONJ&!svp=1]
+? [darauf|daran|darüber|dafür|davon|damit|dagegen|dabei|dazu|danach|davor|daraus|darin|dadurch&!CONJ&!svp=1&!^]
 ? [worauf|woran|worüber|wofür|wovon|womit|wozu|wonach|worum|wodurch]
 ? [=warten .. auf]
 ? [=denken .. an]

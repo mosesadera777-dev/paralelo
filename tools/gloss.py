@@ -97,9 +97,30 @@ def ar_parts(t):
     out.append(t)
     if e: per, _, kind = e.partition('_'); w = ENC.get(per, '').split(); x = Tok(t.b, t.b, w[-1] if w and kind != 'poss' else w[0] if w else '', '', 't' if kind == 'poss' else 'P', {}, '', 0); x.word = t.word; x.lem = x.text; w and out.append(x)
     return out
+# words that the analyser reads as something rarer: the lemma that is meant (without vowels), or N = a name
+AR_WORD = {'حوالي': 'حوالى', 'كراسي': 'كرسي', 'صحفي': 'صحفي', 'بطني': 'بطن', 'معك': 'مع', 'معكِ': 'مع', 'معكَ': 'مع', 'السبت': 'سبت', 'سدى': 'سدى', 'أمري': 'أمر', 'أيضًا': 'أيضا', 'جدًا': 'جدا', 'أبدًا': 'أبدا', 'غدًا': 'غدا', 'فعلًا': 'فعل', 'بلحية': 'لحية', 'خطية': 'خطي', 'فستانًا': 'فستان', 'تخيلي': 'تخيل', 'أذني': 'أذن', 'أمينة': 'N', 'كريم': 'N'}
+AR_OUR = {'أرضنا', 'كلانا', 'بيتنا', 'أهلنا', 'عمرنا', 'وقتنا', 'حقنا', 'صوتنا', 'ملكنا', 'شعرنا'}                             # ... our land, not: we ...
+def better(word, an, before=''):
+    """the readings of an Arabic word, the likeliest first"""
+    want = AR_WORD.get(word); ours = any('per=1' in x[3] and 'num=p' in x[3] and 'enc0' not in x[3] and x[2] == 'verb' for x in an)
+    mine = {x[1] for x in an if 'num=s' in x[3] and 'enc0=1s_poss' in x[3]} if word not in ('زجاجتي', 'ألفي') else ()
+    def cost(k):
+        d, lem, pos, f, _ = an[k]; n = k
+        if want and want != 'N': n += 0 if ab(lem) == want else 200; n -= 50 * (pos in ('adv', 'prep') or word == 'السبت' and pos == 'noun_prop')
+        if 'enc0' in f and (word[-1] == 'ة' or '\u064b' in word): n += 100
+        if '\u064b' in word and (pos == 'verb' or 'num=d' in f): n += 100                      # tanwin: neither a verb nor a pair
+        if lem in mine and 'num=d' in f: n += 60                                               # my two bags -> my bag
+        if ours and ('enc0=1p_dobj' in f and 'asp=p' in f or 'enc0=1p_poss' in f and word not in AR_OUR): n += 60      # he took us -> we went
+        if word.endswith('\u0650') and '=2ms' in f or word.endswith('\u064e') and '=2fs' in f: n += 60
+        if word == 'الأحد' and before in ('يوم', 'مساء', 'صباح', 'ليلة', 'كل') and pos != 'noun_prop': n += 60
+        return n
+    an = [an[k] for k in sorted(range(len(an)), key=cost)]
+    if 'enc0=1s_poss' in an[0][3] and word[-2:] != 'اي': an[0] = [*an[0][:3], an[0][3].replace('num=d', 'num=s'), an[0][4]]
+    return [[an[0][0], an[0][1], 'noun_prop', an[0][3], ''], *an[1:]] if want == 'N' else an
 def arabic(s, row):
-    out = []; ws = s.split(' '); pos = 0; w = 0; flat = s
+    out = []; ws = s.split(' '); pos = 0; w = 0; flat = s; last = ''
     for word, an in row:
+        an = better(word, an, last) if an else an; last = word
         a = flat.find(word, pos); a = pos if a < 0 else a; pos = a + len(word); w = s[:a].count(' ')
         if not re.search(r'[\u0621-\u064a]', word): out.append(Tok(a, pos, word, word, '.' if not re.search(r'\d', word) else 'm', {}, '', 0)); out[-1].word = w; continue
         t = Tok(a, pos, word, ab(an[0][1]) if an else ab(word), APOS.get(an[0][2], '?') if an else '?', feats(an[0][3].replace(' ', '|')) if an else {}, '', 0); t.word = w; t.alt = an; out.append(t)

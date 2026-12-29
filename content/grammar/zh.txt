@@ -363,8 +363,8 @@ r What other languages say with “that, which, who” comes before the noun, wi
 b Find the noun after *的* first, then read what stands before it. The noun may be missing: *穿红衣服的是我妹妹* — the one in red is my sister. *… 的时候* when, *… 的人* people who. | Сначала найдите слово после *的*, потом читайте то, что перед ним. Слова может и не быть: *穿红衣服的是我妹妹* — та, что в красном, — моя сестра. *… 的时候* когда, *… 的人* те, кто. | Busca primero el nombre tras *的* y luego lee lo que va delante. Puede faltar: *穿红衣服的是我妹妹*: la de rojo es mi hermana. *… 的时候* cuando, *… 的人* los que. | Cherche d'abord le nom après *的*, puis lis ce qui précède. Il peut manquer : *穿红衣服的是我妹妹* : celle en rouge est ma sœur. *… 的时候* quand, *… 的人* ceux qui. | Suche zuerst das Nomen nach *的*, dann lies, was davor steht. Es darf fehlen: *穿红衣服的是我妹妹* — die in Rot ist meine Schwester. *… 的时候* wenn, *… 的人* wer. | - | ابحث أولًا عن الاسم بعد *的* ثم اقرأ ما قبله. وقد يُحذف: *穿红衣服的是我妹妹* صاحبة الأحمر أختي. *… 的时候* عندما، *… 的人* مَن. | Ache primeiro o nome depois de *的* e leia o que vem antes. Pode faltar: *穿红衣服的是我妹妹*: a de vermelho é minha irmã. *… 的时候* quando, *… 的人* quem.
 ? [PRON|NAME VERB 的 NOUN]
 ? [PRON|NAME VERB 了|过|着 的 NOUN]
-? [NOUN|NAME|PRON VERB NOUN 的 NOUN]
-? [VERB .. 的 人]
+? [NOUN|NAME|PRON VERB&!是|有 NOUN 的 NOUN]
+? [VERB&!是 .. 的 人]
 ? [_ 的 时候]
 ? [_&!我|你|他|她|是|很|最 VERB&!是|有 的 NOUN&!话]
 == chule B2 | 除了 … 以外: besides, except | 除了 … 以外: кроме | 除了 … 以外: además de, excepto | 除了 … 以外 : à part, outre | 除了 … 以外: außer, neben | 除了……以外 | 除了 … 以外: إضافة إلى، ما عدا | 除了 … 以外: além de, exceto
