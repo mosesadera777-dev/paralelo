@@ -1,0 +1,114 @@
+== freetime A2 | Free time | Свободное время | El tiempo libre | Les loisirs | Freizeit | 业余时间 | وقت الفراغ | O tempo livre
++ weekend party film museum concert photo cinema theatre book holiday birthday to-dance to-read park invitation picnic game zoo
+n the hobby | хобби | la afición | le passe-temps | das Hobby | 爱好 | الهواية | o passatempo || al-hiwāya
+n the free time | свободное время | el tiempo libre | le temps libre | die Freizeit | 空闲时间 | وقت الفراغ | o tempo livre || waqt al-farāgh
+n the walk | прогулка | el paseo | la promenade | der Spaziergang | 散步 | النزهة سيرًا | o passeio || an-nuzha sayran
+n the trip out | экскурсия | la excursión | l'excursion | der Ausflug | 郊游 | الرحلة القصيرة | a excursão || ar-riḥla al-qaṣīra
+n the chess | шахматы | el ajedrez | les échecs | das Schach | 国际象棋 | الشطرنج | o xadrez || ash-shaṭranj
+n the toy | игрушка | el juguete | le jouet | das Spielzeug | 玩具 | الدمية | o brinquedo || ad-dumya
+n the puzzle | головоломка | el rompecabezas | le puzzle | das Puzzle | 拼图、谜题 | اللغز | o quebra-cabeça || al-lughz
+n the card game | карточная игра | el juego de cartas | le jeu de cartes | das Kartenspiel | 纸牌游戏 | لعبة الورق | o jogo de cartas || luʿbat al-waraq
+n the fishing | рыбалка | la pesca | la pêche | das Angeln | 钓鱼 | صيد السمك | a pesca || ṣayd as-samak
+n the club | клуб | el club | le club | der Verein | 俱乐部 | النادي | o clube || an-nādī
+n the balloon | воздушный шарик | el globo | le ballon (de fête) | der Luftballon | 气球 | البالون | o balão || al-bālūn
+n B1 the collection | коллекция | la colección | la collection | die Sammlung | 收藏 | المجموعة (الهواية) | a coleção
+n B1 the magic trick | фокус | el truco de magia | le tour de magie | der Zaubertrick | 魔术 | الخدعة السحرية | o truque de mágica
+n B1 the magician | фокусник | el mago | le magicien | der Zauberer | 魔术师 | الساحر | o mágico
+n B1 the entertainment | развлечение | el entretenimiento | le divertissement | die Unterhaltung | 娱乐 | الترفيه | o entretenimento
+
+== music A2 | Music and art | Музыка и искусство | Música y arte | Musique et art | Musik und Kunst | 音乐与艺术 | الموسيقى والفن | Música e arte
++ concert painting exhibition artist novel author stage audience review masterpiece museum to-dance to-listen
+n A1 the music | музыка | la música | la musique | die Musik | 音乐 | الموسيقى | a música || al-mūsīqā
+n A1 the song | песня | la canción | la chanson | das Lied | 歌 | الأغنية | a canção || al-ughniya
+n the guitar | гитара | la guitarra | la guitare | die Gitarre | 吉他 | الغيتار | o violão || al-ghītār
+n the piano | пианино, фортепиано | el piano | le piano | das Klavier | 钢琴 | البيانو | o piano || al-biyānū
+n the violin | скрипка | el violín | le violon | die Geige | 小提琴 | الكمان | o violino || al-kamān
+n the drum | барабан | el tambor | le tambour | die Trommel | 鼓 | الطبل | o tambor || aṭ-ṭabl
+n the bell | колокол, колокольчик | la campana | la cloche | die Glocke | 铃、钟 | الجرس | o sino || al-jaras
+n the band | группа (музыкальная) | la banda, el grupo de música | le groupe de musique | die Band | 乐队 | الفرقة الموسيقية | a banda || al-firqa al-mūsīqiyya
+n the dance | танец | el baile | la danse | der Tanz | 舞蹈 | الرقص | a dança || ar-raqṣ
+n the art | искусство | el arte | l'art | die Kunst | 艺术 | الفن | a arte || al-fann
+n the drawing | рисунок | el dibujo | le dessin | die Zeichnung | 图画 | الرسم | o desenho || ar-rasm
+n the poem | стихотворение | el poema | le poème | das Gedicht | 诗 | القصيدة | o poema || al-qaṣīda
+n B1 the instrument | инструмент (музыкальный) | el instrumento | l'instrument | das Instrument | 乐器 | الآلة الموسيقية | o instrumento
+n B1 the melody | мелодия | la melodía | la mélodie | die Melodie | 旋律 | اللحن | a melodia
+n B1 the lyrics | слова песни | la letra (de una canción) | les paroles | der Liedtext | 歌词 | كلمات الأغنية | a letra (de música)
+n B1 the choir | хор | el coro | la chorale | der Chor | 合唱团 | الجوقة | o coral
+n B1 the orchestra | оркестр | la orquesta | l'orchestre | das Orchester | 管弦乐队 | الأوركسترا | a orquestra
+n B1 the statue | статуя | la estatua | la statue | die Statue | 雕像 | التمثال | a estátua
+n B1 the poet | поэт | el poeta | le poète | der Dichter | 诗人 | الشاعر | o poeta
+n B1 the scene | сцена | la escena | la scène | die Szene | 场景 | المشهد | a cena
+n B1 the role | роль | el papel (en una obra) | le rôle | die Rolle | 角色 | الدور | o papel (numa peça)
+n B1 the applause | аплодисменты | los aplausos | les applaudissements | der Applaus | 掌声 | التصفيق | os aplausos
+n B1 the pottery | керамика | la cerámica | la poterie | die Keramik | 陶器 | الفخار | a cerâmica
+n B2 the sculpture | скульптура | la escultura | la sculpture | die Skulptur | 雕塑 | النحت | a escultura
+n B2 the taste (in art) | вкус (в искусстве) | el gusto | le bon goût | der Geschmack (Stil) | 品味 | الذوق | o bom gosto
+
+== reading B1 | Books and stories | Книги и истории | Libros e historias | Livres et histoires | Bücher und Geschichten | 书和故事 | الكتب والقصص | Livros e histórias
++ book novel author character plot chapter newspaper page passage paragraph manuscript to-read library
+n A1 the story | история, рассказ | la historia, el cuento | l'histoire | die Geschichte | 故事 | القصة | a história || al-qiṣṣa
+n A2 the fairy tale | сказка | el cuento de hadas | le conte de fées | das Märchen | 童话 | الحكاية الخرافية | o conto de fadas || al-ḥikāya al-khurāfiyya
+n A2 the comic | комикс | el cómic | la bande dessinée | der Comic | 漫画 | القصة المصورة | a história em quadrinhos || al-qiṣṣa al-muṣawwara
+n A2 the magazine | журнал | la revista | le magazine | die Zeitschrift | 杂志 | المجلة | a revista || al-majalla
+n A2 the title | название | el título | le titre | der Titel | 标题 | العنوان (لكتاب) | o título || al-ʿunwān
+n the reader | читатель | el lector | le lecteur | der Leser | 读者 | القارئ | o leitor
+n the narrator | рассказчик | el narrador | le narrateur | der Erzähler | 叙述者 | الراوي | o narrador
+n the ghost | привидение | el fantasma | le fantôme | das Gespenst | 鬼 | الشبح | o fantasma
+n the treasure | сокровище, клад | el tesoro | le trésor | der Schatz | 宝藏 | الكنز | o tesouro
+n the dragon | дракон | el dragón | le dragon | der Drache | 龙 | التنين | o dragão
+n the witch | ведьма | la bruja | la sorcière | die Hexe | 女巫 | الساحرة | a bruxa
+n the sword | меч | la espada | l'épée | das Schwert | 剑 | السيف | a espada
+n the legend | легенда | la leyenda | la légende | die Legende | 传说 | الأسطورة | a lenda
+n the riddle | загадка | la adivinanza | la devinette | das Rätsel | 谜语 | الأحجية | a adivinha
+n the edition | издание | la edición | l'édition | die Ausgabe | 版本 | الطبعة | a edição
+n the publisher | издательство | la editorial | la maison d'édition | der Verlag | 出版社 | دار النشر | a editora
+
+== technology A2 | Technology | Техника | La tecnología | La technologie | Technik | 科技 | التكنولوجيا | A tecnologia
++ phone computer app device battery file keyboard website programme button password screen network data search-engine artificial-intelligence electricity message to-charge to-install to-switch-on to-switch-off to-download to-share to-delete privacy
+n A1 the television | телевизор | la televisión | la télévision | der Fernseher | 电视 | التلفاز | a televisão || at-tilfāz
+n A1 the email | электронное письмо | el correo electrónico | l'e-mail | die E-Mail | 电子邮件 | البريد الإلكتروني | o e-mail || al-barīd al-iliktrūnī
+n A1 the internet | интернет | internet | internet | das Internet | 互联网 | الإنترنت | a internet || al-intarnit
+n A1 the mobile phone | мобильный телефон | el móvil | le portable | das Handy | 手机 | الهاتف المحمول | o celular || al-hātif al-maḥmūl
+n the telephone number | номер телефона | el número de teléfono | le numéro de téléphone | die Telefonnummer | 电话号码 | رقم الهاتف | o número de telefone || raqm al-hātif
+n the call | звонок (по телефону) | la llamada | l'appel | der Anruf | 通话 | المكالمة | a ligação || al-mukālama
+n the machine | машина, автомат | la máquina | la machine | die Maschine | 机器 | الآلة | a máquina || al-āla
+n the robot | робот | el robot | le robot | der Roboter | 机器人 | الروبوت | o robô || ar-rūbūt
+n the laptop | ноутбук | el portátil | l'ordinateur portable | der Laptop | 笔记本电脑 | الحاسوب المحمول | o notebook || al-ḥāsūb al-maḥmūl
+n the mouse (computer) | мышка | el ratón (de ordenador) | la souris (d'ordinateur) | die Maus (am Computer) | 鼠标 | فأرة الحاسوب | o mouse || faʾrat al-ḥāsūb
+n the charger | зарядка | el cargador | le chargeur | das Ladegerät | 充电器 | الشاحن | o carregador || ash-shāḥin
+n the socket | розетка | el enchufe | la prise | die Steckdose | 插座 | المقبس | a tomada || al-miqbas
+n the headphones | наушники | los auriculares | les écouteurs | die Kopfhörer | 耳机 | سماعات الأذن | o fone de ouvido || sammāʿāt al-udhun
+n the radio | радио | la radio | la radio | das Radio | 收音机 | الراديو | o rádio || ar-rādyū
+n B1 the account | учётная запись | la cuenta (de usuario) | le compte | das Konto | 账号 | الحساب | a conta
+n B1 the user | пользователь | el usuario | l'utilisateur | der Benutzer | 用户 | المستخدم | o usuário
+n B1 the update | обновление | la actualización | la mise à jour | das Update | 更新 | التحديث | a atualização
+n B1 the link | ссылка | el enlace | le lien | der Link | 链接 | الرابط | o link
+n B1 the search | поиск | la búsqueda | la recherche (en ligne) | die Suche | 搜索 | البحث | a busca
+n B1 the software | программное обеспечение | el software | le logiciel | die Software | 软件 | البرمجيات | o software
+n B1 the folder | папка | la carpeta | le dossier | der Ordner | 文件夹 | المجلد | a pasta
+n B1 the comma | запятая | la coma | la virgule | das Komma | 逗号 | الفاصلة | a vírgula
+n B1 the full stop, dot | точка | el punto | le point | der Punkt | 句号、点 | النقطة | o ponto
+n B1 the satellite | спутник | el satélite | le satellite | der Satellit | 卫星 | القمر الصناعي | o satélite
+n B1 the rocket | ракета | el cohete | la fusée | die Rakete | 火箭 | الصاروخ | o foguete
+n B2 the algorithm | алгоритм | el algoritmo | l'algorithme | der Algorithmus | 算法 | الخوارزمية | o algoritmo
+n B2 the cyberattack | кибератака | el ciberataque | la cyberattaque | der Cyberangriff | 网络攻击 | الهجوم الإلكتروني | o ataque cibernético
+
+== media B1 | News and media | Новости и СМИ | Noticias y medios | Actualités et médias | Nachrichten und Medien | 新闻与媒体 | الأخبار والإعلام | Notícias e mídia
++ newspaper advertising news source magazine message event
+n the headline | заголовок | el titular | le gros titre | die Schlagzeile | 新闻标题 | العنوان الرئيسي | a manchete
+n the article | статья | el artículo | l'article | der Artikel | 文章 | المقالة | o artigo
+n the interview | интервью | la entrevista | l'interview | das Interview | 采访 | المقابلة | a entrevista
+n the channel | канал | el canal | la chaîne | der Kanal | 频道 | القناة | o canal
+n the series | сериал | la serie | la série | die Serie | 电视剧 | المسلسل | a série
+n the documentary | документальный фильм | el documental | le documentaire | der Dokumentarfilm | 纪录片 | الفيلم الوثائقي | o documentário
+n the opinion | мнение | la opinión | l'avis, l'opinion | die Meinung | 意见、看法 | الرأي | a opinião
+n the rumour | слух | el rumor | la rumeur | das Gerücht | 谣言 | الشائعة | o boato
+n the advertisement | реклама, объявление | el anuncio | la publicité, l'annonce | die Anzeige | 广告 | الإعلان | o anúncio
+n the social media | социальные сети | las redes sociales | les réseaux sociaux | die sozialen Medien | 社交媒体 | وسائل التواصل الاجتماعي | as redes sociais
+n the video | видео | el vídeo | la vidéo | das Video | 视频 | الفيديو | o vídeo
+n the comment | комментарий | el comentario | le commentaire | der Kommentar | 评论 | التعليق | o comentário
+n the influence | влияние | la influencia | l'influence | der Einfluss | 影响 | التأثير | a influência
+n B2 the press | пресса | la prensa | la presse | die Presse | 新闻界 | الصحافة | a imprensa
+n B2 the fake news | фейковые новости | las noticias falsas | les fausses nouvelles | die Falschmeldungen | 假新闻 | الأخبار الكاذبة | as notícias falsas
+n B2 the censorship | цензура | la censura | la censure | die Zensur | 审查制度 | الرقابة | a censura
+n B2 the viewpoint | точка зрения | el punto de vista | le point de vue | der Standpunkt | 观点 | وجهة النظر | o ponto de vista

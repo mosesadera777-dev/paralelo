@@ -1,0 +1,102 @@
+== school A1 | School | Школа | La escuela | L'école | Schule | 学校 | المدرسة | A escola
++ school teacher student book lesson exam homework mark university to-learn to-read to-study language number friend
+n the class | класс, занятие | la clase | la classe, le cours | die Klasse, der Unterricht | 班、课 | الصف | a turma, a aula || aṣ-ṣaff
+n the pen | ручка | el bolígrafo | le stylo | der Kugelschreiber | 钢笔 | القلم | a caneta || al-qalam
+n the pencil | карандаш | el lápiz | le crayon | der Bleistift | 铅笔 | قلم الرصاص | o lápis || qalam ar-raṣāṣ
+n the paper | бумага | el papel | le papier | das Papier | 纸 | الورق | o papel || al-waraq
+n the notebook | тетрадь, блокнот | el cuaderno | le cahier | das Heft | 笔记本 | الدفتر | o caderno || ad-daftar
+n the page | страница | la página | la page | die Seite | 页 | الصفحة | a página || aṣ-ṣafḥa
+n the word | слово | la palabra | le mot | das Wort | 词 | الكلمة | a palavra || al-kalima
+n the sentence | предложение | la frase | la phrase | der Satz | 句子 | الجملة | a frase || al-jumla
+n the question | вопрос | la pregunta | la question | die Frage | 问题 | السؤال | a pergunta || as-suʾāl
+n the answer | ответ | la respuesta | la réponse | die Antwort | 回答、答案 | الجواب | a resposta || al-jawāb
+n the letter (of the alphabet) | буква | la letra | la lettre (de l'alphabet) | der Buchstabe | 字母 | الحرف | a letra || al-ḥarf
+n A2 the dictionary | словарь | el diccionario | le dictionnaire | das Wörterbuch | 词典 | القاموس | o dicionário || al-qāmūs
+n A2 the board | доска | la pizarra | le tableau (de classe) | die Tafel | 黑板 | السبورة | o quadro || as-sabbūra
+n A2 the pupil | ученик | el alumno | l'élève | der Schüler | 学生（中小学） | التلميذ | o aluno || at-tilmīdh
+n A2 the classmate | одноклассник | el compañero de clase | le camarade de classe | der Mitschüler | 同学 | زميل الدراسة | o colega de classe || zamīl ad-dirāsa
+n A2 the kindergarten | детский сад | la guardería | la maternelle | der Kindergarten | 幼儿园 | روضة الأطفال | o jardim de infância || rawḍat al-aṭfāl
+n A2 the subject (school) | предмет | la asignatura | la matière | das Schulfach | 科目 | المادة الدراسية | a matéria || al-mādda ad-dirāsiyya
+n A2 maths | математика | las matemáticas | les mathématiques | die Mathematik | 数学 | الرياضيات | a matemática || ar-riyāḍiyyāt
+n A2 history | история (наука) | la historia (asignatura) | l'histoire (matière) | die Geschichte (Fach) | 历史 | التاريخ | a história (matéria) || at-tārīkh
+n A2 geography | география | la geografía | la géographie | die Geografie | 地理 | الجغرافيا | a geografia || al-jughrāfiyā
+n A2 science | наука | la ciencia | la science | die Wissenschaft | 科学 | العلم | a ciência || al-ʿilm
+n A2 the course | курс | el curso | le cours (stage) | der Kurs | 课程 | الدورة | o curso || ad-dawra
+n A2 the example | пример | el ejemplo | l'exemple | das Beispiel | 例子 | المثال | o exemplo || al-mithāl
+n A2 the rule | правило | la regla | la règle | die Regel | 规则 | القاعدة | a regra || al-qāʿida
+n A2 the error, fault | ошибка | el error | l'erreur | der Fehler | 错误 | الخطأ | o erro || al-khaṭaʾ
+n A2 the test | контрольная, тест | la prueba | le test | der Test | 测试 | الاختبار | a prova || al-ikhtibār
+n A2 the text | текст | el texto | le texte | der Text | 课文、文本 | النص | o texto || an-naṣṣ
+n A2 the rubber | ластик | la goma de borrar | la gomme | der Radiergummi | 橡皮 | الممحاة | a borracha || al-mimḥāt
+n B1 the knowledge | знания | el conocimiento | les connaissances | das Wissen | 知识 | المعرفة | o conhecimento
+n B1 the education | образование | la educación | l'éducation | die Bildung | 教育 | التعليم | a educação
+n B1 the degree (diploma) | диплом | el título (universitario) | le diplôme | der Abschluss | 学位、文凭 | الشهادة | o diploma
+n B1 the lecture | лекция | la conferencia | le cours magistral | die Vorlesung | 讲座 | المحاضرة | a palestra
+n B1 the professor | преподаватель вуза | el catedrático | le professeur d'université | der Professor | 教授 | أستاذ الجامعة | o professor universitário
+n B1 the essay | сочинение | la redacción | la rédaction | der Aufsatz | 作文 | المقال (المدرسي) | a redação
+n B1 the notes (from class) | конспект | los apuntes | les notes (de cours) | die Notizen | 笔记 | الملاحظات | as anotações
+n B1 the scholarship | стипендия | la beca | la bourse d'études | das Stipendium | 奖学金 | المنحة الدراسية | a bolsa de estudos
+n B2 the literature | литература | la literatura | la littérature | die Literatur | 文学 | الأدب | a literatura
+n B2 the philosophy | философия | la filosofía | la philosophie | die Philosophie | 哲学 | الفلسفة | a filosofia
+n B2 the chemistry | химия | la química | la chimie | die Chemie | 化学 | الكيمياء | a química
+n B2 the physics | физика | la física | la physique | die Physik | 物理 | الفيزياء | a física
+n B2 the biology | биология | la biología | la biologie | die Biologie | 生物学 | علم الأحياء | a biologia
+
+== jobs A1 | Jobs | Профессии | Las profesiones | Les métiers | Berufe | 职业 | المهن | As profissões
++ teacher doctor engineer driver student artist author scientist lawyer judge police boss colleague profession to-work
+n the job, work | работа | el trabajo | le travail | die Arbeit | 工作 | العمل | o trabalho || al-ʿamal
+n the singer | певец | el cantante | le chanteur | der Sänger | 歌手 | المغني | o cantor || al-mughannī
+n the actor | актёр | el actor | l'acteur | der Schauspieler | 演员 | الممثل | o ator || al-mumaththil
+n A2 the writer | писатель | el escritor | l'écrivain | der Schriftsteller | 作家 | الكاتب | o escritor || al-kātib
+n A2 the journalist | журналист | el periodista | le journaliste | der Journalist | 记者 | الصحفي | o jornalista || aṣ-ṣaḥafī
+n A2 the electrician | электрик | el electricista | l'électricien | der Elektriker | 电工 | الكهربائي | o eletricista || al-kahrabāʾī
+n A2 the plumber | сантехник | el fontanero | le plombier | der Klempner | 水管工 | السباك | o encanador || as-sabbāk
+n A2 the mechanic | механик | el mecánico | le mécanicien | der Mechaniker | 修理工 | الميكانيكي | o mecânico || al-mīkānīkī
+n A2 the carpenter | плотник | el carpintero | le menuisier | der Tischler | 木匠 | النجار | o carpinteiro || an-najjār
+n A2 the painter | художник | el pintor | le peintre | der Maler | 画家 | الرسام | o pintor || ar-rassām
+n A2 the musician | музыкант | el músico | le musicien | der Musiker | 音乐家 | الموسيقي | o músico || al-mūsīqī
+n A2 the pilot | лётчик | el piloto | le pilote | der Pilot | 飞行员 | الطيار | o piloto || aṭ-ṭayyār
+n A2 the policeman | полицейский | el policía | le policier | der Polizist | 警察 | الشرطي | o policial || ash-shurṭī
+n A2 the firefighter | пожарный | el bombero | le pompier | der Feuerwehrmann | 消防员 | رجل الإطفاء | o bombeiro || rajul al-iṭfāʾ
+n A2 the secretary | секретарь | la secretaria | la secrétaire | die Sekretärin | 秘书 | السكرتيرة | a secretária || as-sikritīra
+n A2 the cleaner | уборщица | la limpiadora | la femme de ménage | die Reinigungskraft | 清洁工 | عامل النظافة | a faxineira || ʿāmil an-naẓāfa
+n A2 the postman | почтальон | el cartero | le facteur | der Briefträger | 邮递员 | ساعي البريد | o carteiro || sāʿī al-barīd
+n A2 the worker | рабочий | el obrero | l'ouvrier | der Arbeiter | 工人 | العامل | o operário || al-ʿāmil
+n A2 the programmer | программист | el programador | le programmeur | der Programmierer | 程序员 | المبرمج | o programador || al-mubarmij
+n B1 the architect | архитектор | el arquitecto | l'architecte | der Architekt | 建筑师 | المهندس المعماري | o arquiteto
+n B1 the translator | переводчик | el traductor | le traducteur | der Übersetzer | 翻译 | المترجم | o tradutor
+n B1 the shopkeeper | владелец магазина | el tendero | le commerçant | der Ladenbesitzer | 店主 | صاحب المتجر | o lojista
+n B1 the innkeeper | хозяин постоялого двора | el posadero | l'aubergiste | der Gastwirt | 客栈老板 | صاحب النزل | o estalajadeiro
+n B1 the craftsman | ремесленник | el artesano | l'artisan | der Handwerker | 手艺人 | الحرفي | o artesão
+n B1 the director | директор | el director | le directeur | der Direktor | 主任、校长 | المدير | o diretor
+n B1 the assistant | помощник | el ayudante | l'assistant | der Assistent | 助理 | المساعد | o assistente
+n B1 the expert | эксперт | el experto | l'expert | der Experte | 专家 | الخبير | o especialista
+n B2 the entrepreneur | предприниматель | el empresario | l'entrepreneur | der Unternehmer | 企业家 | رائد الأعمال | o empreendedor
+n B2 the accountant | бухгалтер | el contable | le comptable | der Buchhalter | 会计 | المحاسب | o contador
+n B2 the civil servant | чиновник | el funcionario | le fonctionnaire | der Beamte | 公务员 | الموظف الحكومي | o funcionário público
+
+== office B1 | At the office | В офисе | En la oficina | Au bureau | Im Büro | 办公室 | في المكتب | No escritório
++ office company computer meeting salary colleague boss experience deadline contract task career break appointment plan letter form signature message to-hire to-resign application job-interview promotion pay-rise employer employee working-hours cv
+n A2 the project | проект | el proyecto | le projet | das Projekt | 项目 | المشروع | o projeto || al-mashrūʿ
+n A2 the desk | письменный стол | el escritorio (mueble) | le bureau (meuble) | der Schreibtisch | 办公桌 | طاولة المكتب | a escrivaninha || ṭāwilat al-maktab
+n A2 the printer | принтер | la impresora | l'imprimante | der Drucker | 打印机 | الطابعة | a impressora || aṭ-ṭābiʿa
+n A2 the document | документ | el documento | le document | das Dokument | 文件 | الوثيقة | o documento || al-wathīqa
+n A2 the note | записка | la nota | le mot (message) | die Notiz | 便条 | الملاحظة | o bilhete || al-mulāḥaẓa
+n A2 the business trip | командировка | el viaje de negocios | le voyage d'affaires | die Geschäftsreise | 出差 | رحلة العمل | a viagem de negócios || riḥlat al-ʿamal
+n the manager | менеджер, руководитель | el gerente | le responsable, le manager | der Manager | 经理 | المسؤول | o gerente
+n the department | отдел | el departamento | le service | die Abteilung | 部门 | القسم | o departamento
+n the customer service | служба поддержки | la atención al cliente | le service client | der Kundendienst | 客服 | خدمة العملاء | o atendimento ao cliente
+n the business | бизнес, дело | el negocio | les affaires | das Geschäft (Handel) | 生意 | الأعمال | o negócio
+n the firm | фирма | la empresa | l'entreprise | das Unternehmen | 企业 | الشركة | a empresa
+n the report | отчёт, доклад | el informe | le rapport | der Bericht | 报告 | التقرير | o relatório
+n the presentation | презентация | la presentación | la présentation | die Präsentation | 演示、介绍 | العرض التقديمي | a apresentação
+n the photocopier | копир | la fotocopiadora | la photocopieuse | der Kopierer | 复印机 | آلة النسخ | a copiadora
+n the overtime | сверхурочные | las horas extra | les heures supplémentaires | die Überstunden | 加班 | العمل الإضافي | a hora extra
+n the trial period | испытательный срок | el periodo de prueba | la période d'essai | die Probezeit | 试用期 | فترة التجربة | o período de experiência
+n the qualification | квалификация | la cualificación | la qualification | die Qualifikation | 资格 | المؤهل | a qualificação
+n B2 the staff | персонал, сотрудники | la plantilla | le personnel | das Personal | 全体员工 | الموظفون | o quadro de pessoal
+n B2 the trade union | профсоюз | el sindicato | le syndicat | die Gewerkschaft | 工会 | النقابة | o sindicato
+n B2 the strike | забастовка | la huelga | la grève | der Streik | 罢工 | الإضراب | a greve
+n B2 the dismissal | увольнение | el despido | le licenciement | die Kündigung | 解雇 | الفصل من العمل | a demissão
+n B2 the agenda | повестка дня | el orden del día | l'ordre du jour | die Tagesordnung | 议程 | جدول الأعمال | a pauta
+n B2 the feedback | обратная связь | la opinión, la valoración | le retour (d'information) | die Rückmeldung | 反馈 | التعقيب | o retorno

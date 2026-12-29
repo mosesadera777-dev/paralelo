@@ -1,0 +1,169 @@
+== shopping A1 | Shopping and money | Покупки и деньги | Compras y dinero | Achats et argent | Einkaufen und Geld | 购物和钱 | التسوق والنقود | Compras e dinheiro
++ shop to-buy to-pay cheap expensive free cash card bill receipt refund number queue salary bank bank-account savings discount
+n the money | деньги | el dinero | l'argent | das Geld | 钱 | النقود | o dinheiro || an-nuqūd
+n the price | цена | el precio | le prix | der Preis | 价格 | السعر | o preço || as-siʿr
+n the euro | евро | el euro | l'euro | der Euro | 欧元 | اليورو | o euro || al-yūrū
+n the dollar | доллар | el dólar | le dollar | der Dollar | 美元 | الدولار | o dólar || ad-dūlār
+n the bag | сумка | el bolso, la bolsa | le sac | die Tasche | 包 | الحقيبة | a bolsa || al-ḥaqība
+n A2 the coin | монета | la moneda | la pièce de monnaie | die Münze | 硬币 | العملة المعدنية | a moeda || al-ʿumla al-maʿdiniyya
+n A2 the banknote | купюра | el billete (dinero) | le billet de banque | der Geldschein | 纸币 | الورقة النقدية | a nota || al-waraqa an-naqdiyya
+n A2 the purse | кошелёк | el monedero | le porte-monnaie | das Portemonnaie | 钱包 | محفظة النقود | a carteira || miḥfaẓat an-nuqūd
+n A2 the change (money back) | сдача | el cambio (dinero) | la monnaie | das Wechselgeld | 零钱 | الباقي | o troco || al-bāqī
+n A2 the discount | скидка | el descuento | la réduction | der Rabatt | 折扣 | الخصم | o desconto || al-khaṣm
+n A2 the sale | распродажа | las rebajas | les soldes | der Schlussverkauf | 打折 | التخفيضات | a liquidação || at-takhfīḍāt
+n A2 the customer | покупатель, клиент | el cliente | le client | der Kunde | 顾客、客户 | الزبون | o cliente || az-zabūn
+n A2 the shop assistant | продавец | el dependiente | le vendeur | der Verkäufer | 店员 | البائع | o vendedor || al-bāʾiʿ
+n A2 the size | размер | la talla | la taille (de vêtement) | die Größe (Kleidung) | 尺码 | المقاس | o tamanho || al-maqās
+n A2 the gift | подарок | el regalo | le cadeau | das Geschenk | 礼物 | الهدية | o presente || al-hadiyya
+n A2 the thing | вещь | la cosa | la chose | das Ding, die Sache | 东西 | الشيء | a coisa || ash-shayʾ
+n A2 the box | коробка | la caja | la boîte | die Schachtel | 盒子 | الصندوق | a caixa || aṣ-ṣundūq
+n A2 the shopping | покупки | la compra | les courses | der Einkauf | 买东西 | التسوق | as compras || at-tasawwuq
+n A2 the shopping centre | торговый центр | el centro comercial | le centre commercial | das Einkaufszentrum | 购物中心 | مركز التسوق | o shopping || markaz at-tasawwuq
+n B1 the value | ценность, стоимость | el valor | la valeur | der Wert | 价值 | القيمة | o valor
+n B1 the cost | стоимость, расходы | el coste | le coût | die Kosten | 费用 | التكلفة | o custo
+n B1 the offer | предложение | la oferta | l'offre | das Angebot | 优惠、报价 | العرض | a oferta
+n B1 the goods | товар | la mercancía | la marchandise | die Ware | 商品 | البضاعة | a mercadoria
+n B1 the brand | марка, бренд | la marca | la marque | die Marke | 牌子、品牌 | العلامة التجارية | a marca
+n B1 the wealth | богатство | la riqueza | la richesse | der Reichtum | 财富 | الثروة | a riqueza
+n B1 the quality | качество | la calidad | la qualité | die Qualität | 质量 | الجودة | a qualidade
+a B1 valuable | ценный | valioso | précieux | wertvoll | 贵重 | ثمين | valioso
+n B1 the delivery | доставка | la entrega, el envío | la livraison | die Lieferung | 送货 | التوصيل | a entrega
+
+== clothes A1 | Clothes | Одежда | La ropa | Les vêtements | Kleidung | 衣服 | الملابس | As roupas
++ shirt trousers dress jacket shoes hat glasses
+n the clothes | одежда | la ropa | les vêtements | die Kleidung | 衣服 | الملابس | a roupa || al-malābis
+n the T-shirt | футболка | la camiseta | le t-shirt | das T-Shirt | T恤衫 | القميص القطني | a camiseta || al-qamīṣ al-quṭnī
+n the jeans | джинсы | los vaqueros | le jean | die Jeans | 牛仔裤 | الجينز | a calça jeans || al-jīnz
+n the skirt | юбка | la falda | la jupe | der Rock | 裙子 | التنورة | a saia || at-tannūra
+n the coat | пальто | el abrigo | le manteau | der Mantel | 大衣 | المعطف | o casaco || al-miʿṭaf
+n A2 the sweater | свитер | el jersey | le pull | der Pullover | 毛衣 | الكنزة | o suéter || al-kanza
+n A2 the sock | носок | el calcetín | la chaussette | die Socke | 袜子 | الجورب | a meia || al-jawrab
+n A2 the boot | сапог, ботинок | la bota | la botte | der Stiefel | 靴子 | الحذاء الطويل | a bota || al-ḥidhāʾ aṭ-ṭawīl
+n A2 the scarf | шарф | la bufanda | l'écharpe | der Schal | 围巾 | الوشاح | o cachecol || al-wishāḥ
+n A2 the glove | перчатка | el guante | le gant | der Handschuh | 手套 | القفاز | a luva || al-quffāz
+n A2 the tie | галстук | la corbata | la cravate | die Krawatte | 领带 | ربطة العنق | a gravata || rabṭat al-ʿunuq
+n A2 the suit | костюм | el traje | le costume | der Anzug | 西装 | البدلة | o terno || al-badla
+n A2 the belt | ремень | el cinturón | la ceinture | der Gürtel | 腰带 | الحزام | o cinto || al-ḥizām
+n A2 the pocket | карман | el bolsillo | la poche | die Tasche (in der Kleidung) | 口袋 | الجيب | o bolso || al-jayb
+n A2 the underwear | нижнее бельё | la ropa interior | les sous-vêtements | die Unterwäsche | 内衣 | الملابس الداخلية | a roupa íntima || al-malābis ad-dākhiliyya
+n A2 the swimsuit | купальник | el bañador | le maillot de bain | der Badeanzug | 泳衣 | ملابس السباحة | o maiô || malābis as-sibāḥa
+n A2 the umbrella | зонт | el paraguas | le parapluie | der Regenschirm | 雨伞 | المظلة | o guarda-chuva || al-miẓalla
+n A2 the ring | кольцо | el anillo | la bague | der Ring | 戒指 | الخاتم | o anel || al-khātam
+n B1 the button (on clothes) | пуговица | el botón (de la ropa) | le bouton (de vêtement) | der Knopf (an der Kleidung) | 纽扣 | الزر (في الملابس) | o botão (da roupa)
+n B1 the sleeve | рукав | la manga | la manche | der Ärmel | 袖子 | الكم | a manga (da roupa)
+n B1 the jewellery | украшения | las joyas | les bijoux | der Schmuck | 首饰 | المجوهرات | as joias
+n B1 the fashion | мода | la moda | la mode | die Mode | 时尚 | الموضة | a moda
+n B1 the cotton | хлопок | el algodón | le coton | die Baumwolle | 棉 | القطن | o algodão
+n B1 the wool | шерсть | la lana | la laine | die Wolle | 羊毛 | الصوف | a lã
+n B1 the leather | кожа (материал) | el cuero | le cuir | das Leder | 皮革 | الجلد المدبوغ | o couro
+n B1 the silk | шёлк | la seda | la soie | die Seide | 丝绸 | الحرير | a seda
+
+== colours A1 | Colours and shapes | Цвета и формы | Colores y formas | Couleurs et formes | Farben und Formen | 颜色和形状 | الألوان والأشكال | Cores e formas
++ red blue green yellow black white
+n the colour | цвет | el color | la couleur | die Farbe | 颜色 | اللون | a cor || al-lawn
+a orange (colour) | оранжевый | naranja | orange | orange | 橙色 | برتقالي | laranja || burtuqālī
+a brown | коричневый | marrón | marron | braun | 棕色 | بني | marrom || bunnī
+a grey | серый | gris | gris | grau | 灰色 | رمادي | cinza || ramādī
+a pink | розовый | rosa | rose | rosa | 粉色 | وردي | rosa || wardī
+a A2 purple | фиолетовый | morado | violet | lila | 紫色 | بنفسجي | roxo || banafsajī
+a A2 light (pale) | светлый | claro | clair | hell | 浅色 | فاتح | claro || fātiḥ
+a A2 dark | тёмный | oscuro | sombre | dunkel | 深色、暗 | داكن | escuro || dākin
+a A2 colourful | разноцветный | de colores | coloré | bunt | 五颜六色的 | ملون | colorido || mulawwan
+a A2 round | круглый | redondo | rond | rund | 圆 | مستدير | redondo || mustadīr
+a A2 square | квадратный | cuadrado | carré | quadratisch | 方 | مربع | quadrado || murabbaʿ
+n A2 the circle | круг | el círculo | le cercle | der Kreis | 圆圈 | الدائرة | o círculo || ad-dāʾira
+n A2 the triangle | треугольник | el triángulo | le triangle | das Dreieck | 三角形 | المثلث | o triângulo || al-muthallath
+n A2 the line | линия | la línea | la ligne | die Linie | 线条 | الخط | a linha (traço) || al-khaṭṭ
+n A2 the gold | золото | el oro | l'or | das Gold | 金子 | الذهب | o ouro || adh-dhahab
+n A2 the silver | серебро | la plata | l'argent (métal) | das Silber | 银 | الفضة | a prata || al-fiḍḍa
+n B1 the shape | форма | la forma | la forme | die Form | 形状 | الشكل | a forma
+n B1 the shadow | тень | la sombra | l'ombre | der Schatten | 影子 | الظل | a sombra
+
+== animals A1 | Animals | Животные | Los animales | Les animaux | Tiere | 动物 | الحيوانات | Os animais
++ animal bird fish
+n the dog | собака | el perro | le chien | der Hund | 狗 | الكلب | o cachorro || al-kalb
+n the cat | кошка | el gato | le chat | die Katze | 猫 | القطة | o gato || al-qiṭṭa
+n the horse | лошадь | el caballo | le cheval | das Pferd | 马 | الحصان | o cavalo || al-ḥiṣān
+n the cow | корова | la vaca | la vache | die Kuh | 奶牛 | البقرة | a vaca || al-baqara
+n A2 the pig | свинья | el cerdo | le cochon | das Schwein | 猪 | الخنزير | o porco || al-khinzīr
+n A2 the sheep | овца | la oveja | le mouton | das Schaf | 羊 | الخروف | a ovelha || al-kharūf
+n A2 the goat | коза | la cabra | la chèvre | die Ziege | 山羊 | الماعز | a cabra || al-māʿiz
+n A2 the hen | курица (птица) | la gallina | la poule | das Huhn | 母鸡 | الدجاجة | a galinha || ad-dajāja
+n A2 the duck | утка | el pato | le canard | die Ente | 鸭子 | البطة | o pato || al-baṭṭa
+n A2 the rabbit | кролик | el conejo | le lapin | das Kaninchen | 兔子 | الأرنب | o coelho || al-arnab
+n A2 the mouse | мышь | el ratón | la souris | die Maus | 老鼠 | الفأر | o rato || al-faʾr
+n A2 the lion | лев | el león | le lion | der Löwe | 狮子 | الأسد | o leão || al-asad
+n A2 the tiger | тигр | el tigre | le tigre | der Tiger | 老虎 | النمر | o tigre || an-namir
+n A2 the elephant | слон | el elefante | l'éléphant | der Elefant | 大象 | الفيل | o elefante || al-fīl
+n A2 the monkey | обезьяна | el mono | le singe | der Affe | 猴子 | القرد | o macaco || al-qird
+n A2 the bear | медведь | el oso | l'ours | der Bär | 熊 | الدب | o urso || ad-dubb
+n A2 the wolf | волк | el lobo | le loup | der Wolf | 狼 | الذئب | o lobo || adh-dhiʾb
+n A2 the fox | лиса | el zorro | le renard | der Fuchs | 狐狸 | الثعلب | a raposa || ath-thaʿlab
+n A2 the camel | верблюд | el camello | le chameau | das Kamel | 骆驼 | الجمل | o camelo || al-jamal
+n A2 the donkey | осёл | el burro | l'âne | der Esel | 驴 | الحمار | o burro || al-ḥimār
+n A2 the snake | змея | la serpiente | le serpent | die Schlange | 蛇 | الثعبان | a cobra || ath-thuʿbān
+n A2 the frog | лягушка | la rana | la grenouille | der Frosch | 青蛙 | الضفدع | o sapo || aḍ-ḍifdaʿ
+n A2 the turtle, tortoise | черепаха | la tortuga | la tortue | die Schildkröte | 乌龟 | السلحفاة | a tartaruga || as-sulaḥfāt
+n A2 the parrot | попугай | el loro | le perroquet | der Papagei | 鹦鹉 | الببغاء | o papagaio || al-babbaghāʾ
+n A2 the bee | пчела | la abeja | l'abeille | die Biene | 蜜蜂 | النحلة | a abelha || an-naḥla
+n A2 the fly | муха | la mosca | la mouche | die Fliege | 苍蝇 | الذبابة | a mosca || adh-dhubāba
+n A2 the mosquito | комар | el mosquito | le moustique | die Mücke | 蚊子 | البعوضة | o mosquito || al-baʿūḍa
+n A2 the ant | муравей | la hormiga | la fourmi | die Ameise | 蚂蚁 | النملة | a formiga || an-namla
+n A2 the spider | паук | la araña | l'araignée | die Spinne | 蜘蛛 | العنكبوت | a aranha || al-ʿankabūt
+n A2 the butterfly | бабочка | la mariposa | le papillon | der Schmetterling | 蝴蝶 | الفراشة | a borboleta || al-farāsha
+n B1 the shark | акула | el tiburón | le requin | der Hai | 鲨鱼 | القرش | o tubarão
+n B1 the whale | кит | la ballena | la baleine | der Wal | 鲸鱼 | الحوت | a baleia
+n B1 the eagle | орёл | el águila | l'aigle | der Adler | 鹰 | النسر | a águia
+n B1 the owl | сова | el búho | le hibou | die Eule | 猫头鹰 | البومة | a coruja
+n B1 the insect | насекомое | el insecto | l'insecte | das Insekt | 昆虫 | الحشرة | o inseto
+n B1 the pet | домашнее животное | la mascota | l'animal de compagnie | das Haustier | 宠物 | الحيوان الأليف | o animal de estimação
+n B1 the farm | ферма | la granja | la ferme | der Bauernhof | 农场 | المزرعة | a fazenda
+n B1 the farmer | фермер | el granjero | l'agriculteur | der Bauer | 农民 | المزارع | o agricultor
+n B1 the tail | хвост | la cola | la queue | der Schwanz | 尾巴 | الذيل | o rabo
+n B1 the wing | крыло | el ala | l'aile | der Flügel | 翅膀 | الجناح | a asa
+n B1 the feather | перо | la pluma | la plume | die Feder | 羽毛 | الريشة | a pena
+n B1 the nest | гнездо | el nido | le nid | das Nest | 鸟巢 | العش | o ninho
+n B1 the species | вид | la especie | l'espèce | die Art | 物种 | النوع (كائن حي) | a espécie
+
+== plants A2 | Plants | Растения | Las plantas | Les plantes | Pflanzen | 植物 | النباتات | As plantas
++ tree flower garden forest
+n the plant | растение | la planta | la plante | die Pflanze | 植物 | النبات | a planta || an-nabāt
+n the grass | трава | la hierba | l'herbe | das Gras | 草 | العشب | a grama || al-ʿushb
+n the leaf | лист | la hoja | la feuille | das Blatt | 叶子 | ورقة الشجر | a folha || waraqat ash-shajar
+n the rose | роза | la rosa | la rose | die Rose | 玫瑰 | الوردة | a rosa || al-warda
+n the tulip | тюльпан | el tulipán | la tulipe | die Tulpe | 郁金香 | الزنبق | a tulipa || az-zanbaq
+n the seed | семя | la semilla | la graine | der Samen | 种子 | البذرة | a semente || al-bidhra
+n the wood | дерево (материал) | la madera | le bois (matière) | das Holz | 木头 | الخشب | a madeira || al-khashab
+n the branch | ветка | la rama | la branche | der Ast | 树枝 | الغصن | o galho || al-ghuṣn
+n B1 the root | корень | la raíz | la racine | die Wurzel | 根 | الجذر | a raiz
+n B1 the bush | куст | el arbusto | le buisson | der Busch | 灌木 | الشجيرة | o arbusto
+n B1 the harvest | урожай | la cosecha | la récolte | die Ernte | 收成 | الحصاد | a colheita
+n B1 the wheat | пшеница | el trigo | le blé | der Weizen | 小麦 | القمح | o trigo
+n B1 the oak | дуб | el roble | le chêne | die Eiche | 橡树 | البلوط | o carvalho
+n B1 the birch | берёза | el abedul | le bouleau | die Birke | 白桦树 | البتولا | a bétula
+n B1 the palm tree | пальма | la palmera | le palmier | die Palme | 棕榈树 | النخلة | a palmeira
+n B1 the bamboo | бамбук | el bambú | le bambou | der Bambus | 竹子 | الخيزران | o bambu
+n B1 the thorn | шип | la espina | l'épine | der Dorn | 刺 | الشوكة (نبات) | o espinho
+
+== weather A2 | Weather | Погода | El tiempo | La météo | Das Wetter | 天气 | الطقس | O tempo
++ weather rain snow wind cloud sky sun hot cold spring summer autumn winter
+n the storm | буря, гроза | la tormenta | l'orage, la tempête | der Sturm | 暴风雨 | العاصفة | a tempestade || al-ʿāṣifa
+n the fog | туман | la niebla | le brouillard | der Nebel | 雾 | الضباب | a neblina || aḍ-ḍabāb
+n the frost | мороз | la helada | le gel | der Frost | 霜 | الصقيع | a geada || aṣ-ṣaqīʿ
+n the lightning | молния | el relámpago | l'éclair | der Blitz | 闪电 | البرق | o relâmpago || al-barq
+n the thunder | гром | el trueno | le tonnerre | der Donner | 雷 | الرعد | o trovão || ar-raʿd
+n the rainbow | радуга | el arcoíris | l'arc-en-ciel | der Regenbogen | 彩虹 | قوس قزح | o arco-íris || qaws quzaḥ
+n the temperature | температура | la temperatura | la température | die Temperatur | 温度 | درجة الحرارة | a temperatura || darajat al-ḥarāra
+n the degree | градус | el grado | le degré | das Grad | 度 | الدرجة | o grau || ad-daraja
+a warm | тёплый | cálido, templado | chaud, doux | warm | 温暖 | دافئ | quente, morno || dāfiʾ
+a cool | прохладный | fresco (tiempo) | frais (temps) | kühl | 凉爽 | معتدل البرودة | fresco (tempo) || muʿtadil al-burūda
+a sunny | солнечный | soleado | ensoleillé | sonnig | 晴朗 | مشمس | ensolarado || mushmis
+a cloudy | облачный | nublado | nuageux | bewölkt | 多云 | غائم | nublado || ghāʾim
+a wet | мокрый | mojado | mouillé | nass | 湿 | مبلل | molhado || muballal
+a dry | сухой | seco | sec | trocken | 干 | جاف | seco || jāff
+n the weather forecast | прогноз погоды | el pronóstico del tiempo | la météo, les prévisions | der Wetterbericht | 天气预报 | نشرة الطقس | a previsão do tempo || nashrat aṭ-ṭaqs
+n B1 the heat | жара | el calor | la chaleur | die Hitze | 炎热 | الحر | o calor
+n B1 the cold weather | холод | el frío | le froid | die Kälte | 寒冷 | البرد | o frio
+n B1 the puddle | лужа | el charco | la flaque | die Pfütze | 水坑 | بركة الماء | a poça
+n B1 the earthquake | землетрясение | el terremoto | le tremblement de terre | das Erdbeben | 地震 | الزلزال | o terremoto
+n B1 the hurricane | ураган | el huracán | l'ouragan | der Orkan | 飓风 | الإعصار | o furacão

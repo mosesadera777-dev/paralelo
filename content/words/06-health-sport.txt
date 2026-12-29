@@ -1,0 +1,67 @@
+== health A2 | Health | Здоровье | La salud | La santé | Gesundheit | 健康 | الصحة | A saúde
++ doctor hospital pharmacy ill healthy pain medicine fever weight health stress diet strong weak accident insurance information help head stomach tooth
+n the patient (sick person) | пациент | el paciente | le patient | der Patient | 病人 | المريض | o paciente || al-marīḍ
+n the nurse | медсестра | la enfermera | l'infirmière | die Krankenschwester | 护士 | الممرضة | a enfermeira || al-mumarriḍa
+n the dentist | зубной врач | el dentista | le dentiste | der Zahnarzt | 牙医 | طبيب الأسنان | o dentista || ṭabīb al-asnān
+n the cold (illness) | простуда | el resfriado | le rhume | die Erkältung | 感冒 | الزكام | o resfriado || az-zukām
+n the flu | грипп | la gripe | la grippe | die Grippe | 流感 | الإنفلونزا | a gripe || al-influwanzā
+n the cough | кашель | la tos | la toux | der Husten | 咳嗽 | السعال | a tosse || as-suʿāl
+n the headache | головная боль | el dolor de cabeza | le mal de tête | die Kopfschmerzen | 头疼 | الصداع | a dor de cabeça || aṣ-ṣudāʿ
+n the illness | болезнь | la enfermedad | la maladie | die Krankheit | 病 | المرض | a doença || al-maraḍ
+n the tablet, pill | таблетка | la pastilla | le comprimé | die Tablette | 药片 | الحبة | o comprimido || al-ḥabba
+n the prescription | рецепт (врача) | la receta (médica) | l'ordonnance | das Rezept (vom Arzt) | 处方 | الوصفة الطبية | a receita (médica) || al-waṣfa aṭ-ṭibbiyya
+n the plaster | пластырь | la tirita | le pansement | das Pflaster | 创可贴 | اللاصق الطبي | o curativo || al-lāṣiq aṭ-ṭibbī
+n the ambulance | скорая помощь | la ambulancia | l'ambulance | der Krankenwagen | 救护车 | سيارة الإسعاف | a ambulância || sayyārat al-isʿāf
+n the chemist | аптекарь | el farmacéutico | le pharmacien | der Apotheker | 药剂师 | الصيدلي | o farmacêutico || aṣ-ṣaydalī
+n B1 the wound | рана | la herida | la blessure | die Wunde | 伤口 | الجرح | a ferida
+n B1 the injury | травма | la lesión | la lésion | die Verletzung | 受伤 | الإصابة | a lesão
+n B1 the operation (surgery) | операция | la operación | l'opération | die Operation | 手术 | العملية الجراحية | a cirurgia
+n B1 the vaccination | прививка | la vacuna | le vaccin | die Impfung | 疫苗 | اللقاح | a vacina
+n B1 the virus | вирус | el virus | le virus | das Virus | 病毒 | الفيروس | o vírus
+n B1 the infection | инфекция | la infección | l'infection | die Infektion | 感染 | العدوى | a infecção
+n B1 the allergy | аллергия | la alergia | l'allergie | die Allergie | 过敏 | الحساسية | a alergia
+n B1 the treatment | лечение | el tratamiento | le traitement | die Behandlung | 治疗 | العلاج | o tratamento
+n B1 the symptom | симптом | el síntoma | le symptôme | das Symptom | 症状 | العرَض | o sintoma
+n B1 the surgeon | хирург | el cirujano | le chirurgien | der Chirurg | 外科医生 | الجراح | o cirurgião
+n B1 the ointment | мазь | la pomada | la pommade | die Salbe | 药膏 | المرهم | a pomada
+n B1 the blood pressure | давление | la tensión | la tension | der Blutdruck | 血压 | ضغط الدم | a pressão
+n B1 the wheelchair | инвалидная коляска | la silla de ruedas | le fauteuil roulant | der Rollstuhl | 轮椅 | الكرسي المتحرك | a cadeira de rodas
+n B1 the rest | отдых | el descanso | le repos | die Ruhe, die Erholung | 休息 | الراحة | o descanso
+n B1 the poison | яд | el veneno | le poison | das Gift | 毒药 | السم | o veneno
+a B1 blind | слепой | ciego | aveugle | blind | 失明的 | أعمى | cego
+a B1 deaf | глухой | sordo | sourd | taub | 耳聋的 | أصم | surdo
+a B1 dizzy | испытывающий головокружение | mareado | pris de vertige | schwindlig | 头晕 | مصاب بالدوار | tonto
+a B1 dead | мёртвый | muerto | mort | tot | 死的 | ميت | morto
+a B1 alive | живой | vivo | vivant | lebendig | 活着的 | حي | vivo
+n B2 the disability | инвалидность | la discapacidad | le handicap | die Behinderung | 残疾 | الإعاقة | a deficiência
+n B2 the recovery | выздоровление | la recuperación | la guérison | die Genesung | 康复 | الشفاء | a recuperação
+n B2 the pandemic | пандемия | la pandemia | la pandémie | die Pandemie | 大流行病 | الجائحة | a pandemia
+n B2 the addiction | зависимость | la adicción | la dépendance | die Sucht | 上瘾 | الإدمان | o vício
+n B2 the immune system | иммунная система | el sistema inmunitario | le système immunitaire | das Immunsystem | 免疫系统 | الجهاز المناعي | o sistema imunológico
+
+== sport A2 | Sport | Спорт | El deporte | Le sport | Sport | 运动 | الرياضة | O esporte
++ training team match goal to-run to-swim to-win to-lose strong swimming-pool
+n the sport | спорт | el deporte | le sport | der Sport | 体育 | الرياضة | o esporte || ar-riyāḍa
+n the football | футбол, футбольный мяч | el fútbol | le football | der Fußball | 足球 | كرة القدم | o futebol || kurat al-qadam
+n the basketball | баскетбол | el baloncesto | le basket | der Basketball | 篮球 | كرة السلة | o basquete || kurat as-salla
+n the tennis | теннис | el tenis | le tennis | das Tennis | 网球 | كرة المضرب | o tênis || kurat al-miḍrab
+n the table tennis | настольный теннис | el tenis de mesa | le tennis de table | das Tischtennis | 乒乓球 | تنس الطاولة | o tênis de mesa || tinis aṭ-ṭāwila
+n the ball | мяч | la pelota, el balón | la balle, le ballon | der Ball | 球 | الكرة | a bola || al-kura
+n the player | игрок | el jugador | le joueur | der Spieler | 运动员、球员 | اللاعب | o jogador || al-lāʿib
+n the game | игра | el juego | le jeu | das Spiel | 游戏 | اللعبة | o jogo || al-luʿba
+n the race | гонка, забег | la carrera (deporte) | la course | das Rennen | 赛跑、比赛 | السباق | a corrida || as-sibāq
+n the trainer, coach | тренер | el entrenador | l'entraîneur | der Trainer | 教练 | المدرب | o treinador || al-mudarrib
+n the stadium | стадион | el estadio | le stade | das Stadion | 体育场 | الملعب | o estádio || al-malʿab
+n the gym | спортзал | el gimnasio | la salle de sport | das Fitnessstudio | 健身房 | الصالة الرياضية | a academia || aṣ-ṣāla ar-riyāḍiyya
+n the ski | лыжа | el esquí | le ski | der Ski | 滑雪板 | الزلاجة | o esqui || az-zallāja
+n B1 the winner | победитель | el ganador | le gagnant | der Gewinner | 赢家 | الفائز | o vencedor
+n B1 the loser | проигравший | el perdedor | le perdant | der Verlierer | 输家 | الخاسر | o perdedor
+n B1 the prize | приз | el premio | le prix (récompense) | der Preis (Auszeichnung) | 奖品 | الجائزة | o prêmio
+n B1 the medal | медаль | la medalla | la médaille | die Medaille | 奖牌 | الميدالية | a medalha
+n B1 the champion | чемпион | el campeón | le champion | der Meister | 冠军 | بطل الدوري | o campeão
+n B1 the victory | победа | la victoria | la victoire | der Sieg | 胜利 | النصر | a vitória
+n B1 the defeat | поражение | la derrota | la défaite | die Niederlage | 失败（比赛） | الهزيمة | a derrota
+n B1 the opponent | соперник | el rival | l'adversaire | der Gegner | 对手 | الخصم (المنافس) | o adversário
+n B1 the referee | судья (в спорте) | el árbitro | l'arbitre | der Schiedsrichter | 裁判 | الحكم | o árbitro
+n B1 the hiking | поход | el senderismo | la randonnée | das Wandern | 徒步 | التنزه الجبلي | a trilha
+n B1 the exercise | упражнение | el ejercicio | l'exercice | die Übung | 练习 | التمرين | o exercício
