@@ -16,7 +16,7 @@ ZH_APART = {x.replace(' ', ''): x.split() for x in ('喝 水|喝 咖啡|多 喝 
     '只 在|吃 药|在 家|做 饭|不 包|拿 错|拿 走|带 回|带 上|有 虫|小 房子|小 杯|走 路|签 两年|认真 对待|竞争 对手|待 在 家里|晚 一点|总 有 一天|面 对 面|那样 的话|吃 了|去 了|喝 了|不 到|会 学|会 说|脑子 里|花园 里|书 里|夜 里').split('|')}
 ZH_APART.update({'首歌': ['首', '歌'], '本书': ['本', '书'], '封信': ['封', '信'], '杯茶': ['杯', '茶'], '个词': ['个', '词']})
 ZH_COUNT = re.compile('(一整|一|两|三|四|五|六|七|八|九|十|二十|三十|四十|八百|几|这|那|每|第一|第二)(个|只|杯|块|条|本|把|位|座|部|堵|辆|棵|家|件|句|章|页|步|年|天|周|岁|遍|次|套|项|楼|片|阵|种|批|夜|分钟)$')
-NAMES = {'妮娜': 'Nīnà', '索菲亚': 'Suǒfēiyà', '奥马尔': 'Àomǎ’ěr', '丹尼尔': 'Dānní’ěr', '巴黎': 'Bālí', '柏林': 'Bólín', '罗马': 'Luómǎ'}
+NAMES = {'妮娜': 'Nīnà', '索菲亚': 'Suǒfēiyà', '奥马尔': 'Àomǎ’ěr', '丹尼尔': 'Dānní’ěr', '莱拉': 'Láilā', '阿米娜': 'Āmǐnà', '巴黎': 'Bālí', '柏林': 'Bólín', '罗马': 'Luómǎ', '巴西': 'Bāxī'}
 def tone(syl):
     for i, marks in enumerate(('āēīōūǖ', 'áéíóúǘ', 'ǎěǐǒǔǚ', 'àèìòùǜ'), 1):
         if any(c in marks for c in syl): return i
@@ -33,11 +33,21 @@ def _load():
     for w in [w for w, _ in fix] + ZH_JOIN + list(NAMES): jieba.add_word(w, 90000)
     for w in ZH_SPLIT: jieba.suggest_freq(tuple(w.split()), True)
     _zh.update(cut=jieba.cut, py=lambda w: lazy_pinyin(w, style=Style.TONE))
+KNOWN = set()                                                               # filled by build.py: every Chinese word of the course; words outside it are cut into known ones
+def pieces(w):
+    n = len(w)
+    if n < 2 or w in KNOWN or w in NAMES or w in ZH_JOIN or not KNOWN or not all(map(HAN, w)): return [w]
+    best = [None] * (n + 1); best[0] = (0, [])
+    for i in range(n):
+        for j in range(i + 1, n + 1):
+            x = w[i:j]; c = 1 if x in KNOWN or x in NAMES or all(k in '一二三四五六七八九十百千万零两' for k in x) else 4 if j == i + 1 else None
+            if c and best[i] and (best[j] is None or best[i][0] + c < best[j][0]): best[j] = (best[i][0] + c, best[i][1] + [x])
+    return best[n][1] if best[n][0] <= max(2, n) else [w]
 P = str.maketrans('，。！？：；、（）“”《》—', ',.!?:;,()""""–')
 def pinyin(s, words=None):
     """one sentence -> (the same with invisible word borders, its pinyin). Words can be given with | between them."""
     _load()
-    if words is None: words = s.split('|') if '|' in s else s.split() if ' ' in s else [y for w in _zh['cut'](s.replace(' ', '')) for y in ZH_APART.get(w, [w])]
+    if words is None: words = s.split('|') if '|' in s else s.split() if ' ' in s else [z for w in _zh['cut'](s.replace(' ', '')) for y in ZH_APART.get(w, [w]) for z in pieces(y)]
     flat = []                                                   # [character, syllable, starts a word]
     for w in words:
         syl = [NAMES[w]] if w in NAMES else _zh['py'](w) if all(map(HAN, w)) else [w]

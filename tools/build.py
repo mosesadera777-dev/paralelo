@@ -52,13 +52,14 @@ def name(rest, where):                                                  # titles
     return names[k]
 
 # the dictionary: every word of the course and of content/words, one row = one meaning in eight languages
-words, rows = {}, []                                                    # slug -> row number ; [slug, level, group, part of speech]
+words, rows, alias = {}, [], {}                                                    # slug -> row number ; [slug, level, group, part of speech]
 def slug(s): return re.sub(r"[^a-z0-9]+", '-', re.sub(r'^(the|a|an) (?=\w)', '', s.lower().replace("'", ''))).strip('-')
 def word(rest, lv, group, where, pos=''):
-    c, ar = cols(rest, where); k = slug(c[0])
+    c, ar = cols(rest, where); k = slug(c[0]); c[5] = c[5].replace(', ', '、'); c[6] = c[6].replace(', ', '، ')
     if k in words:
         i = words[k]; old = [text['dict'][l][i] for l in CORE]
-        if old != c: bad(where, 'another row has the same English:', ' | '.join(c), ' <> ', ' | '.join(old))
+        if old != c and where.startswith('words/small'): alias.setdefault(i, []).append(c)      # more forms of the same word
+        elif old != c: bad(where, 'another row has the same English:', ' | '.join(c), ' <> ', ' | '.join(old))
         if group not in rows[i][2]: rows[i][2].append(group)
         return BIG + i
     words[k] = len(rows); rows.append([k, lv, [group], pos]); return add('dict', (c, ar), where)
@@ -118,7 +119,10 @@ plain = lambda s: re.sub(r'\s*\([^)]*\)$', '', s).replace('\u200b', '')
 stamp = str(hash_) if (hash_ := __import__('zlib').crc32((ROOT / 'tools' / 'pron.py').read_bytes())) else ''
 every = lambda l: dict.fromkeys(x for c in CHUNKS for x in text[c][l])
 phon = {l: {} for l in CORE}
-zh, keep = cached(f'zh-{stamp}')
+zh_words = {v for s in text['dict']['zh'] + [a[5] for x in alias.values() for a in x] for v in re.split('[、，, /…]+', re.sub(r'[（(][^）)]*[）)]', '', s)) if v}
+for v in json.loads((OUT / 'verbs' / 'zh.json').read_text('utf-8')): zh_words |= {v['v'].replace('|', ''), *v['v'].split('|')}
+pron.KNOWN = zh_words | set(lines_ if (lines_ := [l.split(' ')[0] for l in lines('words/zh.txt')]) else [])        # words/zh.txt: more words that belong together
+zh, keep = cached(f"zh-{stamp}-{__import__('zlib').crc32(' '.join(sorted(pron.KNOWN)).encode())}")
 for s in every('zh'):
     if s not in zh: zh[s] = pron.pinyin(s)
 keep(); phon['zh'] = {s: zh[s][1] for s in every('zh')}; border = {s: zh[s][0] for s in every('zh')}

@@ -7,7 +7,8 @@ between spaces; between invisible borders in Chinese). Item = parts joined by "+
     Sp3f~1s   subject, pronoun, dictionary row 3f (base 36), first person    Vvv12~pres.3m   verb number v12, present, he
     role: S who  V verb  O what  A when, where, how  L linking word  N not  Q question word  - part of the word next to it
 """
-import json, re, subprocess
+import json, re
+import syntax
 from collections import Counter, defaultdict
 from pathlib import Path
 CORE = 'en ru es fr de zh ar pt'.split(); K = {l: {} for l in CORE}
@@ -22,6 +23,7 @@ CONTR = {  # one written word, two words of grammar
     'es': {'al': 'a el', 'del': 'de el', 'conmigo': 'con yo', 'contigo': 'con tú'},
     'pt': {**{p + a: f'{q} {b}' for p, q in (('n', 'em'), ('d', 'de'), ('pel', 'por')) for a, b in (('o', 'o'), ('a', 'o'), ('os', 'o'), ('as', 'o'))}, 'ao': 'a o', 'à': 'a o', 'aos': 'a o', 'às': 'a o',
            **{p + a: f'{q} {b}' for p, q in (('n', 'em'), ('d', 'de')) for a, b in (('um', 'um'), ('uma', 'um'), ('este', 'este'), ('esta', 'este'), ('estes', 'este'), ('estas', 'este'), ('esse', 'esse'), ('essa', 'esse'), ('isso', 'isso'), ('isto', 'isto'), ('aquele', 'aquele'), ('aquela', 'aquele'), ('ele', 'ele'), ('ela', 'ela'), ('eles', 'eles'), ('elas', 'elas'))}, 'daqui': 'de aqui', 'comigo': 'com eu', 'dali': 'de ali'}}
+PRON = set('yo tú ele ela eles elas isso isto eu es'.split())
 # lemmas the analysers write differently from the dictionary
 SAME = {'en': {"'s": 'be', "'m": 'be', "'re": 'be', "'ve": 'have', "'ll": 'will', "n't": 'not', "'d": 'would', 'ca': 'can', 'wo': 'will', 'an': 'a'},
         'ru': {}, 'es': {'uno': 'un', 'él': 'él'}, 'fr': {"l'": 'le', "d'": 'de', "j'": 'je', "m'": 'me', "t'": 'te', "s'": 'se', "n'": 'ne', "c'": 'ce', "qu'": 'que', "aujourd'hui": "aujourd'hui"}, 'de': {'eine': 'ein', 'einen': 'ein'}, 'pt': {}, 'zh': {}, 'ar': {}}
@@ -29,19 +31,22 @@ ART = {'en': {'the', 'a', 'an', 'to'}, 'es': {'el', 'la', 'los', 'las', 'un', 'u
 
 # ---------- reading the analysis ----------
 class Tok:
-    __slots__ = 'a b text lem pos f dep head word alt ref role form lat'.split()
-    def __init__(s, a, b, text, lem, pos, f, dep, head): s.a, s.b, s.text, s.lem, s.pos, s.f, s.dep, s.head = a, b, text, lem, pos, f, dep, head; s.word = 0; s.alt = (); s.ref = None; s.role = ''; s.form = ''; s.lat = ''
+    __slots__ = 'a b text lem pos f dep head word alt ref role form cause i'.split()
+    def __init__(s, a, b, text, lem, pos, f, dep, head, i=-1): s.a, s.b, s.text, s.lem, s.pos, s.f, s.dep, s.head, s.i = a, b, text, lem, pos, f, dep, head, i; s.word = 0; s.alt = (); s.ref = None; s.role = s.form = s.cause = ''
 def feats(s): return dict(x.split('=', 1) for x in s.split('|') if '=' in x)
 def split(l, s): return s.split('\u200b' if l == 'zh' else ' ')
 def tokens(l, s, row):
     """analysis -> list of Tok, each with the number of the written word it belongs to"""
     out = []; plain = s.replace('\u200b', '')
     if l == 'ar': return arabic(s, row)
-    for a, b, lem, pos, f, dep, head in row:
+    for i, (a, b, lem, pos, f, dep, head) in enumerate(row):
         t = plain[a:b]; lem = lem if l == 'zh' else SAME[l].get(low(t), SAME[l].get(low(lem), low(lem)))
         if l == 'en' and low(t) == "'s" and (pos == 'PART' or f and 'Poss' in f): lem = "'s"
         if l == 'fr' and low(t) == 'des' and pos == 'DET': lem = 'un'
-        out.append(Tok(a, b, t, lem, POS.get(pos, '?'), {'tag': f} if l == 'zh' else feats(f), dep.lower(), head))
+        f = {'tag': f} if l == 'zh' else feats(f); two = CONTR.get(l, {}).get(low(t))
+        if two and not (low(t) in ('du', 'des') and lem == 'un'):         # im = in + dem
+            for w, q in zip(two.split(), ('r', 't') if l != 'de' or "'" not in t else ('v', 'p')): out.append(Tok(a, b, w, w, 'p' if q == 't' and w in PRON else q, f, dep.lower(), head, i))
+        else: out.append(Tok(a, b, t, lem, POS.get(pos, '?'), f, dep.lower(), head, i))
     ends, n = [], 0
     for w in split(l, s): n += len(w) + (l != 'zh'); ends.append(n)
     for t in out: t.word = next((i for i, e in enumerate(ends) if t.a < e), len(ends) - 1)
@@ -83,6 +88,15 @@ def near(a, b):
         for j, y in enumerate(b, 1): prev, row[j] = row[j], min(row[j] + 1, row[j - 1] + 1, prev + (x != y))
     return row[-1]
 APOS = {'noun': 'n', 'noun_prop': 'N', 'noun_num': 'm', 'noun_quant': 't', 'adj': 'a', 'adj_comp': 'a', 'adj_num': 'm', 'adv': 'd', 'adv_interrog': 'q', 'adv_rel': 'q', 'pron': 'p', 'pron_dem': 't', 'pron_exclam': 'p', 'pron_interrog': 'q', 'pron_rel': 'p', 'verb': 'v', 'verb_pseudo': 'x', 'part': 'x', 'part_dem': 'x', 'part_det': 't', 'part_focus': 'x', 'part_fut': 'x', 'part_interrog': 'q', 'part_neg': 'x', 'part_restrict': 'x', 'part_verb': 'x', 'part_voc': 'x', 'prep': 'r', 'abbrev': 'N', 'punc': '.', 'conj': 'c', 'conj_sub': 'c', 'interj': 'i', 'digit': 'm', 'foreign': '?', 'part_emphac': 'x', 'part_rc': 'x', 'part_concat': 'x'}
+ENC = {'1s': 'ي ني', '2ms': 'ك', '2fs': 'ك', '2mp': 'كم', '2fp': 'كن', '2d': 'كما', '3ms': 'ه', '3fs': 'ها', '3mp': 'هم', '3fp': 'هن', '3d': 'هما', '1p': 'نا'}
+PRC = {'wa': ('و', 'c'), 'fa': ('ف', 'c'), 'bi': ('ب', 'r'), 'li': ('ل', 'r'), 'la': ('ل', 'x'), 'ka': ('ك', 'r'), 'sa': ('س', 'v'), 'Al': ('ال', 't'), '>a': ('أ', 'x'), 'A': ('أ', 'x'), 'lA': ('لا', 'x'), 'mA': ('ما', 'x')}
+def ar_parts(t):
+    """وبيتها -> و + بيت + ها"""
+    f = t.f; pre = [PRC[k] for x in ('prc3', 'prc2', 'prc1', 'prc0') if (k := f.get(x, '').split('_')[0]) in PRC]; e = f.get('enc0', ''); out = []
+    for w, q in pre: x = Tok(t.a, t.a, w, w, q, {}, '', 0); x.word = t.word; x.role = '-'; out.append(x)
+    out.append(t)
+    if e: per, _, kind = e.partition('_'); w = ENC.get(per, '').split(); x = Tok(t.b, t.b, w[-1] if w and kind != 'poss' else w[0] if w else '', '', 't' if kind == 'poss' else 'P', {}, '', 0); x.word = t.word; x.lem = x.text; w and out.append(x)
+    return out
 def arabic(s, row):
     out = []; ws = s.split(' '); pos = 0; w = 0; flat = s
     for word, an in row:
@@ -90,16 +104,47 @@ def arabic(s, row):
         if not re.search(r'[\u0621-\u064a]', word): out.append(Tok(a, pos, word, word, '.' if not re.search(r'\d', word) else 'm', {}, '', 0)); out[-1].word = w; continue
         t = Tok(a, pos, word, ab(an[0][1]) if an else ab(word), APOS.get(an[0][2], '?') if an else '?', feats(an[0][3].replace(' ', '|')) if an else {}, '', 0); t.word = w; t.alt = an; out.append(t)
     return out
+DIGITS = set('一二三四五六七八九十百千万亿零两')
+def zh_cut(t, known):
+    """不会 -> 不 + 会 ; 六点 -> 六 + 点, when the whole is not in the dictionary"""
+    s = t.text; n = len(s)
+    if n < 2 or (s,) in known: return [t]
+    best = [None] * (n + 1); best[0] = (0, [])
+    for i in range(n):
+        if best[i] is None: continue
+        for j in range(i + 1, n + 1):
+            w = s[i:j]; ok = (w,) in known or all(c in DIGITS for c in w)
+            if (ok or j == i + 1) and (best[j] is None or best[i][0] + (1 if ok else 5) < best[j][0]): best[j] = (best[i][0] + (1 if ok else 5), best[i][1] + [w])
+    cut = best[n]
+    if cut[0] >= 5 or len(cut[1]) < 2: return [t]
+    out = []; a = t.a
+    for w in cut[1]: x = Tok(a, a + len(w), w, w, 'm' if all(c in DIGITS for c in w) else t.pos, t.f, t.dep, t.head, t.i); x.word = t.word; a += len(w); out.append(x)
+    return out
 
 # ---------- the search keys of dictionary rows and verbs ----------
 def content(toks): return [t for t in toks if t.pos != '.']
-def key(l, toks):
+def variants(s):
+    """a cell -> [(start, end)] of its variants; remarks in brackets are left out"""
+    out, depth, a = [], 0, 0
+    for i, c in enumerate(s + ','):
+        depth += (c in '(（') - (c in ')）')
+        if c in ',，、،/' and not depth: out.append((a, i)); a = i + 1
+    return [(a, b) for a, b in out if not re.match(r'\s*[(（]', s[a:b])]
+def keys(l, toks, s, pos):
     """lemma and surface keys of a dictionary cell, without its article"""
-    t = content(toks)
-    while len(t) > 1 and low(t[0].text) in ART[l]: t = t[1:]
-    k = {tuple(x.lem for x in t), tuple(low(x.text) for x in t)}
-    if l == 'ar': k = {tuple(ab(re.sub('^ال(?=..)', '', x.text)) for x in t), tuple(ab(x.text) for x in t)}; len(t) == 1 and k.update({(ab(a[1]),) for a in t[0].alt[:1] if t[0].alt})
-    return k
+    out = set(); plain = s.replace('\u200b', '')
+    for a, b in variants(plain):
+        m = re.search(r'\s*[(（]', plain[a:b]); b = a + m.start() if m else b
+        t = [x for x in toks if a <= x.a < b and x.pos != '.' and x.text != '…']
+        while len(t) > 1 and low(t[0].text) in ART[l] and pos not in 'tPpdr': t = t[1:]
+        if not t: continue
+        if l == 'ar':
+            w = [ab(x.text) for x in t]; out |= {tuple(w), tuple(re.sub('^ال(?=..)', '', x) for x in w)}
+            if len(t) == 1 and pos not in 'tPpqrcxd': out.update((ab(z[1]),) for z in t[0].alt[:1])
+            continue
+        out.add(tuple(low(x.text) for x in t))
+        if pos != 'P' and not (pos in 'rcqx' and len(t) == 1 and l != 'ru') and not any(x.f.get('Degree') in ('Cmp', 'Sup') for x in t): out.add(tuple(x.lem for x in t))
+    return out
 def verbkeys(l, c):
     v = c['v']
     if l == 'ar': return {(ab(v.split()[0]),)}
@@ -114,29 +159,39 @@ refl = lambda l, v: bool(re.search({'ru': '(ся|сь)(/|$)', 'es': 'rse$', 'pt'
 
 def run(G):
     """G = the names of build.py"""
-    text, CHUNKS, rows, CACHE, border = G['text'], G['CHUNKS'], G['rows'], G['CACHE'], G['border']; global stats
-    src = lambda l, s: border[s] if l == 'zh' else s
-    want = {l: list(dict.fromkeys(src(l, s) for c in CHUNKS if c != 'names' for s in text[c][l])) for l in CORE}
+    text, CHUNKS, rows, CACHE, border, alias = G['text'], G['CHUNKS'], G['rows'], G['CACHE'], G['border'], G['alias']
+    src = lambda l, s: border.get(s, s) if l == 'zh' else s
+    want = {l: list(dict.fromkeys(src(l, s) for c in CHUNKS if c != 'names' for s in text[c][l] + ([a[CORE.index(l)] for v in alias.values() for a in v] if c == 'dict' else []))) for l in CORE}
     nlp = {l: json.loads((CACHE / f'nlp.{l}.json').read_text('utf-8')) if (CACHE / f'nlp.{l}.json').exists() else {} for l in CORE}
     todo = {l: [s for s in want[l] if s not in nlp[l]] for l in CORE}; (CACHE / 'todo.json').write_text(json.dumps(todo, ensure_ascii=False), 'utf-8')
     if any(todo.values()): print('  not analysed yet (run tools/parse.py):', {l: len(x) for l, x in todo.items() if x})
-    verbs = {l: json.loads((G['OUT'] / 'verbs' / f'{l}.json').read_text('utf-8')) for l in CORE}; vlv = [x[1] for x in json.loads((G['OUT'] / 'verbs' / 'meta.json').read_text('utf-8'))]
+    verbs = {l: json.loads((G['OUT'] / 'verbs' / f'{l}.json').read_text('utf-8')) for l in CORE}; meta = json.loads((G['OUT'] / 'verbs' / 'meta.json').read_text('utf-8')); vlv = [x[1] for x in meta]; vid = {x[0]: i for i, x in enumerate(meta)}
+    asverb = {i: vid[r[0][3:]] for i, r in enumerate(rows) if r[0].startswith('to-') and r[0][3:] in vid}
     index = {l: defaultdict(list) for l in CORE}                      # first lemma -> [(key, entry)]
-    guess = Counter()
+    guess = Counter(); avail = Counter()
     for i, r in enumerate(rows):
         for l in CORE:
-            s = src(l, text['dict'][l][i])
-            if re.match(r'[（(]', s): continue                        # "(article)": a remark, not a word
-            s2 = re.sub(r'\s*[（(][^)）]*[)）]$', '', s); a = nlp[l].get(s)
-            if not a: continue
-            tk = [t for t in tokens(l, s, a) if t.a < len(s2.replace('\u200b', ''))]
-            for k in key(l, tk): k and index[l][k[0]].append((k, i))
+            ks = set(); tk = []
+            for s in [src(l, text['dict'][l][i])] + [src(l, a[CORE.index(l)]) for a in alias.get(i, ())]:
+                if s in nlp[l]: tk_ = tokens(l, s, nlp[l][s]); tk = tk or tk_; ks |= keys(l, tk_, s, r[3] or 'e')
+            avail[i] += bool(ks)
+            for k in ks: index[l][k[0]].append((k, -1 - asverb[i] if i in asverb else i))
             if not r[3] and l in ('en', 'de', 'ru', 'es'): t = content(tk); t and guess.update([(i, 'n' if l in ('en', 'de', 'es') and low(t[0].text) in ('the', 'der', 'die', 'das', 'el', 'la', 'los', 'las') else 'v' if l == 'en' and low(t[0].text) == 'to' else 'e' if len(t) > 1 and l in ('en', 'es') else t[0].pos)])
         if not r[3]: best = [(n, p) for (j, p), n in guess.items() if j == i]; r[3] = max(best)[1] if best else '?'
     for l in CORE:
         for i, c in enumerate(verbs[l]):
-            for k in verbkeys(l, c): index[l][k[0]].append((k, -1 - i))
+            for k in verbkeys(l, c): index[l][k[0]].append((k, -1 - i)); avail[-1 - i] = 8
+    POLITE = G['words'].get('you-polite')
     lv = lambda e: 'A1 A2 B1 B2 C1 C2'.split().index(vlv[-1 - e] if e < 0 else rows[e][1])
+    known = {k for v in index['zh'].values() for k, _ in v if len(k) == 1}
+    def parts(l, toks):
+        if l == 'ar': return [p for t in toks for p in (ar_parts(t) if t.alt else [t])]
+        if l == 'de':
+            by = {t.i: t for t in toks}
+            for t in toks:
+                h = by.get(t.head)
+                if t.dep == 'svp' and h is not None and h.pos == 'v' and (low(t.text) + h.lem,) in {k for k, _ in index['de'].get(low(t.text) + h.lem, ())}: h.lem = low(t.text) + h.lem; t.lem = h.lem; t.pos = 'v'; t.f = {'svp': '1'}
+        return [p for t in toks for p in zh_cut(t, known)] if l == 'zh' else toks
     miss = {l: Counter() for l in CORE}; total = Counter(); hit = Counter()
     def match(l, toks):
         """[(first token, length, entry)] for everything in the sentence that has an entry"""
@@ -146,33 +201,36 @@ def run(G):
             if l == 'ar': first |= {re.sub('^(و|ف)?(ب|ل|ك|س)?(ال)?', '', f) for f in (ab(x.text),)}
             for f in first:
                 for k, e in index[l].get(f, ()):
+                    if e >= 0 and rows[e][3] in 'Prcqxi' and l not in ('ru', 'ar', 'zh') and low(x.text) != k[0] and len(k) == 1: continue
                     if len(k) > 1:                                        # the other words follow, for verbs with a gap
                         at = i; got = [x]
                         for w in k[1:]:
                             j = next((j for j in range(at + 1, min(n, at + (6 if e < 0 else 2))) if w in (t[j].lem, low(t[j].text), ab(t[j].text) if l == 'ar' else '')), None)
                             if j is None: break
                             at = j; got.append(t[j])
-                        else: out.append((got, e))
-                    elif e >= 0 or x.pos in 'v?' or l in ('zh', 'ar') and (l == 'zh' or any(a[2] == 'verb' and ab(a[1]) == k[0] for a in x.alt)): out.append(([x], e))
+                        else: out.append((got, e, k))
+                    elif l == 'ar' and not x.alt and x.pos in 'tPcrxv' and (e < 0 or (rows[e][3] == 'P') != (x.pos == 'P')): pass
+                    elif e >= 0 or x.pos in 'v?' or l in ('zh', 'ar') and (l == 'zh' or any(a[2] == 'verb' and ab(a[1]) == k[0] for a in x.alt)): out.append(([x], e, k))
         return out
     for c in CHUNKS:
         for l in CORE: K[l][c] = [''] * len(text[c][l])
         if c in ('names', 'dict'): continue
         for n in range(len(text[c]['en'])):
-            S = {l: src(l, text[c][l][n]) for l in CORE}; tk = {l: tokens(l, S[l], nlp[l][S[l]]) if S[l] in nlp[l] else [] for l in CORE}
-            M = {l: match(l, tk[l]) for l in CORE}; votes = Counter(e for l in CORE for e in {e for _, e in M[l]})
+            S = {l: src(l, text[c][l][n]) for l in CORE}; tk = {l: parts(l, tokens(l, S[l], nlp[l][S[l]])) if S[l] in nlp[l] else [] for l in CORE}
+            M = {l: match(l, tk[l]) for l in CORE}; votes = Counter(e for l in CORE for e in {m[1] for m in M[l]})
             for l in CORE:
                 best = {}
-                for got, e in M[l]:
-                    score = (len(got) > 1 and votes[e] > 1, votes[e], len(got), -lv(e))
+                for got, e, k in M[l]:
+                    same = e >= 0 and rows[e][3] == got[0].pos or e < 0 and got[0].pos == 'v'; score = (round(votes[e] / (avail[e] + 1) + .12 * (len(got) - 1) + .15 * same, 1), sum(low(t.text) == w for t, w in zip(got, k)), votes[e], -lv(e))
                     for t in got:
                         if id(t) not in best or score > best[id(t)][0]: best[id(t)] = (score, e, got)
                 for t in tk[l]:
                     if t.pos in '.N' or not re.search(r'\w', t.text): continue
                     total[l] += 1; b = best.get(id(t))
+                    if l == 'de' and t.a and t.text in ('Sie', 'Ihnen') and S[l][t.a - 2] not in '.!?„' and POLITE is not None: b = (0, POLITE, [t])
                     if b: t.ref = b[1]; hit[l] += 1
                     else: miss[l][(t.lem, t.pos)] += 1
-                K[l][c][n] = write(l, S[l], tk[l])
+                syntax.roles(l, tk[l], S[l]); syntax.forms(l, tk[l]); K[l][c][n] = write(l, S[l], tk[l])
     (CACHE / 'missing.txt').write_text('\n'.join(f'{l}: ' + ', '.join(f'{w}/{p} {n}' for (w, p), n in miss[l].most_common()) for l in CORE), 'utf-8')
     print('  words with a dictionary entry: ' + '  '.join(f'{l} {hit[l] * 100 // max(1, total[l])}% of {total[l]}' for l in CORE))
 
@@ -180,5 +238,5 @@ def write(l, s, toks):
     out = [[] for _ in split(l, s)]
     for t in toks:
         if t.pos == '.': continue
-        out[t.word].append(f"{t.role or '-'}{t.pos}{'' if t.ref is None else 'v' + B36(-1 - t.ref) if t.ref < 0 else B36(t.ref)}{'~' + t.form if t.form else ''}")
+        out[t.word].append(f"{t.role or '-'}{t.pos}{'' if t.ref is None else 'v' + B36(-1 - t.ref) if t.ref < 0 else B36(t.ref)}{'~' + t.form if t.form else ''}{'^' + t.cause if t.cause else ''}")
     return ' '.join('+'.join(x) or '.' for x in out)
