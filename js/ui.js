@@ -1,6 +1,6 @@
 // Small building blocks shared by every screen.
 import { course, save, extra, keep, drop, inBank, addXp } from './store.js';
-import { t, T, K, P, raw, words, joiner, known, target, plain } from './content.js';
+import { t, T, K, P, raw, words, joiner, known, target, plain, sound } from './content.js';
 import { speak, listen, canListen, compare, stopListening } from './voice.js';
 import { gsap, right, wrong, follow } from './motion.js';
 import { latin } from './roman.js';
@@ -114,9 +114,22 @@ export async function sayIt(button, text, box) {
   return best.score;
 }
 
+/** A phrase of the new language as it stands in a rule or table: [text, pronunciation]. *part* = highlighted, Russian gets its stress marks. */
+export function phrase(x) {
+  const r = sound(x), ru = target().code === 'ru'; let s = x;
+  if (ru && r.replace(/\u0301/g, '') === x.replace(/\*/g, '')) { let i = 0; s = ''; for (const c of x) { if (c === '*') { s += c; continue; } s += r[i++]; if (r[i] === '\u0301') s += r[i++]; } }
+  return [esc(s).replace(/\*([^*]+)\*/g, '<mark>$1</mark>'), r ? `<i class="rp" dir="ltr">${esc(ru ? latin(r) : r)}</i>` : ''];
+}
+const aloud = x => /\p{L}/u.test(x) && !/^[-–ـ]|[-–ـ]$|[…+→=/]/.test(x);
+/** An explanation with *phrases* of the new language in it: each can be heard with a tap (not inside a link: tap = false). */
+export const rich = (s, tap = true) => s.split(/\*([^*]+)\*/).map((x, i) => {
+  if (i % 2 === 0) return esc(x);
+  const [a, p] = phrase(x); return `<bdi class="tt${tap && aloud(x) ? ' sayp" role="button" tabindex="0" data-say="' + esc(x) : ''}" lang="${target().code}">${a}</bdi>${p}`;
+}).join('');
+document.addEventListener('click', e => { const p = e.target.closest?.('.sayp'); if (p) play(p, p.dataset.say); });
+document.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.classList?.contains('sayp')) { e.preventDefault(); e.target.click(); } });
+
 /** One listener per screen handles the buttons that look the same everywhere. */
-/** *words* of the new language inside an explanation */
-export const rich = s => esc(s).replace(/\*([^*]+)\*/g, (_, x) => `<bdi class="tt" lang="${target().code}">${x}</bdi>`);
 export function wire(root) {
   root.addEventListener('click', async e => {
     const b = e.target.closest('[data-act]'), wd = e.target.closest('.wd'), veil = e.target.closest('.veil');

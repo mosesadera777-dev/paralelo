@@ -222,7 +222,7 @@ d best | лучше всего, лучший, самый лучший | el mejor
 d worse, worst | хуже, худший | peor, peores | pire, moins bien, plus mal | schlechter, schlimmer, schlimmste | 更糟, 更坏, 最糟, 更差 | أسوأ, الأسوأ | pior, piores || aswaʾ
 d together | вместе | juntos, juntas, junto, juntos, a la vez | ensemble | zusammen, gemeinsam, miteinander | 一起, 一块儿, 共同 | معا, سويا | juntos, juntas, junto || maʿan, sawiyyan
 d alone | один, одна, одни, в одиночку | solo, sola, solos | seul, seule | allein, alleine | 一个人, 独自, 单独 | وحد, وحيد, بمفرد | sozinho, sozinha, só || waḥda, waḥīd
-d well | хорошо, как следует | bien | bien | gut, wohl | 好, 很好, 得好 | جيدا, بخير, حسنا, بشكل جيد | bem || jayyidan, bi-khayr, ḥasanan
+d well | хорошо, как следует | bien | bien | gut, wohl | 好, 很好 | جيدا, بخير, حسنا, بشكل جيد | bem || jayyidan, bi-khayr, ḥasanan
 d exactly | точно, именно, ровно | exactamente, justo, precisamente, en punto | exactement, justement, précisément, pile | genau, exakt | 正好, 正是, 准确, 正, 刚好 | تماما, بالضبط, بالتحديد | exatamente, justamente, em ponto || tamāman, bi-ḍ-ḍabṭ
 d at least | хотя бы, по крайней мере, минимум | al menos, por lo menos | au moins, du moins | wenigstens, mindestens, zumindest | 至少, 起码 | على الأقل | pelo menos, ao menos || ʿalā l-aqall
 d especially | особенно, в особенности | sobre todo, especialmente | surtout, particulièrement | besonders, vor allem | 特别, 尤其, 尤其是 | خاصة, خصوصا, لا سيما | principalmente, especialmente, sobretudo || khāṣṣatan, khuṣūṣan

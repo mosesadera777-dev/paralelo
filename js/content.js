@@ -17,7 +17,14 @@ export const needRefs = refs => need(...new Set(refs.map(r => map.chunks[r / BIG
 /** what the lessons of these levels are made of */
 const lessons = {};
 export const needLevel = (...lv) => Promise.all(lv.map(async v => { await need(v); Object.assign(lessons, await get(`s/${v}`)); }));
-export const pairFile = async name => { const f = `${state.target}/${name}.${state.known}`; return keepAs(f, f).catch(() => (have[f] = [])); };       // grammar and sounds of the new language, explained in the known one
+/** grammar and sounds of the new language, explained in the known one; with how the examples inside the rules sound */
+export const pairFile = async name => {
+  const f = `${state.target}/${name}.${state.known}`, s = `${state.target}/say`;
+  if (['zh', 'ru', 'ar'].includes(state.target)) await keepAs(s, s).catch(() => (have[s] = {}));
+  return keepAs(f, f).catch(() => (have[f] = []));
+};
+/** a phrase out of a rule or table: its pinyin, its Russian stress marks or its Latin letters */
+export const sound = s => have[`${state.target}/say`]?.[s.replace(/\*/g, '').trim()] || '';
 export const pairData = name => have[`${state.target}/${name}.${state.known}`] || [];
 
 export const lang = code => map.languages.find(l => l.code === code);

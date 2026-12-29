@@ -122,6 +122,15 @@ def zh_cut(t, known):
     return out
 
 # ---------- the search keys of dictionary rows and verbs ----------
+_job = None
+def _call(a): return _job(*a)
+def side_by_side(f, jobs):
+    """f(*job) for every job, on all processors at once (Linux, macOS) ; the results come in the order of the jobs"""
+    global _job
+    import multiprocessing as mp, os
+    if (os.cpu_count() or 1) < 2 or 'fork' not in mp.get_all_start_methods(): yield from (f(*a) for a in jobs); return
+    _job = f
+    with mp.get_context('fork').Pool(min(4, os.cpu_count())) as pool: yield from pool.imap(_call, jobs)
 def content(toks): return [t for t in toks if t.pos != '.']
 def variants(s):
     """a cell -> [(start, end)] of its variants; remarks in brackets are left out"""
@@ -175,15 +184,15 @@ def run(G):
             for s in [src(l, text['dict'][l][i])] + [src(l, a[CORE.index(l)]) for a in alias.get(i, ())]:
                 if s in nlp[l]: tk_ = tokens(l, s, nlp[l][s]); tk = tk or tk_; ks |= keys(l, tk_, s, r[3] or 'e')
             avail[i] += bool(ks)
-            for k in ks: index[l][k[0]].append((k, -1 - asverb[i] if i in asverb else i))
+            for k in sorted(ks): index[l][k[0]].append((k, -1 - asverb[i] if i in asverb else i))
             if not r[3] and l in ('en', 'de', 'ru', 'es'): t = content(tk); t and guess.update([(i, 'n' if l in ('en', 'de', 'es') and low(t[0].text) in ('the', 'der', 'die', 'das', 'el', 'la', 'los', 'las') else 'v' if l == 'en' and low(t[0].text) == 'to' else 'e' if len(t) > 1 and l in ('en', 'es') else t[0].pos)])
         if not r[3]: best = [(n, p) for (j, p), n in guess.items() if j == i]; r[3] = max(best)[1] if best else '?'
     for l in CORE:
         for i, c in enumerate(verbs[l]):
-            for k in verbkeys(l, c): index[l][k[0]].append((k, -1 - i)); avail[-1 - i] = 8
+            for k in sorted(verbkeys(l, c)): index[l][k[0]].append((k, -1 - i)); avail[-1 - i] = 8
     POLITE = G['words'].get('you-polite')
     lv = lambda e: 'A1 A2 B1 B2 C1 C2'.split().index(vlv[-1 - e] if e < 0 else rows[e][1])
-    known = {k for v in index['zh'].values() for k, _ in v if len(k) == 1}
+    known = {k for v in index['zh'].values() for k, _ in v if len(k) == 1} | {(w,) for w in G['zh_keep']}
     def parts(l, toks):
         if l == 'ar': return [p for t in toks for p in (ar_parts(t) if t.alt else [t])]
         if l == 'de':
@@ -199,7 +208,7 @@ def run(G):
         for i, x in enumerate(t):
             first = {x.lem, low(x.text)} if l != 'ar' else {ab(x.text), x.lem, *(ab(a[1]) for a in x.alt)}
             if l == 'ar': first |= {re.sub('^(و|ف)?(ب|ل|ك|س)?(ال)?', '', f) for f in (ab(x.text),)}
-            for f in first:
+            for f in sorted(first):
                 for k, e in index[l].get(f, ()):
                     if e >= 0 and rows[e][3] in 'Prcqxi' and l not in ('ru', 'ar', 'zh') and low(x.text) != k[0] and len(k) == 1: continue
                     if len(k) > 1:                                        # the other words follow, for verbs with a gap
@@ -217,10 +226,10 @@ def run(G):
         """the analyser knew no base form (posso, hast): the verb engine's own table does ; the easiest verb wins, whole phrases (zur Welt kommen) don't count"""
         c = {int(x.split(' ')[0]) for x in syntax.table(l).get(w, ()) if x[0] != '='}
         return min((i for i in c if not verbs[l][i].get('l')), default=None, key=lambda i: ('A1 A2 B1 B2 C1 C2'.split().index(vlv[i]), i))
-    for c in CHUNKS:
-        for l in CORE: K[l][c] = [''] * len(text[c][l]); TOK[l][c] = [[] for _ in text[c][l]]
-        if c in ('names', 'dict'): continue
-        for n in range(len(text[c]['en'])):
+    def work(c, lo, hi):
+        """sentences lo ... hi of a chunk ; runs in several processes side by side"""
+        k_, tok_ = {l: [] for l in CORE}, {l: [] for l in CORE}; miss.update({l: Counter() for l in CORE}); total.clear(); hit.clear()
+        for n in range(lo, hi):
             S = {l: src(l, text[c][l][n]) for l in CORE}; tk = {l: parts(l, tokens(l, S[l], nlp[l][S[l]])) if S[l] in nlp[l] else [] for l in CORE}
             M = {l: match(l, tk[l]) for l in CORE}; votes = Counter(e for l in CORE for e in {m[1] for m in M[l]})
             for l in CORE:
@@ -242,7 +251,18 @@ def run(G):
                     prev = t
                     if b: t.ref = b[1]; hit[l] += 1
                     else: miss[l][(t.lem, t.pos)] += 1
-                syntax.roles(l, tk[l], S[l]); syntax.forms(l, tk[l]); K[l][c][n] = write(l, S[l], tk[l]); TOK[l][c][n] = tk[l]
+                syntax.roles(l, tk[l], S[l]); syntax.forms(l, tk[l]); k_[l].append(write(l, S[l], tk[l])); tok_[l].append(tk[l])
+        return c, k_, tok_, {l: dict(x) for l, x in miss.items()}, dict(total), dict(hit)
+    for c in ('names', 'dict'):
+        for l in CORE: K[l][c] = [''] * len(text[c][l]); TOK[l][c] = [[] for _ in text[c][l]]
+    for l in CORE:
+        syntax.table(l)
+        for c in CHUNKS[2:]: K[l][c] = []; TOK[l][c] = []
+    jobs = [(c, a, min(a + 120, len(text[c]['en']))) for c in CHUNKS[2:] for a in range(0, len(text[c]['en']), 120)]; sums = {l: Counter() for l in CORE}; T, H = Counter(), Counter()
+    for c, k_, tok_, m, t, h in side_by_side(work, jobs):
+        T.update(t); H.update(h)
+        for l in CORE: K[l][c] += k_[l]; TOK[l][c] += tok_[l]; sums[l].update(m[l])
+    miss, total, hit = sums, T, H
     (CACHE / 'missing.txt').write_text('\n'.join(f'{l}: ' + ', '.join(f'{w}/{p} {n}' for (w, p), n in miss[l].most_common()) for l in CORE), 'utf-8')
     print('  words with a dictionary entry: ' + '  '.join(f'{l} {hit[l] * 100 // max(1, total[l])}% of {total[l]}' for l in CORE))
 

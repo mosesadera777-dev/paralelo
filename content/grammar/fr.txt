@@ -371,6 +371,7 @@ b *Espérer que* and *penser que* take the normal form: *J'espère qu'il viendra
 ? [jusqu' à ce que|qu' .. Mood=Sub]
 ? [à condition que|qu' .. Mood=Sub]
 ? [ne|n' .. pas que|qu' .. Mood=Sub]
+? [avant que|qu' PRON pleuve]
 x I'm leaving the key so that you can get in. | Я оставляю ключ, чтобы ты мог войти. | Dejo la llave para que puedas entrar. | Je laisse la clé pour que tu puisses entrer. | Ich lasse den Schlüssel da, damit du reinkommst. | 我把钥匙留下，这样你就能进去。 | أترك المفتاح لكي تستطيع الدخول. | Deixo a chave para que você possa entrar.
 x Let's go home before it rains. | Пойдём домой, пока не пошёл дождь. | Vámonos a casa antes de que llueva. | Rentrons avant qu'il pleuve. | Gehen wir nach Hause, bevor es regnet. | 我们趁还没下雨回家吧。 | لنعد إلى البيت قبل أن يهطل المطر. | Vamos para casa antes que chova.
 == pqp B1 | j'avais mangé: even earlier | j'avais mangé: ещё раньше | j'avais mangé: aún antes | J'avais mangé : le plus-que-parfait | j'avais mangé: noch früher | j'avais mangé：更早的过去 | j'avais mangé: قبل ذلك | j'avais mangé: ainda antes

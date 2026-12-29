@@ -5,6 +5,8 @@ Language columns are always en | ru | es | fr | de | zh | ar | pt. A column "-" 
 """
 import re
 from collections import defaultdict
+from pathlib import Path
+SRC = Path(__file__).resolve().parent.parent / 'content'
 
 CORE = 'en ru es fr de zh ar pt'.split()
 lib, role, write, talks, grammar, sounds, terms = [], [], {}, {}, {}, {}, {}
@@ -61,6 +63,7 @@ def read(B):
     for l in CORE:
         G = grammar[l] = []; g = None; ids = set()
         for x in lines(f'grammar/{l}.txt'):
+            if l in SCRIPT: x = given(x, l)
             if x.startswith('== '):
                 h, r = head(x[3:]); i, lv = h.split(); where = f'grammar/{l} {i}'; T8 = eight(r, where); g = {'id': i, 'lv': lv, 't': T8, 'r': None, 'b': [], 'tb': [], 'no': [], 'g': [], 'q': [], 'x': [], 'own': T8[CORE.index(l)]}; G.append(g)
                 if i in ids: bad(where, 'twice')
@@ -125,18 +128,18 @@ def test(t, q):
     return True
 def one(t, x):
     if x == '_': return True
-    if x in POSN: return t.pos in POSN[x]
+    if x in POSN: return t.pos in POSN[x] or x == 'ADJ' and t.f.get('tag') == 'VA'                       # VA: Chinese adjectives that act as the verb
     if x[0] == '=': y = x[1:].lower(); return low(t.lem) == y or any(low(a[1]) == y for a in t.alt[:1])
     if x[0] == '~': return re.fullmatch(x[1:].replace('.', r'\.').replace('*', '.*'), t.form or '') is not None
     if x[0] == '@': return (t.role or '') == x[1:]
     if x == '^': return t.bos
     if x == '$': return t.eos
     if '=' in x[1:]: k, v = x.split('=', 1); g = t.f.get(k, ''); return v in g.split(',') or v == '*' and g != ''
-    x = x.lower()
-    if x[0] == '*' and x[-1] == '*' and len(x) > 2: return x[1:-1] in low(t.text)
-    if x[0] == '*': return low(t.text).endswith(x[1:])
-    if x[-1] == '*': return low(t.text).startswith(x[:-1])
-    return low(t.text) == x
+    x = x.lower(); y = t.text.lower() if HARAKA.search(x) else low(t.text)                               # a test with Arabic vowel signs needs these very signs
+    if x[0] == '*' and x[-1] == '*' and len(x) > 2: return x[1:-1] in y
+    if x[0] == '*': return y.endswith(x[1:])
+    if x[-1] == '*': return y.startswith(x[:-1])
+    return y == x
 HARAKA = re.compile('[\u064b-\u0652\u0670\u0640]')
 def low(s): return HARAKA.sub('', s).replace('\u0301', '').replace('’', "'").lower()
 def find(trig, toks):
@@ -157,24 +160,78 @@ def find(trig, toks):
             if x: return min(t.word for t in x), max(t.word for t in x)
     return None
 
+SCRIPT = {'zh': re.compile('[\u4e00-\u9fff]'), 'ru': re.compile('[а-яё]', re.I), 'ar': re.compile('[\u0621-\u064a]')}
+def verb_names():
+    """{'change': ['to change', 'менять', 'cambiar', …]} from content/verbs, for the tables of the grammar"""
+    out = {}
+    for f in sorted((SRC / 'verbs').glob('*.txt')):
+        for x in f.read_text('utf-8').splitlines():
+            c = [y.split('::')[0].strip() for y in x.split(' | ')]
+            if len(c) != 9 or x[0] == '#': continue
+            name = lambda y: re.sub(r'\s*\([^)]*\)|=.*$|~\w+$|>.*$|(?<=[\u0600-\u06ff]) [a-zāīūʿʾḥṣḍṭẓ-]+.*$', '', y).split('/')[0].replace('_', ' ').replace('|', '').strip()
+            out.setdefault(re.sub(r"[^a-z]+", '-', name(c[1]).lower()).strip('-'), ['to ' + name(c[1])] + [name(y) for y in c[2:]])
+    return out
+VERBS = verb_names()
+# Russian words that stand alone in a rule and could be stressed in two ways: the one that is meant
+RU_WORD = {x.replace('\u0301', ''): x for x in 'писа́ть лю́бим лю́бите часа́ семью́ дру́гом выходи́ть со́рок сорока́ пятью́ пора́ оди́н одна́ одно́ ху́же ве́чером у́тром ле́том то́лько ка́саться'.replace('ка́саться', 'каса́ться').split()}
+SAID = {l: {} for l in SCRIPT}                                              # pronunciations written in the file: *بيت=bayt* or a table cell بيت=bayt
+def given(x, l):
+    def keep(a, b): SAID[l][a.replace('*', '').strip()] = b.strip(); return a
+    x = re.sub(r'\*([^*=|]+)=([^*=|]+)\*', lambda m: f'*{keep(m[1], m[2])}*' if SCRIPT[l].match(m[1]) else m[0], x)
+    return re.sub(r'(?<=[-|>] )([^=|>]+)=([^=|>]+?)(?= \| | > |$)', lambda m: keep(m[1], m[2]) if SCRIPT[l].search(m[1]) else m[0], x) if x[:2] in ('- ', '! ') else x
+def sayings(B, l):
+    """data/<new>/say.json: how the examples inside the rules sound {phrase: pinyin, stress marks or Latin letters}"""
+    pron, bad = B['pron'], B['bad']; out = {}; d, keep = B['cached'](f"say-{l}-{B['stamp']}"); has = SCRIPT[l].search; seen = set()
+    def zh(s): return re.sub('[\u4e00-\u9fff]+', lambda m: (lambda p: p if m[0] in pron.NAMES else p[:1].lower() + p[1:])(pron.pinyin(m[0])[1]), s)
+    def ru(s): return RU_WORD.get(s.strip().lower()) and s.replace(s.strip(), (s.strip()[0] if s.strip()[0].isupper() else RU_WORD[s.strip().lower()][0]) + RU_WORD[s.strip().lower()][1:]) or pron.marks(pron.accent(s))
+    def say(s, lv, where):
+        s = s.replace('*', '').strip()
+        if not has(s) or s in out or s[0] == '-': return
+        if s in SAID[l]: out[s] = SAID[l][s]
+        elif l == 'ar':
+            p = re.split('([,،·؟?!.…→+() ]*[,،·؟?!.…→+()][,،·؟?!.…→+() ]*)', s)                    # a list of phrases that are all known
+            if all(not has(y) or y in SAID[l] for y in p): out[s] = ''.join(SAID[l].get(y, y) for y in p).replace('،', ',').replace('؟', '?')
+            elif lv in ('A1', 'A2'): (s, l) not in seen and bad(where, 'no Latin letters for', s); seen.add((s, l))
+        else:
+            if s not in d: d[s] = zh(s) if l == 'zh' else ''.join(ru(x) if has(x) else x for x in re.split('([、，；：？！。→/()]+)', s))
+            if d[s] != s: out[s] = d[s]
+    for g in grammar[l] + sounds[l]:
+        w = f'{l} {g["id"]}'; lv = g.get('lv', 'A1'); tx = [g['t'], g.get('r') or [], *g.get('b', [])] + [x['b'] for x in g.get('i', []) if 'b' in x]
+        for c in tx:
+            for m in re.findall(r'\*([^*]+)\*', ' '.join(x or '' for x in c)): say(m, lv, w)
+        for tb in g.get('tb', []) + [x for x in g.get('i', []) if x['k'] == 'T']:
+            for r in tb['r']:
+                for c in r: c[0] not in '~{' and say(c, lv, w)
+        for a, b, *_ in g.get('no', []): say(b, lv, w)
+    keep(); return out
+
 def rules(B, TOK):
     """files data/<new>/grammar.<known>.json and sounds.<known>.json ; returns {language: {chunk: [numbers of the rules per sentence]}}"""
     CHUNKS, BIG, bad, dump, LEVELS = B['CHUNKS'], B['BIG'], B['bad'], B['dump'], B['LEVELS']; out = {}; few = defaultdict(list); term = lambda c, k: ('~' if re.match(r'\{[^}]+\}', c) else '') + re.sub(r'\{([\w:.-]+)\}', lambda m: word(m[1], k), c)      # ~ = text in the known language, not to be spoken
     def word(x, k):
         if x in terms: return terms[x][k]
         i = B['words'].get(x[2:] if x.startswith('w:') else x)
+        if i is None and (y := x.replace('w:', '')).startswith('to-') and y[3:] in VERBS: return VERBS[y[3:]][k]
         if i is None: bad('grammar table: unknown term', x); return '?'
         return re.sub(r'\s*\([^)]*\)', '', re.split('[,،、]', B['text']['dict'][CORE[k]][i])[0]).replace('\u200b', '')
+    def look(l, c, lo, hi):
+        """which rules are at work in these sentences, and where"""
+        out = []
+        for n in range(lo, hi):
+            t = words(TOK[l][c][n]); mine, at = [], []
+            for gi, g in enumerate(grammar[l]):
+                for qi, q in enumerate(g['q']):
+                    if (h := find(q, t)): mine.append(gi); at.append((gi, (*h, len(t), qi))); break
+            out.append((n, mine, at))
+        return l, c, out
+    found_ = defaultdict(list); import gloss
+    for l, c, got in gloss.side_by_side(look, [(l, c, a, min(a + 300, len(TOK[l][c]))) for l in CORE for c in CHUNKS[2:] for a in range(0, len(TOK[l][c]), 300)]): found_[l].append((c, got))
     for l in CORE:
         G = grammar[l]; R = out[l] = {c: [''] * len(B['text'][c][l]) for c in CHUNKS}; hits = [[] for _ in G]
-        for c in CHUNKS:
-            if c in ('names', 'dict'): continue
-            for n, toks in enumerate(TOK[l][c]):
-                t = words(toks); mine = []
-                for gi, g in enumerate(G):
-                    for qi, q in enumerate(g['q']):
-                        if (h := find(q, t)): mine.append(gi); hits[gi].append((c, n, *h, len(t), qi)); break
+        for c, got in found_[l]:
+            for n, mine, h in got:
                 R[c][n] = mine
+                for gi, x in h: hits[gi].append((c, n, *x))
         rare = {gi: len(h) for gi, h in enumerate(hits)}
         for c in R: R[c] = [' '.join(map(str, sorted(x, key=lambda gi: (rare[gi], gi))[:8])) if x else '' for x in R[c]]
         made = []
@@ -198,6 +255,7 @@ def rules(B, TOK):
             tables = lambda tb: [{**({'h': [term(c, k).lstrip('~') for c in x['h']]} if x['h'] else {}), 'r': [[term(c, k) for c in r] for r in x['r']]} for x in tb]
             dump(f'{l}/grammar.{kn}.json', [{'id': g['id'], 'lv': g['lv'], 't': g['t'][k], **({'own': g['own']} if g['own'] else {}), 'r': (g['r'] or ['?'] * 8)[k], **({'b': [b[k] for b in g['b']]} if g['b'] else {}), **({'tb': tables(g['tb'])} if g['tb'] else {}), **({'no': g['no']} if g['no'] else {}), **({'g': g['g']} if g['g'] else {}), 'at': made[gi]} for gi, g in enumerate(G)])
             dump(f'{l}/sounds.{kn}.json', [{'id': s['id'], 't': s['t'][k], 'i': [{**x, 'b': x['b'][k]} if 'b' in x else {**x, **tables([x])[0]} if x['k'] == 'T' else x for x in s['i']]} for s in sounds[l]])
+    for l in SCRIPT: dump(f'{l}/say.json', sayings(B, l))
     dump('role.json', talks)
     print('  grammar points: ' + '  '.join(f'{l} {len(grammar[l])}' for l in CORE)); few and print('  fewer than 4 examples:', dict(few))
     return out

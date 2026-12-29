@@ -87,7 +87,7 @@ for lv in LEVELS:
 
 # ---------- 3. more words: themes, small words, extra vocabulary, word partners ----------
 topics = []
-for f in files('words'):
+for f in [x for x in files('words') if x != 'words/zh.txt']:
     if f.endswith('chunks.txt'): continue
     for l in lines(f):
         if l.startswith('== '): h, r = head(l[3:]); tid, lv = h.split(); topics.append([tid, name(r, f)]); continue
@@ -122,7 +122,7 @@ every = lambda l: dict.fromkeys(x for c in CHUNKS for x in text[c][l])
 phon = {l: {} for l in CORE}
 zh_words = {v for s in text['dict']['zh'] + [a[5] for x in alias.values() for a in x] for v in re.split('[、，, /…]+', re.sub(r'[（(][^）)]*[）)]', '', s)) if v}
 for v in json.loads((OUT / 'verbs' / 'zh.json').read_text('utf-8')): zh_words |= {v['v'].replace('|', ''), *v['v'].split('|')}
-pron.KNOWN = zh_words | set(lines_ if (lines_ := [l.split(' ')[0] for l in lines('words/zh.txt')]) else [])        # words/zh.txt: more words that belong together
+zh_keep = {w for l in lines('words/zh.txt') for w in l.split()}; pron.KEEP = zh_keep; pron.KNOWN = zh_words | zh_keep                   # words/zh.txt: more words that belong together
 zh, keep = cached(f"zh-{stamp}-{__import__('zlib').crc32(' '.join(sorted(pron.KNOWN)).encode())}")
 for s in every('zh'):
     if s not in zh: zh[s] = pron.pinyin(s)

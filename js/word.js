@@ -82,7 +82,7 @@ export async function why(ref) {
   const rules = rulesFor(ref).slice(0, 6), p = phon(ref);
   const d = open(`<div data-i="${ref}"><h2>${t('whyt')}</h2>${coloured(ref)}${p ? `<p class="ph" dir="ltr">${esc(p)}</p>` : ''}${kt(esc(K(ref)), 'wk', 'p')}${tools(text, { say: false })}</div>
     <h3>${t('wordbyword')}</h3><ul class="wbw">${w.map(row).join('')}</ul>
-    ${rules.length ? `<h3>${t('rulesat')}</h3><ul class="rules">${rules.map(g => `<li><a href="#book/grammar/${g.id}"><b>${esc(g.t)}</b><span>${rich(g.r)}</span></a></li>`).join('')}</ul>` : ''}<div class="aiw"></div>`, 'dlg-why');
+    ${rules.length ? `<h3>${t('rulesat')}</h3><ul class="rules">${rules.map(g => `<li><a href="#book/grammar/${g.id}"><b>${esc(g.t)}</b><span>${rich(g.r, false)}</span></a></li>`).join('')}</ul>` : ''}<div class="aiw"></div>`, 'dlg-why');
   wire(d); arrive($$('.wbw li', d)); $$('.rules a', d).forEach(a => a.addEventListener('click', () => d.close()));
   moreFromClaude(d, text, K(ref));
 }

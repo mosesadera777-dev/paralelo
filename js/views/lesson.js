@@ -1,7 +1,7 @@
 // One step of a unit. The number in the address says which: a1-greet (a lesson), g: grammar, v: verbs, s: sounds, w: writing, t: unit test, x: level exam.
 import { state, finish } from '../store.js';
 import { t, T, K, items, needLevel, needRefs, need, units, unitOf, unitGrammar, pairFile, pairData, map, plain, target, words, wordInfo, POS, trim } from '../content.js';
-import { $, $$, esc, tt, kt, btn, icon, pair, freePair, tools, play, toast, phon, rich } from '../ui.js';
+import { $, $$, esc, tt, kt, btn, icon, pair, freePair, tools, play, toast, phon, rich, phrase } from '../ui.js';
 import { arrive, unfold, right } from '../motion.js';
 import { hush, speakAll } from '../voice.js';
 import { frame, goQuiz, quiz, done } from './frame.js';
@@ -91,11 +91,11 @@ export function wirePlay(root, L, el) {
   };
 }
 // ---------- grammar ----------
-export const table = tb => `<div class="gtab"><table>${tb.h ? `<thead><tr>${tb.h.map(x => `<th scope="col">${rich(x)}</th>`).join('')}</tr></thead>` : ''}<tbody>${tb.r.map(r => `<tr>${r.map((x, i) => x[0] === '~' ? `<th ${i ? '' : 'scope="row"'}>${rich(x.slice(1))}</th>` : !/\p{L}/u.test(x) || !i && /^-/.test(x) ? `<th>${esc(x)}</th>` : `<td><button type="button" class="cell tt" lang="${target().code}" dir="${target().dir}" data-say="${esc(x.replace(/\*/g, ''))}">${esc(x).replace(/\*([^*]+)\*/g, '<mark>$1</mark>')}</button></td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+export const table = tb => `<div class="gtab"><table>${tb.h ? `<thead><tr>${tb.h.map(x => `<th scope="col">${rich(x)}</th>`).join('')}</tr></thead>` : ''}<tbody>${tb.r.map(r => `<tr>${r.map((x, i) => x[0] === '~' ? `<th ${i ? '' : 'scope="row"'}>${rich(x.slice(1))}</th>` : !/\p{L}/u.test(x) || !i && /^-/.test(x) ? `<th>${esc(x)}</th>` : `<td><button type="button" class="cell tt" lang="${target().code}" dir="${target().dir}" data-say="${esc(x.replace(/\*/g, ''))}">${phrase(x).join('')}</button></td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 export function grammarBody(g) {
   const at = g.at || [];
   return `<div class="rulebox"><h2>${t('rule')}</h2>${kt(rich(g.r), 'rl', 'p')}</div>${g.b?.length ? `<div class="gbody">${g.b.map(x => kt(rich(x), '', 'p')).join('')}</div>` : ''}${(g.tb || []).map(table).join('')}
-    ${g.no?.length ? `<div class="slips">${g.no.map(([a, b, w]) => `<p><span class="bad">${tt(esc(a))}</span><span class="good">${tt(esc(b))}</span>${w ? kt(rich(w)) : ''}</p>`).join('')}</div>` : ''}
+    ${g.no?.length ? `<div class="slips">${g.no.map(([a, b, w]) => `<p><span class="bad">${tt(esc(a))}</span><span class="good">${tt(phrase(b)[0])}${phrase(b)[1]}</span>${w ? kt(rich(w)) : ''}</p>`).join('')}</div>` : ''}
     ${at.length ? `<h2 class="sub">${t('examples')}</h2>${at.length > 1 ? legend() : ''}<div class="pairs">${at.slice(0, 8).map(([r, a, b], i) => i < 2 ? `<div class="pair cl" data-i="${r}"><div class="side a">${coloured(r)}${phon(r) ? `<p class="ph" dir="ltr">${esc(phon(r))}</p>` : ''}</div><div class="side b">${kt(esc(K(r)), 'veil', 'p')}</div>${tools(plain(T(r)), { why: true })}</div>` : pair(r, { mark: [a, b] })).join('')}</div>` : ''}`;
 }
 const legend = () => '';
