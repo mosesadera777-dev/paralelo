@@ -9,7 +9,7 @@ const put = (...x) => x.reduce(([h, p], y) => {
 const MODAL = '能 会 可以 想 要 应该 必须 得 敢 愿意 肯 能够 需要 不用 打算'.split(' '), STATE = '是 有 在 喜欢 爱 恨 讨厌 知道 认识 认为 觉得 相信 记得 希望 需要 像 属于 等于 缺 怕 害怕 懂 明白 住 姓 叫 当 担心 羡慕 尊重 信任 值得 意味着 包括 包含 存在 拥有 具有 适合 依靠 依赖 取决于 符合 代表 享受 懒得 了解 理解 想要 充满 位于 来自 具备 面临 相当于 无视 惦记'.split(' ');
 const ADJ = /^(饿|渴|累|忙|困|冷|热|高兴|着急|难过|惊讶|失望|满意|骄傲|好奇|激动|紧张|无聊|孤独|羞愧|感动)$/, POST = /^(站|躺|坐|住|待|戴|穿|留|靠|蹲|挂|藏|漂|照|拿|指)$/;
 const cache = {};
-export function norm(text) { const s = text.trim().replace(/\s+/g, '').replace(/[了过着]$/, m => text.trim().length > 2 && !/^(受过|难过|经过|通过|超过|错过|路过|度过|跟着|意味着|为了|除了)/.test(text) ? '' : m); return /^[\u4e00-\u9fff]{1,4}(\|[\u4e00-\u9fff]{1,2})?$/.test(s) ? s : null; }
+export function norm(text) { const s = text.trim().replace(/\s+/g, '').replace(/[了过着]$/, m => text.trim().length > 2 && !/^(受过|难过|经过|通过|超过|错过|路过|度过|跟着|意味着|为了|除了)/.test(text) ? '' : m); return /^[\u4e00-\u9fff]{1,4}(\|[\u4e00-\u9fff]{1,4})?$/.test(s) ? s : null; }
 /** v = "写" or "吃|饭"; py = the same in pinyin ("chī|fàn"); each pattern has three forms: yes, no, question */
 export function conj(text, py = '', x = {}) {
   const k = norm(text); if (!k) return null; const id = k + '|' + py + (x.pv || '') + (x.st ? 's' : ''); if (cache[id]) return cache[id];

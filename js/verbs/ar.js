@@ -98,7 +98,7 @@ function one(r, s, code) {
   if (r.hol && r.code[0] === 'a' && r.code[1] === 'i') r.E = 'ي'; return r;
 }
 export function norm(text) {
-  const s = text.trim().replace(/[\u0640]/g, ''); const [w, ...x] = s.split(/\s+/), k = NOSH(w); if (!/^[\u0621-\u064A\u0651]+$/.test(k) || k.replace(/ّ/g, '').length > 7) return null;
+  const s = text.trim().replace(/[\u0640]/g, '').replace(/^ات([^ّ\s])([^ّ\s])(?=\s|$)/, 'اتّ$1$2');  const [w, ...x] = s.split(/\s+/), k = NOSH(w); if (!/^[\u0621-\u064A\u0651]+$/.test(k) || k.replace(/ّ/g, '').length > 7) return null;
   return x.length && !/^(aa|ai|au|ia|ii|uu)$/.test(x[0]) && !/^[a-zāīūḥṣḍṭẓʿʾ!]+$/.test(x[0]) ? null : [k, ...x].join(' ');
 }
 export const WHO = ['1s', '2s', '2f', '3m', '3f', '2d', '3md', '3fd', '1p', '2p', '2fp', '3p', '3fp'];

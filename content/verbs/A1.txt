@@ -56,7 +56,7 @@ a | think :: about the future | думать/подумать :: о будуще
 a P | start :: the work | начинать/начать :: работу | empezar :: el trabajo | commencer :: le travail | beginnen :: die Arbeit | 开始 :: 工作 | بدأ aa badʾ :: العمل=al-ʿamal | começar :: o trabalho
 a P | finish :: the work | заканчивать/закончить :: работу | terminar :: el trabajo | finir :: le travail | beenden :: die Arbeit | 完成 :: 工作 | أنهى :: العمل=al-ʿamal | terminar :: o trabalho
 w | rain | идти/пойти :: дождь | llover | pleuvoir | regnen | 下|雨 | أمطر | chover
-a | phone :: the doctor | звонить/позвонить :: врачу | llamar :: al médico | téléphoner :: au médecin | anrufen :: den Arzt | 打|电话 :: <给医生 | اتصل :: بالطبيب=bi-ṭ-ṭabīb | telefonar :: para o médico
+a | phone :: the doctor | звонить/позвонить :: врачу | llamar :: al médico | téléphoner :: au médecin | anrufen :: den Arzt | 打|电话 :: <给医生 | اتّصل :: بالطبيب=bi-ṭ-ṭabīb | telefonar :: para o médico
 a P | wash :: the plate | мыть/помыть :: тарелку | lavar :: el plato | laver :: l'assiette~f | spülen :: den Teller | 洗>洗好 :: 盘子 | غسل ia ghasl :: الطبق=aṭ-ṭabaq | lavar :: o prato
 s | wear :: glasses | носить :: очки | llevar :: gafas | porter :: des lunettes | tragen :: eine Brille | 戴 :: 眼镜 | ارتدى :: النظارة=an-naẓẓāra | usar :: óculos
 a | put on :: the coat | надевать/надеть :: пальто | ponerse :: el abrigo | mettre (un vêtement) :: le manteau | anziehen :: den Mantel | 穿上 :: 大衣 | لبس ia lubs :: المعطف=al-miʿṭaf | vestir :: o casaco
@@ -68,7 +68,7 @@ a P | show :: the photo | показывать/показать :: фотогр�
 a P | repeat :: the word | повторять/повторить :: слово | repetir :: la palabra | répéter :: le mot | wiederholen :: das Wort | 重复 :: 这个词 | كرر :: الكلمة=al-kalima | repetir :: a palavra
 a P | send :: the message | отправлять/отправить :: сообщение | enviar :: el mensaje | envoyer :: le message | senden :: die Nachricht | 发>发出去 :: 消息 | أرسل :: الرسالة=ar-risāla | enviar :: a mensagem
 s | need :: help | нуждаться :: в помощи | necesitar :: ayuda | avoir_besoin :: d'aide | brauchen :: Hilfe~f | 需要 :: 帮助 | احتاج :: إلى المساعدة=ilā l-musāʿada | precisar :: de ajuda
-s | cost :: ^this^ a lot | стоить :: ^это~n^ дорого | costar :: ^esto^ mucho | coûter :: ^cela^ cher | kosten :: ^das^ viel | 花 :: ^这^很多 钱 | كلّف :: ^هذا=hādhā^الكثير=al-kathīr | custar :: ^isto^ caro
+s | cost :: ^this^ a lot | стоить :: ^это~n^ дорого | costar :: ^esto^ mucho | coûter :: ^cela^ cher | kosten :: ^das^ viel~x | 花 :: ^这^很多 钱 | كلّف :: ^هذا=hādhā^الكثير=al-kathīr | custar :: ^isto^ caro
 a | sing :: the song | петь/спеть :: песню | cantar :: la canción | chanter :: la chanson | singen :: das Lied | 唱 :: 这首歌 | غنى ghināʾ :: الأغنية=al-ughniya | cantar :: a canção
 a | dance :: with friends | танцевать/потанцевать :: с друзьями | bailar :: con amigos | danser :: avec des amis | tanzen :: mit Freunden | 跳|舞 :: <跟朋友 | رقص au raqṣ :: مع الأصدقاء=maʿ al-aṣdiqāʾ | dançar :: com amigos
 a | swim :: in the sea | плавать/поплавать :: в море | nadar :: en el mar | nager :: dans la mer | schwimmen :: im Meer | 游|泳 :: <在海里 | سبح aa sibāḥa :: في البحر=fī l-baḥr | nadar :: no mar

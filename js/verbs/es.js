@@ -223,8 +223,8 @@ export function say(v, slot, who, mode = 'a', own = '') {
   if (slot === 'pinf') return wrap(join('es mejor que', S, neg ? 'no' : '', f('subj'), obj));
   if (slot === 'imp') { if (v.dat || v.it || v.su) return '';
     const k = { '2s': 0, '2f': 1, '1p': 2, '2p': 3, '3p': 4 }[who] ?? 0;
-    if (q) return tidy(`¿${['Puedes', 'Puede', 'Podemos', 'Podéis', 'Pueden'][k]} ${c.refl ? c.base + ['te', 'se', 'nos', 'os', 'se'][k] : c.base} ${obj}, por favor?`);
-    return tidy(`¡${cap(join(neg ? c.t.impn[k] : c.t.imp[k], obj))}!`);
+    if (q) return tidy(`¿${['Puedes', 'Puede', 'Podemos', 'Podéis', 'Pueden'][k]} ${c.refl ? c.base + ['te', 'se', 'nos', 'os', 'se'][k] : c.base + (v.le || '')} ${obj}, por favor?`);
+    return tidy(`¡${cap(join(neg ? (v.le ? c.t.impn[k].replace(/^no /, `no ${v.le} `) : c.t.impn[k]) : v.le ? attach(c.t.imp[k], v.le) : c.t.imp[k], obj))}!`);
   }
   if (slot === 'pass' || slot === 'passp') {
     if (!v.p) return '';

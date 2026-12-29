@@ -83,7 +83,7 @@ def latin(s):
             if stress and k in V: t = t[:-1] + t[-1] + '\u0301'; stress = False
             r += t.capitalize() if c.isupper() else t; prev = k
         for a, b in (('yego', 'yevo'), ('segódnya', 'sevódnya'), ('Segódnya', 'Sevódnya'), ('Chto', 'Shto'), ('chto', 'shto'), ('konéchno', 'konéshno'), ('Konéchno', 'Konéshno')): r = r.replace(a, b)
-        return re.sub(r'(ogo|ego|ógo|égo|ogó|egó|o\u0301go|e\u0301go|ogo\u0301|ego\u0301)$', lambda x: x.group(0).replace('g', 'v') if len(w) > 4 and not w.lower().endswith('много') else x.group(0), r)
+        return re.sub(r'(ogo|ego|ógo|égo|ogó|egó|o\u0301go|e\u0301go|ogo\u0301|ego\u0301)$', lambda x: x.group(0).replace('g', 'v') if len(w) > 4 and not w.lower().replace('+', '').endswith('много') else x.group(0), r)
     return re.sub(r'[А-Яа-яЁё+]+', word, s)
 
 # espeak writes the stress mark before the vowel (pˈan); the usual place is before the syllable (ˈpan)

@@ -89,7 +89,7 @@ a P | take (medicine) :: the medicine | принимать/принять :: л�
 a | camp :: by the lake | жить_в палатке :: у озера | acampar :: junto al lago | camper :: au bord du lac | zelten :: am See | 露营 :: <在湖边 | خيّم :: عند البحيرة=ʿinda l-buḥayra | acampar :: perto do lago
 a P | pack :: the suitcase | собирать/собрать :: чемодан | preparar :: la maleta | préparer :: la valise | packen :: den Koffer | 收拾>收拾好 :: 行李 | حزم ai ḥazm :: الحقيبة=al-ḥaqība | arrumar :: a mala
 a | happen :: ^this^ | происходить/произойти :: ^это~n^ | ocurrir :: ^esto^ | arriver (se passer) :: ^cela^ | geschehen :: ^das^ | 发生 :: ^这件事^ | حدث au ḥudūth :: ^هذا=hādhā^ | acontecer :: ^isto^
-s | mean :: ^this^ a lot | значить :: ^это~n^ много | significar :: ^esto^ mucho | signifier :: ^cela^ beaucoup | bedeuten :: ^das^ viel | 意味着 :: ^这^很多 | عنى ai ʿināya :: ^هذا=hādhā^الكثير=al-kathīr | significar :: ^isto^ muito
+s | mean :: ^this^ a lot | значить :: ^это~n^ много | significar :: ^esto^ mucho | signifier :: ^cela^ beaucoup | bedeuten :: ^das^ viel~x | 意味着 :: ^这^很多 | عنى ai ʿināya :: ^هذا=hādhā^الكثير=al-kathīr | significar :: ^isto^ muito
 a | try :: to help | пытаться/попытаться :: помочь | intentar :: ayudar | essayer (de) :: d'aider | versuchen :: zu helfen | 试着 :: 帮忙 | حاول :: المساعدة=al-musāʿada | tentar :: ajudar
 a P | taste :: the soup | пробовать/попробовать (на вкус) :: суп | probar :: la sopa | goûter :: la soupe | probieren :: die Suppe | 尝 :: 汤 | تذوق :: الحساء=al-ḥasāʾ | provar :: a sopa
 s | smell :: the flowers | чувствовать/почувствовать :: запах | oler :: las flores | sentir :: les fleurs | riechen :: an den Blumen | 闻到 :: 花香 | شمّ ia shamm :: الزهور=az-zuhūr | cheirar :: as flores

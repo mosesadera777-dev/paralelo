@@ -1,5 +1,5 @@
 """content/verbs/*.txt -> data/verbs/meta.json + data/verbs/<language>.json (stress marks, pinyin and gender are added here)."""
-import json, re, sys
+import json, re, subprocess, sys
 from pathlib import Path
 import pron
 ROOT = Path(__file__).resolve().parent.parent; SRC = ROOT / 'content' / 'verbs'; OUT = ROOT / 'data' / 'verbs'
@@ -139,4 +139,11 @@ OUT.mkdir(parents=True, exist_ok=True)
 dump = lambda p, x: p.write_text(json.dumps(x, ensure_ascii=False, separators=(',', ':')), 'utf-8')
 dump(OUT / 'meta.json', [[k, lv, t] for k, lv, t, _ in rows])
 for l in LANGS: dump(OUT / f'{l}.json', [o[l] for *_, o in rows])
+# what each tense is for and why a verb is irregular: content/verbs/about/*.txt -> data/verbs/about-<language>.json
+COLS = ['en', 'ru', 'es', 'fr', 'de', 'zh', 'ar', 'pt']; ABOUT = ROOT / 'content/verbs/about'
+lines = lambda f: [l.split(' | ') for l in (ABOUT / f).read_text('utf-8').split('\n') if l.strip() and not l.startswith('#')]
+fit = lambda c: {k: x.strip() for k, x in zip(COLS, c[1:]) if x.strip() != '-'}
+whys = lines('why.txt')
+for l in LANGS: dump(OUT / f'about-{l}.json', {'use': {c[0]: fit(c) for c in lines(f'{l}.txt')}, 'why': {c[0].split()[1]: fit(c) for c in whys if c[0].split()[0] in ('*', l)}})
+if subprocess.run(['node', str(ROOT / 'tools/names.mjs')]).returncode: errors.append('names')
 print(len(rows), 'verbs;', '  '.join(f"{l} {len({o[l]['v'] + '|' + o[l].get('l', '') for *_, o in rows})}" for l in LANGS), ' errors', len(errors))

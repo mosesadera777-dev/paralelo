@@ -139,7 +139,7 @@ export function stress(key) {
 const cache = {};
 export function norm(text) {
   const s = text.trim().toLowerCase().replace(/\s+/g, ' ');
-  return /^[а-яё]+(ть|ти|чь|ться|тись|чься)(\/[а-яё]+(ть|ти|чь|ться|тись|чься))?$/.test(plain(s)) ? s : null;
+  return plain(s) === 'должен' || /^[а-яё]+(ть|ти|чь|ться|тись|чься)(\/[а-яё]+(ть|ти|чь|ться|тись|чься))?$/.test(plain(s)) ? s : null;
 }
 /** "читать/прочитать" → both sides; a single verb → one side */
 export function conj(text) {
