@@ -1,0 +1,13 @@
+# Only traditional songs and works in the public domain. ~ is the melody: note, beats, note, beats
+== jacques A1 song fr | Brother James | Братец Жак | Fray Santiago | Frère Jacques | Bruder Jakob | 雅克兄弟 | الأخ جاك | Irmão Jacques
+about | A round that children all over the world know. | Песня-канон, которую знают дети всего мира. | Un canon que conocen los niños de todo el mundo. | Un canon que connaissent les enfants du monde entier. | Ein Kanon, den Kinder auf der ganzen Welt kennen. | 全世界孩子都会唱的轮唱歌。 | أغنية دائرية يعرفها أطفال العالم كله. | Um cânone que crianças do mundo inteiro conhecem.
+by Traditionnel, XVIIe-XVIIIe siècle
+bpm 116
+l Brother James, Brother James, | Братец Жак, братец Жак, | Hermano Jacques, hermano Jacques, | Frère Jacques, frère Jacques, | Bruder Jakob, Bruder Jakob, | 雅克兄弟，雅克兄弟， | أيها الأخ جاك، أيها الأخ جاك، | Irmão Jacques, irmão Jacques, || ayyuhā l-akh jāk, ayyuhā l-akh jāk,
+~ G4 1 A4 1 B4 1 G4 1 G4 1 A4 1 B4 1 G4 1
+l are you sleeping, are you sleeping? | ты спишь, ты спишь? | ¿duermes, duermes? | dormez-vous, dormez-vous ? | schläfst du noch, schläfst du noch? | 你在睡觉吗，你在睡觉吗？ | هل أنت نائم، هل أنت نائم؟ | você dorme, você dorme? || hal anta nāʾim, hal anta nāʾim?
+~ B4 1 C5 1 D5 2 B4 1 C5 1 D5 2
+l Ring the morning bells, ring the morning bells! | Звони к заутрене, звони к заутрене! | ¡Toca a maitines, toca a maitines! | Sonnez les matines, sonnez les matines ! | Läute die Morgenglocken, läute die Morgenglocken! | 敲响晨钟，敲响晨钟！ | اقرع أجراس الصباح، اقرع أجراس الصباح! | Toque os sinos da manhã, toque os sinos da manhã! || iqraʿ ajrās aṣ-ṣabāḥ, iqraʿ ajrās aṣ-ṣabāḥ!
+~ D5 .5 E5 .5 D5 .5 C5 .5 B4 1 G4 1 D5 .5 E5 .5 D5 .5 C5 .5 B4 1 G4 1
+l Ding, dang, dong, ding, dang, dong. | Динь-дан-дон, динь-дан-дон. | Din, dan, don, din, dan, don. | Ding, daing, dong, ding, daing, dong. | Ding, dang, dong, ding, dang, dong. | 叮当咚，叮当咚。 | دينغ دانغ دونغ، دينغ دانغ دونغ. | Dim, dem, dom, dim, dem, dom. || dīngh dāngh dūngh, dīngh dāngh dūngh.
+~ G4 1 D4 1 G4 2 G4 1 D4 1 G4 2

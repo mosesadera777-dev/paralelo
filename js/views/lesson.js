@@ -92,7 +92,7 @@ export function wirePlay(root, L, el) {
 // ---------- grammar ----------
 /** *words* of the new language inside an explanation */
 export const rich = s => esc(s).replace(/\*([^*]+)\*/g, (_, x) => `<bdi class="tt" lang="${target().code}">${x}</bdi>`);
-export const table = tb => `<div class="gtab"><table>${tb.h ? `<thead><tr>${tb.h.map(x => `<th scope="col">${rich(x)}</th>`).join('')}</tr></thead>` : ''}<tbody>${tb.r.map(r => `<tr>${r.map((x, i) => i === 0 && tb.k !== 0 ? `<th scope="row">${rich(x)}</th>` : /^[~]/.test(x) ? `<td>${rich(x.slice(1))}</td>` : `<td><button type="button" class="cell tt" lang="${target().code}" dir="${target().dir}" data-say="${esc(x.replace(/\*/g, ''))}">${esc(x).replace(/\*([^*]+)\*/g, '<mark>$1</mark>')}</button></td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+export const table = tb => `<div class="gtab"><table>${tb.h ? `<thead><tr>${tb.h.map(x => `<th scope="col">${rich(x)}</th>`).join('')}</tr></thead>` : ''}<tbody>${tb.r.map(r => `<tr>${r.map((x, i) => x[0] === '~' ? `<th ${i ? '' : 'scope="row"'}>${rich(x.slice(1))}</th>` : !/\p{L}/u.test(x) || !i && /^-/.test(x) ? `<th>${esc(x)}</th>` : `<td><button type="button" class="cell tt" lang="${target().code}" dir="${target().dir}" data-say="${esc(x.replace(/\*/g, ''))}">${esc(x).replace(/\*([^*]+)\*/g, '<mark>$1</mark>')}</button></td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 export function grammarBody(g) {
   const at = g.at || [];
   return `<div class="rulebox"><h2>${t('rule')}</h2>${kt(rich(g.r), 'rl', 'p')}</div>${g.b?.length ? `<div class="gbody">${g.b.map(x => kt(rich(x), '', 'p')).join('')}</div>` : ''}${(g.tb || []).map(table).join('')}

@@ -98,11 +98,12 @@ pairs = []                                                              # colloc
 for l in lines('words/chunks.txt'):
     lv, r = l.split(' ', 1); c, ar = cols(r, 'chunks'); no = [x.partition(' ~')[2] for x in c]
     pairs.append([add('dict', ([x.partition(' ~')[0] for x in c], ar), 'chunks'), lv, no])
-exec(compile((ROOT / 'tools' / 'extras.py').read_text('utf-8'), 'extras.py', 'exec')) if (ROOT / 'tools' / 'extras.py').exists() else None   # grammar, sounds, library, roleplays, writing
+import extras
+extras.read(globals())                                                   # grammar, sounds, library, conversations with choices, writing tasks
 
 # ---------- 4. texts of the interface ----------
 ui = {l: {} for l in CORE}
-for l in lines('ui.txt') + lines('terms.txt'):
+for l in lines('ui.txt'):
     k, v = l.split(' = ', 1); v = v.split(' | ')
     if len(v) != 8: bad('ui', k, len(v), 'columns')
     if k in ui['en']: bad('ui', k, 'twice')
@@ -139,16 +140,17 @@ gloss.run(globals())
 
 # ---------- 7. write ----------
 for p in OUT.glob('*'):
-    if p.is_file(): p.unlink()
+    if p.is_file() and p.name != 'v1.json': p.unlink()
+G = extras.rules(globals(), gloss.TOK)
 dump('course.json', {'languages': [{'code': l, 'name': META[l][0], 'dir': META[l][1], 'speech': META[l][2], 'hello': META[l][4]} for l in CORE], 'chunks': CHUNKS,
                      'levels': [[lv, [{'id': u['id'], 't': u['t'], 'g': u.get('g', 0), 'l': [[i, struct[i]['k'], struct[i].get('t', u['t'])] for i in u['l']]} for u in us]] for lv, us in course],
-                     'words': rows, 'topics': topics, 'pairs': pairs, **globals().get('extra_map', {})})
+                     'words': rows, 'topics': topics, 'pairs': pairs, 'lib': extras.lib, 'role': extras.role, 'write': extras.write})
 for lv in LEVELS: dump(f's/{lv}.json', {i: x['i'] for i, x in struct.items() if x['lv'] == lv})
 for l in CORE:
     dump(f'{l}/ui.json', ui[l])
     for c in CHUNKS:
         dump(f'{l}/{c}.json', [border[s] for s in text[c][l]] if l == 'zh' else text[c][l])
-        dump(f'{l}/{c}.x.json', {'p': [roman[c][i] if l == 'ar' else phon[l][s] for i, s in enumerate(text[c][l])], 'k': gloss.K[l][c]})
+        dump(f'{l}/{c}.x.json', {'p': [roman[c][i] if l == 'ar' else phon[l][s] for i, s in enumerate(text[c][l])], 'k': gloss.K[l][c], **({'g': G[l][c]} if any(G[l][c]) else {})})
 print('\n'.join(problems)); size = sum(p.stat().st_size for p in OUT.rglob('*.json')) / 1e6
 print(f'{sum(len(u) for _, u in course)} units, {sum(len(x["i"]) for x in struct.values())} items, {len(rows)} words, {len(pairs)} word partners, {size:.1f} MB; problems: {len(problems)}')
 sys.exit(1 if problems and '--strict' in sys.argv else 0)

@@ -11,7 +11,7 @@ import json, re
 import syntax
 from collections import Counter, defaultdict
 from pathlib import Path
-CORE = 'en ru es fr de zh ar pt'.split(); K = {l: {} for l in CORE}
+CORE = 'en ru es fr de zh ar pt'.split(); K = {l: {} for l in CORE}; TOK = {l: {} for l in CORE}              # K: what the app gets ; TOK: the words, for the grammar rules
 HARAKA = re.compile('[\u064b-\u0652\u0670\u0640]')
 low = lambda s: s.lower().replace('’', "'").replace('\u0301', '')
 ab = lambda s: HARAKA.sub('', s).replace('ٱ', 'ا').replace('ى', 'ي') if s else s                      # Arabic without vowels
@@ -213,7 +213,7 @@ def run(G):
                     elif e >= 0 or x.pos in 'v?' or l in ('zh', 'ar') and (l == 'zh' or any(a[2] == 'verb' and ab(a[1]) == k[0] for a in x.alt)): out.append(([x], e, k))
         return out
     for c in CHUNKS:
-        for l in CORE: K[l][c] = [''] * len(text[c][l])
+        for l in CORE: K[l][c] = [''] * len(text[c][l]); TOK[l][c] = [[] for _ in text[c][l]]
         if c in ('names', 'dict'): continue
         for n in range(len(text[c]['en'])):
             S = {l: src(l, text[c][l][n]) for l in CORE}; tk = {l: parts(l, tokens(l, S[l], nlp[l][S[l]])) if S[l] in nlp[l] else [] for l in CORE}
@@ -230,7 +230,7 @@ def run(G):
                     if l == 'de' and t.a and t.text in ('Sie', 'Ihnen') and S[l][t.a - 2] not in '.!?„' and POLITE is not None: b = (0, POLITE, [t])
                     if b: t.ref = b[1]; hit[l] += 1
                     else: miss[l][(t.lem, t.pos)] += 1
-                syntax.roles(l, tk[l], S[l]); syntax.forms(l, tk[l]); K[l][c][n] = write(l, S[l], tk[l])
+                syntax.roles(l, tk[l], S[l]); syntax.forms(l, tk[l]); K[l][c][n] = write(l, S[l], tk[l]); TOK[l][c][n] = tk[l]
     (CACHE / 'missing.txt').write_text('\n'.join(f'{l}: ' + ', '.join(f'{w}/{p} {n}' for (w, p), n in miss[l].most_common()) for l in CORE), 'utf-8')
     print('  words with a dictionary entry: ' + '  '.join(f'{l} {hit[l] * 100 // max(1, total[l])}% of {total[l]}' for l in CORE))
 

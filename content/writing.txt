@@ -1,0 +1,9 @@
+# writing task at the end of a unit: == unit, number of sentences ; p task ; h useful phrases ; m model answer
+== a1u1 3
+p Write a message to a new neighbour: say hello, say your name and say you are happy to meet them. | Напишите новому соседу: поздоровайтесь, назовите своё имя и скажите, что рады знакомству. | Escribe a un vecino nuevo: saluda, di tu nombre y di que te alegras de conocerlo. | Écrivez à un nouveau voisin : saluez-le, dites votre nom et que vous êtes content de le rencontrer. | Schreib einer neuen Nachbarin: Grüß sie, sag deinen Namen und dass du dich freust. | 给新邻居写一条信息：打招呼、说出你的名字，并说很高兴认识他。 | اكتب رسالة إلى جار جديد: سلّم عليه وقل اسمك وأنك سعيد بلقائه. | Escreva a um vizinho novo: cumprimente, diga seu nome e que está feliz em conhecê-lo.
+h Hello! | Здравствуйте! | ¡Hola! | Bonjour ! | Hallo! | 你好！ | مرحبًا! | Olá! || marḥaban!
+h My name is … | Меня зовут … | Me llamo … | Je m'appelle … | Ich heiße … | 我叫…… | اسمي … | Meu nome é … || ismī …
+h Nice to meet you! | Очень приятно! | ¡Mucho gusto! | Enchanté ! | Freut mich! | 很高兴认识你！ | تشرفنا! | Prazer! || tasharrafnā!
+m Hello! | Здравствуйте! | ¡Hola! | Bonjour ! | Hallo! | 你好！ | مرحبًا! | Olá! || marḥaban!
+m My name is Leila and I am your new neighbour. | Меня зовут Лейла, я ваша новая соседка. | Me llamo Leila y soy tu nueva vecina. | Je m'appelle Leïla et je suis votre nouvelle voisine. | Ich heiße Leila und bin deine neue Nachbarin. | 我叫莱拉，是你的新邻居。 | اسمي ليلى وأنا جارتك الجديدة. | Meu nome é Leila e sou sua nova vizinha. || ismī laylā wa-anā jāratuka l-jadīda.
+m Nice to meet you! | Очень приятно! | ¡Mucho gusto! | Enchanté ! | Freut mich! | 很高兴认识你！ | تشرفنا! | Prazer! || tasharrafnā!
