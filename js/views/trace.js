@@ -5,7 +5,8 @@ import { open } from './dialogs.js';
 import { right, wrong } from '../motion.js';
 
 const SIZE = 640, FONT = { ar: "'Noto Naskh Arabic', serif", zh: "'Noto Sans SC', 'PingFang SC', sans-serif" };
-export function trace(letters) {
+/** letters: what to write ; hand = show them as handwriting (Russian cursive) */
+export function trace(letters, hand = false) {
   const list = letters.flatMap(x => x.split(/\s+/)).filter(Boolean); if (!list.length) return;
   const d = open(`<h2>${t('trace')}</h2><div class="pad"><div class="seg">${list.map((x, i) => `<button type="button" data-n="${i}" class="tt" lang="${target().code}">${esc(x)}</button>`).join('')}</div>
     <canvas width="${SIZE}" height="${SIZE}" aria-label="${t('trace')}"></canvas><p class="nt" role="status">${t('tracetip')}</p>
@@ -15,10 +16,10 @@ export function trace(letters) {
   const probe = document.createElement('i'); cv.after(probe); const color = name => { probe.style.color = `var(${name})`; return getComputedStyle(probe).color || ink(name); };
   let at = 0, strokes = [], now = null, mask = null;
 
-  const face = FONT[target().code] || 'Rubik, sans-serif';
+  const face = hand ? 'Georgia, "Times New Roman", serif' : FONT[target().code] || 'Rubik, sans-serif', cut = hand ? 'italic 500' : '600';
   function letter(fill) {
-    const x = list[at]; let px = 460; g.font = `600 ${px}px ${face}`; const w = g.measureText(x).width; if (w > 520) px = Math.round(px * 520 / w);
-    g.font = `600 ${px}px ${face}`; g.fillStyle = fill; g.textAlign = 'center'; g.textBaseline = 'alphabetic';
+    const x = list[at]; let px = 460; g.font = `${cut} ${px}px ${face}`; const w = g.measureText(x).width; if (w > 520) px = Math.round(px * 520 / w);
+    g.font = `${cut} ${px}px ${face}`; g.fillStyle = fill; g.textAlign = 'center'; g.textBaseline = 'alphabetic';
     const m = g.measureText(x); g.fillText(x, SIZE / 2, SIZE / 2 + (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2);
   }
   function lines(to, width) {

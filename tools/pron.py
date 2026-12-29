@@ -115,8 +115,10 @@ def accent(s):
     if not _ru:
         from silero_stress import load_accentor
         _ru['a'] = load_accentor()
-    s = _ru['a'](s)
+    own = [w if '\u0301' in w else '' for w in re.findall('[А-Яа-яЁё\u0301]+', s)] if '\u0301' in s else []       # stress written by the author: за́мок, замо́к
+    s = _ru['a'](s.replace('\u0301', ''))
     for a, b in FIX_RU: s = s.replace(a, b)
+    if any(own): own = iter(own); s = re.sub('[А-Яа-яЁё+]+', lambda m: re.sub('(.)\u0301', r'+\1', w) if (w := next(own, '')) else m[0], s)
     return s
 def marks(s):
     one = lambda m: m[0].replace('+', '') if len(re.findall('[аеёиоуыэюя]', m[0].lower())) < 2 else m[0]        # no mark on words of one syllable

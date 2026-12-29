@@ -59,6 +59,10 @@ def read(B):
         k, r = l.split(' ', 1); where = f'writing {u}'
         if k == 'p': w['p'] = note(r, where)
         else: w[k].append(add('talk', r, where))
+    seen_rows = {}                                                              # the same example in several languages' sounds lessons is stored once
+    def once(r, where):
+        if r not in seen_rows: seen_rows[r] = add('A1', r, where)
+        return seen_rows[r]
     # ---- grammar of one language, explained in the others ----
     for l in CORE:
         G = grammar[l] = []; g = None; ids = set()
@@ -92,8 +96,8 @@ def read(B):
                 p = [c.strip() for c in r.split(' | ')]; w = B['words'].get(p[2]) if len(p) > 2 and p[2] else None
                 if len(p) > 2 and p[2] and w is None: bad(where, 'example word is not in the dictionary:', p[2])
                 block('l')['l'].append([p[0], p[1], w is not None and B['BIG'] + w or 0, *p[3:4]])
-            elif k == 'm': r, _, c = r.rpartition(' ~ '); block('m')['l'].append([add('A1', r, where), c])
-            elif k == 's': block('s')['l'].append(add('A1', r, where))
+            elif k == 'm': r, _, c = r.rpartition(' ~ '); block('m')['l'].append([once(r, where), c])
+            elif k == 's': block('s')['l'].append(once(r, where))
             else: bad(where, 'unknown line', x[:50])
 
 def melody(s, where, bad):
@@ -174,7 +178,7 @@ def verb_names():
     return out
 VERBS = verb_names()
 # Russian words that stand alone in a rule and could be stressed in two ways: the one that is meant
-RU_WORD = {x.replace('\u0301', ''): x for x in 'писа́ть лю́бим лю́бите часа́ семью́ дру́гом выходи́ть со́рок сорока́ пятью́ пора́ оди́н одна́ одно́ ху́же ве́чером у́тром ле́том то́лько каса́ться пере-'.split()}
+RU_WORD = {x.replace('\u0301', ''): x for x in 'писа́ть ма́ло лю́бим лю́бите часа́ семью́ дру́гом выходи́ть со́рок сорока́ пятью́ пора́ оди́н одна́ одно́ ху́же ве́чером у́тром ле́том то́лько каса́ться пере-'.split()}
 SAID = {l: {} for l in SCRIPT}                                              # pronunciations written in the file: *بيت=bayt* or a table cell بيت=bayt
 def given(x, l):
     def keep(a, b): SAID[l][a.replace('*', '').strip()] = b.strip(); return a
