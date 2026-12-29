@@ -1,0 +1,187 @@
+== home A1 | Home | Дом | La casa | La maison | Das Zuhause | 家 | البيت | A casa
++ house room kitchen bathroom door window table chair bed lamp key garden shower towel blanket pillow lift clean dirty quiet flat rent landlord tenant deposit balcony furniture heating electricity view moving
+n the bedroom | спальня | el dormitorio | la chambre | das Schlafzimmer | 卧室 | غرفة النوم | o quarto (de dormir) || ghurfat an-nawm
+n the living room | гостиная | el salón | le salon | das Wohnzimmer | 客厅 | غرفة الجلوس | a sala || ghurfat al-julūs
+n the toilet | туалет | el baño, el aseo | les toilettes | die Toilette | 厕所 | المرحاض | o banheiro (toalete) || al-mirḥāḍ
+n the wall | стена | la pared | le mur | die Wand | 墙 | الجدار | a parede || al-jidār
+n the floor | пол | el suelo | le sol | der Boden | 地板 | الأرضية | o chão || al-arḍiyya
+n the sofa | диван | el sofá | le canapé | das Sofa | 沙发 | الأريكة | o sofá || al-arīka
+n the wardrobe | шкаф | el armario | l'armoire | der Schrank | 衣柜 | الخزانة | o guarda-roupa || al-khizāna
+n the stairs | лестница | las escaleras | l'escalier | die Treppe | 楼梯 | الدرج | a escada || ad-daraj
+n the light | свет | la luz | la lumière | das Licht | 光、灯 | الضوء | a luz || aḍ-ḍawʾ
+n the mirror | зеркало | el espejo | le miroir | der Spiegel | 镜子 | المرآة | o espelho || al-mirʾāt
+n A2 the storey, floor | этаж | el piso, la planta | l'étage | das Stockwerk | 楼层 | الطابق | o andar || aṭ-ṭābiq
+n A2 the ceiling | потолок | el techo | le plafond | die Decke (oben) | 天花板 | السقف | o teto || as-saqf
+n A2 the roof | крыша | el tejado | le toit | das Dach | 屋顶 | سطح البيت | o telhado || saṭḥ al-bayt
+n A2 the corridor | коридор | el pasillo | le couloir | der Flur | 走廊 | الممر | o corredor || al-mamarr
+n A2 the cellar | подвал | el sótano | la cave | der Keller | 地下室 | القبو | o porão || al-qabw
+n A2 the garage | гараж | el garaje | le garage | die Garage | 车库 | المرأب | a garagem || al-marʾab
+n A2 the yard | двор | el patio | la cour | der Hof | 院子 | الفناء | o quintal || al-fināʾ
+n A2 the fence | забор | la valla | la clôture | der Zaun | 围栏 | السياج | a cerca || as-siyāj
+n A2 the shelf | полка | el estante | l'étagère | das Regal | 架子 | الرف | a prateleira || ar-raff
+n A2 the drawer | ящик | el cajón | le tiroir | die Schublade | 抽屉 | الدرج (في مكتب) | a gaveta || ad-durj
+n A2 the carpet | ковёр | la alfombra | le tapis | der Teppich | 地毯 | السجادة | o tapete || as-sajjāda
+n A2 the curtain | занавеска, штора | la cortina | le rideau | der Vorhang | 窗帘 | الستارة | a cortina || as-sitāra
+n A2 the armchair | кресло | el sillón | le fauteuil | der Sessel | 扶手椅 | الكرسي المريح | a poltrona || al-kursī al-murīḥ
+n A2 the bath | ванна | la bañera | la baignoire | die Badewanne | 浴缸 | حوض الاستحمام | a banheira || ḥawḍ al-istiḥmām
+n A2 the soap | мыло | el jabón | le savon | die Seife | 肥皂 | الصابون | o sabonete || aṣ-ṣābūn
+n A2 the toothbrush | зубная щётка | el cepillo de dientes | la brosse à dents | die Zahnbürste | 牙刷 | فرشاة الأسنان | a escova de dentes || furshāt al-asnān
+n A2 the toothpaste | зубная паста | la pasta de dientes | le dentifrice | die Zahnpasta | 牙膏 | معجون الأسنان | a pasta de dente || maʿjūn al-asnān
+n A2 the comb | расчёска | el peine | le peigne | der Kamm | 梳子 | المشط | o pente || al-mushṭ
+n A2 the doorbell | звонок | el timbre | la sonnette | die Klingel | 门铃 | جرس الباب | a campainha || jaras al-bāb
+n A2 the lock | замо́к | la cerradura | la serrure | das Schloss (an der Tür) | 锁 | القفل | a fechadura || al-qufl
+n A2 the tap | кран | el grifo | le robinet | der Wasserhahn | 水龙头 | الصنبور | a torneira || aṣ-ṣunbūr
+n A2 the address | адрес | la dirección | l'adresse | die Adresse | 地址 | العنوان | o endereço || al-ʿunwān
+n A2 the building | здание | el edificio | le bâtiment | das Gebäude | 楼、建筑 | المبنى | o prédio || al-mabnā
+n B1 the owner | владелец, хозяин | el dueño | le propriétaire | der Besitzer | 主人、业主 | المالك | o dono
+n B1 the landlady | хозяйка | la casera, la dueña | la propriétaire | die Vermieterin | 女房东 | صاحبة البيت | a proprietária
+n B1 the lease | договор аренды | el contrato de alquiler | le bail | der Mietvertrag | 租约 | عقد الإيجار | o contrato de aluguel
+
+== housework A2 | Housework | Домашние дела | Las tareas de la casa | Le ménage | Hausarbeit | 家务 | الأعمال المنزلية | As tarefas de casa
++ to-cook to-wash
+n the washing machine | стиральная машина | la lavadora | la machine à laver | die Waschmaschine | 洗衣机 | الغسالة | a máquina de lavar || al-ghassāla
+n the dishwasher | посудомоечная машина | el lavavajillas | le lave-vaisselle | die Spülmaschine | 洗碗机 | غسالة الصحون | a lava-louças || ghassālat aṣ-ṣuḥūn
+n the vacuum cleaner | пылесос | la aspiradora | l'aspirateur | der Staubsauger | 吸尘器 | المكنسة الكهربائية | o aspirador || al-miknasa al-kahrabāʾiyya
+n the fridge | холодильник | la nevera | le frigo | der Kühlschrank | 冰箱 | الثلاجة | a geladeira || ath-thallāja
+n the oven | духовка | el horno | le four | der Backofen | 烤箱 | الفرن | o forno || al-furn
+n the cooker | плита | la cocina (aparato) | la cuisinière | der Herd | 炉灶 | الموقد | o fogão || al-mawqid
+n the microwave | микроволновка | el microondas | le micro-ondes | die Mikrowelle | 微波炉 | الميكروويف | o micro-ondas || al-maykrūwayf
+n the kettle | чайник | el hervidor | la bouilloire | der Wasserkocher | 水壶 | الغلاية | a chaleira || al-ghallāya
+n the iron | утюг | la plancha | le fer à repasser | das Bügeleisen | 熨斗 | المكواة | o ferro de passar || al-mikwāt
+n the broom | метла | la escoba | le balai | der Besen | 扫帚 | المكنسة | a vassoura || al-miknasa
+n the bucket | ведро | el cubo | le seau | der Eimer | 桶 | الدلو | o balde || ad-dalw
+n the laundry | бельё, стирка | la colada | la lessive | die Wäsche | 要洗的衣服 | الغسيل | a roupa para lavar || al-ghasīl
+n the rubbish | мусор | la basura | les ordures | der Müll | 垃圾 | القمامة | o lixo || al-qumāma
+n the dust | пыль | el polvo | la poussière | der Staub | 灰尘 | الغبار | a poeira || al-ghubār
+n the needle | иголка | la aguja | l'aiguille | die Nadel | 针 | الإبرة | a agulha || al-ibra
+n the thread | нитка | el hilo | le fil | der Faden | 线 | الخيط | a linha || al-khayṭ
+n B1 the tool | инструмент | la herramienta | l'outil | das Werkzeug | 工具 | الأداة | a ferramenta
+n B1 the hammer | молоток | el martillo | le marteau | der Hammer | 锤子 | المطرقة | o martelo
+n B1 the nail (metal) | гвоздь | el clavo | le clou | der Nagel | 钉子 | المسمار | o prego
+n B1 the scissors | ножницы | las tijeras | les ciseaux | die Schere | 剪刀 | المقص | a tesoura
+n B1 the rope | верёвка | la cuerda | la corde | das Seil | 绳子 | الحبل | a corda
+n B1 the ladder | стремянка | la escalera de mano | l'échelle | die Leiter | 梯子 | السلم | a escada de mão
+n B1 the paint | краска | la pintura (para paredes) | la peinture (pour murs) | die Farbe (zum Streichen) | 油漆 | الطلاء | a tinta
+n B1 the light bulb | лампочка | la bombilla | l'ampoule | die Glühbirne | 灯泡 | المصباح الكهربائي | a lâmpada
+n B1 the glue | клей | el pegamento | la colle | der Kleber | 胶水 | الغراء | a cola
+n B1 the mould | плесень | el moho | la moisissure | der Schimmel | 霉 | العفن | o mofo
+
+== fruit A1 | Fruit and vegetables | Фрукты и овощи | Frutas y verduras | Fruits et légumes | Obst und Gemüse | 水果蔬菜 | الفواكه والخضروات | Frutas e verduras
++ apple vegetables potato onion tomato fresh sweet
+n fruit | фрукты | la fruta | les fruits | das Obst | 水果 | الفاكهة | a fruta || al-fākiha
+n the banana | банан | el plátano | la banane | die Banane | 香蕉 | الموزة | a banana || al-mawza
+n the orange | апельсин | la naranja | l'orange | die Orange | 橙子 | البرتقالة | a laranja || al-burtuqāla
+n the lemon | лимон | el limón | le citron | die Zitrone | 柠檬 | الليمونة | o limão || al-laymūna
+n the grape | виноград | la uva | le raisin | die Traube | 葡萄 | العنب | a uva || al-ʿinab
+n the strawberry | клубника | la fresa | la fraise | die Erdbeere | 草莓 | الفراولة | o morango || al-farāwla
+n the carrot | морковь | la zanahoria | la carotte | die Karotte | 胡萝卜 | الجزرة | a cenoura || al-jazara
+n the salad | салат | la ensalada | la salade | der Salat | 沙拉 | السلطة | a salada || as-salaṭa
+n A2 the pear | груша | la pera | la poire | die Birne | 梨 | الكمثرى | a pera || al-kummathrā
+n A2 the peach | персик | el melocotón | la pêche | der Pfirsich | 桃子 | الخوخة | o pêssego || al-khawkha
+n A2 the cherry | вишня, черешня | la cereza | la cerise | die Kirsche | 樱桃 | الكرز | a cereja || al-karaz
+n A2 the watermelon | арбуз | la sandía | la pastèque | die Wassermelone | 西瓜 | البطيخ | a melancia || al-biṭṭīkh
+n A2 the pineapple | ананас | la piña | l'ananas | die Ananas | 菠萝 | الأناناس | o abacaxi || al-anānās
+n A2 the mango | манго | el mango | la mangue | die Mango | 芒果 | المانجو | a manga || al-mānjū
+n A2 the date (fruit) | финик | el dátil | la datte | die Dattel | 椰枣 | التمر | a tâmara || at-tamr
+n A2 the cucumber | огурец | el pepino | le concombre | die Gurke | 黄瓜 | الخيار (خضار) | o pepino || al-khiyār
+n A2 the cabbage | капуста | la col | le chou | der Kohl | 卷心菜 | الملفوف | o repolho || al-malfūf
+n A2 the garlic | чеснок | el ajo | l'ail | der Knoblauch | 大蒜 | الثوم | o alho || ath-thūm
+n A2 the pepper (vegetable) | сладкий перец | el pimiento | le poivron | die Paprika | 甜椒 | الفلفل الحلو | o pimentão || al-filfil al-ḥulw
+n A2 the mushroom | гриб | la seta | le champignon | der Pilz | 蘑菇 | الفطر | o cogumelo || al-fiṭr
+n A2 the bean | фасоль, боб | la judía | le haricot | die Bohne | 豆子 | الفاصوليا | o feijão || al-fāṣūliyā
+n A2 the pea | горох | el guisante | le petit pois | die Erbse | 豌豆 | البازلاء | a ervilha || al-bāzillāʾ
+n A2 the corn | кукуруза | el maíz | le maïs | der Mais | 玉米 | الذرة | o milho || adh-dhura
+n A2 the nut | орех | la nuez | la noix | die Nuss | 坚果 | الجوز | a noz || al-jawz
+n A2 the pumpkin | тыква | la calabaza | la citrouille | der Kürbis | 南瓜 | اليقطين | a abóbora || al-yaqṭīn
+n B1 the aubergine | баклажан | la berenjena | l'aubergine | die Aubergine | 茄子 | الباذنجان | a berinjela
+n B1 the lettuce | салат-латук | la lechuga | la laitue | der Kopfsalat | 生菜 | الخس | a alface
+n B1 the spinach | шпинат | la espinaca | l'épinard | der Spinat | 菠菜 | السبانخ | o espinafre
+n B1 the beetroot | свёкла | la remolacha | la betterave | die Rote Bete | 甜菜根 | الشمندر | a beterraba
+n B1 the olive | оливка | la aceituna | l'olive | die Olive | 橄榄 | الزيتون | a azeitona
+n B1 the fig | инжир | el higo | la figue | die Feige | 无花果 | التين | o figo
+n B1 the plum | слива | la ciruela | la prune | die Pflaume | 李子 | البرقوق | a ameixa
+
+== food A1 | Food | Еда | La comida | La nourriture | Essen | 食物 | الطعام | A comida
++ bread egg rice meat fish cheese butter salt sugar flour breakfast lunch dinner hungry to-eat fresh piece kilo
+n the food | еда | la comida | la nourriture | das Essen | 食物 | الطعام | a comida || aṭ-ṭaʿām
+n the soup | суп | la sopa | la soupe | die Suppe | 汤 | الحساء | a sopa || al-ḥasāʾ
+n the cake | торт, пирог | la tarta | le gâteau | der Kuchen | 蛋糕 | الكعكة | o bolo || al-kaʿka
+n the chocolate | шоколад | el chocolate | le chocolat | die Schokolade | 巧克力 | الشوكولاتة | o chocolate || ash-shūkūlāta
+n the ice cream | мороженое | el helado | la glace | das Eis | 冰淇淋 | المثلجات | o sorvete || al-muthallajāt
+n the chicken (meat) | курица | el pollo | le poulet | das Hähnchen | 鸡肉 | الدجاج | o frango || ad-dajāj
+n the pizza | пицца | la pizza | la pizza | die Pizza | 比萨饼 | البيتزا | a pizza || al-bītzā
+n the sandwich | бутерброд | el bocadillo | le sandwich | das Sandwich | 三明治 | الشطيرة | o sanduíche || ash-shaṭīra
+n the pasta | макароны | la pasta | les pâtes | die Nudeln | 意大利面 | المعكرونة | o macarrão || al-maʿkarūna
+a tasty | вкусный | rico, sabroso | bon, délicieux | lecker | 好吃 | لذيذ | gostoso || ladhīdh
+n A2 the recipe | рецепт | la receta | la recette | das Rezept | 食谱 | الوصفة | a receita || al-waṣfa
+n A2 the meal | еда, приём пищи | la comida (del día) | le repas | die Mahlzeit | 一顿饭 | الوجبة | a refeição || al-wajba
+n A2 the beef | говядина | la carne de vaca | le bœuf | das Rindfleisch | 牛肉 | لحم البقر | a carne de boi || laḥm al-baqar
+n A2 the pork | свинина | la carne de cerdo | le porc | das Schweinefleisch | 猪肉 | لحم الخنزير | a carne de porco || laḥm al-khinzīr
+n A2 the sausage | колбаса | la salchicha | la saucisse | die Wurst | 香肠 | النقانق | a salsicha || an-naqāniq
+n A2 the ham | ветчина | el jamón | le jambon | der Schinken | 火腿 | لحم الخنزير المدخن | o presunto || laḥm al-khinzīr al-mudakhkhan
+n A2 the yoghurt | йогурт | el yogur | le yaourt | der Joghurt | 酸奶 | الزبادي | o iogurte || az-zabādī
+n A2 the cream | сливки | la nata | la crème | die Sahne | 奶油 | القشدة | o creme de leite || al-qishda
+n A2 the honey | мёд | la miel | le miel | der Honig | 蜂蜜 | العسل | o mel || al-ʿasal
+n A2 the jam | варенье, джем | la mermelada | la confiture | die Marmelade | 果酱 | المربى | a geleia || al-murabbā
+n A2 the oil | масло (растительное) | el aceite | l'huile | das Öl | 油 | الزيت | o óleo, o azeite || az-zayt
+n A2 the vinegar | уксус | el vinagre | le vinaigre | der Essig | 醋 | الخل | o vinagre || al-khall
+n A2 the pepper (spice) | перец | la pimienta | le poivre | der Pfeffer | 胡椒 | الفلفل | a pimenta-do-reino || al-filfil
+n A2 the spice | специя, пряность | la especia | l'épice | das Gewürz | 香料 | البهارات | o tempero || al-bahārāt
+n A2 the sauce | соус | la salsa | la sauce | die Soße | 酱汁 | الصلصة | o molho || aṣ-ṣalṣa
+n A2 the noodles | лапша | los fideos | les nouilles | die Nudeln (asiatisch) | 面条 | الشعيرية | o macarrão oriental || ash-shaʿīriyya
+n A2 the dumpling | пельмень | la empanadilla china | le ravioli chinois | die Teigtasche | 饺子 | الزلابية المحشوة | o pastel chinês || az-zalābiya al-maḥshuwwa
+n A2 the biscuit | печенье | la galleta | le biscuit | der Keks | 饼干 | البسكويت | o biscoito || al-baskawīt
+n A2 the pancake | блин | la crepe | la crêpe | der Pfannkuchen | 煎饼 | الفطيرة | a panqueca || al-faṭīra
+n A2 the dessert | десерт | el postre | le dessert | der Nachtisch | 甜点 | الحلوى | a sobremesa || al-ḥalwā
+n A2 the sweet, candy | конфета | el caramelo | le bonbon | das Bonbon | 糖果 | السكاكر | a bala || as-sakākir
+n A2 the snack | перекус | el tentempié | le petit creux | der Snack | 零食 | الوجبة الخفيفة | o lanche || al-wajba al-khafīfa
+a A2 salty | солёный | salado | salé | salzig | 咸 | مالح | salgado || māliḥ
+a A2 bitter | горький | amargo | amer | bitter | 苦 | مر | amargo || murr
+a A2 sour | кислый | ácido | acide | sauer | 酸 | حامض | azedo || ḥāmiḍ
+a A2 spicy | острый | picante | épicé | scharf | 辣 | حار | picante || ḥārr
+a A2 raw | сырой | crudo | cru | roh | 生的 | نيء | cru || nīʾ
+a A2 ripe | спелый | maduro | mûr | reif | 熟的 | ناضج | maduro || nāḍij
+a B1 rotten | гнилой | podrido | pourri | faul, verdorben | 腐烂的 | فاسد | podre
+n B1 the taste | вкус | el sabor | le goût | der Geschmack | 味道 | الطعم | o sabor
+n B1 the smell | запах | el olor | l'odeur | der Geruch | 气味 | الرائحة | o cheiro
+n B1 the appetite | аппетит | el apetito | l'appétit | der Appetit | 胃口 | الشهية | o apetite
+n B1 the dough | тесто | la masa | la pâte | der Teig | 面团 | العجين | a massa
+n B1 the ingredient | ингредиент | el ingrediente | l'ingrédient | die Zutat | 食材 | المكون | o ingrediente
+n B1 the slice | ломтик | la rodaja | la tranche | die Scheibe | 片 | الشريحة | a fatia
+a B1 vegetarian | вегетарианский | vegetariano | végétarien | vegetarisch | 素食的 | نباتي | vegetariano
+n B1 the seafood | морепродукты | el marisco | les fruits de mer | die Meeresfrüchte | 海鲜 | المأكولات البحرية | os frutos do mar
+
+== drinks A1 | Drinks | Напитки | Las bebidas | Les boissons | Getränke | 饮料 | المشروبات | As bebidas
++ water coffee tea milk to-drink bottle glass cup hot cold
+n the juice | сок | el zumo | le jus | der Saft | 果汁 | العصير | o suco || al-ʿaṣīr
+n the beer | пиво | la cerveza | la bière | das Bier | 啤酒 | الجعة | a cerveja || al-jiʿa
+n the wine | вино | el vino | le vin | der Wein | 葡萄酒 | النبيذ | o vinho || an-nabīdh
+n the drink | напиток | la bebida | la boisson | das Getränk | 饮料 | المشروب | a bebida || al-mashrūb
+n the ice | лёд | el hielo | la glace (eau gelée) | das Eis (gefrorenes Wasser) | 冰 | الجليد | o gelo || al-jalīd
+n A2 the lemonade | лимонад | la limonada | la limonade | die Limonade | 柠檬水 | عصير الليمون | a limonada || ʿaṣīr al-laymūn
+n A2 the hot chocolate | какао | el chocolate caliente | le chocolat chaud | die heiße Schokolade | 热巧克力 | الشوكولاتة الساخنة | o chocolate quente || ash-shūkūlāta as-sākhina
+n A2 the cocktail | коктейль | el cóctel | le cocktail | der Cocktail | 鸡尾酒 | الكوكتيل | o coquetel || al-kūktayl
+
+== restaurant A1 | At the table | За столом | En la mesa | À table | Am Tisch | 餐桌上 | على المائدة | À mesa
++ bill cup glass breakfast lunch dinner to-eat to-drink tasty reservation
+n the restaurant | ресторан | el restaurante | le restaurant | das Restaurant | 餐厅 | المطعم | o restaurante || al-maṭʿam
+n the café | кафе | la cafetería | le café (lieu) | das Café | 咖啡馆 | المقهى | o café (lugar) || al-maqhā
+n the waiter | официант | el camarero | le serveur | der Kellner | 服务员 | النادل | o garçom || an-nādil
+n the menu | меню | la carta, el menú | la carte, le menu | die Speisekarte | 菜单 | قائمة الطعام | o cardápio || qāʾimat aṭ-ṭaʿām
+n the plate | тарелка | el plato | l'assiette | der Teller | 盘子 | الصحن | o prato || aṣ-ṣaḥn
+n the knife | нож | el cuchillo | le couteau | das Messer | 刀 | السكين | a faca || as-sikkīn
+n the fork | вилка | el tenedor | la fourchette | die Gabel | 叉子 | الشوكة | o garfo || ash-shawka
+n the spoon | ложка | la cuchara | la cuillère | der Löffel | 勺子 | الملعقة | a colher || al-milʿaqa
+n A2 the chopsticks | палочки для еды | los palillos | les baguettes | die Stäbchen | 筷子 | عيدان الأكل | os pauzinhos || ʿīdān al-akl
+n A2 the bowl | миска | el cuenco | le bol | die Schüssel | 碗 | الوعاء | a tigela || al-wiʿāʾ
+n A2 the pot | кастрюля | la olla | la casserole | der Topf | 锅 | القدر | a panela || al-qidr
+n A2 the frying pan | сковорода | la sartén | la poêle | die Pfanne | 平底锅 | المقلاة | a frigideira || al-miqlāt
+n A2 the napkin | салфетка | la servilleta | la serviette (de table) | die Serviette | 餐巾 | المنديل | o guardanapo || al-mandīl
+n A2 the tablecloth | скатерть | el mantel | la nappe | die Tischdecke | 桌布 | مفرش المائدة | a toalha de mesa || mifrash al-māʾida
+n A2 the tip (money) | чаевые | la propina | le pourboire | das Trinkgeld | 小费 | البقشيش | a gorjeta || al-baqshīsh
+n A2 the dish | блюдо | el plato (comida) | le plat | das Gericht | 菜、菜肴 | الطبق | o prato (comida) || aṭ-ṭabaq
+n A2 the starter | закуска | el entrante | l'entrée (plat) | die Vorspeise | 开胃菜 | المقبلات | a entrada (prato) || al-muqabbilāt
+n A2 the cook | повар | el cocinero | le cuisinier | der Koch | 厨师 | الطباخ | o cozinheiro || aṭ-ṭabbākh
+n A2 the baker | пекарь | el panadero | le boulanger | der Bäcker | 面包师 | الخباز | o padeiro || al-khabbāz
+n A2 the bakery | булочная | la panadería | la boulangerie | die Bäckerei | 面包店 | المخبز | a padaria || al-makhbaz
+n A2 the picnic | пикник | el pícnic | le pique-nique | das Picknick | 野餐 | النزهة | o piquenique || an-nuzha

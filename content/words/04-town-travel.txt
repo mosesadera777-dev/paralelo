@@ -1,0 +1,168 @@
+== town A1 | Around town | В городе | En la ciudad | En ville | In der Stadt | 城里 | في المدينة | Na cidade
++ city street station bank post-office school hospital park shop hotel airport bridge river lake cinema theatre museum pharmacy police library near far left right straight-ahead neighbourhood map
+n the library | библиотека | la biblioteca | la bibliothèque | die Bibliothek | 图书馆 | المكتبة | a biblioteca || al-maktaba
+n the market | рынок | el mercado | le marché | der Markt | 市场 | السوق | a feira, o mercado || as-sūq
+n the supermarket | супермаркет | el supermercado | le supermarché | der Supermarkt | 超市 | السوبرماركت | o supermercado || as-sūbarmārkit
+n the town | городок | el pueblo, la ciudad pequeña | la petite ville | die Kleinstadt | 镇 | البلدة | a cidade pequena || al-balda
+n the village | деревня | la aldea | le village | das Dorf | 村子 | القرية | a aldeia || al-qarya
+n the road | дорога | la carretera | la route | die Straße (auf dem Land) | 路 | الطريق | a estrada || aṭ-ṭarīq
+n the church | церковь | la iglesia | l'église | die Kirche | 教堂 | الكنيسة | a igreja || al-kanīsa
+n the mosque | мечеть | la mezquita | la mosquée | die Moschee | 清真寺 | المسجد | a mesquita || al-masjid
+n A2 the town square | площадь | la plaza | la place | der Platz | 广场 | الساحة | a praça || as-sāḥa
+n A2 the corner | угол | la esquina | le coin | die Ecke | 拐角 | الزاوية | a esquina || az-zāwiya
+n A2 the crossroads | перекрёсток | el cruce | le carrefour | die Kreuzung | 十字路口 | التقاطع | o cruzamento || at-taqāṭuʿ
+n A2 the traffic light | светофор | el semáforo | le feu tricolore | die Ampel | 红绿灯 | إشارة المرور | o semáforo || ishārat al-murūr
+n A2 the pavement | тротуар | la acera | le trottoir | der Gehweg | 人行道 | الرصيف | a calçada || ar-raṣīf
+n A2 the sign | знак, вывеска | la señal, el cartel | le panneau | das Schild | 牌子 | اللافتة | a placa || al-lāfita
+n A2 the town hall | мэрия | el ayuntamiento | la mairie | das Rathaus | 市政厅 | البلدية | a prefeitura || al-baladiyya
+n A2 the castle | за́мок | el castillo | le château | das Schloss, die Burg | 城堡 | القلعة | o castelo || al-qalʿa
+n A2 the tower | башня | la torre | la tour | der Turm | 塔 | البرج | a torre || al-burj
+n A2 the harbour | порт, гавань | el puerto | le port | der Hafen | 港口 | الميناء | o porto || al-mīnāʾ
+n A2 the factory | завод, фабрика | la fábrica | l'usine | die Fabrik | 工厂 | المصنع | a fábrica || al-maṣnaʿ
+n A2 the bookshop | книжный магазин | la librería | la librairie | die Buchhandlung | 书店 | متجر الكتب | a livraria || matjar al-kutub
+n A2 the hairdresser | парикмахер | el peluquero | le coiffeur | der Friseur | 理发师 | الحلاق | o cabeleireiro || al-ḥallāq
+n A2 the bar | бар | el bar | le bar | die Bar | 酒吧 | البار | o bar || al-bār
+n A2 the zoo | зоопарк | el zoo | le zoo | der Zoo | 动物园 | حديقة الحيوان | o zoológico || ḥadīqat al-ḥayawān
+n A2 the bench | скамейка | el banco (para sentarse) | le banc | die Bank (zum Sitzen) | 长椅 | المقعد | o banco (de praça) || al-maqʿad
+n A2 the fountain | фонтан | la fuente | la fontaine | der Brunnen | 喷泉 | النافورة | a fonte || an-nāfūra
+n A2 the place | место | el lugar, el sitio | l'endroit | der Ort | 地方 | المكان | o lugar || al-makān
+n A2 the centre | центр | el centro | le centre | das Zentrum | 中心 | الوسط | o centro || al-wasaṭ
+n B1 the district | район | el distrito | l'arrondissement | der Stadtteil | 区 | المنطقة | o bairro, o distrito
+n B1 the outskirts | окраина, пригород | las afueras | la banlieue | der Stadtrand | 郊区 | الضواحي | o subúrbio
+n B1 the skyscraper | небоскрёб | el rascacielos | le gratte-ciel | der Wolkenkratzer | 摩天大楼 | ناطحة السحاب | o arranha-céu
+n B1 the monument | памятник | el monumento | le monument | das Denkmal | 纪念碑 | النصب التذكاري | o monumento
+n B1 the pedestrian | пешеход | el peatón | le piéton | der Fußgänger | 行人 | المارّ | o pedestre
+
+== transport A1 | Transport | Транспорт | El transporte | Les transports | Verkehr | 交通 | المواصلات | O transporte
++ bus car train ticket station bus airport driver to-go bridge
+n the bicycle, bike | велосипед | la bicicleta | le vélo | das Fahrrad | 自行车 | الدراجة | a bicicleta || ad-darrāja
+n the taxi | такси | el taxi | le taxi | das Taxi | 出租车 | سيارة الأجرة | o táxi || sayyārat al-ujra
+n the underground, metro | метро | el metro | le métro | die U-Bahn | 地铁 | المترو | o metrô || al-mitrū
+n the plane | самолёт | el avión | l'avion | das Flugzeug | 飞机 | الطائرة | o avião || aṭ-ṭāʾira
+n the ship | корабль | el barco | le bateau | das Schiff | 船 | السفينة | o navio || as-safīna
+n the bus stop | остановка | la parada | l'arrêt de bus | die Haltestelle | 公交车站 | موقف الحافلة | o ponto de ônibus || mawqif al-ḥāfila
+n A2 the tram | трамвай | el tranvía | le tramway | die Straßenbahn | 有轨电车 | الترام | o bonde || at-trām
+n A2 the lorry | грузовик | el camión | le camion | der Lastwagen | 卡车 | الشاحنة | o caminhão || ash-shāḥina
+n A2 the motorcycle | мотоцикл | la moto | la moto | das Motorrad | 摩托车 | الدراجة النارية | a moto || ad-darrāja an-nāriyya
+n A2 the boat | лодка | la barca | la barque | das Boot | 小船 | القارب | o barco || al-qārib
+n A2 the ferry | паром | el ferri | le ferry | die Fähre | 渡轮 | العبّارة | a balsa || al-ʿabbāra
+n A2 the platform | платформа, перрон | el andén | le quai | der Bahnsteig | 站台 | رصيف القطار | a plataforma || raṣīf al-qiṭār
+n A2 the seat | место, сиденье | el asiento | la place, le siège | der Sitzplatz | 座位 | المقعد | o assento || al-maqʿad
+n A2 the traffic | движение | el tráfico | la circulation | der Verkehr | 交通 | حركة المرور | o trânsito || ḥarakat al-murūr
+n A2 the traffic jam | пробка | el atasco | l'embouteillage | der Stau | 堵车 | الازدحام المروري | o engarrafamento || al-izdiḥām al-murūrī
+n A2 the motorway | шоссе, автомагистраль | la autopista | l'autoroute | die Autobahn | 高速公路 | الطريق السريع | a rodovia || aṭ-ṭarīq as-sarīʿ
+n A2 the petrol station | заправка | la gasolinera | la station-service | die Tankstelle | 加油站 | محطة الوقود | o posto de gasolina || maḥaṭṭat al-waqūd
+n A2 the driving licence | водительские права | el carné de conducir | le permis de conduire | der Führerschein | 驾照 | رخصة القيادة | a carteira de motorista || rukhṣat al-qiyāda
+n A2 the passenger | пассажир | el pasajero | le passager | der Fahrgast | 乘客 | الراكب | o passageiro || ar-rākib
+n A2 the arrival | прибытие | la llegada | l'arrivée | die Ankunft | 到达 | الوصول | a chegada || al-wuṣūl
+n A2 the departure | отправление | la salida (de un tren) | le départ | die Abfahrt | 出发 | المغادرة | a partida || al-mughādara
+n A2 the timetable | расписание | el horario | l'horaire | der Fahrplan | 时刻表 | جدول المواعيد | o horário || jadwal al-mawāʿīd
+n A2 the return ticket | билет туда и обратно | el billete de ida y vuelta | l'aller-retour | die Hin- und Rückfahrkarte | 往返票 | تذكرة ذهاب وإياب | a passagem de ida e volta || tadhkarat dhahāb wa-iyāb
+n B1 the wheel | колесо | la rueda | la roue | das Rad | 轮子 | العجلة | a roda
+n B1 the engine | двигатель | el motor | le moteur | der Motor | 发动机 | المحرك | o motor
+n B1 the brakes | тормоза | los frenos | les freins | die Bremsen | 刹车 | المكابح | os freios
+n B1 the petrol | бензин | la gasolina | l'essence | das Benzin | 汽油 | البنزين | a gasolina
+n B1 the speed | скорость | la velocidad | la vitesse | die Geschwindigkeit | 速度 | السرعة | a velocidade
+n B1 the breakdown | поломка | la avería | la panne | die Panne | 故障 | العطل | a pane
+n B1 the detour | объезд | el desvío | la déviation | der Umweg | 绕行 | التحويلة | o desvio
+
+== travel A2 | Travel | Путешествия | Los viajes | Les voyages | Reisen | 旅行 | السفر | As viagens
++ passport suitcase map beach hotel reservation reception single-room double-room holiday abroad border invitation photo ticket country
+n the trip, journey | поездка, путешествие | el viaje | le voyage | die Reise | 旅行、旅程 | الرحلة | a viagem || ar-riḥla
+n the flight | рейс | el vuelo | le vol | der Flug | 航班 | الرحلة الجوية | o voo || ar-riḥla al-jawwiyya
+n the luggage | багаж | el equipaje | les bagages | das Gepäck | 行李 | الأمتعة | a bagagem || al-amtiʿa
+n the backpack | рюкзак | la mochila | le sac à dos | der Rucksack | 背包 | حقيبة الظهر | a mochila || ḥaqībat aẓ-ẓahr
+n the tourist | турист | el turista | le touriste | der Tourist | 游客 | السائح | o turista || as-sāʾiḥ
+n the guide | гид | el guía | le guide | der Reiseführer | 导游 | المرشد السياحي | o guia || al-murshid as-siyāḥī
+n the souvenir | сувенир | el recuerdo (de un viaje) | le souvenir (objet) | das Souvenir | 纪念品 | التذكار | a lembrancinha || at-tadhkār
+n the tent | палатка | la tienda de campaña | la tente | das Zelt | 帐篷 | الخيمة | a barraca || al-khayma
+n the camera | фотоаппарат | la cámara | l'appareil photo | die Kamera | 照相机 | الكاميرا | a câmera || al-kāmīrā
+n the picture | картина, картинка | la imagen | l'image | das Bild | 图片 | الصورة | a imagem || aṣ-ṣūra
+n the customs | таможня | la aduana | la douane | der Zoll | 海关 | الجمارك | a alfândega || al-jamārik
+n the visa | виза | el visado | le visa | das Visum | 签证 | التأشيرة | o visto || at-taʾshīra
+n the embassy | посольство | la embajada | l'ambassade | die Botschaft (Gebäude) | 大使馆 | السفارة | a embaixada || as-sifāra
+n the receptionist | администратор | el recepcionista | le réceptionniste | der Rezeptionist | 前台接待 | موظف الاستقبال | o recepcionista || muwaẓẓaf al-istiqbāl
+n the postcard | открытка | la postal | la carte postale | die Postkarte | 明信片 | البطاقة البريدية | o cartão-postal || al-biṭāqa al-barīdiyya
+n B1 the adventure | приключение | la aventura | l'aventure | das Abenteuer | 冒险 | المغامرة | a aventura
+n B1 the destination | место назначения | el destino (de un viaje) | la destination | das Reiseziel | 目的地 | الوجهة | o destino (de viagem)
+n B1 the journey home | дорога домой | el viaje de vuelta | le trajet du retour | die Heimreise | 回程 | رحلة العودة | a viagem de volta
+n B1 the delay | задержка, опоздание | el retraso | le retard | die Verspätung | 晚点 | التأخير | o atraso
+n B1 the inn | постоялый двор | la posada | l'auberge | das Gasthaus | 客栈 | النُزُل | a estalagem
+
+== geography A2 | Countries and nature | Страны и природа | Países y paisajes | Pays et paysages | Länder und Landschaften | 国家与地理 | البلدان والطبيعة | Países e paisagens
++ country city mountain river lake forest beach sun moon sky fire water planet border
+n A1 the sea | море | el mar | la mer | das Meer | 海 | البحر | o mar || al-baḥr
+n A1 the world | мир | el mundo | le monde | die Welt | 世界 | العالم | o mundo || al-ʿālam
+n the earth, land | земля | la tierra | la terre | die Erde | 土地、地球 | الأرض | a terra || al-arḍ
+n the island | остров | la isla | l'île | die Insel | 岛 | الجزيرة | a ilha || al-jazīra
+n the coast | побережье | la costa | la côte | die Küste | 海岸 | الساحل | a costa || as-sāḥil
+n the ocean | океан | el océano | l'océan | der Ozean | 海洋 | المحيط | o oceano || al-muḥīṭ
+n the hill | холм | la colina | la colline | der Hügel | 小山 | التل | a colina || at-tall
+n the valley | долина | el valle | la vallée | das Tal | 山谷 | الوادي | o vale || al-wādī
+n the desert | пустыня | el desierto | le désert | die Wüste | 沙漠 | الصحراء | o deserto || aṣ-ṣaḥrāʾ
+n the field | поле | el campo | le champ | das Feld | 田野 | الحقل | o campo || al-ḥaql
+n the countryside | сельская местность | el campo (fuera de la ciudad) | la campagne | das Land (nicht die Stadt) | 乡下 | الريف | o interior || ar-rīf
+n the stone | камень | la piedra | la pierre | der Stein | 石头 | الحجر | a pedra || al-ḥajar
+n the sand | песок | la arena | le sable | der Sand | 沙子 | الرمل | a areia || ar-raml
+n the wave | волна | la ola | la vague | die Welle | 波浪 | الموجة | a onda || al-mawja
+n the star | звезда | la estrella | l'étoile | der Stern | 星星 | النجم | a estrela || an-najm
+n the north | север | el norte | le nord | der Norden | 北方 | الشمال | o norte || ash-shamāl
+n the south | юг | el sur | le sud | der Süden | 南方 | الجنوب | o sul || al-janūb
+n the east | восток | el este | l'est | der Osten | 东方 | الشرق | o leste || ash-sharq
+n the west | запад | el oeste | l'ouest | der Westen | 西方 | الغرب | o oeste || al-gharb
+n the capital | столица | la capital | la capitale | die Hauptstadt | 首都 | العاصمة | a capital || al-ʿāṣima
+n the continent | континент, материк | el continente | le continent | der Kontinent | 大洲 | القارة | o continente || al-qārra
+n the volcano | вулкан | el volcán | le volcan | der Vulkan | 火山 | البركان | o vulcão || al-burkān
+n B1 the waterfall | водопад | la cascada | la cascade | der Wasserfall | 瀑布 | الشلال | a cachoeira
+n B1 the cave | пещера | la cueva | la grotte | die Höhle | 山洞 | الكهف | a caverna
+n B1 the shore | берег | la orilla | la rive | das Ufer | 岸 | الشاطئ (الضفة) | a margem
+n B1 the spring (of water) | источник, родник | el manantial | la source | die Quelle | 泉水 | النبع | a nascente
+n B1 the landscape | пейзаж | el paisaje | le paysage | die Landschaft | 风景 | المنظر الطبيعي | a paisagem
+n B1 the ground | земля, почва | el suelo (la tierra) | le sol (la terre) | der Erdboden | 地面 | التربة | o solo
+n B1 the peak | вершина | la cima | le sommet | der Gipfel | 山顶 | القمة | o pico
+n B1 the region | регион, область | la región | la région | die Region | 地区 | الإقليم | a região
+n B1 the ice cap, glacier | ледник | el glaciar | le glacier (montagne) | der Gletscher | 冰川 | النهر الجليدي | a geleira
+n B1 the distance | расстояние | la distancia | la distance | die Entfernung | 距离 | المسافة | a distância
+
+== countries A1 | Countries and languages | Страны и языки | Países e idiomas | Pays et langues | Länder und Sprachen | 国家与语言 | البلدان واللغات | Países e idiomas
++ country language city to-speak
+n Africa | Африка | África | l'Afrique | Afrika | 非洲 | أفريقيا | a África || afrīqiyā
+n Europe | Европа | Europa | l'Europe | Europa | 欧洲 | أوروبا | a Europa || ūrūbbā
+n Asia | Азия | Asia | l'Asie | Asien | 亚洲 | آسيا | a Ásia || āsiyā
+n America | Америка | América | l'Amérique | Amerika | 美洲 | أمريكا | a América || amrīkā
+n England | Англия | Inglaterra | l'Angleterre | England | 英国（英格兰） | إنجلترا | a Inglaterra || injiltirā
+n the United States | Соединённые Штаты | Estados Unidos | les États-Unis | die USA | 美国 | الولايات المتحدة | os Estados Unidos || al-wilāyāt al-muttaḥida
+n Russia | Россия | Rusia | la Russie | Russland | 俄罗斯 | روسيا | a Rússia || rūsiyā
+n Spain | Испания | España | l'Espagne | Spanien | 西班牙 | إسبانيا | a Espanha || isbāniyā
+n Mexico | Мексика | México | le Mexique | Mexiko | 墨西哥 | المكسيك | o México || al-miksīk
+n France | Франция | Francia | la France | Frankreich | 法国 | فرنسا | a França || faransā
+n Germany | Германия | Alemania | l'Allemagne | Deutschland | 德国 | ألمانيا | a Alemanha || almāniyā
+n China | Китай | China | la Chine | China | 中国 | الصين | a China || aṣ-ṣīn
+n Egypt | Египет | Egipto | l'Égypte | Ägypten | 埃及 | مصر | o Egito || miṣr
+n Brazil | Бразилия | Brasil | le Brésil | Brasilien | 巴西 | البرازيل | o Brasil || al-barāzīl
+n Portugal | Португалия | Portugal | le Portugal | Portugal | 葡萄牙 | البرتغال | Portugal || al-burtughāl
+n Kenya | Кения | Kenia | le Kenya | Kenia | 肯尼亚 | كينيا | o Quênia || kīnyā
+n Italy | Италия | Italia | l'Italie | Italien | 意大利 | إيطاليا | a Itália || īṭāliyā
+n Turkey | Турция | Turquía | la Turquie | die Türkei | 土耳其 | تركيا | a Turquia || turkiyā
+n India | Индия | la India | l'Inde | Indien | 印度 | الهند | a Índia || al-hind
+n Japan | Япония | Japón | le Japon | Japan | 日本 | اليابان | o Japão || al-yābān
+n English (language) | английский язык | el inglés | l'anglais | Englisch | 英语 | الإنجليزية | o inglês || al-injlīziyya
+n Russian (language) | русский язык | el ruso | le russe | Russisch | 俄语 | الروسية | o russo || ar-rūsiyya
+n Spanish (language) | испанский язык | el español | l'espagnol | Spanisch | 西班牙语 | الإسبانية | o espanhol || al-isbāniyya
+n French (language) | французский язык | el francés | le français | Französisch | 法语 | الفرنسية | o francês || al-faransiyya
+n German (language) | немецкий язык | el alemán | l'allemand | Deutsch | 德语 | الألمانية | o alemão || al-almāniyya
+n Chinese (language) | китайский язык | el chino | le chinois | Chinesisch | 中文、汉语 | الصينية | o chinês || aṣ-ṣīniyya
+n Arabic (language) | арабский язык | el árabe | l'arabe | Arabisch | 阿拉伯语 | العربية | o árabe || al-ʿarabiyya
+n Portuguese (language) | португальский язык | el portugués | le portugais | Portugiesisch | 葡萄牙语 | البرتغالية | o português || al-burtughāliyya
+a A2 English (from England) | английский | inglés | anglais | englisch | 英国的 | إنجليزي | inglês || injlīzī
+a A2 Russian (from Russia) | русский, российский | ruso | russe | russisch | 俄罗斯的 | روسي | russo || rūsī
+a A2 Spanish (from Spain) | испанский | español | espagnol | spanisch | 西班牙的 | إسباني | espanhol || isbānī
+a A2 French (from France) | французский | francés | français | französisch | 法国的 | فرنسي | francês || faransī
+a A2 German (from Germany) | немецкий | alemán | allemand | deutsch | 德国的 | ألماني | alemão || almānī
+a A2 Chinese (from China) | китайский | chino | chinois | chinesisch | 中国的 | صيني | chinês || ṣīnī
+a A2 Arab, Arabic | арабский | árabe | arabe | arabisch | 阿拉伯的 | عربي | árabe || ʿarabī
+a A2 Portuguese (from Portugal) | португальский | portugués | portugais | portugiesisch | 葡萄牙的 | برتغالي | português || burtughālī
+a A2 Brazilian | бразильский | brasileño | brésilien | brasilianisch | 巴西的 | برازيلي | brasileiro || barāzīlī
+a A2 American | американский | estadounidense | américain | amerikanisch | 美国的 | أمريكي | americano || amrīkī
+a A2 African | африканский | africano | africain | afrikanisch | 非洲的 | أفريقي | africano || afrīqī
+a A2 European | европейский | europeo | européen | europäisch | 欧洲的 | أوروبي | europeu || ūrūbbī

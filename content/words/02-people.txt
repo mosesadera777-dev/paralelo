@@ -1,0 +1,231 @@
+== family A1 | Family | Семья | La familia | La famille | Familie | 家庭 | العائلة | A família
++ mother father sister brother son daughter wife husband grandmother grandfather child friend
+n the family | семья | la familia | la famille | die Familie | 家庭 | العائلة | a família || al-ʿāʾila
+n mum | мама | mamá | maman | Mama | 妈妈 | ماما | mamãe || māmā
+n dad | папа | papá | papa | Papa | 爸爸 | بابا | papai || bābā
+n the parents | родители | los padres | les parents | die Eltern | 父母 | الوالدان | os pais || al-wālidān
+n the grandparents | бабушка и дедушка | los abuelos | les grands-parents | die Großeltern | 祖父母 | الأجداد | os avós || al-ajdād
+n A2 the brothers and sisters | братья и сёстры | los hermanos | les frères et sœurs | die Geschwister | 兄弟姐妹 | الإخوة | os irmãos || al-ikhwa
+n A2 the uncle | дядя | el tío | l'oncle | der Onkel | 叔叔 | العم | o tio || al-ʿamm
+n A2 the aunt | тётя | la tía | la tante | die Tante | 阿姨 | العمة | a tia || al-ʿamma
+n A2 the cousin | двоюродный брат | el primo | le cousin | der Cousin | 表哥 | ابن العم | o primo || ibn al-ʿamm
+n A2 the nephew | племянник | el sobrino | le neveu | der Neffe | 侄子 | ابن الأخ | o sobrinho || ibn al-akh
+n A2 the niece | племянница | la sobrina | la nièce | die Nichte | 侄女 | ابنة الأخ | a sobrinha || ibnat al-akh
+n A2 the grandson | внук | el nieto | le petit-fils | der Enkel | 孙子 | الحفيد | o neto || al-ḥafīd
+n A2 the granddaughter | внучка | la nieta | la petite-fille | die Enkelin | 孙女 | الحفيدة | a neta || al-ḥafīda
+n A2 the twins | близнецы | los gemelos | les jumeaux | die Zwillinge | 双胞胎 | التوأم | os gêmeos || at-tawʾam
+n B1 the relative | родственник | el pariente | le parent proche | der Verwandte | 亲戚 | القريب | o parente
+n B1 the couple | пара, супруги | la pareja | le couple | das Paar (zwei Menschen) | 夫妻 | الزوجان | o casal
+n B1 the partner | партнёр | la pareja, el compañero | le compagnon | der Partner | 伴侣 | الشريك | o parceiro
+n B1 the fiancé | жених | el prometido | le fiancé | der Verlobte | 未婚夫 | الخطيب | o noivo
+n B1 the bride | невеста | la novia | la mariée | die Braut | 新娘 | العروس | a noiva
+n B1 the mother-in-law | свекровь, тёща | la suegra | la belle-mère | die Schwiegermutter | 岳母、婆婆 | الحماة | a sogra
+n B1 the father-in-law | свёкор, тесть | el suegro | le beau-père | der Schwiegervater | 岳父、公公 | الحمو | o sogro
+n B1 the divorce | развод | el divorcio | le divorce | die Scheidung | 离婚 | الطلاق | o divórcio
+n B1 the widow | вдова | la viuda | la veuve | die Witwe | 寡妇 | الأرملة | a viúva
+n B1 the ancestor | предок | el antepasado | l'ancêtre | der Vorfahr | 祖先 | الجد الأكبر | o antepassado
+a B1 single, unmarried | холостой, незамужняя | soltero | célibataire | ledig | 单身 | أعزب | solteiro
+a B1 married | женатый, замужем | casado | marié | verheiratet | 已婚 | متزوج | casado
+a B1 pregnant | беременная | embarazada | enceinte | schwanger | 怀孕 | حامل | grávida
+n B2 the upbringing | воспитание | la crianza | l'éducation (des enfants) | die Erziehung | 教养 | التربية | a criação
+
+== people A1 | People | Люди | Las personas | Les gens | Menschen | 人 | الناس | As pessoas
++ person man woman child friend neighbour guest citizen
+n the people | люди | la gente | les gens | die Leute | 人们 | الناس | a gente || an-nās
+n the boy | мальчик | el niño | le garçon | der Junge | 男孩 | الولد | o menino || al-walad
+n the girl | девочка | la niña | la fille | das Mädchen | 女孩 | البنت | a menina || al-bint
+n the baby | малыш | el bebé | le bébé | das Baby | 婴儿 | الرضيع | o bebê || ar-raḍīʿ
+n the children, kids | дети | los niños | les enfants | die Kinder | 孩子们 | الأطفال | as crianças || al-aṭfāl
+n Mr | господин | señor | monsieur | Herr | 先生 | السيد | senhor || as-sayyid
+n Mrs | госпожа | señora | madame | Frau | 女士 | السيدة | senhora || as-sayyida
+n A2 the lady | дама | la dama, la señora | la dame | die Dame | 女士 | السيدة | a senhora, a dama || as-sayyida
+n A2 the gentleman | господин, джентльмен | el caballero | le monsieur | der Herr | 绅士 | السيد المحترم | o cavalheiro || as-sayyid al-muḥtaram
+n A2 the girlfriend | девушка, подруга | la novia (relación) | la petite amie | die Freundin | 女朋友 | الصديقة | a namorada || aṣ-ṣadīqa
+n A2 the boyfriend | парень, молодой человек | el novio | le petit ami | der feste Freund | 男朋友 | الصديق الحميم | o namorado || aṣ-ṣadīq al-ḥamīm
+n A2 the old man | старик | el anciano | le vieil homme | der alte Mann | 老人 | الرجل العجوز | o velho || ar-rajul al-ʿajūz
+n A2 the teenager | подросток | el adolescente | l'adolescent | der Jugendliche | 青少年 | المراهق | o adolescente || al-murāhiq
+n A2 the adult | взрослый | el adulto | l'adulte | der Erwachsene | 成年人 | البالغ | o adulto || al-bāligh
+n A2 the age | возраст | la edad | l'âge | das Alter | 年龄 | العمر | a idade || al-ʿumr
+n A2 the surname | фамилия | el apellido | le nom de famille | der Nachname | 姓 | اسم العائلة | o sobrenome || ism al-ʿāʾila
+n A2 the group | группа | el grupo | le groupe | die Gruppe | 小组 | المجموعة | o grupo || al-majmūʿa
+n B1 the stranger | незнакомец | el desconocido | l'inconnu | der Fremde | 陌生人 | الغريب | o desconhecido
+n B1 the foreigner | иностранец | el extranjero | l'étranger | der Ausländer | 外国人 | الأجنبي | o estrangeiro
+n B1 the crowd | толпа | la multitud | la foule | die Menschenmenge | 人群 | الحشد | a multidão
+n B1 the member | член, участник | el miembro | le membre | das Mitglied | 成员 | العضو | o membro
+n B1 the companion | спутник, товарищ | el compañero | le compagnon de route | der Begleiter | 同伴 | الرفيق | o companheiro
+n B1 the enemy | враг | el enemigo | l'ennemi | der Feind | 敌人 | العدو | o inimigo
+n B1 the hero | герой | el héroe | le héros | der Held | 英雄 | البطل | o herói
+n B1 the king | король | el rey | le roi | der König | 国王 | الملك | o rei
+n B1 the queen | королева | la reina | la reine | die Königin | 王后、女王 | الملكة | a rainha
+n B1 the prince | принц | el príncipe | le prince | der Prinz | 王子 | الأمير | o príncipe
+n B1 the princess | принцесса | la princesa | la princesse | die Prinzessin | 公主 | الأميرة | a princesa
+n B1 the soldier | солдат | el soldado | le soldat | der Soldat | 士兵 | الجندي | o soldado
+n B1 the population | население | la población | la population | die Bevölkerung | 人口 | السكان | a população
+n B2 the inhabitant | житель | el habitante | l'habitant | der Einwohner | 居民 | الساكن | o habitante
+n B2 the humanity | человечество | la humanidad | l'humanité | die Menschheit | 人类 | البشرية | a humanidade
+n B2 the volunteer | волонтёр, доброволец | el voluntario | le bénévole | der Freiwillige | 志愿者 | المتطوع | o voluntário
+
+== life A2 | Life | Жизнь | La vida | La vie | Das Leben | 人生 | الحياة | A vida
++ childhood youth wedding birthday memory
+n A1 the life | жизнь | la vida | la vie | das Leben | 生活 | الحياة | a vida || al-ḥayāt
+n the birth | рождение | el nacimiento | la naissance | die Geburt | 出生 | الولادة | o nascimento || al-wilāda
+n the death | смерть | la muerte | la mort | der Tod | 死亡 | الموت | a morte || al-mawt
+n the love | любовь | el amor | l'amour | die Liebe | 爱 | الحب | o amor || al-ḥubb
+n the dream | мечта, сон | el sueño | le rêve | der Traum | 梦、梦想 | الحلم | o sonho || al-ḥulm
+n the friendship | дружба | la amistad | l'amitié | die Freundschaft | 友谊 | الصداقة | a amizade || aṣ-ṣadāqa
+n the kiss | поцелуй | el beso | le baiser | der Kuss | 吻 | القبلة | o beijo || al-qubla
+n B1 the marriage | брак | el matrimonio | le mariage (la vie à deux) | die Ehe | 婚姻 | الزواج | o casamento (vida a dois)
+n B1 the old age | старость | la vejez | la vieillesse | das Alter (im Leben) | 晚年 | الشيخوخة | a velhice
+n B1 the funeral | похороны | el funeral | l'enterrement | die Beerdigung | 葬礼 | الجنازة | o enterro
+n B1 the grave | могила | la tumba | la tombe | das Grab | 坟墓 | القبر | o túmulo
+n B1 the fate | судьба | el destino | le destin | das Schicksal | 命运 | القدر | o destino
+n B1 the happiness | счастье | la felicidad | le bonheur | das Glück (Gefühl) | 幸福 | السعادة | a felicidade
+n B1 the success | успех | el éxito | le succès | der Erfolg | 成功 | النجاح | o sucesso
+n B1 the failure | неудача, провал | el fracaso | l'échec | das Scheitern | 失败 | الفشل | o fracasso
+n B1 the opportunity | возможность | la oportunidad | l'occasion | die Gelegenheit | 机会 | الفرصة | a oportunidade
+n B1 the choice | выбор | la elección | le choix | die Wahl | 选择 | الاختيار | a escolha
+n B1 the change | перемена, изменение | el cambio | le changement | die Veränderung | 变化 | التغيير | a mudança
+
+== body A1 | The body | Тело | El cuerpo | Le corps | Der Körper | 身体 | الجسم | O corpo
++ head hand eye stomach back tooth hair beard face mouth
+n the body | тело | el cuerpo | le corps | der Körper | 身体 | الجسم | o corpo || al-jism
+n the nose | нос | la nariz | le nez | die Nase | 鼻子 | الأنف | o nariz || al-anf
+n the ear | ухо | la oreja | l'oreille | das Ohr | 耳朵 | الأذن | a orelha || al-udhun
+n the arm | рука (вся) | el brazo | le bras | der Arm | 胳膊 | الذراع | o braço || adh-dhirāʿ
+n the leg | нога | la pierna | la jambe | das Bein | 腿 | الساق | a perna || as-sāq
+n the foot | стопа, нога | el pie | le pied | der Fuß | 脚 | القدم | o pé || al-qadam
+n the finger | палец | el dedo | le doigt | der Finger | 手指 | الإصبع | o dedo || al-iṣbaʿ
+n the neck | шея | el cuello | le cou | der Hals | 脖子 | الرقبة | o pescoço || ar-raqaba
+n the heart | сердце | el corazón | le cœur | das Herz | 心 | القلب | o coração || al-qalb
+n A2 the throat | горло | la garganta | la gorge | die Kehle, der Hals | 嗓子 | الحلق | a garganta || al-ḥalq
+n A2 the lip | губа | el labio | la lèvre | die Lippe | 嘴唇 | الشفة | o lábio || ash-shafa
+n A2 the tongue | язык (во рту) | la lengua | la langue | die Zunge | 舌头 | اللسان | a língua || al-lisān
+n A2 the forehead | лоб | la frente | le front | die Stirn | 额头 | الجبين | a testa || al-jabīn
+n A2 the cheek | щека | la mejilla | la joue | die Wange | 脸颊 | الخد | a bochecha || al-khadd
+n A2 the chin | подбородок | la barbilla | le menton | das Kinn | 下巴 | الذقن | o queixo || adh-dhaqan
+n A2 the shoulder | плечо | el hombro | l'épaule | die Schulter | 肩膀 | الكتف | o ombro || al-katif
+n A2 the chest | грудь | el pecho | la poitrine | die Brust | 胸 | الصدر | o peito || aṣ-ṣadr
+n A2 the belly | живот | la barriga | le ventre | der Bauch | 肚子 | البطن | a barriga || al-baṭn
+n A2 the elbow | локоть | el codo | le coude | der Ellbogen | 胳膊肘 | الكوع | o cotovelo || al-kūʿ
+n A2 the knee | колено | la rodilla | le genou | das Knie | 膝盖 | الركبة | o joelho || ar-rukba
+n A2 the thumb | большой палец | el pulgar | le pouce | der Daumen | 大拇指 | الإبهام | o polegar || al-ibhām
+n A2 the toe | палец на ноге | el dedo del pie | l'orteil | der Zeh | 脚趾 | إصبع القدم | o dedo do pé || iṣbaʿ al-qadam
+n A2 the skin | кожа | la piel | la peau | die Haut | 皮肤 | الجلد | a pele || al-jild
+n A2 the bone | кость | el hueso | l'os | der Knochen | 骨头 | العظم | o osso || al-ʿaẓm
+n A2 the blood | кровь | la sangre | le sang | das Blut | 血 | الدم | o sangue || ad-dam
+n A2 the voice | голос | la voz | la voix | die Stimme | 声音、嗓音 | الصوت | a voz || aṣ-ṣawt
+n B1 the brain | мозг | el cerebro | le cerveau | das Gehirn | 大脑 | الدماغ | o cérebro
+n B1 the lung | лёгкое | el pulmón | le poumon | die Lunge | 肺 | الرئة | o pulmão
+n B1 the muscle | мышца | el músculo | le muscle | der Muskel | 肌肉 | العضلة | o músculo
+n B1 the liver | печень | el hígado | le foie | die Leber | 肝 | الكبد | o fígado
+n B1 the nail (on a finger) | ноготь | la uña | l'ongle | der Fingernagel | 指甲 | الظفر | a unha
+n B1 the eyebrow | бровь | la ceja | le sourcil | die Augenbraue | 眉毛 | الحاجب | a sobrancelha
+n B1 the wrinkle | морщина | la arruga | la ride | die Falte | 皱纹 | التجعيدة | a ruga
+n B1 the tear | слеза | la lágrima | la larme | die Träne | 眼泪 | الدمعة | a lágrima
+n B1 the breath | дыхание | la respiración | le souffle | der Atem | 呼吸 | النفس | a respiração
+n B1 the skeleton | скелет | el esqueleto | le squelette | das Skelett | 骨骼 | الهيكل العظمي | o esqueleto
+n B2 the nerve | нерв | el nervio | le nerf | der Nerv | 神经 | العصب | o nervo
+n B2 the spine | позвоночник | la columna vertebral | la colonne vertébrale | die Wirbelsäule | 脊柱 | العمود الفقري | a coluna
+
+== looks A2 | Looks | Внешность | El aspecto | L'apparence | Aussehen | 外貌 | المظهر | A aparência
++ tall slim beautiful young old hair beard glasses face
+a thin | худой | delgado | maigre | dünn | 瘦 | نحيف | magro || naḥīf
+a fat | толстый | gordo | gros | dick | 胖 | سمين | gordo || samīn
+a short (not tall) | невысокий | bajo | petit | klein (Person) | 矮 | قصير القامة | baixo || qaṣīr al-qāma
+a blond | светловолосый | rubio | blond | blond | 金发的 | أشقر | loiro || ashqar
+a dark-haired | темноволосый | moreno | brun | dunkelhaarig | 深色头发的 | داكن الشعر | moreno || dākin ash-shaʿr
+a bald | лысый | calvo | chauve | kahl | 秃头的 | أصلع | careca || aṣlaʿ
+a curly | кудрявый | rizado | bouclé | lockig | 卷发的 | مجعد | cacheado || mujaʿʿad
+a pretty | симпатичный, милый | guapo, bonito | joli | hübsch | 好看 | حسن المظهر | lindo || ḥasan al-maẓhar
+a ugly | некрасивый, уродливый | feo | laid | hässlich | 丑 | قبيح | feio || qabīḥ
+a elegant (well dressed) | элегантный | elegante (ropa) | élégant (habillé) | schick | 时髦 | أنيق | bem-vestido || anīq
+n the moustache | усы | el bigote | la moustache | der Schnurrbart | 小胡子 | الشارب | o bigode || ash-shārib
+n the smile | улыбка | la sonrisa | le sourire | das Lächeln | 微笑 | الابتسامة | o sorriso || al-ibtisāma
+n B1 the appearance | внешность, вид | la apariencia | l'apparence | das Aussehen | 外表 | المظهر | a aparência
+n B1 the height | рост, высота | la estatura, la altura | la taille, la hauteur | die Größe, die Höhe | 身高、高度 | الطول | a altura
+n B1 the tattoo | татуировка | el tatuaje | le tatouage | das Tattoo | 纹身 | الوشم | a tatuagem
+n B1 the scar | шрам | la cicatriz | la cicatrice | die Narbe | 伤疤 | الندبة | a cicatriz
+
+== character A2 | Character | Характер | El carácter | Le caractère | Charakter | 性格 | الشخصية | A personalidade
++ friendly funny clever lazy shy patient polite rude open-minded selfish reliable sincere blunt witty flexible tactful
+a kind | добрый | bondadoso | gentil | lieb, gütig | 善良 | طيب | gentil || ṭayyib
+a nice | приятный, милый | majo, agradable | sympa, agréable | nett | 很好、友善 | لطيف | legal, agradável || laṭīf
+a honest | честный | honesto | honnête | ehrlich | 诚实 | صادق | honesto || ṣādiq
+a hard-working | трудолюбивый | trabajador | travailleur | fleißig | 勤奋 | مجتهد | trabalhador || mujtahid
+a brave | храбрый, смелый | valiente | courageux | mutig | 勇敢 | شجاع | corajoso || shujāʿ
+a stupid | глупый | tonto | bête | dumm | 笨 | غبي | burro, bobo || ghabī
+a crazy | сумасшедший | loco | fou | verrückt | 疯狂 | مجنون | louco || majnūn
+a serious | серьёзный | serio | sérieux | ernst | 严肃、认真 | جاد | sério || jādd
+a cheerful | весёлый | alegre | gai | fröhlich | 开朗 | مرح | alegre || mariḥ
+a generous | щедрый | generoso | généreux | großzügig | 大方 | كريم | generoso || karīm
+a B1 stingy | жадный, скупой | tacaño | avare | geizig | 小气 | بخيل | pão-duro
+a B1 careful | осторожный, внимательный | cuidadoso | prudent | vorsichtig | 小心 | حذر | cuidadoso
+a B1 curious | любопытный | curioso | curieux | neugierig | 好奇 | فضولي | curioso
+a B1 stubborn | упрямый | terco | têtu | stur | 固执 | عنيد | teimoso
+a B1 modest | скромный | modesto | modeste | bescheiden | 谦虚 | متواضع | modesto
+a B1 vain | тщеславный | vanidoso | vaniteux | eitel | 虚荣 | مغرور | vaidoso
+a B1 strict | строгий | estricto | strict | streng | 严格 | صارم | rigoroso
+a B1 independent | независимый, самостоятельный | independiente | indépendant | selbstständig, unabhängig | 独立 | مستقل | independente
+a B1 wise | мудрый | sabio | sage | weise | 明智 | حكيم | sábio
+a B1 naive | наивный | ingenuo | naïf | naiv | 天真 | ساذج | ingênuo
+a B1 nervous | нервный | nervioso | nerveux | nervös | 紧张 | متوتر | nervoso
+a B1 sensitive | чувствительный | sensible | sensible | sensibel | 敏感 | حساس | sensível
+a B1 talented | талантливый | talentoso | doué | begabt | 有才华的 | موهوب | talentoso
+a B1 responsible | ответственный | responsable | responsable | verantwortungsvoll | 负责任的 | مسؤول | responsável
+a B2 ambitious | честолюбивый, целеустремлённый | ambicioso | ambitieux | ehrgeizig | 有抱负的 | طموح | ambicioso
+a B2 arrogant | высокомерный | arrogante | arrogant | überheblich | 傲慢 | متغطرس | arrogante
+a B2 cautious | осмотрительный | prudente | circonspect | umsichtig | 谨慎 | متحفظ | cauteloso
+a B2 determined | решительный | decidido | déterminé | entschlossen | 坚定 | مصمم | decidido
+a B2 faithful | верный | fiel | fidèle | treu | 忠诚 | مخلص | fiel
+a B2 cruel | жестокий | cruel | cruel | grausam | 残忍 | قاس | cruel
+a B2 dishonest | нечестный | deshonesto | malhonnête | unehrlich | 不诚实 | غير أمين | desonesto
+a B2 sociable | общительный | sociable | sociable | gesellig | 善于交际 | اجتماعي | sociável
+n B1 the character (of a person) | характер | el carácter | le caractère | der Charakter | 性格 | الطبع | o caráter, o gênio
+n B1 the personality | личность | la personalidad | la personnalité | die Persönlichkeit | 个性 | الشخصية | a personalidade
+n B1 the patience | терпение | la paciencia | la patience | die Geduld | 耐心 | الصبر | a paciência
+n B1 the courage | смелость, мужество | el valor, la valentía | le courage | der Mut | 勇气 | الشجاعة | a coragem
+n B1 the honesty | честность | la honestidad | l'honnêteté | die Ehrlichkeit | 诚实（品质） | الصدق | a honestidade
+n B2 the kindness | доброта | la amabilidad | la gentillesse | die Freundlichkeit | 善意 | اللطف | a gentileza
+
+== feelings A2 | Feelings | Чувства | Los sentimientos | Les sentiments | Gefühle | 感情 | المشاعر | Os sentimentos
++ happy sad angry afraid proud surprised jealous calm lonely disappointed hope empathy
+a A1 tired | усталый | cansado | fatigué | müde | 累 | متعب | cansado || mutʿab
+a A1 thirsty | хочет пить | sediento | assoiffé | durstig | 渴 | عطشان | com sede || ʿaṭshān
+a A1 sorry (regretful) | жаль | apenado | désolé | traurig, betroffen | 抱歉 | آسف | arrependido || āsif
+a pleased | довольный | contento | content | zufrieden | 高兴、满意 | مسرور | contente || masrūr
+a excited | взволнованный, в восторге | emocionado | enthousiaste | aufgeregt | 激动 | متحمس | animado || mutaḥammis
+a bored | скучающий | aburrido | ennuyé | gelangweilt | 觉得无聊 | ضجر | entediado || ḍajir
+a worried | обеспокоенный | preocupado | inquiet | besorgt | 担心 | قلق | preocupado || qaliq
+a in love | влюблённый | enamorado | amoureux | verliebt | 恋爱中的 | واقع في الحب | apaixonado || wāqiʿ fī l-ḥubb
+n the feeling | чувство | el sentimiento | le sentiment | das Gefühl | 感觉 | الشعور | o sentimento || ash-shuʿūr
+n the fear | страх | el miedo | la peur | die Angst | 恐惧 | الخوف | o medo || al-khawf
+n the joy | радость | la alegría | la joie | die Freude | 快乐 | الفرح | a alegria || al-faraḥ
+n the anger | гнев, злость | la ira, el enfado | la colère | die Wut | 愤怒 | الغضب | a raiva || al-ghaḍab
+n the hunger | голод | el hambre | la faim | der Hunger | 饥饿 | الجوع | a fome || al-jūʿ
+n the thirst | жажда | la sed | la soif | der Durst | 口渴 | العطش | a sede || al-ʿaṭash
+n the sleepiness, sleep | сон | el sueño (dormir) | le sommeil | der Schlaf | 睡眠 | النوم | o sono || an-nawm
+n the mood | настроение | el humor, el ánimo | l'humeur | die Stimmung, die Laune | 心情 | المزاج | o humor || al-mazāj
+a B1 anxious | встревоженный | inquieto | anxieux | unruhig | 焦虑 | مضطرب | ansioso
+a B1 embarrassed | смущённый | avergonzado | gêné | verlegen | 尴尬 | محرج | envergonhado
+a B1 confused | растерянный | confundido | perdu, désorienté | verwirrt | 困惑 | مرتبك | confuso
+a B1 grateful | благодарный | agradecido | reconnaissant | dankbar | 感激 | ممتن | grato
+a B1 relieved | испытывающий облегчение | aliviado | soulagé | erleichtert | 松了一口气 | مرتاح البال | aliviado
+a B1 interested | заинтересованный | interesado | intéressé | interessiert | 感兴趣的 | مهتم | interessado
+n B1 the sadness | грусть, печаль | la tristeza | la tristesse | die Traurigkeit | 悲伤 | الحزن | a tristeza
+n B1 the surprise | удивление, сюрприз | la sorpresa | la surprise | die Überraschung | 惊喜、惊讶 | المفاجأة | a surpresa
+n B1 the shame | стыд | la vergüenza | la honte | die Scham | 羞耻 | الخجل | a vergonha
+n B1 the boredom | скука | el aburrimiento | l'ennui | die Langeweile | 无聊 | الملل | o tédio
+n B1 the pride | гордость | el orgullo | la fierté | der Stolz | 自豪 | الفخر | o orgulho
+n B1 the jealousy | ревность | los celos | la jalousie | die Eifersucht | 嫉妒 | الغيرة | o ciúme
+n B1 the hate | ненависть | el odio | la haine | der Hass | 仇恨 | الكراهية | o ódio
+n B1 the loneliness | одиночество | la soledad | la solitude | die Einsamkeit | 孤独 | الوحدة | a solidão
+n B1 the homesickness | тоска по дому | la nostalgia | le mal du pays | das Heimweh | 想家 | الحنين إلى الوطن | a saudade de casa
+n B1 the gratitude | благодарность | la gratitud | la gratitude | die Dankbarkeit | 感谢之情 | الامتنان | a gratidão
+n B2 the despair | отчаяние | la desesperación | le désespoir | die Verzweiflung | 绝望 | اليأس | o desespero
+n B2 the disappointment | разочарование | la decepción | la déception | die Enttäuschung | 失望 | خيبة الأمل | a decepção
+n B2 the relief | облегчение | el alivio | le soulagement | die Erleichterung | 宽慰 | الارتياح | o alívio
+n B2 the envy | зависть | la envidia | l'envie | der Neid | 羡慕 | الحسد | a inveja
+n B2 the compassion | сострадание | la compasión | la compassion | das Mitgefühl | 同情 | الشفقة | a compaixão
+a B2 desperate | отчаявшийся | desesperado | désespéré | verzweifelt | 走投无路的 | يائس | desesperado
+a B2 indifferent | равнодушный | indiferente | indifférent | gleichgültig | 冷漠 | غير مبال | indiferente
+a B2 fed up | сытый по горло | harto | en avoir marre | genervt | 受够了的 | ضاق ذرعًا | de saco cheio
