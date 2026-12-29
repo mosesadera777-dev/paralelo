@@ -81,6 +81,7 @@ def read(B):
             else: bad(where, 'unknown line', x[:50])
         S = sounds[l] = []; s = None
         for x in lines(f'sounds/{l}.txt'):
+            if l in SCRIPT: x = given(x, l)
             if x.startswith('== '): h, r = head(x[3:]); i = h.split()[0]; where = f'sounds/{l} {i}'; s = {'id': i, 't': eight(r, where), 'i': []}; S.append(s); continue
             k, _, r = x.partition(' '); last = s['i'][-1] if s['i'] else {'k': ''}
             def block(kind): return last if last['k'] == kind else s['i'].append({'k': kind, 'l': []}) or s['i'][-1]
