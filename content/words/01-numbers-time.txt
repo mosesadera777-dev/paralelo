@@ -75,7 +75,7 @@ n A2 the beginning | начало | el principio | le début | der Anfang | 开�
 n A2 the end | конец | el final | la fin | das Ende | 结束、末尾 | النهاية | o fim || an-nihāya
 n A2 the middle | середина | la mitad, el medio | le milieu | die Mitte | 中间 | المنتصف | o meio || al-muntaṣaf
 n B1 the century | век | el siglo | le siècle | das Jahrhundert | 世纪 | القرن | o século
-n B1 the decade | десятилетие | la década | la décennie | das Jahrzehnt | 十年 | العقد | a década
+n B1 the decade | десятилетие | la década | la décennie | das Jahrzehnt | 年代 | العقد | a década
 n B1 the dawn | рассвет | el amanecer | l'aube | die Morgendämmerung | 黎明 | الفجر | o amanhecer
 n B1 the sunset | закат | la puesta de sol | le coucher du soleil | der Sonnenuntergang | 日落 | غروب الشمس | o pôr do sol
 n B1 the period | период | el periodo | la période | der Zeitraum | 时期 | الفترة | o período

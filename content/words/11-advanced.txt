@@ -1,0 +1,127 @@
+== talking B1 | Talking to people | Общение | Hablar con la gente | Parler avec les gens | Miteinander reden | 交谈 | الحديث مع الناس | Falar com as pessoas
++ language expression vocabulary accent mother-tongue foreign-language message misunderstanding compliment criticism excuse joke joke gesture small-talk tone pause hint slang saying to-speak
+n A2 the conversation | разговор | la conversación | la conversation | das Gespräch | 对话、谈话 | المحادثة | a conversa || al-muḥādatha
+n A2 the discussion | обсуждение, дискуссия | la discusión, el debate | la discussion | die Diskussion | 讨论 | النقاش | a discussão || an-niqāsh
+n A2 the greeting | приветствие | el saludo | la salutation | der Gruß | 问候 | التحية | a saudação || at-taḥiyya
+n the speech | речь | el discurso | le discours | die Rede | 演讲 | الخطاب | o discurso
+n the argument, quarrel | ссора | la pelea | la dispute | der Streit | 争吵 | الشجار | a briga
+n the remark | замечание | la observación | la remarque | die Bemerkung | 评语 | الملاحظة (القول) | a observação
+n the request | просьба | la petición | la demande | die Bitte | 请求 | الطلب | o pedido
+n the reply | ответ (на письмо) | la contestación | la réponse (à une lettre) | das Antwortschreiben | 回复 | الرد | a resposta (a uma mensagem)
+n the apology | извинение | la disculpa | les excuses | die Entschuldigung | 道歉 | الاعتذار | o pedido de desculpas
+n the congratulation | поздравление | la felicitación | les félicitations | der Glückwunsch | 祝贺 | التهنئة | os parabéns
+n the gossip | сплетни | el cotilleo | les commérages | der Klatsch | 八卦、闲话 | النميمة | a fofoca
+n the topic of talk | тема разговора | el tema de conversación | le sujet de conversation | das Gesprächsthema | 话题、谈资 | موضوع الحديث | o assunto da conversa
+n B2 the statement | заявление, утверждение | la declaración | la déclaration | die Aussage | 声明、陈述 | التصريح | a declaração
+n B2 the summary | краткое изложение | el resumen | le résumé | die Zusammenfassung | 总结、摘要 | الملخص | o resumo
+n B2 the warning | предупреждение | la advertencia | l'avertissement | die Warnung | 警告 | التحذير | o aviso
+n B2 the threat | угроза | la amenaza | la menace | die Drohung | 威胁 | التهديد | a ameaça
+n B2 the debate | дебаты | el debate público | le débat | die Debatte | 辩论 | المناظرة | o debate
+n B2 the praise | похвала | el elogio | l'éloge | das Lob | 表扬 | المديح | o elogio
+n B2 the speaker | оратор, выступающий | el orador | l'orateur | der Redner | 演讲者 | المتحدث | o orador
+n B2 the emphasis | акцент, упор | el énfasis | l'accent (mis sur) | der Nachdruck | 强调 | التأكيد | a ênfase
+n C1 the eloquence | красноречие | la elocuencia | l'éloquence | die Beredsamkeit | 口才 | البلاغة | a eloquência
+n C1 the sarcasm | сарказм | el sarcasmo | le sarcasme | der Sarkasmus | 讽刺挖苦 | التهكم | o sarcasmo
+n C1 the allusion | намёк, аллюзия | la alusión | l'allusion | die Anspielung | 影射、暗指 | التلميح | a alusão
+n C1 the euphemism | эвфемизм | el eufemismo | l'euphémisme | der Euphemismus | 委婉语 | التلطيف | o eufemismo
+
+== science B2 | Science and research | Наука и исследования | Ciencia e investigación | Sciences et recherche | Wissenschaft und Forschung | 科学与研究 | العلم والبحث | Ciência e pesquisa
++ research scientist invention discovery experiment evidence hypothesis theory survey sample conclusion limitation significant risk progress energy planet to-invent to-discover to-develop
+n the laboratory | лаборатория | el laboratorio | le laboratoire | das Labor | 实验室 | المختبر | o laboratório
+n the method | метод | el método | la méthode | die Methode | 方法 | المنهج | o método
+n the study | исследование | el estudio | l'étude | die Studie | 研究（报告） | الدراسة | o estudo
+n the figure (number) | цифра, показатель | la cifra | le chiffre | die Ziffer, die Zahl | 数字、数据 | الرقم | o número, a cifra
+n the gene | ген | el gen | le gène | das Gen | 基因 | الجين | o gene
+n the cell | клетка | la célula | la cellule | die Zelle | 细胞 | الخلية | a célula
+n the substance | вещество | la sustancia | la substance | der Stoff | 物质 | المادة | a substância
+n the oxygen | кислород | el oxígeno | l'oxygène | der Sauerstoff | 氧气 | الأكسجين | o oxigênio
+n the gravity | гравитация, притяжение | la gravedad | la gravité | die Schwerkraft | 重力 | الجاذبية | a gravidade
+n the universe | вселенная | el universo | l'univers | das Universum | 宇宙 | الكون | o universo
+n the space | космос | el espacio | l'espace | der Weltraum | 太空 | الفضاء | o espaço
+n the botanist | ботаник | el botánico | le botaniste | der Botaniker | 植物学家 | عالم النبات | o botânico
+n the breakthrough | прорыв | el gran avance | la percée | der Durchbruch | 突破 | الاختراق العلمي | o grande avanço
+n the increase | рост, увеличение | el aumento | l'augmentation | der Anstieg | 增长 | الزيادة | o aumento
+n the decrease | снижение | la disminución | la baisse | der Rückgang | 下降 | الانخفاض | a queda
+n the rate | уровень, коэффициент | la tasa | le taux | die Rate | 比率 | المعدل | a taxa
+n the source of information | источник информации | la fuente de información | la source d'information | die Informationsquelle | 信息来源 | مصدر المعلومات | a fonte de informação
+n C1 the correlation | корреляция | la correlación | la corrélation | die Korrelation | 相关性 | الارتباط | a correlação
+n C1 the variable | переменная | la variable | la variable | die Variable | 变量 | المتغير | a variável
+n C1 the methodology | методология | la metodología | la méthodologie | die Methodik | 方法论 | المنهجية | a metodologia
+n C1 the finding | результат исследования | el hallazgo | le constat | der Befund | 研究发现 | النتيجة البحثية | a constatação
+n C1 the discrepancy | расхождение | la discrepancia | l'écart | die Diskrepanz | 差异 | التباين | a discrepância
+n C1 the phenomenon | явление | el fenómeno | le phénomène | das Phänomen | 现象 | الظاهرة | o fenômeno
+n C1 the footnote | сноска | la nota a pie de página | la note de bas de page | die Fußnote | 脚注 | الحاشية | a nota de rodapé
+a C1 empirical | эмпирический | empírico | empirique | empirisch | 实证的 | تجريبي | empírico
+a C1 preliminary | предварительный | preliminar | préliminaire | vorläufig | 初步的 | تمهيدي | preliminar
+a C1 comprehensive | всесторонний | exhaustivo | exhaustif | umfassend | 全面的 | شامل | abrangente
+a C1 consistent | последовательный, непротиворечивый | coherente, constante | cohérent, constant | stimmig, beständig | 一致的 | متسق | coerente, constante
+
+== abstract C1 | The finer words | Тонкие слова | Palabras de matiz | Les mots nuancés | Die feineren Wörter | 精细的词 | كلمات دقيقة | Palavras de nuance
++ nuance irony ambiguous persuasive inevitable subtle concise elegant willpower temptation empathy instinct compromise nuance wisdom paradox dilemma virtue conscience
+a plausible | правдоподобный | verosímil | plausible | plausibel | 合情合理 | معقول | plausível
+a feasible | осуществимый | factible | faisable | machbar | 可行 | قابل للتنفيذ | viável
+a coherent | связный | bien hilado | bien construit | schlüssig | 连贯 | مترابط | bem articulado
+a tedious | нудный, утомительный | tedioso | fastidieux | mühsam, langatmig | 乏味 | رتيب | tedioso
+a meticulous | скрупулёзный | meticuloso | méticuleux | akribisch | 一丝不苟 | شديد التدقيق | meticuloso
+a relentless | неумолимый, неустанный | implacable | acharné | unerbittlich | 不懈的 | لا هوادة فيه | implacável
+a resilient | стойкий, жизнестойкий | resiliente | résilient | widerstandsfähig | 有韧性的 | صامد | resiliente
+a negligible | ничтожно малый | insignificante | négligeable | vernachlässigbar | 微不足道 | لا يُذكر | desprezível
+a notorious | печально известный | tristemente célebre | tristement célèbre | berüchtigt | 臭名昭著 | سيئ السمعة | tristemente famoso
+a reluctant | неохотный, нерасположенный | reacio | réticent | widerwillig | 不情愿 | متردد | relutante
+a eager | горящий желанием | ansioso por | impatient de | begierig | 热切 | متلهف | ávido
+a vivid | яркий, живой | vívido | vif, éclatant | lebhaft, anschaulich | 生动 | حيوي | vívido
+a superficial | поверхностный | superficial | superficiel | oberflächlich | 肤浅 | سطحي | superficial
+a redundant | избыточный | redundante | redondant | überflüssig | 多余 | زائد عن الحاجة | redundante
+a compelling | убедительный, захватывающий | convincente | captivant, convaincant | überzeugend, fesselnd | 引人入胜 | مقنع | cativante, convincente
+a conspicuous | бросающийся в глаза | llamativo | voyant | auffällig | 显眼 | لافت للنظر | chamativo
+a detrimental | пагубный | perjudicial | nuisible | schädlich | 有害的 | ضار | prejudicial
+a obsolete | устаревший | obsoleto | obsolète | veraltet | 过时 | متقادم | obsoleto
+a prone (to) | склонный | propenso | enclin | anfällig, neigend | 易于…的 | عرضة | propenso
+a unprecedented | беспрецедентный | sin precedentes | sans précédent | beispiellos | 前所未有 | غير مسبوق | sem precedentes
+a inherent | присущий | inherente | inhérent | innewohnend | 固有的 | متأصل | inerente
+a tangible | осязаемый, ощутимый | tangible | tangible | greifbar | 有形的、实在的 | ملموس | palpável
+a versatile | разносторонний | versátil | polyvalent | vielseitig | 多才多艺、多用途 | متعدد المواهب | versátil
+a wary | настороженный | receloso | méfiant | misstrauisch, wachsam | 警惕 | متوجس | desconfiado
+a hesitant | нерешительный | indeciso | hésitant | zögerlich | 犹豫不决 | متذبذب | hesitante
+n the integrity | порядочность, неподкупность | la integridad | l'intégrité | die Integrität | 正直 | النزاهة | a integridade
+n the discretion | осмотрительность, такт | la discreción | la discrétion | die Diskretion | 谨慎、分寸 | التكتم | a discrição
+n the remorse | раскаяние | el remordimiento | le remords | die Reue | 悔恨 | الندم | o remorso
+n the resentment | обида, злопамятность | el resentimiento | le ressentiment | der Groll | 怨恨 | الضغينة | o ressentimento
+n the serenity | безмятежность | la serenidad | la sérénité | die Gelassenheit | 宁静 | السكينة | a serenidade
+n the awe | благоговение | el sobrecogimiento | l'émerveillement | die Ehrfurcht | 敬畏 | الرهبة | a reverência
+n the outrage | возмущение | la indignación | l'indignation | die Empörung | 义愤 | السخط | a indignação
+n the stigma | клеймо, стигма | el estigma | la stigmatisation | das Stigma | 污名 | وصمة العار | o estigma
+n the threshold | порог | el umbral | le seuil | die Schwelle | 门槛、临界点 | العتبة | o limiar
+n the upheaval | потрясение, переворот | la convulsión | le bouleversement | die Umwälzung | 剧变 | الاضطراب | a reviravolta
+n the aftermath | последствия (бедствия) | las secuelas | les séquelles | die Nachwirkungen | 余波 | التداعيات | as sequelas
+n the plight | бедственное положение | la difícil situación | la détresse | die Notlage | 困境 | المحنة | a situação difícil
+n the gist | суть | lo esencial | l'essentiel | der Kern der Sache | 要点 | الفحوى | a essência
+n the foresight | предусмотрительность | la previsión | la prévoyance | die Weitsicht | 远见 | بعد النظر | a previdência
+n the loophole | лазейка | el vacío legal | la faille | das Schlupfloch | 漏洞 | الثغرة | a brecha
+n the shortcoming | недостаток, изъян | la carencia | la lacune | der Mangel | 缺点 | القصور | a deficiência (falha)
+n the endeavour | начинание, усилие | el empeño | l'entreprise, l'effort | das Bestreben | 努力、事业 | المسعى | o empenho
+n the incentive | стимул | el incentivo | l'incitation | der Anreiz | 激励 | الحافز | o incentivo
+n the legacy | наследие | el legado | l'héritage (spirituel) | das Vermächtnis | 遗产、遗留影响 | الإرث | o legado
+n the clarity | ясность | la claridad | la clarté | die Klarheit | 清晰 | الوضوح | a clareza
+n C2 the folly | безрассудство | la insensatez | la folie (d'agir) | die Torheit | 愚蠢行为 | الحماقة | a insensatez
+n C2 the whim | прихоть | el capricho | le caprice | die Laune (Einfall) | 一时兴起 | النزوة | o capricho
+n C2 the heyday | расцвет | el apogeo | l'âge d'or | die Blütezeit | 鼎盛时期 | العصر الذهبي | o auge
+n C2 the solace | утешение | el consuelo | le réconfort | der Trost | 慰藉 | العزاء | o consolo
+n C2 the ordeal | тяжёлое испытание | el calvario | l'épreuve | die Tortur | 磨难 | المحنة القاسية | o suplício
+n C2 the oblivion | забвение | el olvido | l'oubli | die Vergessenheit | 遗忘 | النسيان | o esquecimento
+n C2 the candour | откровенность | la franqueza | la franchise | die Offenheit | 坦率 | المصارحة | a franqueza
+n C2 the squabble | перебранка | la riña | la chamaillerie | das Gezänk | 口角 | المشاحنة | a rixa
+n C2 the quirk | причуда | la manía, la peculiaridad | la bizarrerie | die Eigenheit | 怪癖 | الغرابة | a esquisitice
+n C2 the rapture | восторг, упоение | el éxtasis | l'extase | die Verzückung | 狂喜 | النشوة | o êxtase
+a C2 ubiquitous | вездесущий | omnipresente | omniprésent | allgegenwärtig | 无处不在 | حاضر في كل مكان | onipresente
+a C2 ephemeral | эфемерный, мимолётный | efímero | éphémère | flüchtig, vergänglich | 短暂、转瞬即逝 | زائل | efêmero
+a C2 shrewd | проницательный, хитрый | astuto | perspicace, rusé | gewieft | 精明 | داهية | astuto
+a C2 taciturn | неразговорчивый | taciturno | taciturne | wortkarg | 沉默寡言 | قليل الكلام | taciturno
+a C2 uncanny | жутковатый, поразительный | inquietante | troublant | unheimlich | 诡异 | غريب مريب | inquietante
+a C2 cumbersome | громоздкий | engorroso | encombrant, lourd | umständlich, sperrig | 笨重、繁琐 | مرهق معقد | incômodo, trabalhoso
+a C2 quaint | старомодно-милый | pintoresco | pittoresque | malerisch altmodisch | 古雅 | طريف عتيق | pitoresco
+a C2 bleak | безрадостный, мрачный | desolador | sombre, morne | trostlos | 凄凉 | كئيب | desolador
+a C2 brazen | наглый | descarado | éhonté | dreist | 厚颜无耻 | وقح | descarado
+a C2 lucid | ясный (ум), понятный | lúcido | lucide | klar (im Kopf) | 清醒、明晰 | صافي الذهن | lúcido
+a C2 poignant | пронзительный, трогательный | conmovedor | poignant | ergreifend | 感人至深 | مؤثر | comovente
+a C2 obstinate | упорный, неподатливый | obstinado | obstiné | hartnäckig | 顽固不化 | متصلب الرأي | obstinado

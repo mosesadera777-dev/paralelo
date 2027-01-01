@@ -1,0 +1,184 @@
+== describing A1 | Describing things | Описания | Describir cosas | Décrire les choses | Dinge beschreiben | 描述事物 | وصف الأشياء | Descrever as coisas
++ big small young old hot cold clean dirty quiet cheap expensive near far beautiful fresh strong weak broken bright boring free open closed tall same other-another enough whole
+a good | хороший | bueno | bon | gut | 好 | جيد | bom || jayyid
+a bad | плохой | malo | mauvais | schlecht | 坏、差 | سيئ | ruim || sayyiʾ
+a new | новый | nuevo | nouveau | neu | 新 | جديد | novo || jadīd
+a long | длинный | largo | long | lang | 长 | طويل (المدى) | comprido, longo || ṭawīl al-madā
+a short | короткий | corto | court | kurz | 短 | قصير | curto || qaṣīr
+a easy | лёгкий, простой | fácil | facile | leicht, einfach | 容易 | سهل | fácil || sahl
+a difficult, hard | трудный, сложный | difícil | difficile | schwer, schwierig | 难 | صعب | difícil || ṣaʿb
+a important | важный | importante | important | wichtig | 重要 | مهم | importante || muhimm
+a interesting | интересный | interesante | intéressant | interessant | 有意思 | مثير للاهتمام | interessante || muthīr li-l-ihtimām
+a great, excellent | отличный, прекрасный | estupendo, genial | super, génial | toll, prima | 棒 | رائع | ótimo || rāʾiʿ
+a nice, pleasant | приятный | agradable | agréable | angenehm | 愉快 | ممتع | agradável || mumtiʿ
+a loud | громкий | alto (ruido) | fort (bruit) | laut | 大声、吵 | صاخب | barulhento, alto || ṣākhib
+a fast, quick | быстрый | rápido | rapide | schnell | 快 | سريع | rápido || sarīʿ
+a slow | медленный | lento | lent | langsam | 慢 | بطيء | lento || baṭīʾ
+a full | полный | lleno | plein | voll | 满 | ممتلئ | cheio || mumtaliʾ
+a empty | пустой | vacío | vide | leer | 空 | فارغ | vazio || fārigh
+a right, correct | правильный, верный | correcto | juste, correct | richtig | 对、正确 | صحيح | certo, correto || ṣaḥīḥ
+a wrong | неправильный, неверный | equivocado, incorrecto | faux | falsch | 错 | خاطئ | errado || khāṭiʾ
+a ready | готовый | listo | prêt | fertig, bereit | 准备好的 | جاهز | pronto || jāhiz
+a different | другой, разный | diferente | différent | anders, verschieden | 不同 | مختلف | diferente || mukhtalif
+a A2 high | высокий (о горе, цене) | alto (montaña, precio) | haut | hoch | 高（山、价格） | عال | alto (montanha, preço) || ʿālin
+a A2 low | низкий | bajo (precio, mesa) | bas | niedrig | 低 | منخفض | baixo (preço) || munkhafiḍ
+a A2 wide | широкий | ancho | large | breit | 宽 | واسع | largo || wāsiʿ
+a A2 narrow | узкий | estrecho | étroit | eng, schmal | 窄 | ضيق | estreito || ḍayyiq
+a A2 deep | глубокий | profundo, hondo | profond | tief | 深 | عميق | fundo, profundo || ʿamīq
+a A2 heavy | тяжёлый | pesado | lourd | schwer (Gewicht) | 重 | ثقيل | pesado || thaqīl
+a A2 light (not heavy) | лёгкий (по весу) | ligero | léger | leicht (Gewicht) | 轻 | خفيف | leve || khafīf
+a A2 thick | толстый (о книге), густой | grueso, espeso | épais | dick (Buch) | 厚 | سميك | grosso || samīk
+a A2 soft | мягкий | blando, suave | mou, doux | weich | 软 | ناعم | macio, mole || nāʿim
+a A2 hard (not soft) | твёрдый | duro | dur | hart | 硬 | صلب | duro || ṣulb
+a A2 sharp | острый (нож) | afilado | tranchant | scharf (Messer) | 锋利 | حاد | afiado || ḥādd
+a A2 rich | богатый | rico (con dinero) | riche | reich | 富 | غني | rico || ghanī
+a A2 poor | бедный | pobre | pauvre | arm | 穷 | فقير | pobre || faqīr
+a A2 famous | известный, знаменитый | famoso | célèbre | berühmt | 有名 | مشهور | famoso || mashhūr
+a A2 popular | популярный | popular | populaire | beliebt | 受欢迎 | شائع | popular || shāʾiʿ
+a A2 simple | простой | sencillo | simple | einfach (nicht kompliziert) | 简单 | بسيط | simples || basīṭ
+a A2 strange | странный | raro, extraño | bizarre | seltsam, komisch | 奇怪 | غريب | estranho || gharīb
+a A2 special | особенный, специальный | especial | spécial | besonders, speziell | 特别 | خاص | especial || khāṣṣ
+a A2 normal | нормальный, обычный | normal | normal | normal | 正常 | عادي | normal || ʿādī
+a A2 dangerous | опасный | peligroso | dangereux | gefährlich | 危险 | خطير | perigoso || khaṭīr
+a A2 safe | безопасный | seguro (sin peligro) | sûr, en sécurité | sicher (ungefährlich) | 安全 | آمن | seguro || āmin
+a A2 comfortable | удобный | cómodo | confortable | bequem | 舒服 | مريح | confortável || murīḥ
+a A2 useful | полезный | útil | utile | nützlich | 有用 | مفيد | útil || mufīd
+a A2 possible | возможный | posible | possible | möglich | 可能 | ممكن | possível || mumkin
+a A2 impossible | невозможный | imposible | impossible | unmöglich | 不可能 | مستحيل | impossível || mustaḥīl
+a A2 necessary | нужный, необходимый | necesario | nécessaire | nötig, notwendig | 必要 | ضروري | necessário || ḍarūrī
+a A2 true | правда, верный | verdadero, cierto | vrai | wahr | 真的 | حقيقي | verdadeiro || ḥaqīqī
+a A2 sure, certain | уверенный | seguro (convencido) | sûr, certain | sicher (überzeugt) | 肯定、确定 | متأكد | certo, seguro || mutaʾakkid
+a A2 clear | ясный, понятный | claro (fácil de entender) | clair (facile à comprendre) | klar, deutlich | 清楚 | واضح | claro (fácil de entender) || wāḍiḥ
+a A2 perfect | идеальный | perfecto | parfait | perfekt | 完美 | مثالي | perfeito || mithālī
+a A2 wonderful | чудесный, замечательный | maravilloso | merveilleux | wunderbar | 奇妙、美妙 | بديع | maravilhoso || badīʿ
+a A2 terrible | ужасный | terrible | terrible, affreux | schrecklich, furchtbar | 糟糕 | فظيع | terrível || faẓīʿ
+a A2 huge | огромный | enorme | énorme | riesig | 巨大 | ضخم | enorme || ḍakhm
+a A2 next | следующий | próximo, siguiente | prochain, suivant | nächste | 下一个 | التالي | próximo, seguinte || at-tālī
+a A2 single, only | единственный | único | seul, unique | einzig | 唯一 | وحيد | único || waḥīd
+a A2 favourite | любимый | favorito | préféré | Lieblings- | 最喜欢的 | المفضل | favorito || al-mufaḍḍal
+a A2 dear | дорогой (о человеке) | querido | cher (ami) | lieb | 亲爱的 | عزيز | querido || ʿazīz
+a A2 wild | дикий | salvaje | sauvage | wild | 野生的 | بري | selvagem || barrī
+a A2 own | собственный | propio | propre (à soi) | eigen | 自己的 | خاص به | próprio || khāṣṣ bih
+a B1 main | главный | principal | principal | Haupt-, hauptsächlich | 主要 | رئيسي | principal
+a B1 real | настоящий | real, auténtico | réel, véritable | echt, wirklich | 真正的 | فعلي | real, de verdade
+a B1 common | распространённый, общий | común | courant, commun | häufig, gemeinsam | 常见、共同 | مشترك | comum
+a B1 rare | редкий | raro, poco común | rare | selten | 罕见 | نادر | raro
+a B1 modern | современный | moderno | moderne | modern | 现代 | حديث | moderno
+a B1 ancient | древний | antiguo | ancien, antique | uralt, antik | 古老 | قديم | antigo
+a B1 similar | похожий | parecido | semblable | ähnlich | 相似 | مشابه | parecido
+a B1 equal | равный | igual | égal | gleich | 相等 | متساو | igual
+a B1 complicated | сложный | complicado | compliqué | kompliziert | 复杂 | معقد | complicado
+a B1 useless | бесполезный | inútil | inutile | nutzlos | 没用 | عديم الفائدة | inútil
+a B1 local | местный | local | local | örtlich, lokal | 当地 | محلي | local
+a B1 foreign | иностранный | extranjero (de otro país) | étranger (d'un autre pays) | ausländisch, fremd | 外国的 | أجنبي | estrangeiro (de outro país)
+a B1 international | международный | internacional | international | international | 国际 | دولي | internacional
+a B1 public | общественный, государственный | público | public | öffentlich | 公共 | عام | público
+a B1 private | частный, личный | privado | privé | privat | 私人 | خاص (شخصي) | particular, privado
+a B1 social | социальный | social | social | sozial, gesellschaftlich | 社会的 | اجتماعي (للمجتمع) | social
+a B1 political | политический | político (de la política) | politique | politisch | 政治的 | سياسي | político (da política)
+a B1 economic | экономический | económico | économique | wirtschaftlich | 经济的 | اقتصادي | econômico
+a B1 natural | естественный, природный | natural | naturel | natürlich | 自然的 | طبيعي | natural
+a B1 artificial | искусственный | artificial | artificiel | künstlich | 人工的 | اصطناعي | artificial
+a B1 fair | справедливый, честный | justo | juste (équitable) | fair, gerecht | 公平 | عادل | justo
+a B1 unfair | несправедливый | injusto | injuste | unfair, ungerecht | 不公平 | غير عادل | injusto
+a B1 exact, precise | точный | exacto, preciso | exact, précis | genau, exakt | 精确 | دقيق | exato, preciso
+a B1 complete | полный, завершённый | completo | complet | vollständig | 完整 | مكتمل | completo
+a B1 recent | недавний | reciente | récent | neueste, kürzlich | 最近的 | حديث العهد | recente
+a B1 final | окончательный | definitivo, final | définitif, final | endgültig | 最终的 | نهائي | final, definitivo
+a B1 previous | предыдущий | anterior | précédent | vorig, vorherig | 以前的、上一个 | سابق | anterior
+a B1 current | текущий, нынешний | actual | actuel | aktuell | 当前的 | حالي | atual
+a B1 urgent | срочный | urgente | urgent | dringend | 紧急 | عاجل | urgente
+a B1 surprising | удивительный | sorprendente | surprenant | überraschend | 令人惊讶的 | مدهش | surpreendente
+a B1 exciting | захватывающий | emocionante | passionnant | spannend | 令人兴奋的 | مشوق | emocionante
+a B1 annoying | раздражающий | molesto | agaçant | nervig, ärgerlich | 烦人 | مزعج | irritante, chato
+a B1 worth (the money) | стоящий (своих денег) | que vale la pena | qui vaut (son prix) | wert | 值得的 | يستحق | que vale a pena
+a B1 silent | молчаливый, безмолвный | silencioso | silencieux | still, schweigend | 沉默的 | صامت | silencioso
+a B1 sudden | внезапный | repentino | soudain | plötzlich | 突然的 | مفاجئ | repentino
+a B1 tiny | крошечный | diminuto | minuscule | winzig | 微小 | ضئيل | minúsculo
+a B1 steep | крутой | empinado | raide | steil | 陡 | شديد الانحدار | íngreme
+a B1 smooth | гладкий | liso | lisse | glatt | 光滑 | أملس | liso
+a B1 delicious | восхитительный (на вкус) | delicioso | délicieux | köstlich | 美味 | شهي | delicioso
+a B1 harmless | безвредный | inofensivo | inoffensif | harmlos | 无害 | غير ضار | inofensivo
+a B2 legal | законный | legal | légal | legal, rechtlich | 合法 | قانوني | legal (permitido por lei)
+a B2 illegal | незаконный | ilegal | illégal | illegal | 非法 | غير قانوني | ilegal
+a B2 official | официальный | oficial | officiel | offiziell | 官方的 | رسمي | oficial
+a B2 average (usual) | средний | medio | moyen | durchschnittlich | 平均的、一般的 | متوسط | médio
+a B2 obvious | очевидный | evidente, obvio | évident | offensichtlich | 明显 | بديهي | óbvio
+a B2 essential | важнейший, существенный | esencial | essentiel | wesentlich | 必不可少 | أساسي | essencial
+a B2 efficient | эффективный | eficiente | efficace | effizient | 高效 | كفء | eficiente
+a B2 available | доступный, в наличии | disponible | disponible | verfügbar | 可用的 | متاح | disponível
+a B2 relevant | относящийся к делу | pertinente | pertinent | relevant | 相关的 | ذو صلة | relevante
+a B2 temporary | временный | temporal | temporaire | vorübergehend | 临时 | مؤقت | temporário
+a B2 permanent | постоянный | permanente | permanent | dauerhaft | 永久 | دائم | permanente
+a B2 widespread | широко распространённый | extendido, generalizado | répandu | weit verbreitet | 普遍 | واسع الانتشار | difundido
+a B2 remote | удалённый, отдалённый | remoto | éloigné, isolé | abgelegen | 偏远 | ناء | remoto
+a B2 vast | обширный | vasto | vaste | weit, gewaltig | 辽阔 | شاسع | vasto
+a B2 controversial | спорный | controvertido, polémico | controversé | umstritten | 有争议的 | مثير للجدل | polêmico
+a B2 secure (firm) | надёжный, прочный | firme | solide | fest, stabil | 稳固 | متين | firme
+a B2 awkward | неловкий | incómodo, torpe | gênant, maladroit | peinlich, ungeschickt | 尴尬、笨拙 | محرج (موقف) | constrangedor, desajeitado
+a B2 upcoming | предстоящий | próximo, que se acerca | à venir | bevorstehend | 即将到来的 | مقبل | que está por vir
+
+== adverbs A2 | How, when, how much | Как, когда, насколько | Cómo, cuándo, cuánto | Comment, quand, combien | Wie, wann, wie sehr | 怎样、何时、多少 | كيف ومتى وكم | Como, quando, quanto
++ always often sometimes never early late today tomorrow yesterday now soon suddenly again-once-more together alone exactly probably maybe-perhaps of-course almost-nearly especially otherwise
+d slowly | медленно | despacio | lentement | langsam (tun) | 慢慢地 | ببطء | devagar || bi-buṭʾ
+d quickly | быстро | rápidamente, rápido | vite, rapidement | schnell (tun) | 很快地 | بسرعة | rapidamente, depressa || bi-surʿa
+d loudly | громко | en voz alta | fort, à voix haute | laut (sprechen) | 大声地 | بصوت عال | alto, em voz alta || bi-ṣawt ʿālin
+d quietly | тихо | en voz baja, en silencio | doucement, sans bruit | leise | 安静地 | بهدوء | baixinho, em silêncio || bi-hudūʾ
+d carefully | осторожно, внимательно | con cuidado | prudemment, avec soin | vorsichtig, sorgfältig | 小心地 | بحذر | com cuidado || bi-ḥadhar
+d easily | легко | fácilmente | facilement | leicht, mühelos | 轻松地 | بسهولة | facilmente || bi-suhūla
+d badly | плохо | mal | mal | schlecht (tun) | 不好地 | بشكل سيئ | mal || bi-shakl sayyiʾ
+d hard (with effort) | усердно | duro, con esfuerzo | dur, avec effort | hart, fleißig | 努力地 | بجد | muito, com esforço || bi-jidd
+d at home | дома | en casa | à la maison | zu Hause | 在家 | في البيت | em casa || fī l-bayt
+d home | домой | a casa | à la maison (y aller) | nach Hause | 回家 | إلى البيت | para casa || ilā l-bayt
+d later | позже, потом | más tarde, luego | plus tard | später | 以后、后来 | لاحقًا | mais tarde, depois || lāḥiqan
+d for a long time | давно, долго | mucho tiempo | longtemps | lange | 很久 | لوقت طويل | muito tempo || li-waqt ṭawīl
+d immediately | немедленно | inmediatamente | immédiatement | unverzüglich | 立刻 | حالًا | imediatamente || ḥālan
+d one day, once (in the past) | однажды | un día | un jour | eines Tages | 有一天 | ذات يوم | um dia || dhāta yawm
+d unfortunately | к сожалению | por desgracia, lamentablemente | malheureusement | leider | 可惜、不幸的是 | للأسف | infelizmente || li-l-asaf
+d fortunately | к счастью | por suerte, afortunadamente | heureusement | zum Glück, glücklicherweise | 幸好 | لحسن الحظ | felizmente || li-ḥusn al-ḥaẓẓ
+d actually, in fact | на самом деле, вообще-то | en realidad, de hecho | en fait, en réalité | eigentlich, tatsächlich | 其实、事实上 | في الواقع | na verdade, de fato || fī l-wāqiʿ
+d gladly | охотно, с удовольствием | con gusto | volontiers | gern | 乐意地 | بكل سرور | com prazer || bi-kulli surūr
+d on foot | пешком | a pie | à pied | zu Fuß | 步行 | سيرًا على الأقدام | a pé || sayran ʿalā l-aqdām
+d else | ещё (что-нибудь) | más (algo más) | d'autre | sonst noch | 别的 | غير ذلك | mais (algo mais) || ghayr dhālik
+d B1 seriously | серьёзно, всерьёз | en serio, seriamente | sérieusement | im Ernst, ernsthaft | 认真地 | بجدية | a sério, seriamente
+d B1 completely, totally | совсем, полностью | completamente, del todo | complètement, tout à fait | völlig, ganz und gar | 完全 | تمامًا | completamente, totalmente
+d B1 hardly, barely | едва, почти не | apenas | à peine, guère | kaum | 几乎不 | بالكاد | mal, quase não
+d B1 clearly | ясно, чётко | claramente, con claridad | clairement | deutlich (sprechen) | 清楚地 | بوضوح | claramente
+d B1 recently, lately | недавно, в последнее время | recientemente, últimamente | récemment, dernièrement | neulich, in letzter Zeit | 最近 | مؤخرًا | recentemente, ultimamente
+d B1 these days, nowadays | в наши дни | hoy en día | de nos jours | heutzutage | 如今 | في أيامنا هذه | hoje em dia
+d B1 forever | навсегда | para siempre | pour toujours | für immer | 永远 | إلى الأبد | para sempre
+d B1 by heart | наизусть | de memoria | par cœur | auswendig | 背下来 | عن ظهر قلب | de cor
+d B1 on purpose | нарочно, специально | a propósito, adrede | exprès | absichtlich | 故意 | عمدًا | de propósito
+d B1 by chance, by accident | случайно | por casualidad, sin querer | par hasard, sans faire exprès | zufällig, aus Versehen | 偶然 | بالصدفة | por acaso, sem querer
+d B1 in vain | напрасно, зря | en vano | en vain | vergeblich, umsonst | 白白地 | عبثًا | em vão
+d B1 correctly | правильно | correctamente | correctement | richtig (machen) | 正确地 | بشكل صحيح | corretamente
+d B1 honestly | честно, честно говоря | sinceramente, la verdad | honnêtement, franchement | ehrlich gesagt | 说实话 | بصراحة | sinceramente, para ser sincero
+d B1 in general | в общем, вообще | en general | en général | im Allgemeinen | 一般来说 | بشكل عام | em geral
+d B1 above all | прежде всего | sobre todo, ante todo | surtout, avant tout | vor allem | 首先、尤其 | قبل كل شيء | acima de tudo, sobretudo
+d B1 from time to time | время от времени | de vez en cuando | de temps en temps | ab und zu | 偶尔 | من وقت لآخر | de vez em quando
+d B1 little by little | постепенно, понемногу | poco a poco | petit à petit | nach und nach | 渐渐 | شيئًا فشيئًا | aos poucos
+d B1 in the meantime | тем временем | mientras tanto | en attendant, entre-temps | inzwischen | 与此同时 | في هذه الأثناء | enquanto isso
+d B1 so far, up to now | до сих пор, пока | hasta ahora | jusqu'à présent | bisher | 到目前为止 | حتى الآن | até agora
+d B1 anyway, in any case | всё равно, в любом случае | de todos modos, en cualquier caso | de toute façon, en tout cas | sowieso, auf jeden Fall | 反正、无论如何 | على أي حال | de qualquer jeito, em todo caso
+d B1 everywhere else | везде в других местах | en cualquier otro sitio | partout ailleurs | überall sonst | 其他任何地方 | في كل مكان آخر | em qualquer outro lugar
+d B1 somehow | как-то, каким-то образом | de alguna manera | d'une manière ou d'une autre | irgendwie | 不知怎么地 | بطريقة ما | de algum jeito
+d B1 twice as much | вдвое больше | el doble | deux fois plus | doppelt so viel | 两倍 | الضعف | o dobro
+d B1 secretly | тайком, тайно | en secreto, a escondidas | en secret, en cachette | heimlich | 偷偷地 | سرًا | em segredo, às escondidas
+d B2 merely | всего лишь | meramente, tan solo | simplement, ne … que | bloß, lediglich | 仅仅 | مجرد | meramente, apenas
+d B2 precisely | именно, точно | precisamente | précisément | genau, gerade | 恰恰、正是 | بالضبط | precisamente, justamente
+d B2 gradually | постепенно (по шагам) | gradualmente | progressivement | allmählich | 逐渐 | تدريجيًا | gradualmente
+d B2 mainly, mostly | главным образом, в основном | principalmente, sobre todo | principalement | hauptsächlich, vorwiegend | 主要地 | في الغالب | principalmente
+d B2 apparently | по-видимому, видимо | por lo visto, al parecer | apparemment | anscheinend | 看来、据说 | على ما يبدو | pelo visto, aparentemente
+d B2 obviously | очевидно | evidentemente, obviamente | évidemment | offensichtlich, selbstverständlich | 显然 | من الواضح | obviamente
+d B2 strictly | строго | estrictamente | strictement | streng (verboten) | 严格地 | بصرامة | estritamente
+d B2 partly | частично, отчасти | en parte, parcialmente | en partie | teilweise, zum Teil | 部分地 | جزئيًا | em parte, parcialmente
+d B2 eventually | в конечном счёте | con el tiempo, al final | à la longue | schließlich, letztendlich | 最终 | في نهاية المطاف | com o tempo, no fim das contas
+d B2 constantly | постоянно | constantemente | constamment, sans cesse | ständig, dauernd | 不断地 | باستمرار | constantemente, o tempo todo
+d B2 approximately | приблизительно | aproximadamente | environ, approximativement | etwa, ungefähr | 大约 | تقريبًا | aproximadamente
+d B2 thoroughly | основательно, тщательно | a fondo | à fond, minutieusement | gründlich | 彻底地 | بشكل شامل | a fundo, minuciosamente
+d B2 simultaneously | одновременно | simultáneamente, a la vez | simultanément, en même temps | gleichzeitig | 同时 | في آن واحد | simultaneamente, ao mesmo tempo
+d C1 thus | таким образом, тем самым | así, de este modo | ainsi, de la sorte | somit, auf diese Weise | 因此、这样 | وهكذا | assim, desse modo
+d C1 supposedly | якобы | supuestamente | soi-disant, prétendument | angeblich | 据称 | كما يُزعم | supostamente
+d C1 inadvertently | непреднамеренно | sin darse cuenta | par inadvertance | versehentlich | 无意中 | دون قصد | sem perceber
+d C1 notably | в частности, особенно | en particular, notablemente | notamment | insbesondere, namentlich | 尤其、特别是 | لا سيما | notadamente, em especial
+d C1 to some extent | в некоторой степени | hasta cierto punto | dans une certaine mesure | bis zu einem gewissen Grad | 在一定程度上 | إلى حد ما | até certo ponto

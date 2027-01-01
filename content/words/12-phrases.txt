@@ -1,0 +1,100 @@
+== greetings A1 | Hello and goodbye | Приветствия и прощания | Saludos y despedidas | Bonjour et au revoir | Begrüßung und Abschied | 见面与告别 | التحية والوداع | Saudações e despedidas
++ hi good-morning good-evening how-are-you im-fine-thank-you nice-to-meet-you goodbye see-you-tomorrow thank-you-very-much youre-welcome excuse-me im-sorry please yes no
+i hello | здравствуйте | hola, buenas | bonjour | guten Tag | 您好 | أهلا | olá || ahlan
+i good afternoon | добрый день | buenas tardes | bon après-midi | schönen Nachmittag | 下午好 | نهارك سعيد | boa tarde || nahāruka saʿīd
+i good night | спокойной ночи | buenas noches | bonne nuit | gute Nacht | 晚安 | تصبح على خير | boa noite || tuṣbiḥ ʿalā khayr
+i see you soon | до скорого | hasta pronto | à bientôt | bis bald | 回头见 | أراك قريبًا | até logo || arāka qarīban
+i bye | пока | adiós, chao | salut (en partant) | tschüss | 拜拜 | وداعًا | tchau || wadāʿan
+i welcome | добро пожаловать | bienvenido | bienvenue | willkommen | 欢迎 | أهلا وسهلا | bem-vindo || ahlan wa-sahlan
+i thanks | спасибо | gracias | merci | danke | 谢谢 | شكرًا | obrigado || shukran
+i pleased to meet you | очень приятно | mucho gusto | enchanté | freut mich | 幸会 | تشرفنا | muito prazer || tasharrafnā
+e A2 long time no see! | сколько лет, сколько зим! | ¡cuánto tiempo sin verte! | ça fait longtemps ! | lange nicht gesehen! | 好久不见！ | لم نلتق منذ زمن! | quanto tempo! || lam naltaqi mundhu zaman!
+e A2 take care! | береги себя! | ¡cuídate! | prends soin de toi ! | pass auf dich auf! | 保重！ | اعتن بنفسك! | se cuida! || iʿtani bi-nafsik!
+e A2 have a nice day! | хорошего дня! | ¡que tengas un buen día! | bonne journée ! | einen schönen Tag noch! | 祝你今天愉快！ | أتمنى لك يومًا سعيدًا! | tenha um bom dia! || atamannā laka yawman saʿīdan!
+
+== everyday A2 | Everyday phrases | На каждый день | Frases de cada día | Phrases de tous les jours | Alltagssätze | 日常用语 | عبارات يومية | Frases do dia a dia
++ i-dont-understand could-you-say-that-again-please where-is-the-toilet how-much-is-it whats-your-name
+i enjoy your meal! | приятного аппетита! | ¡que aproveche! | bon appétit ! | guten Appetit! | 慢慢吃！ | بالهناء والشفاء! | bom apetite! || bi-l-hanāʾ wa-sh-shifāʾ!
+i cheers! | за здоровье! | ¡salud! | santé ! | prost! | 干杯！ | في صحتك! | saúde! || fī ṣiḥḥatik!
+i bless you! | будь здоров! | ¡Jesús! | à tes souhaits ! | Gesundheit! | 长命百岁！ | يرحمك الله! | saúde! (espirro) || yarḥamuka llāh!
+i happy birthday! | с днём рождения! | ¡feliz cumpleaños! | joyeux anniversaire ! | alles Gute zum Geburtstag! | 生日快乐！ | عيد ميلاد سعيد! | feliz aniversário! || ʿīd mīlād saʿīd!
+i congratulations! | поздравляю! | ¡enhorabuena! | félicitations ! | herzlichen Glückwunsch! | 恭喜！ | مبروك! | parabéns! || mabrūk!
+i good luck! | удачи! | ¡buena suerte! | bonne chance ! | viel Glück! | 祝你好运！ | حظًا سعيدًا! | boa sorte! || ḥaẓẓan saʿīdan!
+i well done! | молодец! | ¡bien hecho! | bravo ! | gut gemacht! | 真棒！ | أحسنت! | muito bem! || aḥsanta!
+i get well soon! | выздоравливай! | ¡que te mejores! | bon rétablissement ! | gute Besserung! | 早日康复！ | شفاك الله! | melhoras! || shafāka llāh!
+i have a good trip! | счастливого пути! | ¡buen viaje! | bon voyage ! | gute Reise! | 一路平安！ | رحلة سعيدة! | boa viagem! || riḥla saʿīda!
+i what a pity! | как жаль! | ¡qué pena! | quel dommage ! | wie schade! | 真可惜！ | يا للأسف! | que pena! || yā la-l-asaf!
+i no problem | без проблем | no hay problema | pas de problème | kein Problem | 没问题 | لا مشكلة | sem problema || lā mushkila
+i never mind, it doesn't matter | ничего, неважно | no importa | ce n'est pas grave | macht nichts | 没关系 | لا بأس | não faz mal || lā baʾs
+i I agree | я согласен | estoy de acuerdo | je suis d'accord | ich bin einverstanden | 我同意 | أنا موافق | concordo || anā muwāfiq
+i I don't know | я не знаю | no lo sé | je ne sais pas | ich weiß es nicht | 我不知道 | لا أعرف | não sei || lā aʿrif
+i come in! | входи! | ¡pasa! | entre ! | komm rein! | 请进！ | تفضل بالدخول! | pode entrar! || tafaḍḍal bi-d-dukhūl!
+i hurry up! | скорее! | ¡date prisa! | dépêche-toi ! | beeil dich! | 快点！ | أسرع! | depressa! || asriʿ!
+i be careful! | осторожно! | ¡ten cuidado! | fais attention ! | sei vorsichtig! | 小心！ | انتبه! | cuidado! || intabih!
+i wait a moment | подожди минутку | espera un momento | attends un instant | warte einen Moment | 等一下 | انتظر لحظة | espera um pouquinho || intaẓir laḥẓa
+i it depends | смотря как, зависит | depende | ça dépend | es kommt darauf an | 看情况 | هذا يتوقف على الظروف | depende || hādhā yatawaqqaf ʿalā ẓ-ẓurūf
+i what's wrong? | что случилось? | ¿qué te pasa? | qu'est-ce qui ne va pas ? | was ist los? | 怎么了？ | ما بك؟ | o que foi? || mā bik?
+i B1 you're kidding! | ты шутишь! | ¡no me digas! | tu plaisantes ! | du machst Witze! | 开玩笑吧！ | أنت تمزح! | você está brincando!
+i B1 I couldn't agree more | полностью согласен | no podría estar más de acuerdo | je suis tout à fait d'accord | da bin ich ganz deiner Meinung | 我完全同意 | أوافقك تمامًا | concordo plenamente
+i B1 make yourself at home | чувствуй себя как дома | estás en tu casa | fais comme chez toi | fühl dich wie zu Hause | 别客气，就当自己家 | البيت بيتك | sinta-se em casa
+i B1 that serves you right | так тебе и надо | te está bien empleado | c'est bien fait pour toi | das geschieht dir recht | 活该 | تستحق ذلك | bem feito
+i B1 it's up to you | решать тебе | tú decides | c'est toi qui vois | das liegt bei dir | 你自己决定 | القرار لك | você que sabe
+i B1 just in case | на всякий случай | por si acaso | au cas où | für alle Fälle | 以防万一 | تحسبًا لأي طارئ | por via das dúvidas
+i B1 as far as I know | насколько я знаю | que yo sepa | que je sache | soviel ich weiß | 据我所知 | على حد علمي | que eu saiba
+i B1 to be honest | если честно | para ser sincero | pour être honnête | um ehrlich zu sein | 老实说 | لأكون صادقًا | para ser sincero
+i B2 on the one hand … on the other | с одной стороны … с другой | por un lado … por otro | d'un côté … de l'autre | einerseits … andererseits | 一方面…另一方面 | من جهة … ومن جهة أخرى | por um lado … por outro
+i B2 as a matter of fact | по сути дела | a decir verdad | à vrai dire | in der Tat | 说真的 | في حقيقة الأمر | na realidade
+i B2 first of all | прежде всего, во-первых | en primer lugar | tout d'abord | zunächst einmal | 首先 | أولا وقبل كل شيء | em primeiro lugar
+i B2 in other words | другими словами | en otras palabras, es decir | autrement dit | mit anderen Worten | 换句话说 | بعبارة أخرى | em outras palavras
+i B2 in my opinion | по-моему, на мой взгляд | en mi opinión | à mon avis | meiner Meinung nach | 我认为、依我看 | في رأيي | na minha opinião
+i B2 to sum up | подводя итог | en resumen | en résumé | zusammenfassend | 总而言之 | خلاصة القول | em resumo
+i C1 all things considered | принимая всё во внимание | bien mirado, considerándolo todo | tout bien considéré | alles in allem | 综合考虑 | مع أخذ كل شيء في الحسبان | levando tudo em conta
+i C1 be that as it may | как бы то ни было | sea como sea | quoi qu'il en soit | wie dem auch sei | 尽管如此 | مهما يكن من أمر | seja como for
+i C1 needless to say | само собой разумеется | ni que decir tiene | il va sans dire | selbstredend | 不用说 | غني عن القول | nem é preciso dizer
+i C1 to put it mildly | мягко говоря | por decirlo suavemente | c'est le moins qu'on puisse dire | gelinde gesagt | 说得委婉点 | إذا أردنا التخفيف | para não dizer coisa pior
+
+== idioms B1 | Idioms | Идиомы | Modismos | Expressions imagées | Redewendungen | 俗语和成语 | التعابير الاصطلاحية | Expressões idiomáticas
+e a piece of cake | раз плюнуть | pan comido | c'est du gâteau | ein Kinderspiel | 小菜一碟 | أسهل من شرب الماء | moleza
+e to be all ears | обратиться в слух | ser todo oídos | être tout ouïe | ganz Ohr sein | 洗耳恭听 | كله آذان صاغية | ser todo ouvidos
+e to break the ice | растопить лёд | romper el hielo | briser la glace | das Eis brechen | 打破僵局 | يكسر الجليد | quebrar o gelo
+e to kill two birds with one stone | убить двух зайцев | matar dos pájaros de un tiro | faire d'une pierre deux coups | zwei Fliegen mit einer Klappe schlagen | 一石二鸟 | يضرب عصفورين بحجر | matar dois coelhos com uma cajadada só
+e to cost an arm and a leg | стоить бешеных денег | costar un ojo de la cara | coûter les yeux de la tête | ein Vermögen kosten | 贵得要命 | يكلف ثروة | custar os olhos da cara
+e it's pouring with rain | льёт как из ведра | llueve a cántaros | il pleut des cordes | es regnet in Strömen | 倾盆大雨 | تمطر بغزارة | chove a cântaros
+e to keep one's fingers crossed | держать кулаки | cruzar los dedos | croiser les doigts | die Daumen drücken | 祈求好运 | يتمنى التوفيق | cruzar os dedos
+e to have a sweet tooth | быть сладкоежкой | ser goloso | avoir un faible pour le sucré | eine Naschkatze sein | 爱吃甜食 | يعشق الحلويات | ser louco por doces
+e out of the blue | как гром среди ясного неба | de buenas a primeras | tout à coup, sans prévenir | aus heiterem Himmel | 突如其来 | فجأة دون سابق إنذار | do nada
+e once in a blue moon | раз в сто лет | de Pascuas a Ramos | tous les trente-six du mois | alle Jubeljahre | 千载难逢 | نادرًا جدًا | uma vez na vida, outra na morte
+e to get cold feet | струсить в последний момент | echarse atrás | se dégonfler | kalte Füße bekommen | 临阵退缩 | يتراجع خوفًا | dar para trás
+e to give someone a hand | помочь, подать руку | echar una mano | donner un coup de main | jemandem zur Hand gehen | 搭把手 | يمد يد العون | dar uma mão
+e B2 to be in the same boat | быть в одной лодке | estar en el mismo barco | être dans le même bateau | im selben Boot sitzen | 同舟共济 | في مركب واحد | estar no mesmo barco
+e B2 to beat around the bush | ходить вокруг да около | andarse por las ramas | tourner autour du pot | um den heißen Brei herumreden | 拐弯抹角 | يلف ويدور | fazer rodeios
+e B2 to let the cat out of the bag | проболтаться | irse de la lengua | vendre la mèche | sich verplappern | 走漏风声 | يفشي السر | dar com a língua nos dentes
+e B2 to add fuel to the fire | подливать масла в огонь | echar leña al fuego | jeter de l'huile sur le feu | Öl ins Feuer gießen | 火上浇油 | يصب الزيت على النار | botar lenha na fogueira
+e B2 a drop in the ocean | капля в море | una gota en el océano | une goutte d'eau dans l'océan | ein Tropfen auf den heißen Stein | 沧海一粟 | نقطة في بحر | uma gota no oceano
+e B2 like two peas in a pod | как две капли воды | como dos gotas de agua | se ressembler comme deux gouttes d'eau | sich gleichen wie ein Ei dem anderen | 一模一样 | فولة وانقسمت نصفين | cara de um, focinho do outro
+e B2 to turn a blind eye | закрывать глаза | hacer la vista gorda | fermer les yeux | ein Auge zudrücken | 睁一只眼闭一只眼 | يغض الطرف | fazer vista grossa
+e B2 to make a mountain out of a molehill | делать из мухи слона | hacer una montaña de un grano de arena | faire une montagne d'un rien | aus einer Mücke einen Elefanten machen | 小题大做 | يجعل من الحبة قبة | fazer tempestade em copo d'água
+e B2 to hit the nail on the head | попасть в самую точку | dar en el clavo | mettre le doigt dessus | den Nagel auf den Kopf treffen | 一针见血 | يصيب كبد الحقيقة | acertar na mosca
+e B2 the last straw | последняя капля | la gota que colma el vaso | la goutte d'eau qui fait déborder le vase | der Tropfen, der das Fass zum Überlaufen bringt | 压垮骆驼的最后一根稻草 | القشة التي قصمت ظهر البعير | a gota d'água
+e B2 speak of the devil | лёгок на помине | hablando del rey de Roma | quand on parle du loup | wenn man vom Teufel spricht | 说曹操，曹操到 | اذكر القط يأت ينط | falando no diabo
+e B2 it's all Greek to me | для меня это китайская грамота | me suena a chino | pour moi, c'est du chinois | das sind für mich böhmische Dörfer | 像看天书一样 | كأنه يتكلم الصينية | para mim é grego
+e B2 to get out of bed on the wrong side | встать не с той ноги | levantarse con el pie izquierdo | se lever du pied gauche | mit dem linken Fuß aufstehen | 起床气 | استيقظ معكر المزاج | acordar com o pé esquerdo
+e B2 to throw in the towel | сдаться, опустить руки | tirar la toalla | jeter l'éponge | das Handtuch werfen | 认输 | يستسلم للأمر | jogar a toalha
+e B2 to keep an eye on | присматривать | echar un ojo a | garder un œil sur | ein Auge auf etwas haben | 留意、照看 | يراقب عن كثب | ficar de olho em
+e B2 the black sheep | белая ворона | la oveja negra | le mouton noir | das schwarze Schaf | 害群之马 | الخروف الأسود | a ovelha negra
+e C1 to sit on the fence | занимать выжидательную позицию | nadar entre dos aguas | ménager la chèvre et le chou | zwischen den Stühlen sitzen | 骑墙观望 | يمسك العصا من الوسط | ficar em cima do muro
+e C1 the tip of the iceberg | верхушка айсберга | la punta del iceberg | la partie visible de l'iceberg | die Spitze des Eisbergs | 冰山一角 | قمة جبل الجليد | a ponta do iceberg
+e C1 to bury the hatchet | зарыть топор войны | enterrar el hacha de guerra | enterrer la hache de guerre | das Kriegsbeil begraben | 化干戈为玉帛 | يطوي صفحة الخلاف | fazer as pazes
+e C1 a wolf in sheep's clothing | волк в овечьей шкуре | un lobo con piel de cordero | un loup déguisé en agneau | ein Wolf im Schafspelz | 披着羊皮的狼 | ذئب في ثوب حمل | um lobo em pele de cordeiro
+e C1 to bite off more than one can chew | взяться не за своё, не рассчитать силы | quien mucho abarca poco aprieta | avoir les yeux plus gros que le ventre | sich übernehmen | 贪多嚼不烂 | يحمل نفسه ما لا تطيق | dar o passo maior que a perna
+e C1 to put all your eggs in one basket | поставить всё на одну карту | jugárselo todo a una carta | mettre tous ses œufs dans le même panier | alles auf eine Karte setzen | 孤注一掷 | يضع البيض كله في سلة واحدة | botar todos os ovos na mesma cesta
+e C1 to call a spade a spade | называть вещи своими именами | llamar al pan, pan y al vino, vino | appeler un chat un chat | das Kind beim Namen nennen | 直言不讳 | يسمي الأشياء بأسمائها | dar nome aos bois
+e C1 to pull someone's leg | разыгрывать, морочить голову | tomarle el pelo a alguien | faire marcher quelqu'un | jemanden auf den Arm nehmen | 逗某人玩 | يمازح شخصًا | tirar sarro de alguém
+e C1 to burn the midnight oil | засиживаться за работой до поздней ночи | quemarse las pestañas | travailler jusqu'au bout de la nuit | bis spät in die Nacht arbeiten | 挑灯夜战 | يسهر الليالي في العمل | varar a noite trabalhando
+e C2 to open a can of worms | открыть ящик Пандоры | abrir la caja de los truenos | ouvrir la boîte de Pandore | ein Fass aufmachen | 捅马蜂窝 | يفتح على نفسه بابًا من المشاكل | abrir uma caixa de Pandora
+e C2 to split hairs | спорить о мелочах | buscarle tres pies al gato | couper les cheveux en quatre | Haarspalterei betreiben | 吹毛求疵 | يدقق في التوافه | procurar pelo em ovo
+e C2 to rest on one's laurels | почивать на лаврах | dormirse en los laureles | se reposer sur ses lauriers | sich auf seinen Lorbeeren ausruhen | 吃老本 | ينام على أمجاده | dormir sobre os louros
+e C2 to burn one's bridges | сжечь мосты | quemar las naves | couper les ponts | alle Brücken hinter sich abbrechen | 破釜沉舟 | يقطع على نفسه خط الرجعة | queimar as pontes
+e C2 a storm in a teacup | буря в стакане воды | una tormenta en un vaso de agua | une tempête dans un verre d'eau | ein Sturm im Wasserglas | 茶杯里的风波 | زوبعة في فنجان | uma tempestade em copo d'água
+e C2 to read between the lines | читать между строк | leer entre líneas | lire entre les lignes | zwischen den Zeilen lesen | 体会言外之意 | يقرأ ما بين السطور | ler nas entrelinhas
+e C2 to play devil's advocate | выступать адвокатом дьявола | hacer de abogado del diablo | se faire l'avocat du diable | den Advocatus Diaboli spielen | 故意唱反调 | يلعب دور محامي الشيطان | fazer o papel de advogado do diabo

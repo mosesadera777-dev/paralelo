@@ -86,7 +86,7 @@ n the postcard | открытка | la postal | la carte postale | die Postkarte
 n B1 the adventure | приключение | la aventura | l'aventure | das Abenteuer | 冒险 | المغامرة | a aventura
 n B1 the destination | место назначения | el destino (de un viaje) | la destination | das Reiseziel | 目的地 | الوجهة | o destino (de viagem)
 n B1 the journey home | дорога домой | el viaje de vuelta | le trajet du retour | die Heimreise | 回程 | رحلة العودة | a viagem de volta
-n B1 the delay | задержка, опоздание | el retraso | le retard | die Verspätung | 晚点 | التأخير | o atraso
+n B1 the delay | задержка, опоздание | el retraso | le retard | die Verspätung | 延误 | التأخير | o atraso
 n B1 the inn | постоялый двор | la posada | l'auberge | das Gasthaus | 客栈 | النُزُل | a estalagem
 
 == geography A2 | Countries and nature | Страны и природа | Países y paisajes | Pays et paysages | Länder und Landschaften | 国家与地理 | البلدان والطبيعة | Países e paisagens
