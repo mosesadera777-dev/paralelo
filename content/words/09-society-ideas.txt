@@ -1,0 +1,155 @@
+== society B1 | Society and politics | Общество и политика | Sociedad y política | Société et politique | Gesellschaft und Politik | 社会与政治 | المجتمع والسياسة | Sociedade e política
++ custom government election law equality poverty citizen freedom development community tradition religion mayor sovereignty constitution parliament ambassador sanction majority treaty refugee migration globalisation human-rights border country tax police
+n the society | общество | la sociedad | la société | die Gesellschaft | 社会 | المجتمع | a sociedade
+n the state | государство | el Estado | l'État | der Staat | 国家（政体） | الدولة | o Estado
+n the president | президент | el presidente | le président | der Präsident | 总统 | الرئيس | o presidente
+n the minister | министр | el ministro | le ministre | der Minister | 部长 | الوزير | o ministro
+n the mayor | мэр | el alcalde | le maire | der Bürgermeister | 市长 | رئيس البلدية | o prefeito
+n the politician | политик | el político | le politicien | der Politiker | 政治家 | السياسي | o político
+n the politics | политика | la política | la politique | die Politik | 政治 | السياسة | a política
+n the party (political) | партия | el partido | le parti | die Partei | 政党 | الحزب | o partido
+n the vote | голос (на выборах) | el voto | le vote | die Stimme (bei der Wahl) | 选票 | الصوت الانتخابي | o voto
+n the war | война | la guerra | la guerre | der Krieg | 战争 | الحرب | a guerra
+n the peace | мир (без войны) | la paz | la paix | der Frieden | 和平 | السلام | a paz
+n the army | армия | el ejército | l'armée | die Armee | 军队 | الجيش | o exército
+n the weapon | оружие | el arma | l'arme | die Waffe | 武器 | السلاح | a arma
+n the flag | флаг | la bandera | le drapeau | die Fahne | 旗子 | العلم (الراية) | a bandeira
+n the nation | нация, народ | la nación | la nation | die Nation | 民族 | الأمة | a nação
+n the power | власть, сила | el poder | le pouvoir | die Macht | 权力 | السلطة | o poder
+n the right (to something) | право | el derecho | le droit | das Recht | 权利 | الحق | o direito
+n the aid | помощь | la ayuda | l'aide | die Hilfe (Unterstützung) | 援助 | المساعدة | a ajuda
+n the security, safety | безопасность | la seguridad | la sécurité | die Sicherheit | 安全 | الأمان | a segurança
+n the god | бог | el dios | le dieu | der Gott | 神 | الإله | o deus
+n the prayer | молитва | la oración | la prière | das Gebet | 祈祷 | الصلاة | a oração
+n the culture | культура | la cultura | la culture | die Kultur | 文化 | الثقافة | a cultura
+n the authorities | власти | las autoridades | les autorités | die Behörden | 当局 | السلطات | as autoridades
+n B2 the democracy | демократия | la democracia | la démocratie | die Demokratie | 民主 | الديمقراطية | a democracia
+n B2 the dictatorship | диктатура | la dictadura | la dictature | die Diktatur | 独裁 | الدكتاتورية | a ditadura
+n B2 the campaign | кампания | la campaña | la campagne (électorale) | die Kampagne | 竞选活动 | الحملة | a campanha
+n B2 the minority | меньшинство | la minoría | la minorité | die Minderheit | 少数 | الأقلية | a minoria
+n B2 the discrimination | дискриминация | la discriminación | la discrimination | die Diskriminierung | 歧视 | التمييز | a discriminação
+n B2 the welfare | благосостояние, соцобеспечение | el bienestar social | la protection sociale | die Sozialhilfe | 福利 | الرعاية الاجتماعية | o bem-estar social
+n B2 the corruption | коррупция | la corrupción | la corruption | die Korruption | 腐败 | الفساد | a corrupção
+n B2 the crisis | кризис | la crisis | la crise | die Krise | 危机 | الأزمة | a crise
+n B2 the reform | реформа | la reforma | la réforme | die Reform | 改革 | الإصلاح | a reforma
+n B2 the protest | протест | la protesta | la manifestation | der Protest | 抗议 | الاحتجاج | o protesto
+n C1 the bureaucracy | бюрократия | la burocracia | la bureaucratie | die Bürokratie | 官僚主义 | البيروقراطية | a burocracia
+n C1 the legislation | законодательство | la legislación | la législation | die Gesetzgebung | 立法 | التشريع | a legislação
+n C1 the referendum | референдум | el referéndum | le référendum | die Volksabstimmung | 全民公投 | الاستفتاء | o referendo
+
+== crime B2 | Law and crime | Закон и преступления | Ley y delito | Loi et délits | Recht und Verbrechen | 法律与犯罪 | القانون والجريمة | Lei e crime
++ court judge lawyer crime victim witness fine prison duty decision guilty innocent thief police law evidence justice to-steal to-accuse
+n the murder | убийство | el asesinato | le meurtre | der Mord | 谋杀 | القتل | o assassinato
+n the robbery | ограбление | el robo | le vol, le cambriolage | der Raub | 抢劫 | السطو | o roubo
+n the fraud | мошенничество | el fraude | l'escroquerie | der Betrug | 诈骗 | الاحتيال | a fraude
+n the suspect | подозреваемый | el sospechoso | le suspect | der Verdächtige | 嫌疑人 | المشتبه به | o suspeito
+n the criminal | преступник | el delincuente | le criminel | der Verbrecher | 罪犯 | المجرم | o criminoso
+n the trial | суд, процесс | el juicio | le procès | der Prozess (vor Gericht) | 审判 | المحاكمة | o julgamento
+n the verdict | приговор | el veredicto | le verdict | das Urteil | 判决 | الحكم القضائي | o veredito
+n the punishment | наказание | el castigo | la punition | die Strafe | 惩罚 | العقوبة | o castigo
+n the claim | требование, иск | la reclamación | la réclamation | die Forderung | 要求、索赔 | المطالبة | a reivindicação
+n the tribunal | трибунал | el tribunal | le tribunal | das Tribunal | 法庭 | هيئة المحكمة | o tribunal
+n C1 the bribe | взятка | el soborno | le pot-de-vin | das Bestechungsgeld | 贿赂 | الرشوة | o suborno
+n C1 the amnesty | амнистия | la amnistía | l'amnistie | die Amnestie | 特赦 | العفو العام | a anistia
+n C1 the allegation | обвинение (недоказанное) | la acusación | l'allégation | die Anschuldigung | 指控 | الادعاء | a alegação
+
+== environment B1 | Environment | Окружающая среда | El medio ambiente | L'environnement | Umwelt | 环境 | البيئة | O meio ambiente
++ environment climate-change pollution to-protect planet energy natural-disaster drought flood famine emission raw-material scarce sustainable forest
+n the nature | природа | la naturaleza | la nature | die Natur | 大自然 | الطبيعة | a natureza
+n the climate | климат | el clima | le climat | das Klima | 气候 | المناخ | o clima
+n the air | воздух | el aire | l'air | die Luft | 空气 | الهواء | o ar
+n the waste | отходы | los residuos | les déchets | der Abfall | 废物 | النفايات | os resíduos
+n the plastic | пластик | el plástico | le plastique | das Plastik | 塑料 | البلاستيك | o plástico
+n the recycling | переработка | el reciclaje | le recyclage | das Recycling | 回收 | إعادة التدوير | a reciclagem
+n the coal | уголь | el carbón | le charbon | die Kohle | 煤 | الفحم | o carvão
+n the oil (petroleum) | нефть | el petróleo | le pétrole | das Erdöl | 石油 | النفط | o petróleo
+n the gas | газ | el gas | le gaz | das Gas | 天然气 | الغاز | o gás
+n the wind farm | ветропарк | el parque eólico | le parc éolien | der Windpark | 风电场 | مزرعة الرياح | o parque eólico
+n the solar panel | солнечная панель | el panel solar | le panneau solaire | das Solarpanel | 太阳能板 | اللوح الشمسي | o painel solar
+n B2 the greenhouse effect | парниковый эффект | el efecto invernadero | l'effet de serre | der Treibhauseffekt | 温室效应 | الاحتباس الحراري | o efeito estufa
+n B2 the extinction | вымирание | la extinción | l'extinction | das Aussterben | 灭绝 | الانقراض | a extinção
+n B2 the ecosystem | экосистема | el ecosistema | l'écosystème | das Ökosystem | 生态系统 | النظام البيئي | o ecossistema
+n B2 the biodiversity | биоразнообразие | la biodiversidad | la biodiversité | die Artenvielfalt | 生物多样性 | التنوع البيولوجي | a biodiversidade
+n B2 the nuclear power | атомная энергия | la energía nuclear | l'énergie nucléaire | die Kernenergie | 核能 | الطاقة النووية | a energia nuclear
+n B2 the deforestation | вырубка лесов | la deforestación | la déforestation | die Abholzung | 森林砍伐 | إزالة الغابات | o desmatamento
+
+== economy B2 | The economy | Экономика | La economía | L'économie | Wirtschaft | 经济 | الاقتصاد | A economia
++ economy tax loan debt income savings growth unemployment budget demand consumer chart investment profit loss agreement supplier competition company firm to-increase to-reduce to-export contract
+n the trade | торговля | el comercio | le commerce | der Handel | 贸易 | التجارة | o comércio
+n the market share | доля рынка | la cuota de mercado | la part de marché | der Marktanteil | 市场份额 | الحصة السوقية | a participação de mercado
+n the industry | промышленность | la industria | l'industrie | die Industrie | 工业 | الصناعة | a indústria
+n the supply | предложение (товаров) | la oferta (en economía) | l'offre (en économie) | das Angebot (Wirtschaft) | 供应 | العرض (في السوق) | a oferta (em economia)
+n the inflation | инфляция | la inflación | l'inflation | die Inflation | 通货膨胀 | التضخم | a inflação
+n the interest (money) | проценты (по кредиту) | los intereses | les intérêts | die Zinsen | 利息 | الفائدة | os juros
+n the mortgage | ипотека | la hipoteca | le prêt immobilier | die Hypothek | 房贷 | الرهن العقاري | a hipoteca
+n the currency | валюта | la divisa | la devise | die Währung | 货币 | العملة | a moeda (dinheiro de um país)
+n the share (of a company) | акция | la acción (de bolsa) | l'action (en bourse) | die Aktie | 股票 | السهم | a ação (na bolsa)
+n the stock exchange | биржа | la bolsa (de valores) | la bourse | die Börse | 证券交易所 | البورصة | a bolsa de valores
+n the bankruptcy | банкротство | la quiebra | la faillite | die Insolvenz | 破产 | الإفلاس | a falência
+n the production | производство | la producción | la production | die Produktion | 生产 | الإنتاج | a produção
+n the expenses | расходы | los gastos | les dépenses | die Ausgaben | 开支 | النفقات | as despesas
+n the wage | заработная плата | el jornal | la paie | der Lohn | 工钱 | الأجر | o ordenado
+n the statistics | статистика | la estadística | les statistiques | die Statistik | 统计 | الإحصاءات | a estatística
+n the average | среднее | el promedio | la moyenne | der Durchschnitt | 平均数 | المتوسط | a média
+n C1 the recession | спад, рецессия | la recesión | la récession | die Rezession | 经济衰退 | الركود | a recessão
+n C1 the subsidy | субсидия | la subvención | la subvention | die Subvention | 补贴 | الإعانة | o subsídio
+n C1 the asset | актив | el activo | l'actif | der Vermögenswert | 资产 | الأصل (المالي) | o ativo
+n C1 the turnover | оборот | la facturación | le chiffre d'affaires | der Umsatz | 营业额 | حجم المبيعات | o faturamento
+n C1 the shareholder | акционер | el accionista | l'actionnaire | der Aktionär | 股东 | المساهم | o acionista
+n C1 the outsourcing | аутсорсинг | la subcontratación | la sous-traitance | die Auslagerung | 外包 | التعهيد الخارجي | a terceirização
+
+== ideas B1 | Thoughts and reasons | Мысли и причины | Ideas y razones | Idées et raisons | Gedanken und Gründe | 想法和理由 | الأفكار والأسباب | Ideias e razões
++ decision advantage disadvantage solution mistake doubt reason truth argument conclusion theory wish hope memory progress goal misunderstanding prejudice experience
+n A1 the idea | идея | la idea | l'idée | die Idee | 主意、想法 | الفكرة | a ideia || al-fikra
+n A2 the problem | проблема | el problema | le problème | das Problem | 问题、难题 | المشكلة | o problema || al-mushkila
+n A2 the advice | совет | el consejo | le conseil | der Rat | 建议 | النصيحة | o conselho || an-naṣīḥa
+n A2 the information (facts) | информация | la información | l'information | die Information | 信息 | المعلومات | a informação || al-maʿlūmāt
+n A2 the difference | разница | la diferencia | la différence | der Unterschied | 区别 | الفرق | a diferença || al-farq
+n A2 the way, manner | способ, образ | la manera, la forma de hacer | la manière, la façon | die Art und Weise | 方式、方法 | الطريقة | o jeito, a maneira || aṭ-ṭarīqa
+n A2 the lie | ложь | la mentira | le mensonge | die Lüge | 谎言 | الكذبة | a mentira || al-kidhba
+n A2 the secret | секрет, тайна | el secreto | le secret | das Geheimnis | 秘密 | السر | o segredo || as-sirr
+n A2 the result | результат | el resultado | le résultat | das Ergebnis | 结果 | النتيجة | o resultado || an-natīja
+n A2 the part | часть | la parte | la partie | der Teil | 部分 | الجزء | a parte || al-juzʾ
+n A2 the matter, affair | дело, вопрос | el asunto | l'affaire | die Angelegenheit | 事情 | الأمر | o assunto || al-amr
+n A2 the promise | обещание | la promesa | la promesse | das Versprechen | 诺言 | الوعد | a promessa || al-waʿd
+n A2 the meaning | значение, смысл | el significado | le sens, la signification | die Bedeutung | 意思 | المعنى | o significado || al-maʿnā
+n the thought | мысль | el pensamiento | la pensée | der Gedanke | 思想 | الفكر | o pensamento
+n the mind | ум, разум | la mente | l'esprit | der Verstand | 头脑 | العقل | a mente
+n the cause | причина | la causa | la cause | die Ursache | 原因 | السبب | a causa
+n the reason, motive | причина, повод | el motivo, la razón | la raison, le motif | der Grund | 理由 | الدافع | o motivo
+n the effect | следствие, эффект | el efecto | l'effet | die Wirkung | 效果 | الأثر | o efeito
+n the consequence | последствие | la consecuencia | la conséquence | die Folge | 后果 | العاقبة | a consequência
+n the fact | факт | el hecho | le fait | die Tatsache | 事实 | الحقيقة (الواقعة) | o fato
+n the proof | доказательство | la prueba (de algo) | la preuve | der Beweis | 证明 | الدليل | a prova (de algo)
+n the reality | реальность, действительность | la realidad | la réalité | die Wirklichkeit | 现实 | الواقع | a realidade
+n the case | случай | el caso | le cas | der Fall | 情况、案例 | الحالة | o caso
+n the situation | ситуация | la situación | la situation | die Situation | 形势 | الوضع | a situação
+n the condition | условие, состояние | la condición | la condition | die Bedingung | 条件 | الشرط | a condição
+n the attempt | попытка | el intento | la tentative | der Versuch | 尝试 | المحاولة | a tentativa
+n the intention | намерение | la intención | l'intention | die Absicht | 意图 | النية | a intenção
+n the purpose | цель, назначение | el propósito | le but | der Zweck | 目的 | الغرض | o propósito
+n the possibility | возможность (вероятность) | la posibilidad | la possibilité | die Möglichkeit | 可能性 | الإمكانية | a possibilidade
+n the suggestion | предложение (совет) | la sugerencia | la suggestion | der Vorschlag | 提议 | الاقتراح | a sugestão
+n the detail | подробность, деталь | el detalle | le détail | die Einzelheit | 细节 | التفصيل | o detalhe
+n the kind, sort, type | вид, сорт | el tipo, la clase de | la sorte, le genre | die Sorte, die Art | 种类 | الصنف | o tipo
+n the list | список | la lista | la liste | die Liste | 清单 | القائمة | a lista
+n the order (tidy) | порядок | el orden | l'ordre | die Ordnung | 秩序 | النظام | a ordem
+n the help (from someone) | помощь (в деле) | la ayuda (de alguien) | l'aide (de quelqu'un) | die Hilfe (von jemandem) | 帮助 | العون | a ajuda (de alguém)
+n the imagination | воображение | la imaginación | l'imagination | die Fantasie | 想象力 | الخيال | a imaginação
+n the silence | молчание, тишина | el silencio | le silence | die Stille, das Schweigen | 沉默 | الصمت | o silêncio
+n B2 the approach | подход | el enfoque | l'approche | der Ansatz | 方法、途径 | المقاربة | a abordagem
+n B2 the obstacle | препятствие | el obstáculo | l'obstacle | das Hindernis | 障碍 | العائق | o obstáculo
+n B2 the benefit | польза | el beneficio | le bienfait | der Nutzen | 好处 | الفائدة (المنفعة) | o benefício
+n B2 the need | потребность | la necesidad | le besoin | das Bedürfnis | 需要 | الحاجة | a necessidade
+n B2 the awareness | осознание, сознательность | la conciencia (de algo) | la prise de conscience | das Bewusstsein | 意识 | الوعي | a consciência (de algo)
+n B2 the point of discussion, topic | тема | el tema | le sujet | das Thema | 话题 | الموضوع | o tema
+n B2 the priority | приоритет | la prioridad | la priorité | die Priorität | 优先事项 | الأولوية | a prioridade
+n B2 the exception | исключение | la excepción | l'exception | die Ausnahme | 例外 | الاستثناء | a exceção
+n B2 the coincidence | совпадение | la casualidad | la coïncidence | der Zufall | 巧合 | المصادفة | a coincidência
+n C1 the concept | понятие | el concepto | le concept | der Begriff | 概念 | المفهوم | o conceito
+n C1 the framework | рамки, основа | el marco | le cadre | der Rahmen | 框架 | الإطار | o quadro, a estrutura
+n C1 the insight | понимание, прозрение | la perspicacia | la perspicacité | die Einsicht | 洞察 | البصيرة | a percepção clara
+n C1 the bias | предвзятость | el sesgo | le biais | die Voreingenommenheit | 偏见、偏差 | التحيز | o viés
+n C1 the outcome | исход, итог | el desenlace | l'issue | der Ausgang | 结局 | المحصلة | o desfecho
+n C1 the premise | предпосылка | la premisa | la prémisse | die Voraussetzung | 前提 | المقدمة المنطقية | a premissa
+n C1 the implication | следствие, подтекст | la implicación | l'implication | die Tragweite | 含义、影响 | الدلالة الضمنية | a implicação
