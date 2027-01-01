@@ -58,7 +58,7 @@ h1.tt:lang(ar) { font-size: clamp(2.375rem, 1.6rem + 3vw, 3.75rem); line-height:
 :is(.head, .nowtx, .ask) .tt { text-align: left } [dir=rtl] :is(.head, .nowtx, .ask) .tt { text-align: right } [dir=rtl] .ask .ph { text-align: right }
 .ph { color: var(--soft); font-size: .9375rem; line-height: 1.45; text-align: start }
 [dir=rtl] > .ph, .side:has([dir=rtl]) > .ph { text-align: end }
-.side.a:has(.tt[dir=rtl]) .ph { text-align: right }
+.side.a:has(.tt[dir=rtl]) .ph, .reply:has(.tt[dir=rtl]) .ph { text-align: right }
 .hidep :is(.ph, .rp) { display: none }
 .rp { color: var(--soft); font-style: normal; font-weight: 400; font-size: .9em; margin-inline-start: .35em } .cell .rp { margin-inline-start: .5em }
 .sayp { cursor: pointer; border-radius: 4px } .sayp:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px } .sayp:focus-visible { outline: 3px solid var(--l); outline-offset: 2px } .sayp.busy { background: color-mix(in srgb, var(--l) 18%, transparent) }

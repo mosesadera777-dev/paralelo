@@ -25,12 +25,12 @@ export async function quiz(f, questions, { id, go, pass = 0, cards = [], again, 
   if (!f.page.isConnected) return; const score = r.total ? r.right / r.total : 1;
   if (after && after(r, score)) return; done(f, { id, go, score, right: r.right, total: r.total, pass, cards, again, missed: r.missed });
 }
-export function done(f, { id, go, score = 1, right: good, total, pass = 0, cards = [], again, missed = [], extra = '' }) {
+export function done(f, { id, go, score = 1, right: good, total, pass = 0, cards = [], again, missed = [], extra = '', why = '' }) {
   const ok = score >= pass, xp = ok && id ? finish(id, score) : 0, added = ok ? learn(cards) : 0, next = nextStep(id); f.page.classList.add('quizzing');
   f.stage.innerHTML = `<section class="res">${duo('large')}<h2 tabindex="-1">${t(ok ? score === 1 ? 'perfect' : 'donet' : 'notyet')}</h2>${total ? `<div class="score">${reg(score, `${good}/${total}`, 'big')}</div>` : ''}
-    ${ok ? `<p class="xpgot"><b data-n="${xp}">${xp}</b> ${t('xp')}</p>` : `<p>${t('passneed', { x: Math.round(pass * 100) })}</p>`}${added ? `<p class="nt">${t('newcards', { x: added })}</p>` : ''}${extra}
+    ${ok ? `<p class="xpgot"><b data-n="${xp}">${xp}</b> ${t('xp')}</p>` : `<p>${why || t('passneed', { x: Math.round(pass * 100) })}</p>`}${added ? `<p class="nt">${t('newcards', { x: added })}</p>` : ''}${extra}
     ${missed.length ? `<div class="missed"><h3>${t('lookagain')}</h3>${missed.filter(q => q.t).slice(0, 5).map(q => `<p>${tt(esc(q.t))} <span class="seam"></span> ${kt(esc(q.k))}</p>`).join('')}</div>` : ''}
-    <div class="acts">${ok ? btn(`${t('nextl')}`, 'next', 'sun big') : ''}${again ? btn(t('retry'), 'again', ok ? 'line' : 'sun big') : ''}<a class="btn line" href="#path">${t('topath')}</a></div>${ok && next ? `<p class="nt">${kindName(next.kind)}: ${esc(next.kt || next.tt)}</p>` : ''}</section>`;
+    <div class="acts">${ok ? btn(`${t('nextl')}`, 'next', 'sun big') : ''}${again ? btn(t('retry'), 'again', ok ? 'line' : 'sun big') : ''}<a class="btn line" href="#path">${t('topath')}</a></div>${ok && next ? `<p class="nt">${[...new Set([kindName(next.kind), esc(next.kt || next.tt)])].join(': ')}</p>` : ''}</section>`;
   gsap.to(f.bar, { width: '100%', duration: .4 }); mood($('.duo', f.stage), ok); right($('.reg', f.stage)); $$('[data-n]', f.stage).forEach(x => count(x, +x.dataset.n)); $('h2', f.stage).focus({ preventScroll: true }); scrollTo(0, 0);
   const n = $('[data-act=next]', f.stage); if (n) n.onclick = () => go(next.id); const a = $('[data-act=again]', f.stage); if (a) a.onclick = again;
 }

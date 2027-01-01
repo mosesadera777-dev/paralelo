@@ -89,10 +89,11 @@ export function toast(msg) {
 }
 
 /** Plays a text from a button: the button pulses, the line lights up word by word. */
-export async function play(button, text, rate = 1, lineEl, code) {
+const told = new Set(); // a line that plays by itself mentions a missing voice only once
+export async function play(button, text, rate = 1, lineEl, code, auto = false) {
   const f = follow(lineEl, plain(text)); button?.classList.add('busy');
   const ok = await speak(text, { rate, onWord: f.at, code });
-  f.stop(); button?.classList.remove('busy'); if (!ok) toast(t('novoice'));
+  f.stop(); button?.classList.remove('busy'); if (!ok && !(auto && told.has(code))) { told.add(code); toast(t('novoice')); }
   return ok;
 }
 

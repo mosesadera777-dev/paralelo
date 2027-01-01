@@ -17,7 +17,7 @@ export async function role(root, { go, id }) {
   const show = async key => {
     const node = N[key]; if (!node) return end(); gsap.to(f.bar, { width: Math.min(95, ++seen / steps * 100) + '%', duration: .4 }); let m; for (const ref of node[0]) m = say(ref); if (!node[1]?.length) return end(key);
     rep.innerHTML = `<h2>${t('yourreply')}</h2>${shuffle(node[1].map((x, n) => [x, n])).map(([x, n]) => `<button type="button" class="reply" data-n="${n}">${tt(esc(T(x[0])), '', 'p')}${phon(x[0]) ? `<p class="ph" dir="ltr">${esc(phon(x[0]))}</p>` : ''}${kt(esc(K(x[0])), 'veil', 'p')}</button>`).join('')}`;
-    gsap.from($$('.reply', rep), { y: 16, duration: .3, stagger: .05, ease: 'back.out(1.6)', clearProps: 'transform' }); (m || rep).scrollIntoView({ block: 'center', behavior: 'smooth' }); if (auto) play($('[data-act=hear]', m), plain(T(node[0].at(-1))), 1, $('.tx', m)); auto = true;
+    gsap.from($$('.reply', rep), { y: 16, duration: .3, stagger: .05, ease: 'back.out(1.6)', clearProps: 'transform' }); (m || rep).scrollIntoView({ block: 'center', behavior: 'smooth' }); if (auto) play($('[data-act=hear]', m), plain(T(node[0].at(-1))), 1, $('.tx', m), undefined, true); auto = true;
     $$('.reply', rep).forEach(b => { b.onclick = e => { if (e.target.closest('.veil') && f.page.classList.contains('hidek') && !e.target.closest('.veil').classList.contains('open')) return; choose(node[1][+b.dataset.n], b, key); }; });
   };
   // the best answer goes on, an acceptable one goes on with a remark, a poor one costs a second try or takes the talk somewhere else
@@ -29,6 +29,6 @@ export async function role(root, { go, id }) {
     rep.insertAdjacentHTML('beforeend', `<div class="note no"><p>${why ? esc(K(why)) : t('tryother')}</p>${btn(t('tryagain'), 'more', 'line')}</div>`);
     $('[data-act=more]', rep).onclick = () => { $('.note', rep).remove(); b.classList.add('used'); $$('.reply', rep).forEach(y => { y.disabled = y.classList.contains('used'); }); };
   };
-  const end = key => { rep.innerHTML = `<div class="goquiz"><p class="lead">${t(String(key || '').startsWith('x') ? 'rolebad' : 'rolegood')}</p>${btn(t('finish'), 'fin', 'sun big')}</div>`; rep.scrollIntoView({ block: 'center', behavior: 'smooth' }); $('[data-act=fin]', rep).onclick = () => done(f, { id, go, score: asked ? points / asked : 1, again }); };
+  const end = key => { const bad = String(key || '').startsWith('x'); rep.innerHTML = `<div class="goquiz"><p class="lead">${t(bad ? 'rolebad' : 'rolegood')}</p>${btn(t('finish'), 'fin', 'sun big')}</div>`; rep.scrollIntoView({ block: 'center', behavior: 'smooth' }); $('[data-act=fin]', rep).onclick = () => done(f, bad ? { id, go, score: 0, pass: 1, why: t('rolebad'), again } : { id, go, score: asked ? points / asked : 1, again }); };
   show(Object.keys(N)[0]); return () => hush();
 }
