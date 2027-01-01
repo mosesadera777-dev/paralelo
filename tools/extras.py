@@ -46,7 +46,7 @@ def read(B):
             if k == 'goal': x['g'] = note(r.lstrip('| '), where)
             elif k == 'who': x['who'] = note(r.lstrip('| '), where)
             elif k in '+~-':
-                r, _, why = r.partition(' : '); r, _, to = r.rpartition(' > '); N[at][1].append([add('talk', r, where), to.strip(), '-~+'.index(k), *([note(why, where)] if why else [])])
+                m = re.match(r'(.*?) > (\w+)(?: : (.*))?$', r); r, to, why = m.groups() if m else (r, '?', None); N[at][1].append([add('talk', r, where), to.strip(), '-~+'.index(k), *([note(why, where)] if why else [])])
             else: at = k; N.setdefault(k, [[], []])[0].append(add('talk', r, where))
         for i, N in talks.items():
             for k, (_, a) in N.items():
