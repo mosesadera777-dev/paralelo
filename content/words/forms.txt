@@ -1,0 +1,340 @@
+# More base forms that lead to an entry of the dictionary. They are never shown: they only help to find the entry of a word in a sentence.
+# entry: en | ru | es | fr | de | zh | ar | pt        ?word = only when at least three languages agree ; to-... = a verb
+# ---- verbs
+to-have: | иметь | | | | | لدى |
+to-answer: | | | | beantworten | | |
+to-pay: | заплатить | | | zahlen | 付 | |
+to-stay: remain | остаться | permanecer | | | 留下, 留 | ظل | permanecer
+to-eat: | поесть, съесть | | | | 吃饭 | |
+to-drink: | выпить, попить | | | | | |
+to-speak: | заговорить | | | | 讲话, 讲 | |
+to-talk: | поговорить, поболтать | hablar | | sich unterhalten | 谈 | تكلم | falar
+to-meet: | встретиться, встречаться, встретить | encontrarse | retrouver | | 见面, 遇到 | التقى |
+to-shout: scream | закричать, крикнуть | | | schreien | 喊, 喊道 | صاح |
+to-invent: | придумать, придумывать | | | | | |
+to-enter: | заходить, зайти | | | eintreten | 进来, 进去 | دخول | entrar
+to-discover: | обнаружить, обнаруживать | | | | 发现 | |
+to-notice: | | | | | 发现 | لاحظ | reparar
+to-learn: | научиться, выучить | | | | 学到, 学会 | |
+to-wash: | вымыть, помыть | | | | 洗 | |
+to-greet: | здороваться, поздороваться | | | | 打招呼 | |
+to-repair: fix | починить, чинить | | | | 修好, 修 | | consertar
+to-get-angry: | злиться, разозлиться, рассердиться | enojarse | se fâcher | sich ärgern | 生气 | | zangar-se
+to-get-lost: | заблудиться | | | | | تاه |
+to-run: | бежать, побежать | | | rennen | 跑 | |
+to-listen: | выслушать, послушать | | | zuhören, anhören | 听 | |
+to-allow: let | позволить, позволять | dejar | laisser | lassen | 让 | ترك | deixar
+to-mean: | означать | querer decir | vouloir dire | | 意思是 | عنى, قصد | querer dizer
+to-conclude: | заключить | | | | | |
+to-point: | указать, указывать | | indiquer | | 指着 | | indicar
+to-hide: | скрываться, прятаться | | | | 躲 | اختبأ |
+to-imagine: | представить, представлять | figurarse | | | | |
+to-receive: ?get | получить | | | kriegen | 得到 | حصول | ganhar
+to-obtain: ?get | получить, добиться | | | | 得到 | حصول |
+to-become: ?get, ?turn, ?go | | ponerse, volverse | | | 成, 变成, 变得 | صار | virar
+to-arrive: ?get, reach | прибыть, добраться | | | | 到达 | |
+to-like: | понравиться | | plaire | mögen | | |
+to-come-back: return, get back, be back | возвращаться, вернуться | volver, regresar | revenir, retourner, rentrer | zurückkehren, zurück sein | 回来, 回去, 回, 回到 | عاد, عودة | voltar, retornar
+to-find: | | hallar, encontrar | retrouver | finden | 找到 | |
+to-find-have-an-opinion: | считать | parecer | trouver | | 觉得, 认为 | ظن, اعتقد | achar
+to-believe: ?think | | | | | 相信, 以为 | ظن, اعتقد |
+to-think: | | | | | 想到, 想着, 以为 | ظن, اعتقد | achar
+to-seem: | показаться | | paraître, avoir l'air | | 看起来, 看来 | |
+to-bring: | привезти, привозить, нести, принести | | rapporter, ramener, amener | mitbringen | 带来 | |
+to-throw: | | echar | jeter | | 扔 | ألقى |
+to-throw-away: | | echar | | wegschmeißen | 扔掉, 扔 | ألقى |
+to-claim: | | afirmar | affirmer, prétendre | | | |
+to-postpone: delay | | retrasar, atrasar | retarder | | 推迟 | | atrasar
+to-wish: | | | désirer | | | |
+to-want: | захотеть | | | möchten | 要 | ود |
+to-cross: | | | franchir | überqueren | | |
+to-have-enough: be enough | хватать, хватить | bastar | suffire | reichen | 够, 足够 | كفى | bastar
+to-have-to: must, ?need | нужно, надо | ?haber que | falloir | müssen | 不得不, 得 | اضطر, وجب | ?precisar
+to-should: shall | стоит, следует | | | sollen | 应该, 该, 不该 | انبغى |
+to-may: might | мочь | | | dürfen | 可以 | |
+to-draw: | рисовать | | | malen | | |
+to-rise: | подниматься, подняться | | | steigen | | ارتفع |
+to-climb: | залезть, лезть | subir | grimper, monter | hinaufsteigen | 爬 | صعد | subir
+to-taste: | | | | schmecken | | |
+to-smell: | | | | | 闻 | شم |
+to-reflect: | подумать, обдумать | | | überlegen, nachdenken | | فكر |
+to-assume: | | | | voraussetzen | 假设 | |
+to-find-out: | | enterar, enterarse | | erfahren | | |
+to-connect: | | conectar | | anschließen | | |
+to-open: | | | | eröffnen, aufmachen | 开, 打开 | |
+to-close: shut | | | | zumachen | 关上, 关 | |
+to-send: | посылать, послать | mandar | | schicken, abschicken | 寄, 发 | إرسال | mandar
+to-rest: | | reposar | | ruhen | 休息 | |
+to-accept: | | | | akzeptieren | | |
+to-manage-succeed: manage | суметь | conseguir, lograr | réussir | schaffen | | | conseguir
+to-succeed: | | | | | | | conseguir
+to-suggest: propose | | proponer | proposer | | 提出 | | propor
+to-remember: | вспомнить, вспоминать | acordar, acordarse | | | 记住, 记得, 想起 | تذكر |
+to-transform: | | convertir | | | 变成 | |
+to-replace: | | sustituir | | | | |
+to-produce: | | fabricar | | | | |
+to-arrest: | | detener | | | | |
+to-add: | | sumar | | hinzufügen | 加上, 加 | | somar
+to-employ: | | | engager | | | |
+to-go: | пойти, сходить, поехать, ездить, съездить | | se rendre | | | |
+to-go-out: | | | | | 出去, 出来, 出 | خرج |
+to-come: | подойти | | | | 过来, 来 | أتى, مجيء |
+to-go-away: leave | уходить, уйти | | partir | weggehen | 走 | رحل | ir embora
+to-leave: | | partir | partir | | 走 | رحل | partir
+to-start: | | | | | 开始 | |
+to-finish: | закончить, заканчивать | | | enden, beenden | 完, 结束 | انتهى |
+to-forget: | | | | | 忘, 忘了 | |
+to-help: | | | | | 帮, 帮忙 | |
+to-sleep: | спать, уснуть | | | | 睡, 睡着 | نام |
+to-chat: | | | | | 聊, 聊天 | |
+to-explain: | | | | | 说明 | |
+to-look: | посмотреть | | | schauen | 看看 | نظر |
+to-see: | увидеть | | | | 看到, 看见, 见 | |
+to-hear: | услышать | | | | 听到, 听见 | |
+to-count: | | | | | 算, 数 | |
+to-die: | | | | | 死 | |
+to-wear: | | | | | 穿, 戴, 穿着 | |
+to-put-on: | | ponerse | mettre | | 穿, 戴 | | pôr
+to-mention: | | | | | 提到, 提 | |
+to-hurt-ache: hurt | | | | wehtun | 疼, 痛 | |
+to-melt: | | | | | 化, 融化 | |
+to-work: | поработать | | | | 干活, 上班, 工作 | |
+to-work-function: work | работать | | marcher | | | |
+to-change: | поменять, менять | | | wechseln | 改, 换, 改变 | |
+to-change-by-itself: change | измениться, меняться | | | sich ändern | 变, 变化 | |
+to-note-down: | | | noter | aufschreiben | 写下, 记下 | |
+to-express: | | | | | 表示 | |
+to-move-something: move | подвинуть, сдвинуть | | déplacer | | 搬, 移动, 动 | |
+to-read: | | | | | 读, 看书 | |
+to-write: | написать | | | | | |
+to-check: | | | | | 核对 | |
+to-lose: | | | | | 失去, 丢, 丢了 | |
+to-understand: | понять | | | | 听懂, 懂, 理解, 明白 | |
+to-live: | | | | | | عاش |
+to-tell-a-story: | | | | | | روى |
+to-say: | сказать | | | | 说道, 道 | |
+to-rain: | | | | | | هطل, أمطر |
+to-carry-out: | проводить, провести | | effectuer | | | قام |
+to-make: | | | | | 弄, 做成 | جعل |
+to-turn-on: | | | | | | أشعل |
+to-happen: | случиться | | | passieren | | تم |
+to-give: | | | | | | منح |
+to-give-as-a-present: | | | | | 送, 送给 | أهدى |
+to-cut: | | | | | | قص |
+to-improve: | | | | | | تحسن |
+to-fall: | | | | | 掉, 落 | انخفض |
+to-oppose: object | | | | | | اعترض |
+to-hope: | | | | | | رجا, تمنى |
+to-lack: | | faltar, hacer falta | | | | | faltar
+to-shake: | | | | | | | balançar
+to-support: | | | | | | | sustentar, apoiar
+to-disappear: | | | | | 不见 | | desaparecer
+to-regret: | | | | | | | lamentar
+to-persuade: convince | | | | | | |
+to-forbid: ban | | | | | | |
+to-agree: | согласный | de acuerdo | d'accord | einverstanden, einig | | موافق, متفق | concordar
+to-play: | | | | | 玩 | لعب |
+to-have-fun: | | pasarlo bien | | | 玩 | | se divertir
+to-sit-down: sit | | | | | 坐下 | جلوس |
+to-get-up: | | | | aufstehen | 起来 | |
+to-sit: | | | | | 坐, 坐着 | جلس |
+to-stand: | | | | | 站, 站着 | واقف |
+to-cost: | | | | | | كلف |
+to-use: | | | | | 用, 用来 | استخدام |
+to-deliver: | | | | | 送, 送到 | |
+to-prove: | | | | | | إثبات |
+to-advise: | | | | | 建议 | |
+to-ring: | | | | | 响, 响起 | قرع |
+to-knock: | | | | | 敲 | قرع |
+to-owe: | должный | | | | | |
+to-apologise: | | | | | 道歉 | |
+to-compare: | | | | | | مقارنة |
+to-sell: | | | | | | بيع |
+to-run-out: | кончиться | | | | 用完 | نفد |
+to-try: | | | | | 试, 试试 | |
+to-hold: | | | | | 拿着, 抓住 | |
+to-take: | | coger, tomar | prendre | | 拿, 拿走 | | pegar
+to-catch: | | coger | | | 抓 | | pegar
+to-carry: | | | | | 拿, 提 | |
+to-keep: | | | | | 留, 保存 | |
+to-wake-up: | проснуться | | | | 醒, 醒来 | |
+to-love: | полюбить | querer | | | | |
+to-be-willing: | | | | | 愿意, 愿 | |
+to-be-afraid: | испугаться | tener miedo | craindre | | 怕 | |
+to-fear: | | | | | | خشي |
+to-worry: | | | s'inquiéter | | 担心, 发愁 | |
+# ---- people
+neighbour: | соседка, соседский | vecina | voisine | nachbarin | | جارة | vizinha
+teacher: | учительница | profesora, maestra, maestro | professeure, prof | lehrerin | | معلمة, أستاذ | professora
+boss: | начальница | jefa | patron, patronne, cheffe | chefin | 老板娘 | مديرة | chefa
+friend: | подруга | amiga | amie, copain, copine | freundin | | صديقة | amiga
+cat: | кошка | gata | chatte | kater | | قط, قطة | gata
+student: | студентка | estudiante | étudiante | studentin | | طالبة | aluno, aluna
+cook: | | cocinera | cuisinière | köchin | | طباخة | cozinheira
+doctor: | доктор | doctora, doctor, médica | docteur, docteure | doktor, ärztin | 大夫 | دكتور, دكتورة | doutor, doutora, médica
+nurse: | | enfermera | infirmière | krankenschwester | | ممرضة | enfermeira
+singer: | певица | | chanteuse | sängerin | | مغنية | cantora
+writer: | писательница | escritora | écrivaine | schriftstellerin | | كاتبة | escritora
+scientist: | | científica, químico | chercheuse, chimiste, savant | chemiker, wissenschaftlerin | 化学家, 学者 | كيميائي | químico, cientista
+narrator: | рассказчица | narradora | narratrice | erzählerin | | | narradora
+colleague: | | | | kollegin | | زميلة |
+innkeeper: | трактирщик | posadero | aubergiste | wirt | | صاحب الخان |
+customer: client | | cliente | client | | | عميل, زبون |
+mayor: | | | | | | عمدة |
+grandmother: gran, granny | бабуля | | mamie | oma | 奶奶 | جدة | vovó
+grandfather: grandpa | дед | | papi | opa | 爷爷, 祖父 | جد | vovô
+old-man: old woman, elderly | старик, старуха, пожилой | anciano, anciana | vieillard | | 老太太, 老人, 老头 | مسن, عجوز | idoso, idosa, velho, velha
+sister: | | | | | 姐姐, 妹妹 | أخت | irmãzinha
+brother: | братик | | | | 哥哥, 弟弟 | أخ | irmãozinho
+father: | | | | | 父亲 | أب |
+mother: | | | | | 母亲 | أم |
+family: | | | | | 家人, 一家人 | |
+children-kids: | дети | | | | 孩子们 | أولاد |
+boy: | | chico | | | 男孩子 | |
+girl: | | chica | | | 女孩子, 姑娘 | |
+people: | | | | | 人们 | قوم |
+staff: | | personal | | | 工作人员 | |
+partner: | | socio | associé | | | | sócio
+traveller: | | viajera | voyageuse | reisend | | |
+team: | | | | team | 团队 | | time
+member: | | socio | | | 会员 | |
+# ---- things
+euro: euros | | euros | | | | | euros
+umbrella: | | | | schirm | 伞 | |
+car: | | carro | | | 车 | |
+milk: | | | | | 奶 | |
+matter-affair: | | | | | 事 | شأن | questão
+character: | | | | | 字 | |
+train: | | | | | 车 | |
+street: | | | | | 街, 街上 | |
+station: | | | | | 火车站 | |
+beach: seaside | | | | | 海边 | | beira-mar
+entrance: | | | | | 门口 | دخول |
+week: | | | | | 一周, 周 | |
+way-manner: | | modo | | | 办法 | | modo
+truth: | | | | | 真相 | |
+owner: | | dueña | propriétaire | besitzerin | | صاحب, صاحبة | dona
+number: | | | | | | عدد |
+price: | | | | | | ثمن |
+time: | | | | | | زمن, وقت | 
+money: | | | | | | مال, نقود |
+flower: | | | | | | زهور, زهرة |
+attention: | | | | | | اهتمام |
+seed: | | | | | | بذر, بذور |
+shop: | | | | laden | 铺子 | محل |
+meeting: | | | rendez-vous | sitzung | | لقاء | encontro
+job-work: job | | empleo, puesto | emploi, poste | stelle, arbeitsplatz | 职位 | وظيفة, عمل | emprego, vaga
+year: | | | an | | | عام |
+day: | | | journée | | | |
+evening: | | | soirée | | | |
+morning: | | | matinée | vormittag | 上午 | |
+bowl: | | | | schale | | |
+note: | | | mot | zettel | | |
+goal: | | meta | objectif | ziel | | | meta
+bicycle-bike: bike | | bici | | rad | | |
+shortcoming: | недостаток | defecto | défaut | | | | defeito
+fault-the-guilt: fault, guilt | | | faute | | | |
+crossroads: | распутье | encrucijada | | | | |
+sign: | табличка | placa, cartel | écriteau | schild | | | placa
+wall: | | muro | | mauer | | | muro
+workshop: | | | | | 修理厂 | |
+side: | | | côté | | | جهة, طرف | 
+sky: | | | | | 天 | |
+bed: | | | | | 床上 | |
+table: | | | | | 桌上 | |
+mountain: | | | | | 山上, 山里 | |
+lake: | | | | | 湖边 | |
+restaurant: | | | | | 饭馆, 餐馆 | |
+newspaper: | | | | | 报 | صحيفة |
+word: | | | | | 话 | كلام |
+tram: | | | tram | | 电车 | |
+laundry: | | colada | | | | |
+mistake: | | | faute | | 错 | خطأ | engano
+moment: | | rato, momentito | instant | weile | 一会儿, 会儿 | |
+sunday: | | | | | 星期天, 周日 | |
+monday: | | | | | 周一 | | segunda
+tuesday: | | | | | 周二 | | terça
+wednesday: | | | | | 周三 | | quarta
+thursday: | | | | | 周四 | | quinta
+friday: | | | | | 周五 | | sexta
+saturday: | | | | | 周六 | |
+last-month: | | | | | 上个月 | |
+# ---- numbers
+one-hundred: hundred | сотня | ciento, cien | centaine, cent | hundert | 百 | مائة, مئة | cento
+one-thousand: thousand | тысяча | millar, mil | millier, mille | tausend | 千 | ألف | milhar, mil
+one: | одна, одно, одну, одной, одного, одном, одним, одни | una, un | une | eins, ein | | واحدة | uma
+two: | две, двух, двое | | | | 两 | اثنان |
+three: | трое, трёх | | | | | |
+third: | | tercer | | | | |
+several: | | varias | | | 好几, 几 | |
+many: | многих, многим, многие | | | | | كثيرون |
+everyone-everybody: | всех, всем, всеми | | | | | |
+everything: | всё, всего | | | | | كل شيء |
+# ---- describing
+big: large | больший, крупный | gran, mayor | | | | أكبر | maior
+great-very-important: | | gran | | | | |
+small: | небольшой | | | | | أصغر | menor
+good: | | buen | | | | |
+beautiful: lovely | | precioso, bonito | bel, beau | schön | 美 | |
+old: elderly | пожилой | anciano | âgé | | 旧, 老 | قديم | idoso
+different: | | distinto | | | | |
+quiet: | | callado, tranquilo, quieto | tranquille | | | | tranquilo, quieto
+calm: | | tranquilo | tranquille | | | | tranquilo
+loud: noisy | шумный | ruidoso | bruyant | | 吵 | صاخب | barulhento
+great-excellent: brilliant, awesome | отлично, прекрасный, прекрасно, отличный | excelente, estupendo | excellent | ausgezeichnet, toll | 精彩, 好极了 | ممتاز | excelente, ótimo, ótima
+terrible: horrible, awful | | horrible | horrible | | | | horrível
+last: | прошлый | último, pasado | dernier | letzt | 上个, 上 | |
+next: following | | próximo | prochain | nächst | 下个 | قادم | seguinte
+expensive: | | | | | | غالي |
+white: | | | | | 白 | |
+black: | | | | | 黑 | |
+green: | | | | | 绿 | |
+red: | | | | | 红 | |
+blue: | | | | | 蓝 | |
+open: | | | | offen | | مفتوح |
+true: | | | | | 有道理 | محق, صح |
+right-correct: right | | | | | 有道理 | محق |
+sure-certain: | уверенный, уверена | seguro | | | 一定 | |
+late: | | | en retard | spät | 迟到 | | atrasado
+ready: | | dispuesto | | | | مستعد | disposto
+empty: | | | | | 空 | |
+worth-the-money: | | | | | 划算 | |
+short: | | breve | bref | | | |
+# ---- small words
+not: n't | | | n', ne | | | |
+i: | меня, мне, мной, мною | | j' | | | |
+me: | | | m', moi | | | |
+you: | тебя, тебе, тобой | | t' | | | |
+they: | | | | | | هما |
+myself-yourself-himself-herself-themselves-itself-ourselves: | сам, сама, само, сами, самого, самой | | | | | |
+my: | моём, моего, моему, моим, моей, мою, мои | mis, mío, mía | mon, ma, mes | | | | meus, minhas, minha
+that: | того, том, тому, тем, те, той, ту, тот, та, то | | | | | |
+who-which-that-linking: | которую, которого, котором, которой, которые, которых, которым, которому, которая, которое | | dont | | | |
+of: | | | d' | | | |
+from: | | | d' | | | |
+in: into | | | | | | |
+always: | | | | | 总, 总是 | |
+often: | | | | | 常, 往往, 经常 | |
+never: | | | | | 从来不, 从来没有, 从不 | |
+however-still: | | | | | 却 | |
+so-far-up-to-now: | | | | | 至今 | |
+then-next-after-that: afterwards | | | | danach | 便, 则, 然后 | |
+slowly: | | | | | 慢慢, 慢慢地 | |
+there: | | | | hin | | |
+before: | | | | zuvor, davor | | |
+on-the-way: | | | | | 路上, 在路上 | |
+probably: | | | | | | أرجح |
+im-sorry: | | | | leid | | |
+never-mind-it-doesnt-matter: | | | | egal | | |
+in-other-words: | | | | | 也就是说 | |
+usually-normally: | | soler | | | | | costumar
+in-after-that-time: afterwards | спустя | | | | 之后 | |
+because-of: | ради | | | | | |
+at-least: | | por lo menos | | wenigstens | 起码 | |
+definitely-surely: surely, certainly | | | | | 一定 | |
+together: | | | | | 一块儿 | |
+immediately: | | | | | 马上 | |
+quite-rather-pretty: | | | | | 挺 | |
+because: | | | car | | | |
+here: | | acá | ici, -ci | | | |
+if: | | | s' | | | |

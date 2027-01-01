@@ -45,6 +45,9 @@ t your (of you all) | ваш, ваша, ваше, ваши | vuestro, vuestra, s
 t their | их, свой | su, sus, suyo | leur, leurs | ihr, ihre | 他们的, 他们 | ـهم, ـهن | seu, sua, deles, delas || -hum, -hunna
 t one's own | свой, собственный | propio, su | propre | eigen, eigener | 自己的 | خاص, الخاص | próprio, seu || khāṣṣ
 p mine | мой, моя, моё | mío, mía | le mien, la mienne, à moi | meiner, meins | 我的 | لي | meu, minha || lī
+p A2 the one who, the one which | тот, кто; тот, который | el que, la que, los que, las que | celui, celle, ceux, celles | derjenige, diejenige, der | 的人, 的那个 | الذي, من | aquele que, aquela que, quem || alladhī, man
+p B2 whoever, anyone who | кто бы ни, любой, кто | quien, quienquiera que | quiconque | wer, wer auch immer | 无论谁, 谁 | أيا كان, كل من | quem quer que, quem
+p B2 whatever, anything that | что бы ни, что угодно | cualquier cosa, lo que sea | n'importe quoi, quoi que ce soit | was auch immer, egal was | 无论什么, 随便什么 | مهما, أي شيء | qualquer coisa, o que quer que
 == questions A1 | Question words | Вопросительные слова | Palabras para preguntar | Les mots pour questionner | Fragewörter | 疑问词 | أدوات الاستفهام | Palavras para perguntar
 q who | кто, кого, кому, кем, ком | quién, quiénes | qui | wer, wen, wem | 谁 | من | quem || man
 q what | что, чего, чему, чем, чём | qué | quoi, que, qu', qu'est-ce que, qu'est-ce qui | was | 什么 | ما, ماذا | o que, que || mā, mādhā
@@ -61,6 +64,7 @@ q how long | как долго, сколько времени | cuánto tiempo, 
 q how often | как часто, сколько раз | cada cuánto, con qué frecuencia | combien de fois | wie oft | 多久一次, 几次 | كم مرة | com que frequência, quantas vezes || kam marra
 q whose | чей, чья, чьё, чьи | de quién | à qui | wessen | 谁的 | لمن | de quem || li-man
 x (makes a yes-no question) | ли | (solo la entonación) | est-ce que, -t-il, est-ce qu' | (nur Wortstellung) | 吗 | هل, أ | (só a entonação), será que || hal, a-
+q A2 what for | зачем, для чего | para qué | pour quoi faire | wozu, wofür | 干什么, 为了什么 | لأي غرض, لم | para quê || li-ayyi gharaḍ
 == quantity A1 | How much, how many | Сколько | Cuánto y cuántos | Combien | Wie viel und wie viele | 数量词 | الكمية | Quanto e quantos
 t all | весь, вся, всё, все | todo, toda, todos, todas | tout, toute, tous, toutes | all, alle, ganz | 所有, 所有的, 全, 都 | كل, جميع | todo, toda, todos, todas || kull, jamīʿ
 p everything | всё | todo | tout | alles | 一切, 什么都, 都 | كل شيء | tudo || kull shayʾ
@@ -148,6 +152,13 @@ d away, off | прочь, далеко, долой | fuera, lejos | loin, au loi
 d straight on | прямо | todo recto, recto, derecho | tout droit | geradeaus | 一直, 直 | مباشرة, إلى الأمام | reto, em frente || mubāsharatan
 d on the left, left | слева, налево, левый | a la izquierda, izquierda, izquierdo | à gauche, gauche | links, nach links, linke | 左边, 左, 左转 | على اليسار, يسار, يسارا | à esquerda, esquerda, esquerdo || ʿalā l-yasār, yasār
 d on the right, right | справа, направо, правый | a la derecha, derecha, derecho | à droite, droite, droit | rechts, nach rechts, rechte | 右边, 右, 右转 | على اليمين, يمين, يمينا | à direita, direita, direito || ʿalā l-yamīn, yamīn
+r B1 within (a time, limits) | в течение, в пределах, за | en, dentro de, en el plazo de | en, dans un délai de | innerhalb, binnen | 之内, 以内, 内 | خلال, في غضون | em, dentro de
+d B1 with it, with that | с этим, этим | con eso, con ello | avec ça, avec cela | damit | 用这个 | بذلك, به | com isso
+d B1 for it, for that | за это, для этого | para eso, por eso, para ello | pour ça, pour cela | dafür | 为此, 为这个 | لذلك, من أجل ذلك | para isso, por isso
+d B1 about it, about that | об этом, на этот счёт | de eso, sobre eso | à ce sujet, là-dessus | darüber, davon | 关于这个 | عن ذلك, حول ذلك | sobre isso, disso
+d B1 in it, in that | в этом, в нём | en eso, en ello | là-dedans, dedans | darin, drin | 其中, 在里面 | في ذلك, فيه | nisso, nele
+d B1 to it, in addition | к этому, вдобавок | a eso, a ello | à cela, en plus | dazu, daran, dran | 对此, 另外 | إلى ذلك, بالإضافة إلى ذلك | a isso
+d B1 on it, after that | на это, на нём | encima, en eso | dessus, par-dessus | darauf, drauf | 在上面 | عليه, على ذلك | em cima, nisso
 == linking A1 | Linking words | Союзы и связки | Palabras de enlace | Mots de liaison | Bindewörter | 连词 | أدوات الربط | Palavras de ligação
 c and | и, а, да | y, e | et | und | 和, 而, 与, 并, 以及 | و | e || wa-
 c and (while, whereas) | а | y, en cambio | et, tandis que | und | 而, 呢 | و, أما | e, já || wa-, ammā
@@ -174,6 +185,10 @@ c as, since | так как, поскольку, раз | como, ya que, puesto q
 c as … as, how much | так же, столько же | tan, tanto, como | aussi, autant, que | so, genauso, wie, ebenso | 一样, 跟, 那么 | مثل, بقدر | tão, tanto, quanto || mithla, bi-qadr
 c the more … the more | чем, тем | cuanto más, más | plus | je, desto, umso | 越, 越来越 | كلما | quanto mais, mais || kullamā
 d for example | например | por ejemplo | par exemple | zum Beispiel | 例如, 比如, 比如说 | مثلا, على سبيل المثال | por exemplo || mathalan
+c B1 as long as, provided that | если только, лишь бы, пока | siempre que, con tal de que, mientras | pourvu que, tant que, à condition que | solange, sofern | 只要 | ما دام, طالما, شرط أن | desde que, contanto que, enquanto
+c B1 not only | не только | no solo, no sólo | non seulement | nicht nur | 不仅, 不但, 不只 | ليس فقط, لا فقط | não só, não apenas
+c B1 either ... or | или, либо | o bien, o | soit, ou bien | entweder | 要么, 或者 | إما | ou, ou então
+c B2 no matter (what, how) | независимо от, неважно | no importa, da igual | peu importe, quel que soit | egal, ganz gleich | 不管, 无论 | بغض النظر عن, مهما | não importa, seja qual for
 == adverbs A1 | Yes, no, very, already | Да, нет, очень, уже | Sí, no, muy, ya | Oui, non, très, déjà | Ja, nein, sehr, schon | 副词与语气词 | الظروف والأدوات | Sim, não, muito, já
 x yes | да | sí | oui, si | ja, doch | 是, 是的, 对, 有, 好 | نعم, أجل, بلى | sim || naʿam, ajal, balā
 x no | нет | no | non | nein | 不, 不是, 没有 | لا, كلا | não || lā, kallā
@@ -232,6 +247,10 @@ d by the way | кстати, между прочим | por cierto, a propósito 
 i well, so | ну, итак, что ж | bueno, pues | eh bien, bon, ben | na, na ja, nun, also | 嗯, 那, 好吧 | حسنا, طيب | bom, bem, então || ḥasanan, ṭayyib
 i oh | ой, ах, о | ah, ay, oh | oh, ah | oh, ach | 哦, 啊, 哎呀 | آه, أوه | ah, oh, ai || āh
 i come on, let's | давай, давайте, пойдём | vamos, venga, anda | allez, allons | komm, los, lass uns | 走吧, 来, 加油 | هيا, هيا بنا, دعنا | vamos, vai, anda || hayyā, hayyā binā
+d B1 besides, moreover | кроме того, к тому же | además | en plus, de plus | außerdem | 而且, 此外 | علاوة على ذلك, كما أن | além disso
+d A2 definitely, surely | обязательно, наверняка | seguro, sin falta | certainement, sûrement | bestimmt, sicher | 一定, 肯定 | بالتأكيد, حتما | com certeza || bi-t-taʾkīd
+d A2 at all | вообще, совсем | en absoluto, para nada | du tout | überhaupt, gar | 根本, 完全 | على الإطلاق, أبدا | de jeito nenhum, absolutamente || ʿalā l-iṭlāq
+d B1 further, on | дальше, вперёд | más adelante, más allá | plus loin | weiter | 继续, 往前 | إلى الأمام, أبعد | mais adiante
 == helpers A1 | Helper words without a translation | Слова-помощники без перевода | Palabras auxiliares sin traducción | Mots-outils sans traduction | Hilfswörter ohne Übersetzung | 没有对应词的助词 | كلمات مساعدة بلا ترجمة | Palavras auxiliares sem tradução
 x 's | (кого? чего? — родительный падеж) | de (Ana) | de (Anna) | von, Annas | 的 | (الإضافة) | de (Ana)
 x to (before a verb) | (стоит перед глаголом: to go) | (va delante del verbo: to go) | (devant le verbe : to go) | zu | （放在动词前：to go） | أن | (antes do verbo: to go) || an
@@ -241,7 +260,7 @@ v would | бы, б | (condicional: hablaría) | (conditionnel : je parlerais) | 
 x (the thing has happened, or something is new) | (прошедшее время, новая ситуация) | (acción terminada o situación nueva) | (action terminée ou situation nouvelle) | (Handlung ist geschehen oder etwas ist neu) | 了 | (حدث الفعل أو تغير الوضع) | (ação concluída ou situação nova)
 x (links a description to a noun) | (связывает описание со словом) | (une la descripción al nombre) | (relie la description au nom) | (verbindet Beschreibung und Nomen) | 的 | (تربط الوصف بالاسم) | (liga a descrição ao substantivo)
 x (and what about …?; softens a question) | (а …?; смягчает вопрос) | (¿y …?; suaviza la pregunta) | (et … ?; adoucit la question) | (und …?; macht die Frage weicher) | 呢 | (وماذا عن…؟ تلطف السؤال) | (e …?; suaviza a pergunta)
-x (suggests: let's …, or guesses: … right?) | (предлагает или предполагает: давай, наверное) | (propone o supone: vamos a, ¿no?) | (propose ou suppose : allons, non ?) | (schlägt vor oder vermutet: lass uns, oder?) | 吧 | (اقتراح أو تخمين: هيا، أليس كذلك؟) | (propõe ou supõe: vamos, né?)
+x (suggests: let's …, or guesses: … right?) | (предлагает или предполагает: давай, наверное) | (propone o supone: vamos a, ¿no?) | (propose ou suppose : allons, non ?) | (schlägt vor oder vermutet: lass uns, oder?) | 吧 | (اقتراح أو تخمين: هيا, أليس كذلك؟) | (propõe ou supõe: vamos, né?)
 x (the state goes on) | (состояние продолжается) | (el estado continúa) | (l'état continue) | (der Zustand dauert an) | 着 | (الحالة مستمرة) | (o estado continua)
 x (says how something is done) | (показывает, как делают) | (dice cómo se hace algo) | (dit comment on fait quelque chose) | (sagt, wie etwas getan wird) | 得 | (تبين كيف يحدث الفعل) | (diz como se faz algo)
 x (turns a word into "-ly") | (делает наречие: -о) | (forma el adverbio: -mente) | (forme l'adverbe : -ment) | (macht ein Adverb) | 地 | (تصنع الحال) | (forma o advérbio: -mente)
@@ -255,3 +274,11 @@ p of it, some of it | этого, их, из них | (de ello) | en, d'en | dav
 p to it, there | туда, на это | (a ello) | y | daran, darauf, dorthin | 那儿 | إليه, عليه | nisso, lá || ilayhi, ʿalayhi
 x (before a person as object) | (винительный падеж) | a | (sans mot) | (Akkusativ) | （人作宾语时） | (المفعول به) | a, (sem palavra)
 x if only, may it be | лишь бы, хоть бы, только бы | ojalá, ojalá que | si seulement, pourvu que | wenn doch, hoffentlich | 但愿, 要是…就好了 | ليت, عسى, لو | tomara, tomara que, oxalá || layta, ʿasā
+x B1 a bit, just (softens the verb) | (разок, немного) | (un momento, un poco) | (un peu, un coup) | (mal, kurz) | 一下, 一下儿 | (قليلا) | (um pouco, um instante)
+x there is, there are | есть, бывает, имеется | hay, había, hubo, habrá, haya | il y a, il n'y a, y a-t-il, il y avait, il n'y avait, il y aura | es gibt, gibt es, es gab, gab es | 有 | يوجد, توجد, هناك | há, tem, havia, existe || yūjad, hunāka
+x it is necessary, one has to | надо, нужно, необходимо | hay que, hace falta, es necesario | il faut, il ne faut, il fallait, il faudra, il faudrait | man muss, muss man | 得, 必须 | يجب, لا بد, ينبغي | é preciso, é necessário || yajib, lā budda
+x it is possible, one can, one may | можно | se puede, puede ser | on peut, peut-on | man kann, kann man, man darf, darf man | 可以 | يمكن, يجوز | pode-se, dá para || yumkin, yajūz
+x it is not allowed, one must not | нельзя | no se puede, está prohibido | on ne peut pas, il est interdit | man darf nicht, darf man nicht | 不许, 不能, 不可以 | لا يجوز, ممنوع | não se pode, é proibido || lā yajūz, mamnūʿ
+x A2 it is worth it | стоит, оно того стоит | vale la pena, merece la pena | ça vaut la peine, ça vaut le coup, vaut la peine | es lohnt sich, lohnt sich | 值得 | يستحق | vale a pena || yastaḥiqq
+x A2 it would be better, had better | лучше | más vale, sería mejor, es mejor | il vaut mieux, mieux vaut, il valait mieux, il vaudrait mieux | lieber | 最好, 还是 | من الأفضل, الأفضل | é melhor, seria melhor || mina l-afḍal
+x A2 it turns out that | оказывается | resulta que | il s'avère que | es stellt sich heraus | 原来 | اتضح أن | acontece que, resulta que || ittaḍaḥa anna

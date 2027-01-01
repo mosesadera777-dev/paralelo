@@ -64,6 +64,13 @@ n B1 the population | население | la población | la population | die B
 n B2 the inhabitant | житель | el habitante | l'habitant | der Einwohner | 居民 | الساكن | o habitante
 n B2 the humanity | человечество | la humanidad | l'humanité | die Menschheit | 人类 | البشرية | a humanidade
 n B2 the volunteer | волонтёр, доброволец | el voluntario | le bénévole | der Freiwillige | 志愿者 | المتطوع | o voluntário
+n B1 the guy | парень | el tío, el tipo | le mec, le type | der Typ, der Kerl | 家伙 | الشاب | o cara
+n B2 the villager | житель деревни, деревенский житель | el aldeano | le villageois | der Dorfbewohner | 村民 | القروي | o aldeão
+n C1 the chief (of a tribe) | вождь | el jefe de la tribu | le chef de la tribu | der Häuptling | 酋长 | الزعيم | o cacique
+n A2 the traveller | путешественник | el viajero | le voyageur | der Reisende | 旅客, 旅行者 | المسافر | o viajante || al-musāfir
+n A2 the visitor | посетитель, гость | el visitante | le visiteur | der Besucher | 访客, 来访者 | الزائر | o visitante || az-zāʾir
+a B1 older (brother, sister) | старший | mayor | aîné | älterer | 年长的 | أكبر سنا | mais velho
+a B1 younger (brother, sister) | младший | menor | cadet | jüngerer | 年幼的 | أصغر سنا | mais novo
 
 == life A2 | Life | Жизнь | La vida | La vie | Das Leben | 人生 | الحياة | A vida
 + childhood youth wedding birthday memory
@@ -229,3 +236,8 @@ n B2 the compassion | сострадание | la compasión | la compassion | d
 a B2 desperate | отчаявшийся | desesperado | désespéré | verzweifelt | 走投无路的 | يائس | desesperado
 a B2 indifferent | равнодушный | indiferente | indifférent | gleichgültig | 冷漠 | غير مبال | indiferente
 a B2 fed up | сытый по горло | harto | en avoir marre | genervt | 受够了的 | ضاق ذرعًا | de saco cheio
+n A2 the pleasure | удовольствие | el placer | le plaisir | das Vergnügen | 乐趣 | المتعة, السرور | o prazer || al-mutʿa
+n B1 the hurry | спешка | la prisa | la hâte | die Eile | 匆忙 | العجلة | a pressa
+n B1 the curiosity | любопытство | la curiosidad | la curiosité | die Neugier | 好奇心 | الفضول | a curiosidade
+n B1 the fault, the guilt | вина | la culpa | la faute, la culpabilité | die Schuld | 过错 | الذنب | a culpa
+n B1 the look, the glance | взгляд | la mirada | le regard | der Blick | 目光, 眼神 | النظرة | o olhar

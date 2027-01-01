@@ -125,3 +125,5 @@ a C2 brazen | наглый | descarado | éhonté | dreist | 厚颜无耻 | وق
 a C2 lucid | ясный (ум), понятный | lúcido | lucide | klar (im Kopf) | 清醒、明晰 | صافي الذهن | lúcido
 a C2 poignant | пронзительный, трогательный | conmovedor | poignant | ergreifend | 感人至深 | مؤثر | comovente
 a C2 obstinate | упорный, неподатливый | obstinado | obstiné | hartnäckig | 顽固不化 | متصلب الرأي | obstinado
+n B1 the rest (what is left) | остаток, остальное | el resto | le reste | der Rest | 剩下的, 其余 | الباقي, البقية | o resto
+n C1 the crossroads in life | распутье | la encrucijada | la croisée des chemins | der Scheideweg | 十字路口 | مفترق الطرق | a encruzilhada

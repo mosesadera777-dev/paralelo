@@ -39,6 +39,15 @@ n B1 the sum | сумма | la suma | la somme | die Summe | 总和 | المجم
 d A2 once | один раз, однажды | una vez | une fois | einmal | 一次 | مرة | uma vez || marra
 d A2 twice | дважды | dos veces | deux fois | zweimal | 两次 | مرتين | duas vezes || marratayn
 n A2 the time, occasion | раз | la vez | la fois | das Mal | 次 | المرة | a vez || al-marra
+m A2 sixth | шестой | sexto | sixième | sechster | 第六 | سادس | sexto || sādis
+m A2 seventh | седьмой | séptimo | septième | siebter | 第七 | سابع | sétimo || sābiʿ
+m A2 eighth | восьмой | octavo | huitième | achter | 第八 | ثامن | oitavo || thāmin
+m A2 ninth | девятый | noveno | neuvième | neunter | 第九 | تاسع | nono || tāsiʿ
+n A2 the kilometre | километр | el kilómetro | le kilomètre | der Kilometer | 公里 | الكيلومتر | o quilômetro || al-kīlūmitr
+n A2 the litre | литр | el litro | le litre | der Liter | 升 | اللتر | o litro || al-litr
+n A2 the gram | грамм | el gramo | le gramme | das Gramm | 克 | الغرام | o grama || al-ghrām
+n A2 the half hour | полчаса | la media hora | la demi-heure | die halbe Stunde | 半小时 | نصف الساعة | a meia hora || niṣf as-sāʿa
+d B1 per cent | процентов, процент | por ciento | pour cent | Prozent | 百分之 | بالمئة | por cento
 
 == time A1 | Days, months, hours | Дни, месяцы, часы | Días, meses, horas | Jours, mois, heures | Tage, Monate, Stunden | 日期和时间 | الأيام والشهور والساعات | Dias, meses, horas
 + monday tuesday wednesday thursday friday saturday sunday today tomorrow yesterday week month hour minute day year morning afternoon evening night now weekend spring summer autumn winter past future
@@ -81,3 +90,13 @@ n B1 the sunset | закат | la puesta de sol | le coucher du soleil | der Son
 n B1 the period | период | el periodo | la période | der Zeitraum | 时期 | الفترة | o período
 n B1 the present (now) | настоящее | el presente | le présent | die Gegenwart | 现在 | الحاضر | o presente
 n B2 the era | эпоха | la época | l'époque | die Epoche | 时代 | العصر | a época
+d in the morning | утром, по утрам | por la mañana | le matin | morgens, am Morgen | 早上 | صباحًا, في الصباح | de manhã || ṣabāḥan, fī ṣ-ṣabāḥ
+d at noon, at midday | в полдень, днём | al mediodía | à midi | mittags, am Mittag | 中午 | ظهرًا, عند الظهر | ao meio-dia || ẓuhran, ʿinda ẓ-ẓuhr
+d in the afternoon | после обеда, днём | por la tarde | l'après-midi | nachmittags, am Nachmittag | 下午 | بعد الظهر | à tarde || baʿda ẓ-ẓuhr
+d in the evening | вечером, по вечерам | por la noche, por la tarde | le soir | abends, am Abend | 晚上 | مساءً, في المساء | à noite || masāʾan, fī l-masāʾ
+d at night | ночью | de noche, por la noche | la nuit | nachts, in der Nacht | 夜里 | ليلًا, في الليل | de noite, de madrugada || laylan, fī l-layl
+d A2 last month | в прошлом месяце | el mes pasado | le mois dernier | letzten Monat | 上个月 | الشهر الماضي | no mês passado || ash-shahr al-māḍī
+d A2 long ago | давно, давным-давно | hace mucho tiempo, hace mucho | il y a longtemps, depuis longtemps | schon lange, längst | 早就, 很久以前 | منذ زمن طويل, منذ زمن | há muito tempo || mundhu zaman ṭawīl
+d A2 for the first time | впервые, в первый раз | por primera vez | pour la première fois | zum ersten Mal | 第一次 | لأول مرة | pela primeira vez || li-awwali marra
+d B1 originally | изначально, первоначально | al principio, originalmente | à l'origine, au départ | ursprünglich | 本来, 原来 | في الأصل, أصلا | originalmente
+d B1 after all | всё-таки, в конце концов | al fin y al cabo, después de todo | après tout | schließlich, immerhin | 毕竟 | في نهاية المطاف | afinal, afinal de contas

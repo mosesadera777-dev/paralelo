@@ -88,7 +88,7 @@ for lv in LEVELS:
 # ---------- 3. more words: themes, small words, extra vocabulary, word partners ----------
 topics, also = [], []
 for f in [x for x in files('words') if x != 'words/zh.txt']:
-    if f.endswith('chunks.txt'): continue
+    if f.endswith(('chunks.txt', 'forms.txt')): continue
     for l in lines(f):
         if l.startswith('== '): h, r = head(l[3:]); tid, lv = h.split(); topics.append([tid, name(r, f)]); continue
         k, r = l.split(' ', 1); m = re.match(r'([ABC][12]) ', r)
@@ -126,6 +126,11 @@ every = lambda l: dict.fromkeys(x for c in CHUNKS for x in text[c][l])
 phon = {l: {} for l in CORE}
 zh_words = {v for s in text['dict']['zh'] + [a[5] for x in alias.values() for a in x] for v in re.split('[、，, /…]+', re.sub(r'[（(][^）)]*[）)]', '', s)) if v}
 for v in json.loads((OUT / 'verbs' / 'zh.json').read_text('utf-8')): zh_words |= {v['v'].replace('|', ''), *v['v'].split('|')}
+forms = []                                                              # more base forms of the same word, only for finding it in a sentence
+for l in lines('words/forms.txt'):
+    k, _, r = l.partition(': '); c = [x.strip() for x in (r + ' ').split('|')]
+    if len(c) != 8: bad('words/forms', k, len(c), 'columns instead of 8')
+    else: forms.append((k, c))
 zh_keep = {w for l in lines('words/zh.txt') for w in l.split()}; pron.KEEP = zh_keep; pron.KNOWN = zh_words | zh_keep                   # words/zh.txt: more words that belong together
 zh, keep = cached(f"zh-{stamp}-{__import__('zlib').crc32(' '.join(sorted(pron.KNOWN)).encode())}")
 for s in every('zh'):

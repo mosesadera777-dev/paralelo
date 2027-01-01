@@ -36,6 +36,10 @@ n A2 the building | здание | el edificio | le bâtiment | das Gebäude | �
 n B1 the owner | владелец, хозяин | el dueño | le propriétaire | der Besitzer | 主人、业主 | المالك | o dono
 n B1 the landlady | хозяйка | la casera, la dueña | la propriétaire | die Vermieterin | 女房东 | صاحبة البيت | a proprietária
 n B1 the lease | договор аренды | el contrato de alquiler | le bail | der Mietvertrag | 租约 | عقد الإيجار | o contrato de aluguel
+n B1 the door handle | дверная ручка, ручка | el picaporte, la manija | la poignée | die Türklinke, der Griff | 门把手, 把手 | المقبض | a maçaneta
+n B1 the drill | дрель | el taladro | la perceuse | die Bohrmaschine | 电钻 | المثقاب | a furadeira
+n A2 the vase | ваза | el jarrón, el florero | le vase | die Vase | 花瓶 | المزهرية | o vaso || al-mazhariyya
+n B1 the chain | цепь, цепочка | la cadena | la chaîne | die Kette | 链子 | السلسلة | a corrente
 
 == housework A2 | Housework | Домашние дела | Las tareas de la casa | Le ménage | Hausarbeit | 家务 | الأعمال المنزلية | As tarefas de casa
 + to-cook to-wash
@@ -150,6 +154,7 @@ n B1 the ingredient | ингредиент | el ingrediente | l'ingrédient | di
 n B1 the slice | ломтик | la rodaja | la tranche | die Scheibe | 片 | الشريحة | a fatia
 a B1 vegetarian | вегетарианский | vegetariano | végétarien | vegetarisch | 素食的 | نباتي | vegetariano
 n B1 the seafood | морепродукты | el marisco | les fruits de mer | die Meeresfrüchte | 海鲜 | المأكولات البحرية | os frutos do mar
+n A2 the bread roll | булочка | el panecillo | le petit pain | das Brötchen | 小面包 | الخبزة الصغيرة | o pãozinho || al-khubza ṣ-ṣaghīra
 
 == drinks A1 | Drinks | Напитки | Las bebidas | Les boissons | Getränke | 饮料 | المشروبات | As bebidas
 + water coffee tea milk to-drink bottle glass cup hot cold
@@ -185,3 +190,5 @@ n A2 the cook | повар | el cocinero | le cuisinier | der Koch | 厨师 | ا
 n A2 the baker | пекарь | el panadero | le boulanger | der Bäcker | 面包师 | الخباز | o padeiro || al-khabbāz
 n A2 the bakery | булочная | la panadería | la boulangerie | die Bäckerei | 面包店 | المخبز | a padaria || al-makhbaz
 n A2 the picnic | пикник | el pícnic | le pique-nique | das Picknick | 野餐 | النزهة | o piquenique || an-nuzha
+a A2 full (not hungry) | сытый | lleno, satisfecho | rassasié, repu | satt | 饱 | شبعان | satisfeito || shabʿān
+n C2 the lobster | омар | la langosta | le homard | der Hummer | 龙虾 | الكركند | a lagosta

@@ -6,7 +6,7 @@ const put = (...x) => x.reduce(([h, p], y) => {
   if (!y || !y[0]) return [h, p]; if (/在$/.test(h) && /^在/.test(y[0])) y = [y[0].replace(/^在\u200b?/, ''), y[1].replace(/^zài ?/, '')];          // 正在 + 在公园 = 正在公园
   return [h ? h + '\u200b' + y[0] : y[0], p ? p + ' ' + y[1] : y[1]];
 }, ['', '']);
-const MODAL = '能 会 可以 想 要 应该 必须 得 敢 愿意 肯 能够 需要 不用 打算'.split(' '), STATE = '是 有 在 喜欢 爱 恨 讨厌 知道 认识 认为 觉得 相信 记得 希望 需要 像 属于 等于 缺 怕 害怕 懂 明白 住 姓 叫 当 担心 羡慕 尊重 信任 值得 意味着 包括 包含 存在 拥有 具有 适合 依靠 依赖 取决于 符合 代表 享受 懒得 了解 理解 想要 充满 位于 来自 具备 面临 相当于 无视 惦记'.split(' ');
+const MODAL = '能 会 可以 想 要 应该 必须 得 敢 愿意 肯 能够 需要 不用 打算'.split(' '), STATE = '是 有 在 喜欢 爱 恨 讨厌 知道 认识 认为 觉得 相信 记得 希望 需要 像 属于 等于 缺 怕 害怕 懂 明白 住 姓 叫 当 担心 羡慕 尊重 信任 值得 意味着 包括 包含 存在 拥有 具有 适合 依靠 依赖 取决于 符合 代表 享受 懒得 了解 理解 想要 充满 位于 来自 具备 面临 相当于 无视 惦记 显得 劝'.split(' ');
 const ADJ = /^(饿|渴|累|忙|困|冷|热|高兴|着急|难过|惊讶|失望|满意|骄傲|好奇|激动|紧张|无聊|孤独|羞愧|感动)$/, POST = /^(站|躺|坐|住|待|戴|穿|留|靠|蹲|挂|藏|漂|照|拿|指)$/;
 const cache = {};
 export function norm(text) { const s = text.trim().replace(/\s+/g, '').replace(/[了过着]$/, m => text.trim().length > 2 && !/^(受过|难过|经过|通过|超过|错过|路过|度过|跟着|意味着|为了|除了)/.test(text) ? '' : m); return /^[\u4e00-\u9fff]{1,4}(\|[\u4e00-\u9fff]{1,4})?$/.test(s) ? s : null; }
@@ -36,10 +36,10 @@ const W = Object.fromEntries('now 现在 xiànzài|yest 昨天 zuótiān|day 那
 export function say(v, slot, who, mode = 'a', own = '') {
   const c = conj(v.v, v.vr, v); if (!c) return ''; const neg = mode === 'n', q = mode === 'q', w = W, S = v.su ? T(v.su, v.sur) : v.it ? null : SU[{ '2t': '2s', '2f': '2s', '2d': '2p', '2fp': '2p', '3md': '3p', '3fd': '3p', '3fp': '3p' }[who] || who];
   // 看见, 找到, 听懂: the result is part of the verb, so "can't / doesn't" goes in the middle: 看不见
-  const res = /^.[见到懂着]$/.test(c.V) && !/^(遇见|想到|感到|受到|收到|得到|达到|做到|提到|看到了)$/.test(c.V) && c.vp ? c.vp.match(/^(\S*?[āēīōūǖáéíóúǘǎěǐǒǔǚàèìòùǜ][aeioun]*(?:ng(?![aeiouāēīōūáéíóúǎěǐǒǔàèìòù]))?)(\S+)$/) : null;
+  const res = /^.[见到懂着]$/.test(c.V) && !/^(遇见|迟到|报到|想到|感到|受到|收到|得到|达到|做到|提到|看到了)$/.test(c.V) && c.vp ? c.vp.match(/^(\S*?[āēīōūǖáéíóúǘǎěǐǒǔǚàèìòùǜ][aeioun]*(?:ng(?![aeiouāēīōūáéíóúǎěǐǒǔàèìòù]))?)(\S+)$/) : null;
   const post = POST.test(c.V) && (/^(在|着)/.test(v.c || '') || v.st), adj = ADJ.test(c.V), st = (v.st || c.st || adj) && !res && !post, ach = v.ach || res, V = T(c.V, c.vp), O = c.O ? T(c.O, c.op) : null, C = v.c ? T(v.c, v.cr) : null, B = v.b ? T(v.b, v.br) : null, you = c.V === '有', VO = put(B, adj && !q && !neg ? T('很', 'hěn') : null, V, O, C), ma = q ? w.ma : null;
   // must / have to: the negative is another word (不能, 不用)
-  const NO = { 必须: T('不能', 'bù néng'), 得: T('不用', 'búyòng'), 合得来: T('合不来', 'hé bù lái') }[c.V], N = NO ? put(B, NO, O, C) : post && /^着/.test(v.c || '') ? put(w.mei, VO) : you ? put(B, w.mei, V, O, C) : res ? put(T(c.V[0] + '不' + c.V[1], `${res[1]} bú ${res[2]}`.replace(/bú (?!\S*[àèìòùǜ])/, 'bù ')), C) : B && st && v.b[0] === '对' ? put(B, bu(V), V, O, C) : put(bu(B || V), VO), X = neg ? N : VO, M = c.modal;
+  const NO = { 必须: T('不能', 'bù néng'), 得: T('不用', 'búyòng'), 合得来: T('合不来', 'hé bù lái'), 有效: T('无效', 'wúxiào') }[c.V], N = NO ? put(B, NO, O, C) : post && /^着/.test(v.c || '') ? put(w.mei, VO) : you ? put(B, w.mei, V, O, C) : res ? put(T(c.V[0] + '不' + c.V[1], `${res[1]} bú ${res[2]}`.replace(/bú (?!\S*[àèìòùǜ])/, 'bù ')), C) : B && st && v.b[0] === '对' ? put(B, bu(V), V, O, C) : put(bu(B || V), VO), X = neg ? N : VO, M = c.modal;
   // 了 goes to the end after a simple object, but right behind the verb before "this", "that" or a number
   const fixed = C && /^[这那一两二三四五六七八九十几每]/.test(v.c), did = !fixed ? put(VO, w.le) : O ? put(B, V, w.le, O, C) : put(B, V, w.le, C), hui = neg ? put(T('不', 'bú'), w.hui) : w.hui;
   const end = (x, e = q ? '？' : '。') => { let [h, p] = typeof x[0] === 'string' ? x : put(...x); if (!h) return ''; p = p.replace(/ ,/g, ',').trim(); return `${h}${e}||${p[0].toUpperCase()}${p.slice(1)}${{ '？': '?', '。': '.', '！': '!' }[e]}`; };

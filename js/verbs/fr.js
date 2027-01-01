@@ -105,26 +105,26 @@ function simple(inf) {
   return T;
 }
 
-const REF = ['me', 'te', 'se', 'nous', 'vous', 'se'], SU = ['je', 'tu', 'il / elle', 'nous', 'vous', 'ils / elles'];
+const REF = ['me', 'te', 'se', 'nous', 'vous', 'se'], REFEN = ["m'en", "t'en", "s'en", 'nous en', 'vous en', "s'en"], SU = ['je', 'tu', 'il / elle', 'nous', 'vous', 'ils / elles'];
 const cache = {};
 export function norm(text) {
   const s = text.trim().toLowerCase().replace(/\s+/g, ' ').replace(/’/g, "'");
-  return /^(se |s')?[a-zàâçéèêëîïôûùüœ-]+(er|ir|ïr|re)$/.test(s) ? s : null;
+  return /^(se |s'en |s')?[a-zàâçéèêëîïôûùüœ-]+(er|ir|ïr|re)$/.test(s) ? s : null;
 }
 const agr = (p, who) => p + ({ [isF(who) ? who : '3f']: /[^s]$/.test(p) || /s$/.test(p) ? 'e' : '', '1p': /s$/.test(p) ? '' : 's', '2p': /s$/.test(p) ? '' : 's', '3p': /s$/.test(p) ? '' : 's' }[who] || '');
 const agrT = (p, i) => p + ['(e)', '(e)', '(e)', /s$/.test(p) ? '(es)' : '(e)s', /s$/.test(p) ? '(es)' : '(e)s', /s$/.test(p) ? '(es)' : '(e)s'][i];
 export function conj(text) {
   const inf = norm(text); if (!inf) return null; if (cache[inf]) return cache[inf];
-  const refl = /^(se |s')/.test(inf), b = inf.replace(/^(se |s')/, ''), s = simple(b); if (!s) return null;
-  const et = refl || ETRE.has(b), ax = simple(et ? 'être' : 'avoir'), P = refl ? REF : null, r = a => P ? a.map((f, i) => f === '-' ? f : el(P[i], f)) : a;
+  const refl = /^(se |s')/.test(inf), en = /^s'en /.test(inf), b = inf.replace(/^(se |s'en |s')/, ''), s = simple(b);      // s'en aller: je m'en vais if (!s) return null;
+  const et = refl || ETRE.has(b), ax = simple(et ? 'être' : 'avoir'), P = refl ? en ? REFEN : REF : null, r = a => P ? a.map((f, i) => f === '-' ? f : el(P[i], f)) : a;
   const c = t => ax[t].map((h, i) => s.pres[i] === '-' ? '-' : (P ? el(P[i], h) : h) + ' ' + (et ? agrT(s.part, i) : s.part)), go = simple('aller'), be = simple('être');
   const inP = i => P ? el(P[i], b) : b, T = {
     pres: r(s.pres), prog: be.pres.map((f, i) => `${f} en train ${el('de', inP(i))}`), pc: c('pres'), impf: r(s.impf), pprog: be.impf.map((f, i) => `${f} en train ${el('de', inP(i))}`), plup: c('impf'), ps: s.ps ? r(s.ps) : null,
     near: go.pres.map((f, i) => `${f} ${inP(i)}`), fut: r(s.fut), futp: c('fut'), cond: r(s.cond), condp: c('cond'), subj: r(s.subj), subp: c('subj'), simp: s.simp ? r(s.simp) : null,
-    imp: refl ? [`${s.imp[0]}-toi`, `${s.imp[1]}-nous`, `${s.imp[2]}-vous`] : s.imp, impn: ['te', 'nous', 'vous'].map((p, i) => s.imp[i] === '-' ? '-' : `${refl ? 'ne ' + el(p, s.imp[i]) : el('ne', s.imp[i])} pas`),
+    imp: en ? [`${s.imp[0]}-t'en`, `${s.imp[1]}-nous-en`, `${s.imp[2]}-vous-en`] : refl ? [`${s.imp[0]}-toi`, `${s.imp[1]}-nous`, `${s.imp[2]}-vous`] : s.imp, impn: (en ? ["t'en", 'nous en', 'vous en'] : ['te', 'nous', 'vous']).map((p, i) => s.imp[i] === '-' ? '-' : `${refl ? 'ne ' + el(p, s.imp[i]) : el('ne', s.imp[i])} pas`),
   };
   for (const k in T) if (!T[k]) delete T[k];
-  return cache[inf] = { inf, base: b, refl, et, t: T, parts: [inf, 'en ' + (refl ? el('se', s.ger) : s.ger), s.part], raw: s, irr: s.irr, why: s.why };
+  return cache[inf] = { inf, base: b, refl: P, et, t: T, parts: [inf, 'en ' + (refl ? el(P[2], s.ger) : s.ger), s.part], raw: s, irr: s.irr, why: s.why };
 }
 
 export const rows = ['1s', '2s', '3m', '1p', '2p', '3p'], labels = SU, impRows = ['2s', '1p', '2p'], impLabels = ['tu', 'nous', 'vous'];
@@ -142,7 +142,7 @@ export function say(v, slot, who, mode = 'a', own = '') {
   const c = conj(v.v); if (!c) return '';
   const pers = who; if (v.dat) { v = { ...v, su: v.c, c: '' }; who = /^les /.test(v.su) ? '3p' : '3m'; }
   if (v.it || who === '3n') who = '3m';
-  const i = IDX[who], neg = mode === 'n', q = mode === 'q', s = c.raw, sub = v.su || SUBJ[who], et = c.et && !v.p, ax = simple(et ? 'être' : 'avoir'), P = v.dat ? { '1s': 'me', '2s': 'te', '2u': 'vous', '3m': 'lui', '3f': 'lui', '1p': 'nous', '2p': 'vous', '3p': 'leur' }[pers] : c.refl ? REF[i] : '';
+  const i = IDX[who], neg = mode === 'n', q = mode === 'q', s = c.raw, sub = v.su || SUBJ[who], et = c.et && !v.p && !(!c.refl && /^(passer|sortir|monter|descendre|rentrer|retourner)$/.test(c.base) && /^((une?|les?|la|des) |l')/.test(v.c || '')), ax = simple(et ? 'être' : 'avoir'), P = v.dat ? { '1s': 'me', '2s': 'te', '2u': 'vous', '3m': 'lui', '3f': 'lui', '1p': 'nous', '2p': 'vous', '3p': 'leur' }[pers] : c.refl ? c.refl[i] : '';
   let obj = v.c || ''; if (obj[0] === '=') obj = obj.slice(1); else if (neg && c.base !== 'être') obj = obj.replace(/^(une?|des|du|de la|de l') ?(\S)/, (_, a, x) => vow(x) ? "d'" + x : 'de ' + x);
   const wrap = x => tidy(cap(x) + (q ? '?' : '.'));
   // subject + (ne) + pronoun + verb + (pas)
@@ -181,7 +181,7 @@ export function say(v, slot, who, mode = 'a', own = '') {
     case 'pinf': return Q(que('il vaut mieux que', cl(s.subj[i])));
     case 'imp': { if (v.it || v.su || v.dat) return '';
       const k = { '2s': 0, '1p': 1, '2p': 2 }[who] ?? 0; if (s.imp[k] === '-') return '';
-      if (q) return tidy(['Tu peux', 'Nous pouvons', 'Vous pouvez'][k] + ' ' + join(c.refl ? el(['te', 'nous', 'vous'][k], c.base) : c.base, obj) + (k ? ", s'il vous plaît ?" : ", s'il te plaît ?"));
+      if (q) return tidy(['Tu peux', 'Nous pouvons', 'Vous pouvez'][k] + ' ' + join(c.refl ? el([c.refl[1], c.refl[3], c.refl[4]][k], c.base) : c.base, obj) + (k ? ", s'il vous plaît ?" : ", s'il te plaît ?"));
       return tidy(cap(join(neg ? c.t.impn[k] : c.t.imp[k], obj)) + ' !');
     }
     case 'pass': case 'passp': {

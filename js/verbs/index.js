@@ -24,7 +24,7 @@ export const name = (lang, cell) => {
 export const reading = (lang, cell) => cell?.nr || '';                      // Latin letters or pinyin for the name
 /** the sentence of one language: {t: text, r: pinyin or Latin letters when the engine knows them} */
 export function say(lang, cell, slot, who, mode = 'a', own = '') {
-  const E = mod[lang]; if (!E || !cell) return null; const w = lang === 'ar' ? who : FALL[who] && !(lang === 'pt' && who === '2t') ? FALL[who] : who, c = {}; for (const k in cell) c[k] = typeof cell[k] === 'string' ? agree(cell[k], w) : cell[k];
+  const E = mod[lang]; if (!E || !cell) return null; const w = lang === 'ar' ? who : FALL[who] && !(lang === 'pt' && who === '2t') ? FALL[who] : who, c = {}; for (const k in cell) c[k] = typeof cell[k] === 'string' ? agree(cell[k], cell.sw && !/\|.*\|.*\|.*\|/.test(cell[k]) ? cell.sw : w) : cell[k];
   let x; try { x = E.say(c, slot, c.sw || w, mode, own); } catch { return null; } if (!x) return null; const [t, r = ''] = x.split('||'); return /(^|[\s'’])-(?=[\s.?!]|$)/.test(t) ? null : { t, r };          // a form that doesn't exist
 }
 // A form nobody can illustrate in the other language ("I had been sneezing" has no Russian twin) falls back to its nearest neighbour.

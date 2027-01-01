@@ -138,3 +138,11 @@ a P | deceive :: the customers | обманывать/обмануть :: кли
 a | hesitate | колебаться/поколебаться | vacilar | hésiter | zögern | 犹豫 | تردّد | hesitar
 a | spread :: ^the news^ fast | распространяться/распространиться :: ^новость^ быстро | difundirse :: ^la noticia~f^ rápido | se répandre :: ^la nouvelle^ vite | sich verbreiten :: ^die Nachricht^ schnell | 传开 :: ^消息^<很快 | انتشر :: ^الخبر=al-khabar^بسرعة=bi-surʿa | espalhar-se :: ^a notícia~f^ rápido
 s | value :: honesty | ценить/оценить :: честность | valorar :: la honestidad | apprécier :: l'honnêteté | schätzen (wert halten) :: die Ehrlichkeit | 看重 :: 诚实 | قدّر :: الصدق=aṣ-ṣidq | valorizar :: a honestidade
+a | lean :: against the wall | прислоняться/прислониться :: к стене | apoyarse :: en la pared | s'appuyer :: contre le mur | sich lehnen :: an die Wand | 靠 :: 在墙上 | اتّكأ :: على الجدار=ʿalā l-jidār | encostar-se :: na parede
+a P | commit :: a crime | совершать/совершить :: преступление | cometer :: un delito | commettre :: un crime | begehen :: ein Verbrechen | 犯 :: 罪 | ارتكب :: جريمة=jarīma | cometer :: um crime
+a | trade :: with other countries | торговать :: с другими странами | comerciar :: con otros países | commercer :: avec d'autres pays | treiben_Handel~m :: mit anderen Ländern | 做|生意 :: <跟其他国家 | تاجر :: مع دول أخرى=maʿ duwal ukhrā | comerciar :: com outros países
+a | give in :: to pressure | уступать/уступить :: давлению | ceder :: a la presión | céder :: à la pression | nachgeben :: dem Druck | 屈服 :: 于压力 | رضخ aa ruḍūkh :: للضغط=li-ḍ-ḍaghṭ | ceder :: à pressão
+a P | pull out :: the nail | вытаскивать/вытащить :: гвоздь | arrancar :: el clavo | arracher :: le clou | herausziehen :: den Nagel | 拔出 :: 钉子 | انتزع :: المسمار=al-mismār | arrancar :: o prego
+a | provide :: shelter | предоставлять/предоставить :: убежище | proporcionar :: refugio | fournir :: un abri | bieten :: Schutz~m | 提供 (给予) :: 住处 | وفّر :: المأوى=al-maʾwā | fornecer :: abrigo
+a x | turn out :: ^the exam^ easy | оказываться/оказаться :: ^экзамен^ лёгким | resultar :: ^el examen^ fácil | s'avérer :: ^l'examen~m^ facile | sich erweisen :: ^die Prüfung^ als leicht | 显得 :: ^考试^很容易 | تبيّن :: ^الامتحان=al-imtiḥān^سهلًا=sahlan | revelar-se :: ^a prova~f^ fácil
+a | starve | голодать | pasar_hambre | mourir_de faim | hungern | 挨|饿 | تضوّر (جوعًا) :: جوعًا=jūʿan | passar_fome

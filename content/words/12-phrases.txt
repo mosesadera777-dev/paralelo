@@ -52,6 +52,9 @@ i C1 all things considered | принимая всё во внимание | bie
 i C1 be that as it may | как бы то ни было | sea como sea | quoi qu'il en soit | wie dem auch sei | 尽管如此 | مهما يكن من أمر | seja como for
 i C1 needless to say | само собой разумеется | ni que decir tiene | il va sans dire | selbstredend | 不用说 | غني عن القول | nem é preciso dizer
 i C1 to put it mildly | мягко говоря | por decirlo suavemente | c'est le moins qu'on puisse dire | gelinde gesagt | 说得委婉点 | إذا أردنا التخفيف | para não dizer coisa pior
+i OK, all right | ладно, хорошо | vale, de acuerdo | d'accord | okay, in Ordnung | 好的, 行 | حسنا, طيب | tá bom, está bem || ḥasanan, ṭayyib
+v I would like | я хотел бы, я хотела бы, хотел бы, хотела бы | quisiera, querría, me gustaría | je voudrais, voudrais, voudrait | ich möchte, möchte, möchten, möchtest | 我想要, 想要 | أود, يود, تود | gostaria, eu gostaria || awaddu
+i A2 what to do now | что делать | qué hacer | que faire | was tun | 怎么办 | ما العمل | o que fazer || mā l-ʿamal
 
 == idioms B1 | Idioms | Идиомы | Modismos | Expressions imagées | Redewendungen | 俗语和成语 | التعابير الاصطلاحية | Expressões idiomáticas
 e a piece of cake | раз плюнуть | pan comido | c'est du gâteau | ein Kinderspiel | 小菜一碟 | أسهل من شرب الماء | moleza

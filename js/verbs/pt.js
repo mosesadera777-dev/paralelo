@@ -105,7 +105,7 @@ export function conj(text) {
   const r = a => refl ? a.map((f, i) => `${PR[i]} ${f}`) : a, ter = simple('ter'), est = simple('estar'), go = simple('ir');
   const c = t => ter[t].map((h, i) => `${h} ${refl ? PR[i] + ' ' : ''}${s.part}`), T = {
     pres: r(s.pres), prog: est.pres.map((f, i) => `${f} ${refl ? PR[i] + ' ' : ''}${s.ger}`), pret: r(s.pret), impf: r(s.impf), pprog: est.impf.map((f, i) => `${f} ${refl ? PR[i] + ' ' : ''}${s.ger}`), ppc: c('pres'), plup: c('impf'), mqp: r(s.mqp),
-    near: go.pres.map((f, i) => `${f} ${refl ? PR[i] + ' ' : ''}${b}`), fut: r(s.fut), futp: c('fut'), cond: r(s.cond), condp: c('cond'), subj: r(s.subj), subp: c('subj'), subi: r(s.subi), subpp: c('subi'), subf: r(s.subf), pinf: r(s.pinf),
+    near: go.pres.map((f, i) => `${f} ${refl ? PR[i] + ' ' : ''}${b}`.replace(/^(\S+) ir(?= |$)/, '$1')), fut: r(s.fut), futp: c('fut'), cond: r(s.cond), condp: c('cond'), subj: r(s.subj), subp: c('subj'), subi: r(s.subi), subpp: c('subi'), subf: r(s.subf), pinf: r(s.pinf),
     imp: refl ? s.imp.map((f, i) => i === 2 ? f.replace(/s$/, '') + '-nos' : `${f}-${['te', 'se', '', 'se'][i]}`) : s.imp, impn: [s.subj[1], s.subj[2], s.subj[3], s.subj[4]].map((f, i) => `não ${refl ? ['te', 'se', 'nos', 'se'][i] + ' ' : ''}${f}`),
   };
   return cache[inf] = { inf, base: b, refl, t: T, parts: [inf, refl ? s.ger + '-se' : s.ger, s.part + (SHORT[b] ? ` / ${SHORT[b]}` : '')], raw: s, irr: s.irr, why: s.why };

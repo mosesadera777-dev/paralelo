@@ -173,6 +173,7 @@ def keys(l, toks, s, pos):
             if len(t) == 1 and pos not in 'tPpqrcxd': out.update((ab(z[1]),) for z in t[0].alt[:1])
             continue
         out.add(tuple(low(x.text) for x in t))
+        if l == 'fr' and "'" in plain[a:b] and ' ' not in plain[a:b].strip(): out.add((low(plain[a:b].strip()),))      # j', n'
         if pos != 'P' and not (pos in 'rcqx' and len(t) == 1 and l != 'ru') and not any(x.f.get('Degree') in ('Cmp', 'Sup') for x in t): out.add(tuple(x.lem for x in t))
     return out
 def verbkeys(l, c):
@@ -211,6 +212,13 @@ def run(G):
     for l in CORE:
         for i, c in enumerate(verbs[l]):
             for k in sorted(verbkeys(l, c)): index[l][k[0]].append((k, -1 - i)); avail[-1 - i] = 8
+    weak = {l: set() for l in CORE}                                   # words/forms.txt: get = receive, only if the other languages say so
+    for name, cells in G['forms']:
+        e = -1 - vid[name[3:]] if name.startswith('to-') and name[3:] in vid else G['words'].get(name)
+        if e is None: G['bad']('words/forms', 'no such entry:', name); continue
+        for l, c in zip(CORE, cells):
+            for x in filter(None, (x.strip() for x in c.split(','))):
+                w = x.lstrip('?'); k = tuple(ab(w).split()) if l == 'ar' else (w,) if l == 'zh' else tuple(w.split()); (k, e) in index[l][k[0]] or index[l][k[0]].append((k, e)); x[0] == '?' and weak[l].add((k, e))
     POLITE = G['words'].get('you-polite')
     lv = lambda e: 'A1 A2 B1 B2 C1 C2'.split().index(vlv[-1 - e] if e < 0 else rows[e][1])
     known = {k for v in index['zh'].values() for k, _ in v if len(k) == 1} | {(w,) for w in G['zh_keep']}
@@ -227,11 +235,12 @@ def run(G):
         """[(first token, length, entry)] for everything in the sentence that has an entry"""
         out = []; t = [x for x in toks if x.pos != '.']; n = len(t)
         for i, x in enumerate(t):
-            first = {x.lem, low(x.text)} if l != 'ar' else {ab(x.text), x.lem, *(ab(a[1]) for a in x.alt)}
+            form = low(x.text) if l != 'fr' else re.sub('^-(t-)?', '', low(x.text))       # -vous, -t-il
+            first = {x.lem, form} if l != 'ar' else {ab(x.text), x.lem, *(ab(a[1]) for a in x.alt)}
             if l == 'ar': first |= {re.sub('^(و|ف)?(ب|ل|ك|س)?(ال)?', '', f) for f in (ab(x.text),)}
             for f in sorted(first):
                 for k, e in index[l].get(f, ()):
-                    if e >= 0 and rows[e][3] in 'Prcqxi' and l not in ('ru', 'ar', 'zh') and low(x.text) != k[0] and len(k) == 1: continue
+                    if e >= 0 and rows[e][3] in 'Prcqxi' and l not in ('ru', 'ar', 'zh') and form != k[0] and len(k) == 1: continue
                     if len(k) > 1:                                        # the other words follow, for verbs with a gap
                         at = i; got = [x]
                         for w in k[1:]:
@@ -253,6 +262,7 @@ def run(G):
         for n in range(lo, hi):
             S = {l: src(l, text[c][l][n]) for l in CORE}; tk = {l: parts(l, tokens(l, S[l], nlp[l][S[l]])) if S[l] in nlp[l] else [] for l in CORE}
             M = {l: match(l, tk[l]) for l in CORE}; votes = Counter(e for l in CORE for e in {m[1] for m in M[l]})
+            for l in CORE: M[l] = [m for m in M[l] if (m[2], m[1]) not in weak[l] or votes[m[1]] > 2]
             for l in CORE:
                 best = {}
                 for got, e, k in M[l]:

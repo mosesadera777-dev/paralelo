@@ -32,6 +32,13 @@ n B1 the outskirts | окраина, пригород | las afueras | la banlieu
 n B1 the skyscraper | небоскрёб | el rascacielos | le gratte-ciel | der Wolkenkratzer | 摩天大楼 | ناطحة السحاب | o arranha-céu
 n B1 the monument | памятник | el monumento | le monument | das Denkmal | 纪念碑 | النصب التذكاري | o monumento
 n B1 the pedestrian | пешеход | el peatón | le piéton | der Fußgänger | 行人 | المارّ | o pedestre
+n A2 the path, the way | путь, дорога, тропинка | el camino | le chemin | der Weg | 路, 小路 | الطريق, الدرب | o caminho || aṭ-ṭarīq
+n B1 the shop window | витрина | el escaparate | la vitrine | das Schaufenster | 橱窗 | واجهة المتجر | a vitrine
+n B1 the laundrette | прачечная | la lavandería | la laverie, la blanchisserie | die Wäscherei, der Waschsalon | 洗衣店 | المغسلة | a lavanderia
+n B1 the workshop | мастерская | el taller | l'atelier | die Werkstatt | 车间, 修理厂 | الورشة | a oficina
+n B1 the flea market | блошиный рынок | el mercadillo, el rastro | le marché aux puces | der Flohmarkt | 跳蚤市场 | سوق الأشياء المستعملة | o mercado de pulgas
+n A2 the edge | край | el borde | le bord | der Rand | 边, 边缘 | الحافة | a beira, a borda || al-ḥāffa
+n A2 the side | сторона | el lado | le côté | die Seite | 边, 一边 | الجانب, الجهة | o lado || al-jānib
 
 == transport A1 | Transport | Транспорт | El transporte | Les transports | Verkehr | 交通 | المواصلات | O transporte
 + bus car train ticket station bus airport driver to-go bridge
@@ -65,6 +72,8 @@ n B1 the petrol | бензин | la gasolina | l'essence | das Benzin | 汽油 |
 n B1 the speed | скорость | la velocidad | la vitesse | die Geschwindigkeit | 速度 | السرعة | a velocidade
 n B1 the breakdown | поломка | la avería | la panne | die Panne | 故障 | العطل | a pane
 n B1 the detour | объезд | el desvío | la déviation | der Umweg | 绕行 | التحويلة | o desvio
+n A2 the carriage (of a train) | вагон | el vagón | le wagon | der Waggon | 车厢 | العربة | o vagão || al-ʿaraba
+d A2 on the way | по дороге, в пути | de camino, en camino | en route, en chemin | unterwegs | 在路上, 路上 | في الطريق | a caminho, no caminho || fī ṭ-ṭarīq
 
 == travel A2 | Travel | Путешествия | Los viajes | Les voyages | Reisen | 旅行 | السفر | As viagens
 + passport suitcase map beach hotel reservation reception single-room double-room holiday abroad border invitation photo ticket country
@@ -88,6 +97,7 @@ n B1 the destination | место назначения | el destino (de un viaje
 n B1 the journey home | дорога домой | el viaje de vuelta | le trajet du retour | die Heimreise | 回程 | رحلة العودة | a viagem de volta
 n B1 the delay | задержка, опоздание | el retraso | le retard | die Verspätung | 延误 | التأخير | o atraso
 n B1 the inn | постоялый двор | la posada | l'auberge | das Gasthaus | 客栈 | النُزُل | a estalagem
+n A2 the visit | визит, посещение | la visita | la visite | der Besuch | 访问, 参观 | الزيارة | a visita || az-ziyāra
 
 == geography A2 | Countries and nature | Страны и природа | Países y paisajes | Pays et paysages | Länder und Landschaften | 国家与地理 | البلدان والطبيعة | Países e paisagens
 + country city mountain river lake forest beach sun moon sky fire water planet border

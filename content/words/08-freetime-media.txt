@@ -43,6 +43,7 @@ n B1 the applause | аплодисменты | los aplausos | les applaudissemen
 n B1 the pottery | керамика | la cerámica | la poterie | die Keramik | 陶器 | الفخار | a cerâmica
 n B2 the sculpture | скульптура | la escultura | la sculpture | die Skulptur | 雕塑 | النحت | a escultura
 n B2 the taste (in art) | вкус (в искусстве) | el gusto | le bon goût | der Geschmack (Stil) | 品味 | الذوق | o bom gosto
+n A2 the sound | звук | el sonido | le son | der Klang, der Laut | 声音 | الصوت | o som || aṣ-ṣawt
 
 == reading B1 | Books and stories | Книги и истории | Libros e historias | Livres et histoires | Bücher und Geschichten | 书和故事 | الكتب والقصص | Livros e histórias
 + book novel author character plot chapter newspaper page passage paragraph manuscript to-read library
@@ -62,6 +63,11 @@ n the legend | легенда | la leyenda | la légende | die Legende | 传说 
 n the riddle | загадка | la adivinanza | la devinette | das Rätsel | 谜语 | الأحجية | a adivinha
 n the edition | издание | la edición | l'édition | die Ausgabe | 版本 | الطبعة | a edição
 n the publisher | издательство | la editorial | la maison d'édition | der Verlag | 出版社 | دار النشر | a editora
+n B1 the detective story | детектив | la novela policíaca | le roman policier, le polar | der Krimi | 侦探小说 | الرواية البوليسية | o romance policial
+n B2 the version | версия | la versión | la version | die Fassung, die Version | 版本 | النسخة, الصيغة | a versão
+a B1 written | письменный | escrito | écrit | schriftlich | 书面的 | مكتوب | escrito
+n B2 the critic | критик | el crítico | le critique | der Kritiker | 评论家 | الناقد | o crítico
+n C2 the sermon | проповедь | el sermón | le sermon | die Predigt | 布道 | الخطبة, الموعظة | o sermão
 
 == technology A2 | Technology | Техника | La tecnología | La technologie | Technik | 科技 | التكنولوجيا | A tecnologia
 + phone computer app device battery file keyboard website programme button password screen network data search-engine artificial-intelligence electricity message to-charge to-install to-switch-on to-switch-off to-download to-share to-delete privacy

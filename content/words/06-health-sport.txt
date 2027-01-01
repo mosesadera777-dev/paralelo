@@ -65,3 +65,5 @@ n B1 the opponent | соперник | el rival | l'adversaire | der Gegner | �
 n B1 the referee | судья (в спорте) | el árbitro | l'arbitre | der Schiedsrichter | 裁判 | الحكم | o árbitro
 n B1 the hiking | поход | el senderismo | la randonnée | das Wandern | 徒步 | التنزه الجبلي | a trilha
 n B1 the exercise | упражнение | el ejercicio | l'exercice | die Übung | 练习 | التمرين | o exercício
+n B1 the record (best result) | рекорд | el récord | le record | der Rekord | 纪录 | الرقم القياسي | o recorde
+n A2 the turn (my turn) | очередь | el turno | le tour | die Reihe | 轮次 | الدور | a vez || ad-dawr

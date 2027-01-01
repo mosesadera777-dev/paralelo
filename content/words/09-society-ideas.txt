@@ -72,6 +72,9 @@ n B2 the ecosystem | экосистема | el ecosistema | l'écosystème | das
 n B2 the biodiversity | биоразнообразие | la biodiversidad | la biodiversité | die Artenvielfalt | 生物多样性 | التنوع البيولوجي | a biodiversidade
 n B2 the nuclear power | атомная энергия | la energía nuclear | l'énergie nucléaire | die Kernenergie | 核能 | الطاقة النووية | a energia nuclear
 n B2 the deforestation | вырубка лесов | la deforestación | la déforestation | die Abholzung | 森林砍伐 | إزالة الغابات | o desmatamento
+n B1 the protection | защита, охрана | la protección | la protection | der Schutz | 保护 | الحماية | a proteção
+n B2 the damage | ущерб, вред | el daño | les dégâts, le dégât | der Schaden | 损害, 损失 | الضرر, الأضرار | o dano, o estrago
+n B1 the darkness | темнота, тьма | la oscuridad | l'obscurité | die Dunkelheit | 黑暗 | الظلام | a escuridão
 
 == economy B2 | The economy | Экономика | La economía | L'économie | Wirtschaft | 经济 | الاقتصاد | A economia
 + economy tax loan debt income savings growth unemployment budget demand consumer chart investment profit loss agreement supplier competition company firm to-increase to-reduce to-export contract

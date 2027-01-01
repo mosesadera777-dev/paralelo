@@ -117,6 +117,10 @@ a B2 controversial | спорный | controvertido, polémico | controversé | 
 a B2 secure (firm) | надёжный, прочный | firme | solide | fest, stabil | 稳固 | متين | firme
 a B2 awkward | неловкий | incómodo, torpe | gênant, maladroit | peinlich, ungeschickt | 尴尬、笨拙 | محرج (موقف) | constrangedor, desajeitado
 a B2 upcoming | предстоящий | próximo, que se acerca | à venir | bevorstehend | 即将到来的 | مقبل | que está por vir
+a B1 great (very important) | великий | gran, grande | grand | groß, großartig | 伟大 | عظيم | grande, grandioso
+a B1 someone else's | чужой | ajeno | d'autrui | fremd | 别人的 | غريب | alheio
+d B1 the other way round | наоборот | al revés | à l'envers, l'inverse | umgekehrt | 反过来 | بالعكس | ao contrário
+a A2 glad | рад | contento | content | froh | 高兴 | مسرور | contente || masrūr
 
 == adverbs A2 | How, when, how much | Как, когда, насколько | Cómo, cuándo, cuánto | Comment, quand, combien | Wie, wann, wie sehr | 怎样、何时、多少 | كيف ومتى وكم | Como, quando, quanto
 + always often sometimes never early late today tomorrow yesterday now soon suddenly again-once-more together alone exactly probably maybe-perhaps of-course almost-nearly especially otherwise
