@@ -464,6 +464,7 @@ def run(G):
                     q = q or next((who(x) for x in reversed(T[:i]) if who(x)), '')
             own = h is not None and h.ref is not None and h.ref < 0 and refl(l, verbs[l][-1 - h.ref]['v'])
             if h is not None and t.ref is not None and t.ref == h.ref and not own: continue                   # s'il vous plaît
+            if l in ('es', 'pt') and own and p == '1s' and q in ('', '3s') and re.search('(ía|aba|ra|se|ia|ava)$', low(h.text)): q = p   # me aburría: I or it, and the verb is reflexive
             t.ref = SELF if q == p or own and (not q or h.f.get('VerbForm') == 'Inf') else pick(OTHER[p], votes)
     GREET = {W[x] for x in 'hi hello good-morning good-afternoon good-evening good-night see-you-soon see-you-tomorrow bye goodbye welcome thanks thank-you-very-much please pleased-to-meet-you'.split()}
     YES = {W['yes'], W['no']}; CALL = GREET | {W[x] for x in 'hey oh oh-ah hmm haha well-so ok-all-right congratulations cheers bless-you help'.split()}

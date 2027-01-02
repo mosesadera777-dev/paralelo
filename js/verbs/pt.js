@@ -2,14 +2,12 @@
 import { set, join, cap, tidy } from './common.js';
 const w = s => s.split(' ');
 
-const EI = set('preferir sentir mentir servir vestir seguir conseguir perseguir prosseguir repetir ferir divertir inserir sugerir refletir despir competir aderir advertir conferir digerir investir transferir interferir referir consentir impelir expelir repelir compelir ressentir pressentir desmentir revestir reverter_ converter_ diferir proferir aferir inferir auferir deferir gerir ingerir compelir propelir discernir subverter_ travestir assentir convergir divergir');
-const OU = set('dormir cobrir descobrir encobrir recobrir engolir tossir adormecer_');
 const UO = set('subir fugir sumir consumir cuspir sacudir acudir bulir entupir escapulir desentupir');
-const II = set('agredir progredir prevenir transgredir regredir denegrir cerzir');
+const II = set('agredir progredir prevenir transgredir regredir denegrir cerzir desprevenir');
 const IAR = set('mediar ansiar remediar incendiar odiar intermediar');
-const ACC = set('proibir reunir coibir saudar enraizar arruinar ajuizar faiscar europeizar enviuvar_ judaizar abaular embaular desembaular esmiuçar amiudar ajesuitar enciumar_ aunar ateizar hebraizar rejuizar_ desenraizar homogeneizar_');
+const ACC = set('proibir reunir coibir saudar enraizar arruinar ajuizar faiscar europeizar enviuvar viuvar judaizar abaular embaular desembaular esmiuçar amiudar ajesuitar enciumar ciumar aunar ateizar hebraizar rejuizar_ desenraizar homogeneizar arcaizar desajuizar plebeizar esmiudar desmiudar gauchar embaucar balaustrar abalaustrar ressaudar');
 const DEFE = set('abolir demolir colorir banir extorquir descolorir');          // forms before -o and -a don't exist: "eu abolo"
-const EDIR = set('pedir medir despedir impedir expedir desimpedir desmedir remedir reexpedir');
+const EDIR = set('pedir medir despedir impedir expedir desimpedir desmedir remedir reexpedir repedir');
 const PART = { escrever: 'escrito', screver: 'scrito', abrir: 'aberto', cobrir: 'coberto', ganhar: 'ganho', gastar: 'gasto', pagar: 'pago' };
 
 // present; imperfect; past; subjunctive; future stem; participle   ("" = by rule)
@@ -35,10 +33,12 @@ const X = {
   prover: ['provejo provês provê provemos proveem', '', '', 'proveja provejas proveja provejamos provejam'],
   ouvir: ['ouço ouves ouve ouvimos ouvem', '', '', 'ouça ouças ouça ouçamos ouçam'], perder: ['perco perdes perde perdemos perdem', '', '', 'perca percas perca percamos percam'],
   valer: ['valho vales vale valemos valem', '', '', 'valha valhas valha valhamos valham'], rir: ['rio ris ri rimos riem', '', '', 'ria rias ria riamos riam'],
-  polir: ['pulo pules pule polimos pulem', '', '', 'pula pulas pula pulamos pulam'], parir: ['pairo pares pare parimos parem', '', '', 'paira pairas paira pairamos pairam'],
+  polir: ['pulo pules pule polimos pulem', '', '', 'pula pulas pula pulamos pulam'], sortir: ['surto surtes surte sortimos surtem', '', '', 'surta surtas surta surtamos surtam'],
+  arguir: ['arguo arguis argui arguimos arguem', '', 'argui arguiste arguiu arguimos arguiram', 'argua arguas argua arguamos arguam'], reaver: ['- - - reavemos -', '', 'reouve reouveste reouve reouvemos reouveram', '- - - - -'],
+  parir: ['pairo pares pare parimos parem', '', '', 'paira pairas paira pairamos pairam'],
   aguar: ['águo águas água aguamos águam', '', '', 'águe águes águe aguemos águem'], jazer: ['jazo jazes jaz jazemos jazem'], comprazer: ['comprazo comprazes compraz comprazemos comprazem'], aprazer: ['aprazo aprazes apraz aprazemos aprazem'],
 };
-const COMP = [['ter', /^(con|man|ob|de|re|entre|abs|a|sus)ter$/], ['vir', /^(con|inter|pro|sobre|ad|de|des)vir$/], ['ver', /^(re|pre|ante|entre)ver$/], ['fazer', /fazer$/], ['dizer', /dizer$/], ['por', /por$/], ['crer', /^(des)crer$/], ['ler', /^(re|tres)ler$/], ['ouvir', /ouvir$/], ['valer', /^(equi|pre)valer$/], ['rir', /^sorrir$/], ['trazer', /^(re)trazer$/], ['querer', /^(bem|mal)querer$/]];
+const COMP = [['ter', /^(con|man|ob|de|re|entre|abs|a|sus)ter$/], ['vir', /^(con|inter|pro|sobre|ad|de|des|a|contra|desa|descon|recon|ob|re)vir$/], ['ver', /^(re|pre|ante|entre|circun|tele)ver$/], ['querer', /^(des|mal|bem)querer$/], ['saber', /^(res|des)saber$/], ['caber', /^descaber$/], ['estar', /^sobre?estar$/], ['prover', /^desprover$/], ['arguir', /^redarguir$/], ['polir', /^(re|des)polir$/], ['fazer', /fazer$/], ['dizer', /dizer$/], ['por', /por$/], ['crer', /^(des)crer$/], ['ler', /^(re|tres)ler$/], ['ouvir', /ouvir$/], ['valer', /^(equi|pre|des)valer$/], ['rir', /^sorrir$/], ['trazer', /^(re)trazer$/], ['querer', /^(bem|mal)querer$/]];
 
 // with ser and estar many verbs use a second, short participle: foi aceito, está aceso
 const SHORT = { aceitar: 'aceito', acender: 'aceso', entregar: 'entregue', eleger: 'eleito', expulsar: 'expulso', imprimir: 'impresso', prender: 'preso', soltar: 'solto', salvar: 'salvo', suspender: 'suspenso', matar: 'morto', limpar: 'limpo', expressar: 'expresso', extinguir: 'extinto', reeleger: 'reeleito', morrer: 'morto' };
@@ -54,7 +54,8 @@ function simple(inf0) {
   const own = k => x?.[k] ? w(x[k]).map(f => p + f) : null, last = (s, a, b) => { const k = s.lastIndexOf(a); return k < 0 ? s : s.slice(0, k) + b + s.slice(k + 1); };
   // stems: first person, other stressed forms
   let one = st, str = st;
-  if (EI.has(inf)) { one = last(st, 'e', 'i'); why = 'e-i'; } else if (OU.has(inf)) { one = last(st, 'o', 'u'); why = 'o-u'; }
+  const ei = cl === 'i' && !x && /e[^aeiou]*([gq]u)?$/.test(st) && !II.has(inf) && !EDIR.has(inf) && !/mergir$/.test(inf), ou = /(dorm|cobr|gol|toss)ir$/.test(inf);
+  if (ei) { one = last(st, 'e', 'i'); why = 'e-i'; } else if (ou) { one = last(st, 'o', 'u'); why = 'o-u'; }
   else if (UO.has(inf)) { str = last(st, 'u', 'o'); why = 'u-o'; } else if (II.has(inf)) { one = str = last(st, 'e', 'i'); why = 'e-i'; }
   else if (EDIR.has(inf)) { one = st.replace(/d$/, 'ç'); why = 'own'; }
   else if (/ear$/.test(inf)) { one = str = st + 'i'; why = 'ear'; } else if (IAR.has(inf)) { one = str = st.slice(0, -1) + 'ei'; why = 'ear'; }
@@ -90,7 +91,7 @@ function simple(inf0) {
   if (DEFE.has(inf)) { T.pres[0] = '-'; T.subj = T.subj.map(() => '-'); why = 'defect'; }
   let tu = T.pres[2]; if (inf === 'ser') tu = 'sê'; if (/ir$/.test(inf) && inf === 'ir') tu = 'vai';
   T.imp = [tu, T.subj[2], T.subj[3], T.subj[4]];
-  T.irr = !!(x || EI.has(inf) || OU.has(inf) || UO.has(inf) || II.has(inf) || EDIR.has(inf) || IAR.has(inf) || pk || /(air|oer|struir)$/.test(inf)); T.why = why || (pk ? 'participle' : /(car|gar|çar|cer|ger|gir|guir|guer)$/.test(inf) ? 'spelling' : V ? 'uir' : /uzir$/.test(inf) ? 'uzir' : '');
+  T.irr = !!(x || ei || ou || UO.has(inf) || II.has(inf) || EDIR.has(inf) || IAR.has(inf) || pk || /(air|oer|struir)$/.test(inf)); T.why = why || (pk ? 'participle' : /(car|gar|çar|cer|ger|gir|guir|guer)$/.test(inf) ? 'spelling' : V ? 'uir' : /uzir$/.test(inf) ? 'uzir' : '');
   return T;
 }
 

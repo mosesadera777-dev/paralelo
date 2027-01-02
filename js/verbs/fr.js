@@ -13,7 +13,8 @@ const FAM = [
   [/maudire$/, 'dis dis dit dissons dissez dissent', 'dir', 'dit', 'di', '', 'dire'],
   [/(^|é|re|ré)lire$/, 'lis lis lit lisons lisez lisent', 'lir', 'lu', 'lu', '', 'lire'],
   [/écrire$|[^é]crire$/, 'cris cris crit crivons crivez crivent', 'crir', 'crit', 'crivi', '', 'crire'], [/^(sou)?rire$/, 'ris ris rit rions riez rient', 'rir', 'ri', 'ri', '', 'rire'],
-  [/(suf|con)fire$/, 'fis fis fit fisons fisez fisent', 'fir', 'fi', 'fi', '', 'fire'], [/^(nui|lui|relui)re$/, 'uis uis uit uisons uisez uisent', 'uir', 'ui', 'uisi', '', 'uire'],
+  [/confire$/, 'fis fis fit fisons fisez fisent', 'fir', 'fit', 'fi', '', 'fire'],
+  [/suffire$/, 'fis fis fit fisons fisez fisent', 'fir', 'fi', 'fi', '', 'fire'], [/^(nui|lui|relui)re$/, 'uis uis uit uisons uisez uisent', 'uir', 'ui', 'uisi', '', 'uire'],
   [/bruire$/, 'bruis bruis bruit bruissons bruissez bruissent', 'bruir', 'brui', 'brui', '', 'bruire'], [/uire$/, 'uis uis uit uisons uisez uisent', 'uir', 'uit', 'uisi', '', 'uire'],
   [/boire$/, 'bois bois boit buvons buvez boivent', 'boir', 'bu', 'bu', '', 'boire'], [/croire$/, 'crois crois croit croyons croyez croient', 'croir', 'cru', 'cru', '', 'croire'],
   [/^croître$/, 'croîs croîs croît croissons croissez croissent', 'croîtr', 'crû', 'crû'], [/croître$/, 'crois crois croît croissons croissez croissent', 'croîtr', 'cru', 'cru', '', 'croître'],
@@ -37,7 +38,10 @@ const FAM = [
   [/^savoir$/, 'sais sais sait savons savez savent', 'saur', 'su', 'su', 'sache saches sache sachions sachiez sachent'], [/prévaloir$/, 'vaux vaux vaut valons valez valent', 'vaudr', 'valu', 'valu', '', 'valoir'],
   [/valoir$/, 'vaux vaux vaut valons valez valent', 'vaudr', 'valu', 'valu', 'vaille vailles vaille valions valiez vaillent', 'valoir'],
   [/falloir$/, '- - faut - - -', 'faudr', 'fallu', 'fallu', '- - faille - - -'], [/pleuvoir$/, '- - pleut - - pleuvent', 'pleuvr', 'plu', 'plu', '- - pleuve - - pleuvent'],
-  [/(r?as)seoir$/, 'sieds sieds sied seyons seyez seyent', 'siér', 'sis', 'si', '', 'seoir'],
+  [/(r?as)seoir$/, 'sieds sieds sied seyons seyez seyent', 'siér', 'sis', 'si', '', 'seoir'], [/^r?assoir$/, 'sieds sieds sied seyons seyez seyent', 'siér', 'sis', 'si', '', 'soir'],
+  [/^surseoir$/, 'sois sois soit soyons soyez soient', 'seoir', 'sis', 'si', '', 'seoir'], [/^sursoir$/, 'sois sois soit soyons soyez soient', 'soir', 'sis', 'si', '', 'soir'],
+  [/^(mes)?seoir$/, '- - sied - - siéent', 'siér', '-', '', '- - siée - - siéent', 'seoir'], [/^(é|dé)?choir$/, 'chois chois choit choyons choyez choient', 'choir', 'chu', 'chu', '', 'choir'],
+  [/^gésir$/, 'gis gis gît gisons gisez gisent', '-', '-', '', '', 'gésir'],
   [/mourir$/, 'meurs meurs meurt mourons mourez meurent', 'mourr', 'mort', 'mouru', '', 'mourir'], [/courir$/, 'cours cours court courons courez courent', 'courr', 'couru', 'couru', '', 'courir'],
   [/(^|[^aeiou]|re|de|é|sou|dé|entre|main|contre|sub|inter|par|sur|pro|ob|appar|abs|circon|sou|ad)(v|t)enir$/, 'iens iens ient enons enez iennent', 'iendr', 'enu', 'in', '', 'enir'],
   [/quérir$/, 'quiers quiers quiert quérons quérez quièrent', 'querr', 'quis', 'qui', '', 'quérir'],
@@ -48,7 +52,7 @@ const FAM = [
   [/^(entre|s'entre)?haïr$/, 'hais hais hait haïssons haïssez haïssent', 'haïr', 'haï', 'haï', '', 'haïr'],
 ];
 const DORM = set('partir repartir départir sortir ressortir sentir ressentir consentir pressentir mentir démentir dormir endormir rendormir redormir servir resservir desservir repentir');
-const DOUBLE_NOT = set('acheter racheter geler congeler dégeler surgeler regeler décongeler modeler remodeler peler celer receler déceler harceler marteler ciseler démanteler écarteler crocheter haleter fureter corseter bégueter congeler embreler');
+const DOUBLE_NOT = set('acheter racheter geler congeler dégeler surgeler regeler décongeler modeler remodeler peler celer receler déceler harceler marteler ciseler démanteler écarteler crocheter haleter fureter corseter bégueter congeler embreler recongeler fileter valeter jarreter vergeter videler épinceler émoucheter préacheter encasteler aciseler dénickeler');
 const ETRE = set('apparaître réapparaître aller venir revenir devenir redevenir parvenir survenir intervenir provenir advenir arriver partir repartir entrer rentrer rester tomber retomber naître renaître mourir décéder sortir ressortir monter remonter descendre redescendre retourner accourir_ passer');
 const H_ASP = /^(hâ|hair|haï|hurl|heurt|hauss|hach|halet|hant|harcel|hasard|hât|henn|hériss|hiss|hoch|hu[em]|harass|harponn|hal[et]|handicap|hisser|hiérarch|hérisser|happ|harnach|huer|hocher|hoqueter|houspill|haïr)/;
 const vow = s => /^[aeiouyàâéèêëîïôùûœæ]/i.test(s) && !/^(yo|ou[iï])/.test(s) || /^h/i.test(s) && !H_ASP.test(s);
@@ -66,10 +70,10 @@ function simple(inf) {
     const st = inf.slice(0, -2); let strong = st, f = inf;
     if (/[ou]y$/.test(st) || /ay$/.test(st)) { strong = st.slice(0, -1) + 'i'; f = strong + 'er'; kind = 'yer'; }
     else if (/e(l|t)$/.test(st) && !DOUBLE_NOT.has(inf) && !/(ê|î|û)/.test(st.slice(-3))) { strong = st + st.slice(-1); f = strong + 'er'; kind = 'double'; }
-    else if (/e([bcdfgjklmnpqrstvz]|vr)$/.test(st)) { strong = st.replace(/e([^e]+)$/, 'è$1'); f = strong + 'er'; kind = 'grave'; }
+    else if (/e([bcdfgjklmnpqrstvz]|vr)$/.test(st) && !/ief$/.test(st)) { strong = st.replace(/e([^e]+)$/, 'è$1'); f = strong + 'er'; kind = 'grave'; }
     else if (/é([bcdfghjklmnpqrstvxz]+|qu|gu)$/.test(st)) { strong = st.replace(/é([^é]+)$/, 'è$1'); kind = 'acute'; }
-    const soft = (s, e) => /^[aâo]/.test(e) ? s.replace(/c$/, 'ç').replace(/g$/, 'ge') : s;
-    if (/[cg]er$/.test(inf)) kind ||= /cer$/.test(inf) ? 'cer' : 'ger';
+    const soft = (s, e) => /^[aâo]/.test(e) ? s.replace(/c$/, 'ç').replace(/([^g])g$/, '$1ge') : s;
+    if (/(c|[^g]g)er$/.test(inf)) kind ||= /cer$/.test(inf) ? 'cer' : 'ger';
     pres = w('e es e ons ez ent').map((e, i) => i === 3 || i === 4 ? soft(st, e) + e : strong + e);
     fut = f; part = st + 'é'; T.ps = PS.a[0].map(e => soft(st, e) + e); T.simp = PS.a[1].map(e => soft(st, e) + e);
     T.impf = IMP.map(e => soft(st, e) + e);
@@ -79,19 +83,20 @@ function simple(inf) {
       const st = inf.slice(0, -2), sh = st.slice(0, -1); pres = [sh + 's', sh + 's', sh + 't', st + 'ons', st + 'ez', st + 'ent']; fut = inf; part = st + 'i'; ps = st + 'i'; irr = true; kind = 'partir';
     } else if (fam) {
       const [, p, fu, pa, pst, sb, cut] = fam, pre = cut ? inf.slice(0, -cut.length) : /faire$/.test(inf) ? inf.slice(0, -5) : '';
-      pres = w(p).map(x => x === '-' ? '-' : pre + x); fut = pre + fu; part = pa === '#' ? pre.replace(/r$/, '') + 'ert' : pre + pa; ps = pst ? pre + pst : ''; subj = sb ? w(sb).map(x => x === '-' ? '-' : pre + x) : null; irr = true;
+      pres = w(p).map(x => x === '-' ? '-' : pre + x); fut = pre + fu; part = pa === '#' ? pre.replace(/r$/, '') + 'ert' : pa === '-' ? '-' : pre + pa; ps = pst ? pre + pst : ''; subj = sb ? w(sb).map(x => x === '-' ? '-' : pre + x) : null; irr = true;
       if (/devoir$/.test(inf)) part = pre + 'dû'; if (inf === 'mouvoir') part = 'mû'; if (/cueillir|(ass|tress)aillir/.test(inf)) kind = 'cueillir';
       if (cut === 'enir') kind = 'venir'; else if (cut === 'dre' ) { kind = 're'; irr = false; } else kind ||= 'own';
     } else if (/ir$|ïr$/.test(inf)) {
       const st = inf.slice(0, -1); pres = w('s s t ssons ssez ssent').map(e => st + e); fut = inf; part = st; ps = st; kind = 'finir';
     } else return null;
   }
-  const nous = pres[3] === '-' ? inf === 'falloir' ? 'fall' : inf === 'frire' ? 'fris' : 'pleuv' : pres[3].replace(/ons$/, '');
+  const nous = pres[3] === '-' ? inf === 'falloir' ? 'fall' : inf === 'frire' ? 'fris' : /seoir$/.test(inf) ? inf.slice(0, -4) + 'ey' : 'pleuv' : pres[3].replace(/ons$/, '');
   if (inf === 'être') T.impf = IMP.map(e => 'ét' + e);
   T.impf ||= IMP.map(e => nous + e);
   if (pres[3] === '-') T.impf = T.impf.map((f, i) => i === 2 || i === 5 && pres[5] !== '-' ? f : '-');
   T.pres = pres; T.fut = FUT.map(e => fut + e); T.cond = CON.map(e => fut + e);
-  if (pres[3] === '-') for (const t of ['fut', 'cond']) T[t] = T[t].map((f, i) => i === 2 || i === 5 && pres[5] !== '-' ? f : '-');
+  if (fut.endsWith('-')) for (const t of ['fut', 'cond']) T[t] = T[t].map(() => '-');
+  else if (pres[3] === '-' && inf !== 'frire') for (const t of ['fut', 'cond']) T[t] = T[t].map((f, i) => i === 2 || i === 5 && pres[5] !== '-' ? f : '-');
   if (ps) { const k = /in$/.test(ps) ? 'in' : ps.slice(-1) === 'û' ? 'u' : ps.slice(-1) === 'ï' ? 'i' : ps.slice(-1), b = ps.slice(0, -k.length); T.ps = PS[k][0].map(e => b + e); T.simp = PS[k][1].map(e => b + e);
     if (inf === 'croître') { T.ps = w('crûs crûs crût crûmes crûtes crûrent'); T.simp = w('crûsse crûsses crût crûssions crûssiez crûssent'); }
     if (/haïr$/.test(inf)) { T.ps = w('haïs haïs haït haïmes haïtes haïrent'); T.simp = w('haïsse haïsses haït haïssions haïssiez haïssent'); }
@@ -119,7 +124,7 @@ export function conj(text, v) {
   const inf = norm(text); if (!inf) return null; const has = BOTH.test(inf) && direct(v), key = inf + (has ? ' +' : ''); if (cache[key]) return cache[key];
   const refl = /^(se |s')/.test(inf), en = /^s'en /.test(inf), b = inf.replace(/^(se |s'en |s')/, ''), s = simple(b); if (!s) return null;      // s'en aller: je m'en vais
   const et = refl || ETRE.has(b) && !has, ax = simple(et ? 'être' : 'avoir'), P = refl ? en ? REFEN : REF : null, r = a => P ? a.map((f, i) => f === '-' ? f : el(P[i], f)) : a;
-  const c = t => ax[t].map((h, i) => s.pres[i] === '-' ? '-' : (P ? el(P[i], h) : h) + ' ' + (et ? agrT(s.part, i) : s.part)), go = simple('aller'), be = simple('être');
+  const c = t => ax[t].map((h, i) => s.pres[i] === '-' || s.part === '-' ? '-' : (P ? el(P[i], h) : h) + ' ' + (et ? agrT(s.part, i) : s.part)), go = simple('aller'), be = simple('être');
   const inP = i => P ? el(P[i], b) : b, T = {
     pres: r(s.pres), prog: be.pres.map((f, i) => `${f} en train ${el('de', inP(i))}`), pc: c('pres'), impf: r(s.impf), pprog: be.impf.map((f, i) => `${f} en train ${el('de', inP(i))}`), plup: c('impf'), ps: s.ps ? r(s.ps) : null,
     near: go.pres.map((f, i) => `${f} ${inP(i)}`), fut: r(s.fut), futp: c('fut'), cond: r(s.cond), condp: c('cond'), subj: r(s.subj), subp: c('subj'), simp: s.simp ? r(s.simp) : null,

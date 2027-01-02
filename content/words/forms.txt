@@ -7,7 +7,7 @@ to-answer:  | | | | beantworten, ?erwidern | ?答 | ?استجاب |
 to-pay:  | заплатить, ?доплатить, ?расплатиться, ?расплачиваться | | | zahlen | 付, ?买单, ?付清, ?赔 | |
 to-stay: remain | остаться | permanecer, ?quedar | ?demeurer | | 留下, 留 | ظل | permanecer, ?restar, ?permaneçam
 to-eat:  | поесть, съесть, ?доесть | | | ?gegessen, ?fressen | 吃饭, ?吃掉 | | ?devorar
-to-drink:  | выпить, попить | | | | | |
+to-drink:  | выпить, попить | ?tomar | ?prendre | | | ?تناول | ?tomar
 to-speak:  | заговорить | | | | 讲话, 讲 | ?كلم |
 to-talk:  | поговорить, поболтать, ?разговориться | hablar | | sich unterhalten | 谈, ?谈论 | تكلم | falar
 to-meet:  | встретиться, встречаться, встретить | encontrarse | retrouver | ?begegnen | 见面, 遇到, ?遇见 | التقى |

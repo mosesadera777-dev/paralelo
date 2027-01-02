@@ -1,16 +1,16 @@
 // Spanish verbs: the rules first, then the verbs that leave them.
 import { set, zip, cap, join, tidy } from './common.js';
 
-const IE = set('acertar alentar apretar arrendar asentar atravesar calentar cegar cerrar comenzar concertar confesar desalentar desconcertar desenterrar despertar desterrar desplegar empezar encerrar enmendar enterrar fregar gobernar helar incensar manifestar merendar negar nevar pensar plegar quebrar recalentar recomendar regar remendar renegar repensar replegar reventar segar sembrar sentar serrar subarrendar temblar tentar tropezar denegar desmembrar emparentar ensangrentar errar deshelar soterrar '
+const IE = set('abnegar adestrar aliquebrar perniquebrar beldar decentar dentar desdentar endentar derrenegar desarrendar desasentar desaterrar desencerrar desherbar herbar melar desmelar enmelar despedrar despernar desventar dezmar encubertar enhestar enlenzar herventar jimenzar reaventar recentar reherrar resegar resquebrar retentar sarmentar sementar sobresembrar sorregar trasfregar trasverter transcender contramanifestar acertar alentar apretar arrendar asentar atravesar calentar cegar cerrar comenzar concertar confesar desalentar desconcertar desenterrar despertar desterrar desplegar empezar encerrar enmendar enterrar fregar gobernar helar incensar manifestar merendar negar nevar pensar plegar quebrar recalentar recomendar regar remendar renegar repensar replegar reventar segar sembrar sentar serrar subarrendar temblar tentar tropezar denegar desmembrar emparentar ensangrentar errar deshelar soterrar '
   + 'ascender atender defender descender desatender encender entender extender perder tender trascender verter heder sobreentender malentender contender distender desentender condescender hender reverter '
   + 'acrecentar apacentar aserrar aventar cerner cimentar desacertar desapretar desasosegar desempedrar desgobernar desherrar desinvernar desosegar empedrar encomendar entrecerrar entesar escarmentar estregar hacendar herrar mentar recomenzar refregar remembrar requebrar restregar resembrar retemblar salpimentar sobrecalentar sobrentender sosegar subentender subtender superentender trasegar reapretar cernir concernir discernir hendir');
-const UE = set('acordar acostar almorzar apostar aprobar avergonzar colar colgar comprobar concordar consolar contar costar degollar demostrar desaprobar descolgar descontar desconsolar despoblar encontrar esforzar forzar mostrar poblar probar recordar reforzar renovar repoblar reprobar rodar rogar soldar soltar sonar soñar tostar trocar tronar volar volcar jugar desosar engrosar recontar revolcar resonar retostar desahorrar acornar recostar sobrevolar disonar asonar demorder '
+const UE = set('abuñolar clocar aclocar enclocar acollar afollar alongar amover apercollar arrevolver azolar atorcer destorcer estorcer descocer consonar discordar desacordar descordar encordar desencordar desamoblar desengrosar desmoler desolar desoldar asoldar destrocar desvolver dolar empajolar encovar desencovar enrodar entortar entrevolver ensolver improbar mancornar percollar premostrar recolar redescontar rehollar rencontrar resolgar retronar revolar sobresolar socolar solver tonar trascolar trasoñar acordar acostar almorzar apostar aprobar avergonzar colar colgar comprobar concordar consolar contar costar degollar demostrar desaprobar descolgar descontar desconsolar despoblar encontrar esforzar forzar mostrar poblar probar recordar reforzar renovar repoblar reprobar rodar rogar soldar soltar sonar soñar tostar trocar tronar volar volcar jugar desosar engrosar recontar revolcar resonar retostar desahorrar acornar recostar sobrevolar disonar asonar demorder '
   + 'cocer conmover doler llover moler morder mover oler promover remover resolver soler torcer volver devolver envolver revolver disolver absolver retorcer desenvolver demoler condoler desoler recocer escocer '
   + 'amolar atronar circunvolar degollar denostar descollar descornar desollar emporcar ensoñar follar holgar hollar moblar amoblar premorder reencontrar regoldar remoler remorder resollar solar subsolar trastrocar trasvolar demostrar');
-const IEI = set('advertir arrepentir consentir convertir desmentir digerir divertir herir hervir inferir interferir invertir mentir preferir referir requerir sentir sugerir transferir asentir conferir diferir disentir adherir presentir pervertir subvertir controvertir ingerir malherir proferir injerir zaherir resentir deferir revertir reconvertir inserir trasferir');
-const I = set('competir concebir conseguir corregir derretir desmedir despedir elegir embestir gemir impedir investir medir pedir perseguir proseguir regir rendir reñir repetir seguir servir vestir teñir ceñir constreñir expedir colegir henchir desvestir revestir reelegir subseguir estreñir travestir desteñir comedir reexpedir preconcebir heñir desceñir reteñir remedir preelegir acomedir rehenchir');
+const IEI = set('desadvertir desconsentir reherir rehervir advertir arrepentir consentir convertir desmentir digerir divertir herir hervir inferir interferir invertir mentir preferir referir requerir sentir sugerir transferir asentir conferir diferir disentir adherir presentir pervertir subvertir controvertir ingerir malherir proferir injerir zaherir resentir deferir revertir reconvertir inserir trasferir');
+const I = set('astreñir costreñir circunceñir receñir deservir envestir sobrevestir reseguir recolegir competir concebir conseguir corregir derretir desmedir despedir elegir embestir gemir impedir investir medir pedir perseguir proseguir regir rendir reñir repetir seguir servir vestir teñir ceñir constreñir expedir colegir henchir desvestir revestir reelegir subseguir estreñir travestir desteñir comedir reexpedir preconcebir heñir desceñir reteñir remedir preelegir acomedir rehenchir');
 // i and u that carry the stress: envío, actúo, prohíbo
-const ACC = set('aliar ampliar ansiar ataviar autografiar averiar biografiar chirriar confiar contrariar criar desafiar desconfiar descarriar desvariar desviar enfriar enviar escalofriar espiar esquiar expiar extasiar extraviar fiar fotografiar fotocopiar_ guiar gloriar_ hastiar inventariar liar malcriar mecanografiar piar porfiar reenviar resfriar rociar telegrafiar vaciar variar recriar cariar radiografiar arriar_ paliar_ ciar estriar expatriar_ historiar_ repatriar_ taquigrafiar vidriar_ '
+const ACC = set('triar ahilar ahuchar traillar atraillar desatraillar amohinar arriar desataviar desaviar desliar desraizar enhastiar enlejiar enriar entrecriar espurriar gloriar jipiar pipiar teleguiar vigiar zurriar cuchichiar parahusar raspahilar sainar desainar aliar ampliar ansiar ataviar autografiar averiar biografiar chirriar confiar contrariar criar desafiar desconfiar descarriar desvariar desviar enfriar enviar escalofriar espiar esquiar expiar extasiar extraviar fiar fotografiar fotocopiar_ guiar gloriar_ hastiar inventariar liar malcriar mecanografiar piar porfiar reenviar resfriar rociar telegrafiar vaciar variar recriar cariar radiografiar arriar_ paliar_ ciar estriar expatriar_ historiar_ repatriar_ taquigrafiar vidriar_ '
   + 'aislar aullar maullar prohibir cohibir rehusar ahumar aunar reunir rehilar desahumar sahumar ahijar prohijar enraizar europeizar arcaizar hebraizar judaizar aupar embaucar_ baular desahijar ahincar ahitar rehundir airar desairar aviar amnistiar cuantiar adiar vigiar_ descafeinar embaular desembaular sobrehilar ahusar expatriar repatriar litografiar');
 const NOACC = set('adecuar evacuar licuar colicuar anticuar');
 
@@ -35,7 +35,7 @@ const X = {
   poder: { ch: 'ue', pr: 'pud', fu: 'podr', ger: 'pudiendo' },
   salir: { go: 'salgo', fu: 'saldr', imp: 'sal' },
   valer: { go: 'valgo', fu: 'valdr' },
-  traer: { go: 'traigo', pr: 'traj' }, caer: { go: 'caigo' }, asir: { go: 'asgo' },
+  traer: { go: 'traigo', pr: 'traj' }, caer: { go: 'caigo' }, asir: { go: 'asgo' }, desasir: { go: 'desasgo' }, raer: { go: 'raigo' }, desabrir: { part: 'desabrido' },
   oír: { pres: w('oigo oyes oye oímos oís oyen'), pret: w('oí oíste oyó oímos oísteis oyeron'), subj: w('oiga oigas oiga oigamos oigáis oigan'), ger: 'oyendo', part: 'oído', fu: 'oir' },
   andar: { pr: 'anduv' }, oler: { pres: w('huelo hueles huele olemos oléis huelen'), subj: w('huela huelas huela olamos oláis huelan') },
   errar: { pres: w('yerro yerras yerra erramos erráis yerran'), subj: w('yerre yerres yerre erremos erréis yerren') },
@@ -48,6 +48,7 @@ const PART = { abrir: 'abierto', cubrir: 'cubierto', escribir: 'escrito', romper
 
 const PRON = ['me', 'te', 'se', 'nos', 'os', 'se'];
 const plain = s => s.normalize('NFD').replace(/\u0301/g, '').normalize('NFC');
+const ONE = /^[^aeiouáéíóúü]*(?:[gq]u)?(?:i[áéó]|u[áéí])(?:i?s)?$/;             // guio, crie, liais, hui: one syllable in writing, so no accent
 
 /** reír, sonreír, freír: all verbs in -eír follow the same line. */
 function eir(inf) {
@@ -58,7 +59,7 @@ function eir(inf) {
 function base(inf) {
   if (X[inf]) return ['', inf];
   for (const b of ['hacer', 'facer', 'poner', 'tener', 'venir', 'decir', 'traer', 'caer', 'salir', 'valer', 'querer', 'oír']) if (inf.endsWith(b)) return [inf.slice(0, -b.length), b];
-  if (/^(pre|entre|re|ante)ver$/.test(inf)) return [inf.slice(0, -3), 'ver'];
+  if (/^(pre|entre|re|ante|tras)ver$/.test(inf)) return [inf.slice(0, -3), 'ver'];
   if (inf === 'desandar') return ['des', 'andar'];
   return null;
 }
@@ -66,7 +67,7 @@ function base(inf) {
 function glue(stem, end, cl) {
   const soft = /^[eéií]/.test(end);
   if (cl === 'a' && soft) stem = stem.replace(/gu$/, 'gü').replace(/c$/, 'qu').replace(/([^gq]|^)g$/, '$1gu').replace(/z$/, 'c');
-  if (cl !== 'a' && !soft) stem = /[^aeiou]c$/.test(stem) || /^(re)?(mec|cuec|coc)$/.test(stem) ? stem.replace(/c$/, 'z') : stem.replace(/([aeiou])c$/, '$1zc').replace(/g$/, 'j').replace(/gu$/, 'g').replace(/qu$/, 'c');
+  if (cl !== 'a' && !soft) stem = /[^aeious]c$/.test(stem) || /^(re|es|des)?(mec|cuec|coc)$/.test(stem) ? stem.replace(/c$/, 'z') : stem.replace(/([aeiou])s?c$/, '$1zc').replace(/g$/, 'j').replace(/gu$/, 'g').replace(/qu$/, 'c');
   return stem + end;
 }
 const E = {
@@ -83,7 +84,7 @@ function simple(inf) {
   const from = x.from || (ch === 'ue' ? 'o' : 'e');
   const swap = (s, to) => { const k = s.lastIndexOf(from); return k < 0 ? s : s.slice(0, k) + (to === 'ue' && s[k - 1] === 'g' ? 'üe' : k === 0 && to === 'ie' ? 'ye' : k === 0 && to === 'ue' ? 'hue' : to) + s.slice(k + 1); };
   const strong = ch ? swap(stem, ch) : stem;                                  // stressed stem
-  const weak = cl === 'i' && (IEI.has(inf) || I.has(inf) || x.u || ['venir', 'decir'].includes(b?.[1])) ? swap(stem, x.u ? 'u' : 'i') : stem;       // sintió, durmió
+  const weak = cl === 'i' && (IEI.has(inf) || I.has(inf) || x.u || inf === 'erguir' || ['venir', 'decir'].includes(b?.[1])) ? swap(stem, x.u ? 'u' : 'i') : stem;       // sintió, durmió
   const acc = ACC.has(inf) || /grafiar$/.test(inf) || /[^gc]uar$/.test(inf) && !NOACC.has(inf);
   const mark = s => { const k = s.search(/[iu][^aeiou]*$/); return k < 0 ? s : s.slice(0, k) + (s[k] === 'i' ? 'í' : 'ú') + s.slice(k + 1); };
   const st = acc ? mark(strong) : strong, uir = /[^gq]uir$/.test(inf) || /^uir$/.test(inf), T = {};
@@ -101,7 +102,7 @@ function simple(inf) {
   if (inf === 'rehuir') T.subj = w('rehúya rehúyas rehúya rehuyamos rehuyáis rehúyan');
   // imperfect, past, future
   T.impf = x.impf ? own('impf', x.impf) : e.impf.map(en => stem + en);
-  if (x.pret) T.pret = own('pret', x.pret);
+  if (x.pret) { T.pret = own('pret', x.pret); if (p && b[1] === 'ver') { T.pret[0] = p + 'ví'; T.pret[2] = p + 'vió'; } }        // preví, previó
   else if (x.pr || /ducir$/.test(inf)) {
     const s = x.pr ? p + x.pr : inf.replace(/cir$/, 'j');
     T.pret = STRONG.map((en, i) => (i === 2 && /hic$|fic$/.test(s) ? s.replace(/c$/, 'z') : s) + (/j$/.test(s) && i === 5 ? 'eron' : en));
@@ -121,6 +122,7 @@ function simple(inf) {
   const s3 = T.pret[5].replace(/ron$/, ''), nos = s3.slice(0, -1) + (s3.endsWith('a') ? 'á' : 'é');
   T.subi = ['ra', 'ras', 'ra', 'ramos', 'rais', 'ran'].map((en, i) => (i === 3 ? nos : s3) + en);
   T.subse = ['se', 'ses', 'se', 'semos', 'seis', 'sen'].map((en, i) => (i === 3 ? nos : s3) + en);
+  for (const k of ['pres', 'pret', 'subj']) T[k] = T[k].map(f => ONE.test(f) ? plain(f) : f);
   // participle and gerund
   const pk = Object.keys(PART).find(k => inf.endsWith(k) && !(k === 'romper' && inf === 'corromper') && !(k === 'solver' && !/(re|di|ab)solver$/.test(inf)));
   T.part = x.part ? p + x.part : pk ? inf.slice(0, -pk.length) + PART[pk] : b?.[1] === 'ver' ? p + 'visto' : stem + (cl === 'a' ? 'ado' : /[aeo]$/.test(stem) ? 'ído' : 'ido');

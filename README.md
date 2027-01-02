@@ -12,7 +12,7 @@ Made by [mosesadera777-dev](https://github.com/mosesadera777-dev).
 - **Verbs:** 751 verbs with every tense and mood, each form with a sentence to hear. A rule-based engine conjugates any other verb that is typed in.
 - **Grammar:** 50 to 62 rules for each language, explained in the other seven, with examples and exercises from the course.
 - **Sounds and writing:** letters, stress, melody, and a pad to trace Cyrillic, Arabic and Chinese characters.
-- **Dictionary:** about 3,400 entries by theme, and words that belong together.
+- **Dictionary:** about 3,600 entries by theme, and words that belong together.
 - **20 conversations with choices**, 48 writing tasks with model answers, flashcards with spaced repetition, and a library of tales, traditional songs with their melodies, poems, proverbs and tongue twisters.
 
 ## Run it
