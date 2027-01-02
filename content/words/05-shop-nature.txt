@@ -30,6 +30,7 @@ a B1 valuable | ценный | valioso | précieux | wertvoll | 贵重 | ثمي�
 n B1 the delivery | доставка | la entrega, el envío | la livraison | die Lieferung | 送货 | التوصيل | a entrega
 n B1 the copy | копия | la copia | la copie | die Kopie | 副本, 复印件 | النسخة | a cópia
 n B1 the quarrel over the bill | спор из-за счёта | la pelea por la cuenta | la dispute pour l'addition | der Streit um die Rechnung | 抢着买单 | الخلاف على الفاتورة | a briga pela conta
+n B2 the barcode, label | этикетка, ярлык | la etiqueta | l'étiquette | das Etikett | 标签 | الملصق, البطاقة | a etiqueta, o rótulo
 
 == clothes A1 | Clothes | Одежда | La ropa | Les vêtements | Kleidung | 衣服 | الملابس | As roupas
 + shirt trousers dress jacket shoes hat glasses

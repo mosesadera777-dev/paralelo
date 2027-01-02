@@ -55,6 +55,8 @@ a C1 empirical | эмпирический | empírico | empirique | empirisch | 
 a C1 preliminary | предварительный | preliminar | préliminaire | vorläufig | 初步的 | تمهيدي | preliminar
 a C1 comprehensive | всесторонний | exhaustivo | exhaustif | umfassend | 全面的 | شامل | abrangente
 a C1 consistent | последовательный, непротиворечивый | coherente, constante | cohérent, constant | stimmig, beständig | 一致的 | متسق | coerente, constante
+n B2 the bacteria | бактерия, бактерии | la bacteria | la bactérie | die Bakterie, das Bakterium | 细菌 | البكتيريا | a bactéria
+n B2 the chemist (scientist) | химик | el químico | le chimiste | der Chemiker | 化学家 | الكيميائي | o químico
 
 == abstract C1 | The finer words | Тонкие слова | Palabras de matiz | Les mots nuancés | Die feineren Wörter | 精细的词 | كلمات دقيقة | Palavras de nuance
 + nuance irony ambiguous persuasive inevitable subtle concise elegant willpower temptation empathy instinct compromise nuance wisdom paradox dilemma virtue conscience

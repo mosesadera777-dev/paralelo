@@ -39,6 +39,9 @@ n B1 the workshop | мастерская | el taller | l'atelier | die Werkstatt
 n B1 the flea market | блошиный рынок | el mercadillo, el rastro | le marché aux puces | der Flohmarkt | 跳蚤市场 | سوق الأشياء المستعملة | o mercado de pulgas
 n A2 the edge | край | el borde | le bord | der Rand | 边, 边缘 | الحافة | a beira, a borda || al-ḥāffa
 n A2 the side | сторона | el lado | le côté | die Seite | 边, 一边 | الجانب, الجهة | o lado || al-jānib
+n B1 the hall | зал | la sala, el salón | la salle, la halle | der Saal, die Halle | 大厅 | القاعة, الصالة | o salão, a sala
+n B1 the cemetery | кладбище | el cementerio | le cimetière | der Friedhof | 公墓, 墓地 | المقبرة | o cemitério
+n A2 the post, mail | почта | el correo | le courrier, la poste | die Post | 邮件, 邮政 | البريد | o correio || al-barīd
 
 == transport A1 | Transport | Транспорт | El transporte | Les transports | Verkehr | 交通 | المواصلات | O transporte
 + bus car train ticket station bus airport driver to-go bridge
@@ -81,6 +84,7 @@ n B1 the railway | железная дорога | el ferrocarril | le chemin de
 n A2 the change of trains | пересадка | el transbordo | la correspondance, le changement | das Umsteigen | 换乘, 转车 | تبديل القطار | a baldeação, a conexão || tabdīl al-qiṭār
 n A2 the single ticket, one way | билет в один конец | la ida, el billete de ida | l'aller simple, l'aller | die einfache Fahrt, einfach | 单程, 单程票 | ذهاب فقط | a ida, só ida || dhahāb faqaṭ
 n B1 the direction | направление, сторона | la dirección | la direction | die Richtung | 方向 | الاتجاه | a direção
+n B1 the van | фургон | la furgoneta | la camionnette | der Lieferwagen, der Transporter | 面包车, 货车 | الشاحنة الصغيرة | a van, a caminhonete
 
 == travel A2 | Travel | Путешествия | Los viajes | Les voyages | Reisen | 旅行 | السفر | As viagens
 + passport suitcase map beach hotel reservation reception single-room double-room holiday abroad border invitation photo ticket country
@@ -144,6 +148,9 @@ n B1 the rock | скала | la roca | le rocher, la roche | der Fels, der Felse
 n B1 the stream | ручей | el arroyo | le ruisseau | der Bach | 小溪 | الجدول | o riacho
 n B1 the pond | пруд | el estanque | l'étang | der Teich | 池塘 | البركة | a lagoa
 n B1 the hole | яма, дыра, отверстие | el agujero, el hoyo | le trou | das Loch | 洞, 孔 | الحفرة, الثقب | o buraco, o furo
+n B1 the area | район, местность, участок | la zona, el área | la zone, les environs | die Gegend, das Gebiet | 地区, 一带 | المنطقة | a área, a zona
+n B2 the slope | склон | la ladera, la pendiente | la pente, le versant | der Hang, der Abhang | 山坡, 斜坡 | المنحدر, السفح | a encosta, a ladeira
+n B1 the iron (metal) | железо | el hierro | le fer | das Eisen | 铁 | الحديد | o ferro
 
 == countries A1 | Countries and languages | Страны и языки | Países e idiomas | Pays et langues | Länder und Sprachen | 国家与语言 | البلدان واللغات | Países e idiomas
 + country language city to-speak

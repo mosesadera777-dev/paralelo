@@ -110,6 +110,7 @@ const kindOf = c => !c ? 'none' : /^ein(e[nmrs]?)? /.test(c) ? 'ein' : PREP.test
 function mid(comp, neg, adv = '') {
   let g = ''; const c = comp.replace(/~(\w)/, (_, x) => { g = x; return ''; }), k = g === 'x' ? 'adv' : g || kindOf(c) === 'bare' ? 'bare' : kindOf(c);
   const kein = 'kein' + ({ m: 'en', f: 'e', p: 'e', n: '' }[g] ?? 'e');
+  const d = k === 'bare' && c.match(/^(de[mr] \S+) (\S.*)$/); if (d) return join(d[1], mid(d[2] + '~' + g, neg, adv));                         // dem Kind | keine Angst
   if (k === 'none') return join(adv, neg && 'nicht'); if (k === 'ein') return join(adv, neg ? 'k' + c : c); if (k === 'bare') return join(adv, neg && kein, c);
   if (k === 'adv') return join(adv, neg && 'nicht', c);
   const two = c.match(/^((?:den|die|das|dem|der|dies[a-z]+) (?:[a-zäöüß]+ )*[A-ZÄÖÜ][A-Za-zäöüß-]*) (?!(?:den|die|das|dem|der|des) )(.+)$/);      // das Buch | auf den Tisch: nicht comes in between

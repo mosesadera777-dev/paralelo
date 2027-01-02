@@ -195,6 +195,10 @@ n B1 the patience | терпение | la paciencia | la patience | die Geduld |
 n B1 the courage | смелость, мужество | el valor, la valentía | le courage | der Mut | 勇气 | الشجاعة | a coragem
 n B1 the honesty | честность | la honestidad | l'honnêteté | die Ehrlichkeit | 诚实（品质） | الصدق | a honestidade
 n B2 the kindness | доброта | la amabilidad | la gentillesse | die Freundlichkeit | 善意 | اللطف | a gentileza
+n B2 the coward | трус | el cobarde | le lâche, le froussard | der Feigling | 胆小鬼 | الجبان | o covarde
+a B2 greedy | жадный | avaricioso, codicioso | avide, cupide | gierig, habgierig | 贪心 | جشع, طماع | ganancioso
+a B2 cunning, sly | хитрый | astuto, listo | rusé, malin | schlau, listig | 狡猾 | ماكر, داهية | astuto, esperto
+a B1 lucky | везучий, удачливый | afortunado, con suerte | chanceux, veinard | vom Glück begünstigt | 幸运 | محظوظ | sortudo, com sorte
 
 == feelings A2 | Feelings | Чувства | Los sentimientos | Les sentiments | Gefühle | 感情 | المشاعر | Os sentimentos
 + happy sad angry afraid proud surprised jealous calm lonely disappointed hope empathy

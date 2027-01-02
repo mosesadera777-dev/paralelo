@@ -88,6 +88,9 @@ n B1 the participant | участник | el participante | le participant | der
 n B2 the supporter | сторонник | el partidario, el defensor | le partisan | der Befürworter, der Anhänger | 支持者 | المؤيد | o defensor, o partidário
 n B1 the eyewitness | очевидец | el testigo ocular, el testigo presencial | le témoin oculaire | der Augenzeuge | 目击者 | شاهد العيان | a testemunha ocular
 n B1 the resident | житель | el residente, el habitante | l'habitant, le résident | der Bewohner, der Einwohner | 居民 | المقيم, الساكن | o morador
+n B2 the tailor, dressmaker | портной, портниха | el sastre, la costurera | le tailleur, la couturière | der Schneider, die Näherin | 裁缝 | الخياط | o alfaiate, a costureira
+n B2 the weaver | ткач | el tejedor | le tisserand | der Weber | 织布工 | النساج | o tecelão
+n B2 the governor | губернатор | el gobernador | le gouverneur | der Gouverneur, der Statthalter | 总督, 州长 | الحاكم, الوالي | o governador
 
 == office B1 | At the office | В офисе | En la oficina | Au bureau | Im Büro | 办公室 | في المكتب | No escritório
 + office company computer meeting salary colleague boss experience deadline contract task career break appointment plan letter form signature message to-hire to-resign application job-interview promotion pay-rise employer employee working-hours cv
@@ -114,3 +117,4 @@ n B2 the strike | забастовка | la huelga | la grève | der Streik | �
 n B2 the dismissal | увольнение | el despido | le licenciement | die Kündigung | 解雇 | الفصل من العمل | a demissão
 n B2 the agenda | повестка дня | el orden del día | l'ordre du jour | die Tagesordnung | 议程 | جدول الأعمال | a pauta
 n B2 the feedback | обратная связь | la opinión, la valoración | le retour (d'information) | die Rückmeldung | 反馈 | التعقيب | o retorno
+n B1 the certificate | справка, свидетельство | el certificado | le certificat, l'attestation | die Bescheinigung, das Zeugnis | 证明, 证书 | الشهادة, الإفادة | o certificado, o atestado

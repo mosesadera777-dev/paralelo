@@ -121,6 +121,14 @@ a B1 great (very important) | великий | gran, grande | grand | groß, gro
 a B1 someone else's | чужой | ajeno | d'autrui | fremd | 别人的 | غريب | alheio
 d B1 the other way round | наоборот | al revés | à l'envers, l'inverse | umgekehrt | 反过来 | بالعكس | ao contrário
 a A2 glad | рад | contento | content | froh | 高兴 | مسرور | contente || masrūr
+a B1 daily | ежедневный, повседневный | diario, cotidiano | quotidien | täglich, alltäglich | 每天, 日常 | يومي | diário, cotidiano
+a B1 annual | ежегодный, годовой | anual | annuel | jährlich | 每年, 年度 | سنوي | anual
+a B1 usual, habitual | обычный, привычный | habitual, de costumbre | habituel | üblich, gewohnt | 平常, 惯常 | معتاد, اعتيادي | habitual, costumeiro
+a B2 suitable | подходящий | adecuado, apropiado | adapté, approprié, convenable | passend, geeignet | 合适, 适合 | مناسب, ملائم | adequado, apropriado
+a B2 precious | драгоценный, ценный | precioso, preciado | précieux | kostbar | 宝贵, 珍贵 | ثمين, نفيس | precioso, valioso
+a B1 scary | страшный, жуткий | que da miedo, terrorífico | effrayant | unheimlich, gruselig | 吓人, 可怕 | مخيف, مرعب | assustador
+n B1 the opposite | противоположность, обратное | lo contrario | le contraire | das Gegenteil | 相反, 反面 | العكس, النقيض | o contrário, o oposto
+n B2 the duration | продолжительность, длительность | la duración | la durée | die Dauer | 时长, 期限 | المدة | a duração
 
 == adverbs A2 | How, when, how much | Как, когда, насколько | Cómo, cuándo, cuánto | Comment, quand, combien | Wie, wann, wie sehr | 怎样、何时、多少 | كيف ومتى وكم | Como, quando, quanto
 + always often sometimes never early late today tomorrow yesterday now soon suddenly again-once-more together alone exactly probably maybe-perhaps of-course almost-nearly especially otherwise

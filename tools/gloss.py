@@ -107,7 +107,7 @@ def ar_parts(t):
     if e: per, _, kind = e.partition('_'); w = ENC.get(per, '').split(); x = Tok(t.b, t.b, w[-1] if w and kind != 'poss' else w[0] if w else '', '', 't' if kind == 'poss' else 'P', {}, '', 0); x.word = t.word; x.lem = x.text; w and out.append(x)
     return out
 # words that the analyser reads as something rarer: the lemma that is meant (without vowels), or N = a name
-AR_WORD = {'حوالي': 'حوالى', 'كراسي': 'كرسي', 'صحفي': 'صحفي', 'بطني': 'بطن', 'معك': 'مع', 'معكِ': 'مع', 'معكَ': 'مع', 'السبت': 'سبت', 'سدى': 'سدى', 'أمري': 'أمر', 'أيضًا': 'أيضا', 'جدًا': 'جدا', 'أبدًا': 'أبدا', 'غدًا': 'غدا', 'فعلًا': 'فعل', 'بلحية': 'لحية', 'خطية': 'خطي', 'فستانًا': 'فستان', 'تخيلي': 'تخيل', 'أذني': 'أذن', 'أمينة': 'N', 'كريم': 'N'}
+AR_WORD = {'حوالي': 'حوالى', 'كراسي': 'كرسي', 'صحفي': 'صحفي', 'بطني': 'بطن', 'معك': 'مع', 'معكِ': 'مع', 'معكَ': 'مع', 'السبت': 'سبت', 'سدى': 'سدى', 'أمري': 'أمر', 'أيضًا': 'أيضا', 'جدًا': 'جدا', 'أبدًا': 'أبدا', 'غدًا': 'غدا', 'فعلًا': 'فعل', 'بلحية': 'لحية', 'خطية': 'خطي', 'فستانًا': 'فستان', 'تخيلي': 'تخيل', 'أذني': 'أذن', 'أمينة': 'N', 'كريم': 'N', 'جدي': 'جد', 'فيرا': 'N', 'نوفاك': 'N'}
 AR_OUR = {'أرضنا', 'كلانا', 'بيتنا', 'أهلنا', 'عمرنا', 'وقتنا', 'حقنا', 'صوتنا', 'ملكنا', 'شعرنا'}                             # ... our land, not: we ...
 def better(word, an, before=''):
     """the readings of an Arabic word, the likeliest first"""
@@ -260,7 +260,7 @@ def run(G):
                             at = j; got.append(t[j])
                         else: out.append((got, e, k))
                     elif l == 'ar' and not x.alt and x.pos in 'tPcrxv' and (e < 0 or (rows[e][3] == 'P') != (x.pos == 'P')): pass
-                    elif e >= 0 or x.pos in 'v?' or l in ('zh', 'ar') and (l == 'zh' or k[0] == 'لدي' or any(a[2] == 'verb' and ab(a[1]) == k[0] for a in x.alt)): out.append(([x], e, k))
+                    elif e >= 0 or x.pos in 'v?' or l in ('zh', 'ar') and (l == 'zh' or k[0] == 'لدي' and re.match('[وف]?لد', ab(x.text)) or any(a[2] == 'verb' and ab(a[1]) == k[0] for a in x.alt)): out.append(([x], e, k))
         return out
     PERSON = {'en': {'i', 'you', 'he', 'she', 'it', 'we', 'they'}, 'ru': {'я', 'ты', 'он', 'она', 'мы', 'вы', 'они'}, 'es': {'yo', 'tú', 'él', 'ella'}, 'fr': {'je', "j'", 'tu', 'il', 'elle', 'on', 'nous', 'vous', 'ils', 'elles'}, 'de': {'ich', 'du', 'er', 'es', 'wir', 'ihr'}, 'pt': {'eu', 'você', 'ele', 'ela'}}
     def byform(l, w):

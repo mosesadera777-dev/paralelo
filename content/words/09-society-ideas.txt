@@ -118,6 +118,11 @@ n B2 the calculation | расчёт | el cálculo | le calcul | die Kalkulation,
 n B2 the guarantee | гарантия | la garantía | la garantie | die Garantie | 保证, 保修 | الضمان | a garantia
 a B1 free (no cost) | бесплатный | gratuito, gratis | gratuit | kostenlos, gratis | 免费 | مجاني | gratuito, grátis
 a B2 wealthy, prosperous | состоятельный, зажиточный | acomodado, próspero | aisé, prospère | wohlhabend | 富裕 | ميسور, مزدهر | abastado, próspero
+n B1 the material | материал, материалы | el material | le matériau, le matériel | das Material | 材料 | المادة | o material
+n B1 the product | продукт, изделие, товар | el producto | le produit | das Produkt, das Erzeugnis | 产品 | المنتج | o produto
+n B2 the manufacturer | производитель, изготовитель | el fabricante | le fabricant | der Hersteller | 厂家, 制造商 | المصنّع, الشركة المصنعة | o fabricante
+n B2 the inheritance | наследство, наследие | la herencia | l'héritage | das Erbe, die Erbschaft | 遗产 | الميراث, الإرث | a herança
+n B1 the repair | ремонт, починка | la reparación, el arreglo | la réparation | die Reparatur | 修理, 维修 | الإصلاح, التصليح | o conserto, a reforma
 
 == ideas B1 | Thoughts and reasons | Мысли и причины | Ideas y razones | Idées et raisons | Gedanken und Gründe | 想法和理由 | الأفكار والأسباب | Ideias e razões
 + decision advantage disadvantage solution mistake doubt reason truth argument conclusion theory wish hope memory progress goal misunderstanding prejudice experience

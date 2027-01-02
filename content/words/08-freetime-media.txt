@@ -15,6 +15,9 @@ n B1 the collection | коллекция | la colección | la collection | die S
 n B1 the magic trick | фокус | el truco de magia | le tour de magie | der Zaubertrick | 魔术 | الخدعة السحرية | o truque de mágica
 n B1 the magician | фокусник | el mago | le magicien | der Zauberer | 魔术师 | الساحر | o mágico
 n B1 the entertainment | развлечение | el entretenimiento | le divertissement | die Unterhaltung | 娱乐 | الترفيه | o entretenimento
+n B2 the trick, ruse | трюк, хитрость, уловка | el truco, la treta | l'astuce, la ruse, le truc | der Trick, die List | 诀窍, 计谋, 花招 | الحيلة, الخدعة | o truque, a artimanha
+n B2 the arrow | стрела, стрелка | la flecha | la flèche | der Pfeil | 箭, 箭头 | السهم | a flecha, a seta
+n B2 the wreath | венок | la corona (de flores), la guirnalda | la couronne (de fleurs) | der Kranz | 花环 | الإكليل | a coroa (de flores), a grinalda
 
 == music A2 | Music and art | Музыка и искусство | Música y arte | Musique et art | Musik und Kunst | 音乐与艺术 | الموسيقى والفن | Música e arte
 + concert painting exhibition artist novel author stage audience review masterpiece museum to-dance to-listen
@@ -68,6 +71,9 @@ n B2 the version | версия | la versión | la version | die Fassung, die Ve
 a B1 written | письменный | escrito | écrit | schriftlich | 书面的 | مكتوب | escrito
 n B2 the critic | критик | el crítico | le critique | der Kritiker | 评论家 | الناقد | o crítico
 n C2 the sermon | проповедь | el sermón | le sermon | die Predigt | 布道 | الخطبة, الموعظة | o sermão
+n B1 the reading | чтение | la lectura | la lecture | das Lesen, die Lektüre | 阅读 | القراءة, المطالعة | a leitura
+n B2 the symbol | символ | el símbolo | le symbole | das Symbol, das Sinnbild | 象征 | الرمز | o símbolo
+n B2 the writing | письменность, письмо | la escritura | l'écriture | die Schrift, das Schreiben | 写作, 文字 | الكتابة | a escrita
 
 == technology A2 | Technology | Техника | La tecnología | La technologie | Technik | 科技 | التكنولوجيا | A tecnologia
 + phone computer app device battery file keyboard website programme button password screen network data search-engine artificial-intelligence electricity message to-charge to-install to-switch-on to-switch-off to-download to-share to-delete privacy

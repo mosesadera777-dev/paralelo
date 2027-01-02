@@ -75,7 +75,7 @@ a | buy :: a new car | покупать/купить :: новую машину 
 
 Left of `::` stands the verb, right of it what follows in the example. From this the app builds sentences in every tense, with yes, no and question. The engine in `js/verbs/` knows the rules and the exceptions, so a line needs no tables. After a change run `python3 tools/verbs.py`.
 
-The first letters say what kind of verb it is: `a` action, `s` state, `m` modal, `v` motion, `w` weather, `x` happens in one moment, `P` can be passive, `e` a state that still takes the "-ing" form.
+The first letters say what kind of verb it is: `a` action, `s` state, `m` modal, `v` motion, `w` weather, `x` happens in one moment, `e` a state that still takes the "-ing" form. If the verb can be passive, a `P` follows after a blank: `a P | open :: the door | …`.
 
 Signs inside a cell:
 

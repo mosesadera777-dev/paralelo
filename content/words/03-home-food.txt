@@ -44,6 +44,10 @@ n B1 the brick | кирпич | el ladrillo | la brique | der Ziegel, der Backst
 n B1 the attic | чердак | el ático, el desván | le grenier | der Dachboden | 阁楼, 顶楼 | العلية | o sótão
 n B1 the cradle | колыбель | la cuna | le berceau | die Wiege | 摇篮 | المهد | o berço
 n B1 the handle | ручка | el asa, el mango | la poignée | der Griff, die Klinke | 把手 | المقبض | a alça, a maçaneta
+n B1 the basket | корзина, корзинка | la cesta | le panier, la corbeille | der Korb | 篮子 | السلة | a cesta
+n B2 the barrel | бочка | el barril, el tonel | le tonneau, le baril | das Fass | 桶, 木桶 | البرميل | o barril
+n B2 the ribbon | лента, ленточка | la cinta | le ruban | das Band | 丝带, 带子 | الشريط | a fita
+n B2 the stain, spot | пятно | la mancha | la tache | der Fleck | 斑点, 污渍 | البقعة | a mancha
 
 == housework A2 | Housework | Домашние дела | Las tareas de la casa | Le ménage | Hausarbeit | 家务 | الأعمال المنزلية | As tarefas de casa
 + to-cook to-wash
@@ -108,6 +112,7 @@ n B1 the beetroot | свёкла | la remolacha | la betterave | die Rote Bete |
 n B1 the olive | оливка | la aceituna | l'olive | die Olive | 橄榄 | الزيتون | a azeitona
 n B1 the fig | инжир | el higo | la figue | die Feige | 无花果 | التين | o figo
 n B1 the plum | слива | la ciruela | la prune | die Pflaume | 李子 | البرقوق | a ameixa
+n B1 the berry | ягода | la baya | la baie | die Beere | 浆果 | التوت, ثمرة التوت | a baga, a frutinha
 
 == food A1 | Food | Еда | La comida | La nourriture | Essen | 食物 | الطعام | A comida
 + bread egg rice meat fish cheese butter salt sugar flour breakfast lunch dinner hungry to-eat fresh piece kilo
@@ -162,6 +167,7 @@ n A2 the bread roll | булочка | el panecillo | le petit pain | das Brötc
 n B2 the broth | бульон | el caldo | le bouillon | die Brühe | 肉汤, 高汤 | المرق, المرقة | o caldo
 n B1 the crumb | крошка | la miga | la miette | der Krümel | 面包屑 | الفتات | a migalha
 n B1 the mixture, dough | тесто, смесь | la masa, la mezcla | la pâte, le mélange | der Teig, die Mischung | 面糊, 混合物 | الخليط, العجينة | a massa, a mistura
+n A2 the canteen | столовая | el comedor, la cantina | la cantine | die Kantine, die Mensa | 食堂 | المقصف | o refeitório, a cantina || al-maqṣaf
 
 == drinks A1 | Drinks | Напитки | Las bebidas | Les boissons | Getränke | 饮料 | المشروبات | As bebidas
 + water coffee tea milk to-drink bottle glass cup hot cold

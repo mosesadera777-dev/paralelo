@@ -212,3 +212,7 @@ a | tremble :: with cold | дрожать/задрожать :: от холод�
 a | drag :: the suitcase | тащить/потащить :: чемодан | arrastrar :: la maleta | traîner :: la valise | schleppen :: den Koffer | 拖 :: 行李箱 | جرّ au jarr :: الحقيبة=al-ḥaqība | arrastar :: a mala
 a | row :: to the island | грести/погрести :: к острову | remar :: hacia la isla | ramer :: jusqu'à l'île | rudern :: zur Insel | 划|船 :: <往岛上 | جدّف :: إلى الجزيرة=ilā l-jazīra | remar :: até a ilha
 a P | saw :: the plank | пилить/распилить :: доску | serrar :: la tabla | scier :: la planche | sägen :: das Brett | 锯 :: 木板 | نشر au nashr (بالمنشار) :: اللوح=al-lawḥ | serrar :: a tábua
+a | frighten :: the child | пугать/испугать :: ребёнка | asustar :: al niño | effrayer :: l'enfant | machen (Angst) :: dem Kind Angst~f | 吓 :: 孩子 | أخاف :: الطفل=aṭ-ṭifl | assustar :: a criança
+a | surprise :: my friends | удивлять/удивить :: друзей | sorprender :: a mis amigos | surprendre :: mes amis | überraschen :: meine Freunde | 给 (惊喜) :: 朋友们一个惊喜 | فاجأ :: أصدقائي=aṣdiqāʾī | surpreender :: os meus amigos
+a P | guard :: the house | охранять :: дом | vigilar :: la casa | garder :: la maison | bewachen :: das Haus | 看守 :: 房子 | حرس au ḥirāsa :: البيت=al-bayt | vigiar :: a casa
+a P | control :: the quality | контролировать/проконтролировать :: качество | controlar :: la calidad | contrôler :: la qualité | kontrollieren :: die Qualität | 控制 :: 质量 | راقب :: الجودة=al-jawda | controlar :: a qualidade
