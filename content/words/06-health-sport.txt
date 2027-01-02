@@ -38,6 +38,9 @@ n B2 the recovery | выздоровление | la recuperación | la guérison
 n B2 the pandemic | пандемия | la pandemia | la pandémie | die Pandemie | 大流行病 | الجائحة | a pandemia
 n B2 the addiction | зависимость | la adicción | la dépendance | die Sucht | 上瘾 | الإدمان | o vício
 n B2 the immune system | иммунная система | el sistema inmunitario | le système immunitaire | das Immunsystem | 免疫系统 | الجهاز المناعي | o sistema imunológico
+n B2 the penicillin | пенициллин | la penicilina | la pénicilline | das Penicillin | 青霉素 | البنسلين | a penicilina
+a B2 allergic | у меня аллергия, аллергический | alérgico | allergique | allergisch | 过敏 | مصاب بالحساسية | alérgico
+n B1 the care (looking after) | уход, забота | la atención, los cuidados | les soins | die Pflege | 照顾, 护理 | الرعاية | o cuidado, os cuidados
 
 == sport A2 | Sport | Спорт | El deporte | Le sport | Sport | 运动 | الرياضة | O esporte
 + training team match goal to-run to-swim to-win to-lose strong swimming-pool

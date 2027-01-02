@@ -24,6 +24,15 @@ CONTR = {  # one written word, two words of grammar
     'pt': {**{p + a: f'{q} {b}' for p, q in (('n', 'em'), ('d', 'de'), ('pel', 'por')) for a, b in (('o', 'o'), ('a', 'o'), ('os', 'o'), ('as', 'o'))}, 'ao': 'a o', 'à': 'a o', 'aos': 'a o', 'às': 'a o',
            **{p + a: f'{q} {b}' for p, q in (('n', 'em'), ('d', 'de')) for a, b in (('um', 'um'), ('uma', 'um'), ('este', 'este'), ('esta', 'este'), ('estes', 'este'), ('estas', 'este'), ('esse', 'esse'), ('essa', 'esse'), ('isso', 'isso'), ('isto', 'isto'), ('aquele', 'aquele'), ('aquela', 'aquele'), ('ele', 'ele'), ('ela', 'ela'), ('eles', 'eles'), ('elas', 'elas'))}, 'daqui': 'de aqui', 'comigo': 'com eu', 'dali': 'de ali'}}
 PRON = set('yo tú ele ela eles elas isso isto eu es'.split())
+def bare_verb(l, w):
+    """verlo -> ver ; ayudándote -> ayudando ; vê-lo -> ver ; disse-lhe -> disse : the verb without the small words that hang on it"""
+    if l == 'es':
+        m = re.fullmatch(r'(.{2,}?)(?:me|te|se|nos|os|lo|la|los|las|le|les){1,2}', w); v = m and m[1]
+        return v and v.translate(str.maketrans('áéíóú', 'aeiou'))
+    m = re.fullmatch(r'(.+?)-(?:(l|n)?(?:o|a|os|as)|me|te|se|nos|lhe|lhes|vos)', w) if l == 'pt' else None
+    if not m: return None
+    v = m[1]
+    return v.translate(str.maketrans('áêôâ', 'aeoa')) + 'r' if m[2] == 'l' else v
 # lemmas the analysers write differently from the dictionary
 SAME = {'en': {"'s": 'be', "'m": 'be', "'re": 'be', "'ve": 'have', "'ll": 'will', "n't": 'not', "'d": 'would', 'ca': 'can', 'wo': 'will', 'an': 'a'},
         'ru': {}, 'es': {'uno': 'un', 'él': 'él'}, 'fr': {"l'": 'le', "d'": 'de', "j'": 'je', "m'": 'me', "t'": 'te', "s'": 'se', "n'": 'ne', "c'": 'ce', "qu'": 'que', "aujourd'hui": "aujourd'hui"}, 'de': {'eine': 'ein', 'einen': 'ein'}, 'pt': {}, 'zh': {}, 'ar': {}}
@@ -117,17 +126,19 @@ def better(word, an, before=''):
     an = [an[k] for k in sorted(range(len(an)), key=cost)]
     if 'enc0=1s_poss' in an[0][3] and word[-2:] != 'اي': an[0] = [*an[0][:3], an[0][3].replace('num=d', 'num=s'), an[0][4]]
     return [[an[0][0], an[0][1], 'noun_prop', an[0][3], ''], *an[1:]] if want == 'N' else an
+AR_LEMMA = {'راوَنْد': 'رَأَى', 'وَرَى': 'رَأَى', 'أَرْأَى': 'رَأَى'}                                       # أرى, يرى: the analyser's lexicon has "to see" under the wrong name
 def arabic(s, row):
     out = []; ws = s.split(' '); pos = 0; w = 0; flat = s; last = ''
     for word, an in row:
+        an = [[a[0], AR_LEMMA.get(a[1], a[1]), *a[2:]] for a in an] if an else an
         an = better(word, an, last) if an else an; last = word
         a = flat.find(word, pos); a = pos if a < 0 else a; pos = a + len(word); w = s[:a].count(' ')
         if not re.search(r'[\u0621-\u064a]', word): out.append(Tok(a, pos, word, word, '.' if not re.search(r'\d', word) else 'm', {}, '', 0)); out[-1].word = w; continue
         t = Tok(a, pos, word, ab(an[0][1]) if an else ab(word), APOS.get(an[0][2], '?') if an else '?', feats(an[0][3].replace(' ', '|')) if an else {}, '', 0); t.word = w; t.alt = an; out.append(t)
     return out
 DIGITS = set('一二三四五六七八九十百千万亿零两')
-def zh_cut(t, known):
-    """不会 -> 不 + 会 ; 六点 -> 六 + 点, when the whole is not in the dictionary"""
+def zh_cut(t, known, keep=()):
+    """不会 -> 不 + 会 ; 六点 -> 六 + 点, when the whole is not in the dictionary ; keep: words that belong together (得到), they only lose a part like 们 or 里"""
     s = t.text; n = len(s)
     if n < 2 or (s,) in known: return [t]
     best = [None] * (n + 1); best[0] = (0, [])
@@ -137,7 +148,7 @@ def zh_cut(t, known):
             w = s[i:j]; ok = (w,) in known or all(c in DIGITS for c in w)
             if (ok or j == i + 1) and (best[j] is None or best[i][0] + (1 if ok else 5) < best[j][0]): best[j] = (best[i][0] + (1 if ok else 5), best[i][1] + [w])
     cut = best[n]
-    if cut[0] >= 5 or len(cut[1]) < 2: return [t]
+    if cut[0] >= 5 or len(cut[1]) < 2 or s in keep and max(map(len, cut[1])) < 2: return [t]
     out = []; a = t.a
     for w in cut[1]: x = Tok(a, a + len(w), w, w, 'm' if all(c in DIGITS for c in w) else t.pos, t.f, t.dep, t.head, t.i); x.word = t.word; a += len(w); out.append(x)
     return out
@@ -221,7 +232,7 @@ def run(G):
                 w = x.lstrip('?'); k = tuple(ab(w).split()) if l == 'ar' else (w,) if l == 'zh' else tuple(w.split()); (k, e) in index[l][k[0]] or index[l][k[0]].append((k, e)); x[0] == '?' and weak[l].add((k, e))
     POLITE = G['words'].get('you-polite')
     lv = lambda e: 'A1 A2 B1 B2 C1 C2'.split().index(vlv[-1 - e] if e < 0 else rows[e][1])
-    known = {k for v in index['zh'].values() for k, _ in v if len(k) == 1} | {(w,) for w in G['zh_keep']}
+    known = {k for v in index['zh'].values() for k, _ in v if len(k) == 1}
     def parts(l, toks):
         if l == 'ar': return [p for t in toks for p in (ar_parts(t) if t.alt else [t])]
         if l == 'de':
@@ -229,7 +240,7 @@ def run(G):
             for t in toks:
                 h = by.get(t.head)
                 if t.dep == 'svp' and h is not None and h.pos == 'v' and (low(t.text) + h.lem,) in {k for k, _ in index['de'].get(low(t.text) + h.lem, ())}: h.lem = low(t.text) + h.lem; t.lem = h.lem; t.pos = 'v'; t.f = {'svp': '1'}
-        return [p for t in toks for p in zh_cut(t, known)] if l == 'zh' else toks
+        return [p for t in toks for p in zh_cut(t, known, G['zh_keep'])] if l == 'zh' else toks
     miss = {l: Counter() for l in CORE}; total = Counter(); hit = Counter()
     def match(l, toks):
         """[(first token, length, entry)] for everything in the sentence that has an entry"""
@@ -249,13 +260,28 @@ def run(G):
                             at = j; got.append(t[j])
                         else: out.append((got, e, k))
                     elif l == 'ar' and not x.alt and x.pos in 'tPcrxv' and (e < 0 or (rows[e][3] == 'P') != (x.pos == 'P')): pass
-                    elif e >= 0 or x.pos in 'v?' or l in ('zh', 'ar') and (l == 'zh' or any(a[2] == 'verb' and ab(a[1]) == k[0] for a in x.alt)): out.append(([x], e, k))
+                    elif e >= 0 or x.pos in 'v?' or l in ('zh', 'ar') and (l == 'zh' or k[0] == 'لدي' or any(a[2] == 'verb' and ab(a[1]) == k[0] for a in x.alt)): out.append(([x], e, k))
         return out
     PERSON = {'en': {'i', 'you', 'he', 'she', 'it', 'we', 'they'}, 'ru': {'я', 'ты', 'он', 'она', 'мы', 'вы', 'они'}, 'es': {'yo', 'tú', 'él', 'ella'}, 'fr': {'je', "j'", 'tu', 'il', 'elle', 'on', 'nous', 'vous', 'ils', 'elles'}, 'de': {'ich', 'du', 'er', 'es', 'wir', 'ihr'}, 'pt': {'eu', 'você', 'ele', 'ela'}}
     def byform(l, w):
         """the analyser knew no base form (posso, hast): the verb engine's own table does ; the easiest verb wins, whole phrases (zur Welt kommen) don't count"""
         c = {int(x.split(' ')[0]) for x in syntax.table(l).get(w, ()) if x[0] != '='}
         return min((i for i in c if not verbs[l][i].get('l')), default=None, key=lambda i: ('A1 A2 B1 B2 C1 C2'.split().index(vlv[i]), i))
+    FORMS = {l: defaultdict(set) for l in ('en', 'ru', 'es', 'fr', 'de', 'pt', 'ar')}                          # written form -> verbs ; Arabic: nouns of action, participles
+    for l in FORMS:
+        for k, v in syntax.table(l).items():
+            for x in v:
+                i, _, what = x.partition(' ')
+                if i[0] != '=' and ' ' not in k and not verbs[l][int(i)].get('l') and (l != 'ar' or re.fullmatch('part [234]', what)): FORMS[l][ab(k) if l == 'ar' else k].add((int(i), what.split(' ')[0]))
+    def spare(l, t, prev, votes):
+        """a word without an entry is often a form of a verb (Schau! written like a noun, verlo, المشي): then another language has this verb, too"""
+        w = ab(t.text) if l == 'ar' else low(t.text)
+        ks = {w, t.lem, re.sub('^(و|ف)?(ب|ل|ك)?(ال)?', '', w)} if l == 'ar' else {w, bare_verb(l, w)} if l in ('es', 'pt') else {w}
+        c = {x for k in ks if k for x in FORMS[l].get(k, ()) if votes[-1 - x[0]]}
+        if not c: return None
+        v, what = max(sorted(c), key=lambda x: (votes[-1 - x[0]], -'A1 A2 B1 B2 C1 C2'.split().index(vlv[x[0]])))
+        if l != 'ar' and what not in ('part', 'inf', 'pinf') and (prev is None or prev.pos not in 'tranm'): t.pos = 'v'; t.lem = low(re.sub(r"^(se |s'|sich[³]? )", '', verbs[l][v]['v'].split('/')[0]))
+        return v
     def work(c, lo, hi):
         """sentences lo ... hi of a chunk ; runs in several processes side by side"""
         k_, tok_ = {l: [] for l in CORE}, {l: [] for l in CORE}; miss.update({l: Counter() for l in CORE}); total.clear(); hit.clear()
@@ -279,6 +305,7 @@ def run(G):
                     total[l] += 1
                     if l == 'de' and t.a and t.text in ('Sie', 'Ihnen') and S[l][t.a - 2] not in '.!?„' and POLITE is not None: b = (0, POLITE, [t])
                     if not b and l in ('en', 'ru', 'es', 'fr', 'de', 'pt') and (t.pos in 'v?' or t.pos in 'nat' and prev is not None and low(prev.text) in PERSON[l]) and (v := byform(l, low(t.text))) is not None: b = (0, -1 - v, [t]); t.lem = low(re.sub(r"^(se |s'|sich[³]? )", '', verbs[l][v]['v'].split('/')[0])); t.pos = 'v'
+                    if not b and l != 'zh' and (v := spare(l, t, prev, votes)) is not None: b = (0, -1 - v, [t])
                     prev = t
                     if b: t.ref = b[1]; hit[l] += 1
                     else: miss[l][(t.lem, t.pos)] += 1

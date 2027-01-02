@@ -77,6 +77,17 @@ n B1 the expert | эксперт | el experto | l'expert | der Experte | 专家 
 n B2 the entrepreneur | предприниматель | el empresario | l'entrepreneur | der Unternehmer | 企业家 | رائد الأعمال | o empreendedor
 n B2 the accountant | бухгалтер | el contable | le comptable | der Buchhalter | 会计 | المحاسب | o contador
 n B2 the civil servant | чиновник | el funcionario | le fonctionnaire | der Beamte | 公务员 | الموظف الحكومي | o funcionário público
+n B1 the miner | шахтёр | el minero | le mineur | der Bergmann | 矿工 | عامل المنجم | o mineiro
+n B1 the gardener | садовник | el jardinero | le jardinier | der Gärtner | 园丁 | البستاني | o jardineiro
+n B1 the barman | бармен | el camarero, el barman | le barman | der Barkeeper | 酒保 | النادل, عامل البار | o barman
+n B2 the auditor | аудитор | el auditor | l'auditeur, le commissaire aux comptes | der Wirtschaftsprüfer, der Prüfer | 审计员 | مدقق الحسابات | o auditor
+n B2 the trainee, assistant | помощник, ассистент | el ayudante, el asistente | l'assistant, l'adjoint | der Assistent, der Helfer | 助手 | المساعد | o ajudante, o assistente
+n B1 the founder | основатель | el fundador | le fondateur | der Gründer | 创办人, 创始人 | المؤسس | o fundador
+n B1 the researcher | исследователь | el investigador | le chercheur | der Forscher | 研究人员 | الباحث | o pesquisador
+n B1 the participant | участник | el participante | le participant | der Teilnehmer | 参与者, 参加者 | المشارك | o participante
+n B2 the supporter | сторонник | el partidario, el defensor | le partisan | der Befürworter, der Anhänger | 支持者 | المؤيد | o defensor, o partidário
+n B1 the eyewitness | очевидец | el testigo ocular, el testigo presencial | le témoin oculaire | der Augenzeuge | 目击者 | شاهد العيان | a testemunha ocular
+n B1 the resident | житель | el residente, el habitante | l'habitant, le résident | der Bewohner, der Einwohner | 居民 | المقيم, الساكن | o morador
 
 == office B1 | At the office | В офисе | En la oficina | Au bureau | Im Büro | 办公室 | في المكتب | No escritório
 + office company computer meeting salary colleague boss experience deadline contract task career break appointment plan letter form signature message to-hire to-resign application job-interview promotion pay-rise employer employee working-hours cv

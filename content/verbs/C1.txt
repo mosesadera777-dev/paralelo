@@ -78,3 +78,4 @@ a P | sort out :: the papers | разбирать/разобрать :: бума
 a P | store :: the data | сохранять/сохранить (данные) :: данные | almacenar :: los datos | stocker :: les données~fp | speichern :: die Daten | 储存 :: 数据 | خزّن :: البيانات~f=al-bayānāt | armazenar :: os dados
 a P | trace :: the call | отслеживать/отследить :: звонок | rastrear :: la llamada | tracer :: l'appel~m | zurückverfolgen :: den Anruf | 追踪 :: 这个电话 | تتبّع :: المكالمة=al-mukālama | rastrear :: a ligação
 a P | verify :: the information | проверять/проверить (факты) :: информацию | verificar :: la información | vérifier :: l'information~f | überprüfen :: die Information | 核实 :: 信息 | راجع :: المعلومة=al-maʿlūma | verificar :: a informação
+a | undertake (promise) :: to pay | обязываться/обязаться :: заплатить | comprometerse :: a pagar | s'engager :: à payer | sich verpflichten :: zur Zahlung | 承诺 :: 付款 | تعهّد :: بالدفع=bi-d-dafʿ | comprometer-se :: a pagar

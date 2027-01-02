@@ -186,3 +186,30 @@ d C1 supposedly | якобы | supuestamente | soi-disant, prétendument | angeb
 d C1 inadvertently | непреднамеренно | sin darse cuenta | par inadvertance | versehentlich | 无意中 | دون قصد | sem perceber
 d C1 notably | в частности, особенно | en particular, notablemente | notamment | insbesondere, namentlich | 尤其、特别是 | لا سيما | notadamente, em especial
 d C1 to some extent | в некоторой степени | hasta cierto punto | dans une certaine mesure | bis zu einem gewissen Grad | 在一定程度上 | إلى حد ما | até certo ponto
+d B1 perfectly | отлично, превосходно | perfectamente | parfaitement | perfekt, vollkommen | 完美地 | تماما, بإتقان | perfeitamente
+d B1 entirely, completely | совершенно, полностью, целиком | completamente, por completo, totalmente | entièrement, complètement, tout à fait | vollständig, völlig, ganz und gar | 完全 | كليا, بالكامل | completamente, inteiramente, totalmente
+d B1 particularly, especially | особенно, в особенности | particularmente, sobre todo, en particular | particulièrement, en particulier | insbesondere, besonders | 特别是, 尤其 | خاصة, لا سيما | particularmente, sobretudo, em especial
+d B1 silently | молча | en silencio | en silence, silencieusement | schweigend, lautlos | 默默地, 静静地 | في صمت, بصمت | em silêncio
+d B1 calmly | спокойно | con calma, tranquilamente | calmement | ruhig, gelassen | 平静地 | بهدوء | com calma, calmamente
+d B1 politely | вежливо | educadamente, con educación | poliment | höflich | 礼貌地 | بأدب | educadamente, com educação
+d B1 proudly | гордо | con orgullo, orgullosamente | fièrement | stolz | 自豪地, 骄傲地 | بفخر | com orgulho, orgulhosamente
+d B1 warmly | сердечно, тепло | calurosamente, cordialmente | chaleureusement | herzlich | 热情地, 由衷 | بحرارة | calorosamente, cordialmente
+d B1 bitterly | горько | amargamente, con amargura | amèrement | bitterlich | 痛苦地 | بمرارة | amargamente, com amargura
+d B1 terribly, awfully | ужасно, страшно | terriblemente, muchísimo | terriblement | furchtbar, schrecklich | 极了, 非常 | جدا جدا, للغاية | terrivelmente, muitíssimo
+d B1 differently | иначе, по-другому | de otra manera, de otro modo | différemment, autrement | anders | 不一样地 | بشكل مختلف | de outro jeito, de outra forma
+d B1 personally, in person | лично | personalmente, en persona | personnellement, en personne | persönlich | 亲自, 本人, 当面 | شخصيا | pessoalmente
+d B1 directly | напрямую, прямо | directamente | directement | direkt | 直接 | مباشرة | diretamente
+d B1 meanwhile, in the meantime | тем временем, между тем | mientras tanto, entretanto | pendant ce temps, entre-temps | inzwischen, währenddessen | 与此同时, 这段时间 | في هذه الأثناء, في الأثناء | enquanto isso, entretanto
+d B1 forward, ahead | вперёд, впереди | adelante, hacia delante | en avant, devant | vorwärts, vorn, nach vorn | 向前, 前方 | إلى الأمام | para a frente, adiante
+d B1 aloud | вслух | en voz alta | à voix haute, à haute voix | laut, mit lauter Stimme | 大声, 出声 | بصوت عال, بصوت مسموع | em voz alta
+d B1 gently, softly | нежно, мягко, тихонько | suavemente, con suavidad | doucement, tendrement | sanft, sacht | 轻轻地, 温柔地 | برفق, بلطف | suavemente, com delicadeza
+d B2 seldom | редко, нечасто | raramente, rara vez | rarement | selten | 很少, 难得 | نادرا, قلما | raramente
+d B2 considerably | значительно, гораздо | considerablemente, mucho | considérablement, nettement | erheblich, deutlich | 大大, 显著 | بشكل ملحوظ, كثيرا | consideravelmente
+d B2 nevertheless | тем не менее | no obstante, sin embargo | néanmoins, toutefois | dennoch, nichtsdestotrotz | 尽管如此 | ومع ذلك, مع ذلك | não obstante, contudo
+d B2 somewhat | несколько, слегка | algo, un tanto | quelque peu, un tant soit peu | etwas, einigermaßen | 稍微, 有些 | نوعا ما, قليلا ما | um tanto, algo
+d B2 admittedly | правда, надо признать | es cierto que, hay que admitir | certes | zugegeben, zwar | 诚然, 固然 | صحيح أن | é verdade que, é certo que
+d B2 literally | буквально | literalmente | littéralement | buchstäblich, wörtlich | 简直, 照字面 | حرفيا | literalmente
+d B2 apparently, evidently | по-видимому, очевидно, видно, явно | al parecer, evidentemente, por lo visto | apparemment, visiblement | offenbar, offensichtlich | 显然, 看来 | على ما يبدو, كما يبدو | pelo visto, ao que parece, evidentemente
+d B2 namely | а именно | a saber, es decir | à savoir | nämlich | 即, 也就是 | أي, وهو | a saber, ou seja
+d B2 indeed | действительно, в самом деле, воистину | en efecto, de hecho | en effet, en vérité | in der Tat, tatsächlich | 的确, 果真 | بالفعل, حقا | de fato, com efeito
+d B1 by no means, not at all | вовсе не, отнюдь не, совсем не | en absoluto, para nada | pas du tout, nullement | überhaupt nicht, keineswegs | 绝不, 一点也不 | على الإطلاق, إطلاقا | de modo algum, nem um pouco

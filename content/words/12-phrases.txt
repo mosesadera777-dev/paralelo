@@ -55,6 +55,14 @@ i C1 to put it mildly | мягко говоря | por decirlo suavemente | c'est
 i OK, all right | ладно, хорошо | vale, de acuerdo | d'accord | okay, in Ordnung | 好的, 行 | حسنا, طيب | tá bom, está bem || ḥasanan, ṭayyib
 v I would like | я хотел бы, я хотела бы, хотел бы, хотела бы | quisiera, querría, me gustaría | je voudrais, voudrais, voudrait | ich möchte, möchte, möchten, möchtest | 我想要, 想要 | أود, يود, تود | gostaria, eu gostaria || awaddu
 i A2 what to do now | что делать | qué hacer | que faire | was tun | 怎么办 | ما العمل | o que fazer || mā l-ʿamal
+i A1 hmm | хм, гм | mmm, hum | hum | hm | 嗯 | همم | hum || hamm
+i A1 oh, ah | ах, ой, ох | ah, ay, oh | ah, oh, ô | ach, ah, oh | 啊, 噢, 哎呀 | آه, أوه | ah, oh, ai || āh, ōh
+i A2 hey | эй | eh, oye | hé, eh | he, hey | 嘿, 喂 | هيه | ei || hayh
+i A2 haha | ха-ха | jaja | haha | haha | 哈哈 | هاها | haha || hāhā
+e A2 yours sincerely | с уважением | atentamente, un cordial saludo | cordialement, bien à vous | mit freundlichen Grüßen | 此致敬礼 | مع أطيب التحيات, مع فائق الاحترام | atenciosamente || maʿa aṭyab at-taḥiyyāt
+a A2 dear (in a letter) | уважаемый, дорогой | estimado, querido | cher | sehr geehrter, lieber | 尊敬的, 亲爱的 | المحترم, العزيز | prezado, caro || al-muḥtaram
+n B1 the darling, my love | любимый, милый, дорогой | el cariño, el amor mío | le chéri, mon amour | der Schatz, der Liebling | 亲爱的, 宝贝, 爱人 | الحبيب | o querido, o meu amor
+n B2 the mate | приятель, дружище | el colega, el tío | le pote | der Kumpel | 哥们儿, 老兄 | الصاحب | o camarada, o parceiro
 
 == idioms B1 | Idioms | Идиомы | Modismos | Expressions imagées | Redewendungen | 俗语和成语 | التعابير الاصطلاحية | Expressões idiomáticas
 e a piece of cake | раз плюнуть | pan comido | c'est du gâteau | ein Kinderspiel | 小菜一碟 | أسهل من شرب الماء | moleza

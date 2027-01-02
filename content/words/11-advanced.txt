@@ -127,3 +127,53 @@ a C2 poignant | пронзительный, трогательный | conmovedo
 a C2 obstinate | упорный, неподатливый | obstinado | obstiné | hartnäckig | 顽固不化 | متصلب الرأي | obstinado
 n B1 the rest (what is left) | остаток, остальное | el resto | le reste | der Rest | 剩下的, 其余 | الباقي, البقية | o resto
 n C1 the crossroads in life | распутье | la encrucijada | la croisée des chemins | der Scheideweg | 十字路口 | مفترق الطرق | a encruzilhada
+n B1 the beauty | красота | la belleza | la beauté | die Schönheit | 美 | الجمال | a beleza
+n B1 the poetry | поэзия | la poesía | la poésie | die Poesie, die Dichtung | 诗歌 | الشعر | a poesia
+n B2 the principle | принцип | el principio | le principe | das Prinzip | 原则, 原理 | المبدأ | o princípio
+n B1 the position | позиция, положение | la posición | la position | die Position, die Stellung | 位置, 立场 | الموقع, الموقف | a posição
+n B1 the quantity | количество, объём | la cantidad, el volumen | la quantité, le volume | die Menge | 数量, 量 | الكمية | a quantidade, o volume
+n B1 the limit | предел, лимит | el límite | la limite | das Limit, die Grenze | 极限, 限度 | الحد | o limite
+n B1 the regret | сожаление | el pesar, el lamento | le regret | das Bedauern | 遗憾 | الأسف, الندم | o arrependimento, o lamento
+n B1 the exchange | обмен | el intercambio, el cambio | l'échange | der Austausch, der Tausch | 交换, 交流 | التبادل | a troca, o intercâmbio
+n B1 the effort | усилие | el esfuerzo | l'effort | die Mühe, die Anstrengung | 努力 | الجهد | o esforço
+n B1 the importance | важность | la importancia | l'importance | die Wichtigkeit, die Bedeutung | 重要性 | الأهمية | a importância
+n B1 the favour | одолжение, услуга | el favor | le service, la faveur | der Gefallen | 忙, 人情 | المعروف, الخدمة | o favor
+n B1 the difficulty | трудность | la dificultad | la difficulté | die Schwierigkeit | 困难 | الصعوبة | a dificuldade
+n B1 the permission | разрешение | el permiso | la permission | die Erlaubnis | 许可, 允许 | الإذن | a permissão
+n B2 the will | воля | la voluntad | la volonté | der Wille | 意志 | الإرادة | a vontade
+n B1 the nonsense | ерунда, чепуха | la tontería, el disparate | la bêtise, l'absurdité | der Unsinn, der Quatsch | 胡说, 废话 | الهراء | a bobagem, a besteira
+n B2 the horror | ужас | el horror | l'horreur | das Entsetzen, das Grauen | 惊恐, 恐怖 | الرعب, الهول | o horror
+n B2 the sense, meaning | смысл, толк | el sentido | le sens | der Sinn | 意义 | المعنى | o sentido
+n A2 the step | шаг | el paso | le pas | der Schritt | 步, 步骤 | الخطوة | o passo || al-khuṭwa
+n B1 the haste | спешка | la prisa | la hâte | die Eile | 匆忙 | العجلة | a pressa
+n B1 the care, caution | осторожность, забота | el cuidado | le soin, la prudence | die Vorsicht, die Sorgfalt | 小心 | الحذر, العناية | o cuidado
+n B2 the perfection | совершенство | la perfección | la perfection | die Vollkommenheit, die Perfektion | 完美 | الكمال | a perfeição
+n B2 the chaos | хаос | el caos | le chaos | das Chaos | 混乱 | الفوضى | o caos
+n B2 the certainty | уверенность, определённость | la certeza | la certitude | die Gewissheit | 把握, 确定 | اليقين | a certeza
+n B2 the circumstance | обстоятельство | la circunstancia | la circonstance | der Umstand | 情况, 情形 | الظرف | a circunstância
+n B2 the explanation | объяснение | la explicación | l'explication | die Erklärung | 解释 | التفسير, الشرح | a explicação
+n B2 the claim, statement | утверждение | la afirmación | l'affirmation | die Behauptung | 说法, 主张 | الادعاء | a afirmação
+n B2 the objection | возражение | la objeción | l'objection | der Einwand, der Einspruch | 异议 | الاعتراض | a objeção
+n B2 the expectation | ожидание | la expectativa | l'attente | die Erwartung | 期望, 预期 | التوقع | a expectativa
+n B2 the trend | тенденция | la tendencia | la tendance | der Trend, die Tendenz | 趋势 | الاتجاه العام | a tendência
+n B2 the ability, strength | сила, способность | la capacidad, la fuerza | la capacité, la force | die Fähigkeit, die Kraft | 能力, 力量 | القدرة | a capacidade, a força
+n B2 the whole | целое | el todo, el conjunto | le tout, l'ensemble | das Ganze | 整体 | الكل | o todo, o conjunto
+n B2 the possession | владение, собственность | la posesión | la possession | der Besitz | 拥有, 财产 | الملكية | a posse
+a B1 able | способный, в состоянии | capaz | capable | fähig, imstande | 能够 | قادر | capaz
+a B1 ashamed | стыдно | avergonzado | honteux | beschämt | 惭愧, 羞愧 | خجلان, محرج | envergonhado
+a B2 frank | откровенный | franco, sincero | franc, sincère | offen, aufrichtig | 坦诚, 坦率 | صريح | franco, sincero
+a B1 distant | далёкий | lejano, distante | lointain | fern, entfernt | 遥远 | بعيد | distante, longínquo
+a B1 certain, particular | определённый | determinado, cierto | certain, particulier | bestimmt, gewiss | 某个, 特定 | معيّن | certo, determinado
+a B1 typical | типичный | típico | typique | typisch | 典型 | نموذجي | típico
+a B2 reasonable | разумный | razonable, sensato | raisonnable | vernünftig, angemessen | 合理 | معقول | razoável, sensato
+a B2 unbearable | невыносимый | insoportable, insufrible | insupportable | unerträglich | 难以忍受 | لا يطاق | insuportável
+a B2 remarkable | примечательный | notable, llamativo | remarquable | bemerkenswert | 了不起, 值得注意 | لافت للنظر | notável
+a B2 unclear | неясный | poco claro, confuso | flou, peu clair | unklar | 不清楚, 不明确 | غير واضح | pouco claro, confuso
+a B2 convinced | убеждённый | convencido | convaincu | überzeugt | 确信 | مقتنع | convencido
+a B2 convincing | убедительный | convincente | convaincant | überzeugend | 令人信服 | مقنع | convincente
+a B2 extraordinary | необыкновенный, чрезвычайный | extraordinario | extraordinaire | außergewöhnlich, außerordentlich | 非凡, 特别 | استثنائي, غير عادي | extraordinário
+a B2 literal | буквальный | literal | littéral | wörtlich | 字面 | حرفي | literal
+a B2 human | человеческий | humano | humain | menschlich | 人类, 人性 | بشري, إنساني | humano
+a B1 satisfied | довольный | satisfecho | satisfait | zufrieden | 满意, 满足 | راض | satisfeito
+a B1 angry, annoyed | раздражённый | molesto, irritado | fâché, agacé | verärgert | 生气, 恼火 | منزعج | irritado, aborrecido
+a B2 delighted | в восторге | encantado, contentísimo | ravi, enchanté | begeistert, entzückt | 非常高兴 | مسرور, مبتهج | encantado

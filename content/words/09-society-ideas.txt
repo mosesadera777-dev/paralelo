@@ -36,6 +36,14 @@ n B2 the protest | протест | la protesta | la manifestation | der Protest
 n C1 the bureaucracy | бюрократия | la burocracia | la bureaucratie | die Bürokratie | 官僚主义 | البيروقراطية | a burocracia
 n C1 the legislation | законодательство | la legislación | la législation | die Gesetzgebung | 立法 | التشريع | a legislação
 n C1 the referendum | референдум | el referéndum | le référendum | die Volksabstimmung | 全民公投 | الاستفتاء | o referendo
+n B2 the charity | благотворительность | la caridad, la beneficencia | la charité | die Wohltätigkeit, das Almosen | 慈善 | الصدقة, العمل الخيري | a caridade
+n B2 the delegation | делегация | la delegación | la délégation | die Delegation | 代表团 | الوفد | a delegação
+n B2 the committee, commission | комиссия, комитет | la comisión, el comité | la commission, le comité | der Ausschuss, die Kommission | 委员会 | اللجنة | a comissão, o comitê
+n B2 the understanding | понимание | la comprensión | la compréhension | das Verständnis | 谅解, 理解 | التفهم | a compreensão
+n B2 the tribe | племя | la tribu | la tribu | der Stamm | 部落 | القبيلة | a tribo
+n B2 the liberty, freedom (ideal) | вольность | la libertad | la liberté | die Freiheit | 自由 | الحرية | a liberdade
+n B1 the fire (that burns a building) | пожар | el incendio | l'incendie | der Brand, das Feuer | 火灾 | الحريق | o incêndio
+n B1 the fire brigade | пожарная охрана, пожарная служба | los bomberos | les pompiers | die Feuerwehr | 消防队, 消防 | الإطفاء, فرقة الإطفاء | os bombeiros
 
 == crime B2 | Law and crime | Закон и преступления | Ley y delito | Loi et délits | Recht und Verbrechen | 法律与犯罪 | القانون والجريمة | Lei e crime
 + court judge lawyer crime victim witness fine prison duty decision guilty innocent thief police law evidence justice to-steal to-accuse
@@ -75,6 +83,9 @@ n B2 the deforestation | вырубка лесов | la deforestación | la déf
 n B1 the protection | защита, охрана | la protección | la protection | der Schutz | 保护 | الحماية | a proteção
 n B2 the damage | ущерб, вред | el daño | les dégâts, le dégât | der Schaden | 损害, 损失 | الضرر, الأضرار | o dano, o estrago
 n B1 the darkness | темнота, тьма | la oscuridad | l'obscurité | die Dunkelheit | 黑暗 | الظلام | a escuridão
+n B1 the smoke | дым | el humo | la fumée | der Rauch | 烟, 烟雾 | الدخان | a fumaça
+n B2 the ash | пепел, зола | la ceniza | la cendre | die Asche | 灰, 灰烬 | الرماد | a cinza
+n B1 the flame | пламя | la llama | la flamme | die Flamme | 火焰 | اللهب | a chama
 
 == economy B2 | The economy | Экономика | La economía | L'économie | Wirtschaft | 经济 | الاقتصاد | A economia
 + economy tax loan debt income savings growth unemployment budget demand consumer chart investment profit loss agreement supplier competition company firm to-increase to-reduce to-export contract
@@ -100,6 +111,13 @@ n C1 the asset | актив | el activo | l'actif | der Vermögenswert | 资产 
 n C1 the turnover | оборот | la facturación | le chiffre d'affaires | der Umsatz | 营业额 | حجم المبيعات | o faturamento
 n C1 the shareholder | акционер | el accionista | l'actionnaire | der Aktionär | 股东 | المساهم | o acionista
 n C1 the outsourcing | аутсорсинг | la subcontratación | la sous-traitance | die Auslagerung | 外包 | التعهيد الخارجي | a terceirização
+n B1 the payment | оплата, платёж | el pago | le paiement | die Zahlung | 付款, 支付 | الدفعة | o pagamento
+n B2 the livelihood | заработок, пропитание | el sustento | les moyens de subsistance, le gagne-pain | der Lebensunterhalt | 生计 | الرزق, لقمة العيش | o sustento
+n B2 the cancellation | отмена | la cancelación, la anulación | l'annulation | die Absage, die Stornierung | 取消 | الإلغاء | o cancelamento
+n B2 the calculation | расчёт | el cálculo | le calcul | die Kalkulation, die Berechnung | 核算, 计算 | الحساب, الاحتساب | o cálculo
+n B2 the guarantee | гарантия | la garantía | la garantie | die Garantie | 保证, 保修 | الضمان | a garantia
+a B1 free (no cost) | бесплатный | gratuito, gratis | gratuit | kostenlos, gratis | 免费 | مجاني | gratuito, grátis
+a B2 wealthy, prosperous | состоятельный, зажиточный | acomodado, próspero | aisé, prospère | wohlhabend | 富裕 | ميسور, مزدهر | abastado, próspero
 
 == ideas B1 | Thoughts and reasons | Мысли и причины | Ideas y razones | Idées et raisons | Gedanken und Gründe | 想法和理由 | الأفكار والأسباب | Ideias e razões
 + decision advantage disadvantage solution mistake doubt reason truth argument conclusion theory wish hope memory progress goal misunderstanding prejudice experience

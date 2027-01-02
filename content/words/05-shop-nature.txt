@@ -126,6 +126,23 @@ n B1 the wing | крыло | el ala | l'aile | der Flügel | 翅膀 | الجنا
 n B1 the feather | перо | la pluma | la plume | die Feder | 羽毛 | الريشة | a pena
 n B1 the nest | гнездо | el nido | le nid | das Nest | 鸟巢 | العش | o ninho
 n B1 the species | вид | la especie | l'espèce | die Art | 物种 | النوع (كائن حي) | a espécie
+n B1 the hare | заяц | la liebre | le lièvre | der Hase | 野兔 | الأرنب البري | a lebre
+n B1 the crow, raven | ворона, ворон | el cuervo | le corbeau | die Krähe, der Rabe | 乌鸦 | الغراب | o corvo
+n B1 the dove, pigeon | голубь | la paloma | la colombe, le pigeon | die Taube | 鸽子 | الحمامة | a pomba, o pombo
+n B1 the sparrow | воробей | el gorrión | le moineau | der Spatz | 麻雀 | العصفور | o pardal
+n B2 the nightingale | соловей | el ruiseñor | le rossignol | die Nachtigall | 夜莺 | البلبل, العندليب | o rouxinol
+n B1 the cock | петух | el gallo | le coq | der Hahn | 公鸡 | الديك | o galo
+n B1 the chick | цыплёнок | el pollito | le poussin | das Küken | 小鸡 | الكتكوت | o pintinho
+n B1 the calf | телёнок | el ternero, el ternerito | le veau | das Kalb | 小牛 | العجل | o bezerro, o bezerrinho
+n B1 the ox, bull | бык | el buey, el toro | le bœuf, le taureau | der Ochse, der Stier | 公牛, 牛 | الثور | o boi, o touro
+n B1 the lamb | ягнёнок | el cordero | l'agneau | das Lamm | 羊羔 | الحمل | o cordeiro
+n B1 the rat | крыса | la rata | le rat | die Ratte | 大老鼠 | الجرذ | o rato, a ratazana
+n B2 the cockroach | таракан | la cucaracha | le cafard | die Küchenschabe, der Kakerlak | 蟑螂 | الصرصور | a barata
+n B2 the toad | жаба | el sapo | le crapaud | die Kröte | 蛤蟆 | العلجوم | o sapo
+n B1 the little bird | птичка, пташка | el pajarito, el pajarillo | le petit oiseau, l'oisillon | das Vögelchen, das Vöglein | 鸟儿, 小鸟 | العصفور الصغير | o passarinho
+n B1 the beak | клюв | el pico | le bec | der Schnabel | 鸟嘴 | المنقار | o bico
+n A2 the paw | лапа | la pata | la patte | die Pfote | 爪子 | المخلب | a pata || al-mikhlab
+n B1 the trace, footprint | след | la huella, el rastro | la trace, l'empreinte | die Spur | 脚印, 痕迹 | الأثر | o rastro, a pegada
 
 == plants A2 | Plants | Растения | Las plantas | Les plantes | Pflanzen | 植物 | النباتات | As plantas
 + tree flower garden forest
@@ -147,6 +164,18 @@ n B1 the palm tree | пальма | la palmera | le palmier | die Palme | 棕榈
 n B1 the bamboo | бамбук | el bambú | le bambou | der Bambus | 竹子 | الخيزران | o bambu
 n B1 the thorn | шип | la espina | l'épine | der Dorn | 刺 | الشوكة (نبات) | o espinho
 n B2 the bulb (of a flower) | луковица | el bulbo | le bulbe | die Blumenzwiebel | 球茎 | البصيلة | o bulbo
+n B1 the turnip | репа, репка | el nabo | le navet | die Rübe | 萝卜 | اللفتة, اللفت | o nabo
+n B1 the fir tree | ёлка, ель, ёлочка | el abeto | le sapin | die Tanne, der Tannenbaum | 冷杉 | شجرة التنوب | o abeto, o pinheiro
+n B1 the pine tree | сосна | el pino | le pin | die Kiefer | 松树 | شجرة الصنوبر | o pinheiro
+n B2 the willow | ива | el sauce | le saule | die Weide | 柳树 | الصفصاف | o salgueiro
+n B1 the meadow | луг | el prado | le pré, la prairie | die Wiese | 草地 | المرج | o prado
+n B1 the grain | зерно | el grano | le grain | das Korn | 谷粒 | الحبة | o grão
+n B2 the straw | солома | la paja | la paille | das Stroh | 稻草 | القش | a palha
+n B1 the raspberry | малина | la frambuesa | la framboise | die Himbeere | 树莓 | توت العليق | a framboesa
+n B1 the bouquet | букет | el ramo | le bouquet | der Strauß | 花束 | الباقة | o buquê, o ramo
+n B2 the jasmine | жасмин | el jazmín | le jasmin | der Jasmin | 茉莉花 | الياسمين | o jasmim
+n B2 the cypress | кипарис | el ciprés | le cyprès | die Zypresse | 柏树 | السرو | o cipreste
+n B2 the clay, mud | глина | el barro, la arcilla | l'argile, la boue | der Lehm, der Ton | 泥土, 黏土 | الطين | o barro, a argila
 
 == weather A2 | Weather | Погода | El tiempo | La météo | Das Wetter | 天气 | الطقس | O tempo
 + weather rain snow wind cloud sky sun hot cold spring summer autumn winter
@@ -170,3 +199,5 @@ n B1 the cold weather | холод | el frío | le froid | die Kälte | 寒冷 |
 n B1 the puddle | лужа | el charco | la flaque | die Pfütze | 水坑 | بركة الماء | a poça
 n B1 the earthquake | землетрясение | el terremoto | le tremblement de terre | das Erdbeben | 地震 | الزلزال | o terremoto
 n B1 the hurricane | ураган | el huracán | l'ouragan | der Orkan | 飓风 | الإعصار | o furacão
+n B1 the moonlight | лунный свет | la luz de la luna | le clair de lune | das Mondlicht, der Mondschein | 月光 | ضوء القمر | o luar
+n B1 the dusk | сумерки | el anochecer, el crepúsculo | le crépuscule | die Dämmerung | 傍晚, 黄昏 | الغسق | o anoitecer, o crepúsculo

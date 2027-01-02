@@ -186,3 +186,29 @@ s | be valid :: ^the ticket^ until Sunday | действовать (быть в 
 s | exist :: ^the problem^ | существовать :: ^проблема^ | existir :: ^el problema^ | exister :: ^le problème^ | existieren :: ^das Problem^ | 存在 :: ^问题^ | وُجد :: ^المشكلة=al-mushkila^ | existir :: ^o problema^
 s | adore :: music | обожать :: музыку | <encantar :: la música | raffoler :: =de musique | schwärmen :: für Musik | 热爱 :: 音乐 | عشق ia ʿishq :: الموسيقى~f=al-mūsīqā | adorar :: música
 a | annoy :: the neighbours | раздражать :: соседей | fastidiar :: a los vecinos | agacer :: les voisins | nerven :: die Nachbarn | 惹恼 :: 邻居 | ضايق :: الجيران=al-jīrān | irritar :: os vizinhos
+a P | continue :: the work | продолжать/продолжить :: работу | continuar :: el trabajo | continuer :: le travail | fortsetzen :: die Arbeit | 继续 :: 工作 | واصل :: العمل=al-ʿamal | continuar :: o trabalho
+a P | sow :: the seeds | сеять/посеять :: семена | sembrar :: las semillas | semer :: les graines | säen :: die Samen | 播撒 :: 种子 | بذر au badhr :: البذور~f=al-budhūr | semear :: as sementes
+a P | harvest :: the wheat | убирать/убрать (урожай) :: пшеницу | cosechar :: el trigo | récolter :: le blé | ernten :: den Weizen | 收割 :: 小麦 | حصد au ḥaṣād :: القمح=al-qamḥ | colher :: o trigo
+a P | swallow :: the pill | глотать/проглотить :: таблетку | tragar :: la pastilla | avaler :: le comprimé | schlucken :: die Tablette | 吞下 :: 药片 | ابتلع :: الحبة=al-ḥabba | engolir :: o comprimido
+a | chew :: the bread | жевать/прожевать :: хлеб | masticar :: el pan | mâcher :: le pain | kauen :: das Brot | 嚼 :: 面包 | مضغ au maḍgh :: الخبز=al-khubz | mastigar :: o pão
+a | grab :: the rope | хватать/схватить :: верёвку | agarrar :: la cuerda | saisir :: la corde | greifen :: nach dem Seil | 抓住 :: 绳子 | أمسك :: بالحبل=bi-l-ḥabl | agarrar :: a corda
+a | bend down | наклоняться/наклониться | agacharse | se pencher | sich bücken | 弯|腰 | انحنى | abaixar-se
+a | stretch out :: a hand | протягивать/протянуть :: руку | extender :: la mano | tendre :: la main | ausstrecken :: die Hand | 伸出 :: 手 | مدّ au madd :: اليد~f=al-yad | estender :: a mão
+a P | comfort :: the child | утешать/утешить :: ребёнка | consolar :: al niño | consoler :: l'enfant | trösten :: das Kind | 安慰 :: 孩子 | واسى :: الطفل=aṭ-ṭifl | consolar :: a criança
+a P | bury :: the treasure | закапывать/закопать :: клад | enterrar :: el tesoro | enterrer :: le trésor | vergraben :: den Schatz | 埋 :: 宝藏 | دفن ai dafn :: الكنز=al-kanz | enterrar :: o tesouro
+a P | contact :: the office | связываться/связаться :: с офисом | contactar :: con la oficina | contacter :: le bureau | kontaktieren :: das Büro | 联系 :: 办公室 | تواصل :: مع المكتب=maʿ al-maktab | contatar :: o escritório
+a P | spoil :: the surprise | портить/испортить :: сюрприз | estropear :: la sorpresa | gâcher :: la surprise | verderben :: die Überraschung | 破坏 :: 惊喜 | أفسد :: المفاجأة=al-mufājaʾa | estragar :: a surpresa
+a | drop :: the plate | ронять/уронить :: тарелку | dejar_caer :: el plato | laisser_tomber :: l'assiette | fallen lassen :: den Teller | 弄掉 :: 盘子 | أسقط :: الطبق=aṭ-ṭabaq | deixar_cair :: o prato
+a P | stick :: the stamp on the letter | приклеивать/приклеить :: марку на письмо | pegar :: el sello en la carta | coller :: le timbre sur la lettre | kleben :: die Briefmarke auf den Brief | 贴 :: 邮票 | ألصق :: الطابع على الرسالة=aṭ-ṭābiʿ ʿalā r-risāla | colar :: o selo na carta
+a | roll :: the barrel | катить/покатить :: бочку | hacer_rodar :: el barril | faire_rouler :: le tonneau | rollen :: das Fass | 滚 :: 木桶 | دحرج :: البرميل=al-barmīl | rolar :: o barril
+a | scratch :: at the door | цара́пать/поцара́пать :: дверь | arañar :: la puerta | gratter :: à la porte | kratzen :: an der Tür | 抓 :: 门 | خدش ai khadsh :: الباب=al-bāb | arranhar :: a porta
+a | hunt :: wolves | охотиться/поохотиться :: на волков | cazar :: lobos | chasser :: le loup | jagen :: Wölfe~p | 打|猎 | اصطاد :: الذئاب~f=adh-dhiʾāb | caçar :: lobos
+a | bark :: ^the dog^ at the postman | лаять/залаять :: ^собака^ на почтальона | ladrar :: ^el perro^ al cartero | aboyer :: ^le chien^ contre le facteur | anbellen :: ^der Hund^ den Briefträger | 叫 :: ^狗^<冲邮递员 | نبح aa nubāḥ :: ^الكلب=al-kalb^على ساعي البريد=ʿalā sāʿī l-barīd | latir :: ^o cachorro^ para o carteiro
+a | sigh | вздыхать/вздохнуть | suspirar | soupirer | seufzen | 叹|气 | تنهّد | suspirar
+a P | light :: the candle | зажигать/зажечь :: свечу | encender :: la vela | allumer :: la bougie | anzünden :: die Kerze | 点燃 :: 蜡烛 | أشعل :: الشمعة=ash-shamʿa | acender :: a vela
+a | move (not keep still) | шевелиться/пошевелиться | moverse | bouger | sich bewegen | 动 | تحرّك | mexer-se
+x | slip :: on the ice | поскальзываться/поскользнуться :: на льду | resbalar :: en el hielo | glisser :: sur la glace | ausrutschen :: auf dem Eis | 滑倒 :: 在冰上 | انزلق :: على الجليد=ʿalā l-jalīd | escorregar :: no gelo
+a | tremble :: with cold | дрожать/задрожать :: от холода | temblar :: de frío | trembler :: =de froid | zittern :: vor Kälte | 发|抖 | ارتجف :: من البرد=mina l-bard | tremer :: de frio
+a | drag :: the suitcase | тащить/потащить :: чемодан | arrastrar :: la maleta | traîner :: la valise | schleppen :: den Koffer | 拖 :: 行李箱 | جرّ au jarr :: الحقيبة=al-ḥaqība | arrastar :: a mala
+a | row :: to the island | грести/погрести :: к острову | remar :: hacia la isla | ramer :: jusqu'à l'île | rudern :: zur Insel | 划|船 :: <往岛上 | جدّف :: إلى الجزيرة=ilā l-jazīra | remar :: até a ilha
+a P | saw :: the plank | пилить/распилить :: доску | serrar :: la tabla | scier :: la planche | sägen :: das Brett | 锯 :: 木板 | نشر au nashr (بالمنشار) :: اللوح=al-lawḥ | serrar :: a tábua

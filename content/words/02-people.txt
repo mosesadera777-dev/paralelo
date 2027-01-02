@@ -133,6 +133,8 @@ n B1 the breath | дыхание | la respiración | le souffle | der Atem | 呼
 n B1 the skeleton | скелет | el esqueleto | le squelette | das Skelett | 骨骼 | الهيكل العظمي | o esqueleto
 n B2 the nerve | нерв | el nervio | le nerf | der Nerv | 神经 | العصب | o nervo
 n B2 the spine | позвоночник | la columna vertebral | la colonne vertébrale | die Wirbelsäule | 脊柱 | العمود الفقري | a coluna
+n B2 the claw | коготь | la garra | la griffe | die Kralle | 爪子 | المخلب | a garra
+n B1 the sweat | пот | el sudor | la sueur | der Schweiß | 汗, 汗水 | العرق | o suor
 
 == looks A2 | Looks | Внешность | El aspecto | L'apparence | Aussehen | 外貌 | المظهر | A aparência
 + tall slim beautiful young old hair beard glasses face

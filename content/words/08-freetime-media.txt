@@ -98,6 +98,11 @@ n B1 the satellite | спутник | el satélite | le satellite | der Satellit
 n B1 the rocket | ракета | el cohete | la fusée | die Rakete | 火箭 | الصاروخ | o foguete
 n B2 the algorithm | алгоритм | el algoritmo | l'algorithme | der Algorithmus | 算法 | الخوارزمية | o algoritmo
 n B2 the cyberattack | кибератака | el ciberataque | la cyberattaque | der Cyberangriff | 网络攻击 | الهجوم الإلكتروني | o ataque cibernético
+n B2 the cable | кабель | el cable | le câble | das Kabel | 电缆, 数据线 | الكابل, السلك | o cabo
+n B2 the fault, malfunction | неисправность, поломка | la avería, el fallo | la panne, le défaut | die Störung, der Defekt | 故障, 毛病 | العطل, الخلل | a falha, o defeito
+n B2 the screw | винт, шуруп | el tornillo | la vis | die Schraube | 螺丝 | البرغي | o parafuso
+n B2 the saw | пила | la sierra | la scie | die Säge | 锯子 | المنشار | a serra
+n B2 the fertiliser | удобрение | el abono | l'engrais | der Dünger | 肥料 | السماد | o adubo
 
 == media B1 | News and media | Новости и СМИ | Noticias y medios | Actualités et médias | Nachrichten und Medien | 新闻与媒体 | الأخبار والإعلام | Notícias e mídia
 + newspaper advertising news source magazine message event
@@ -118,3 +123,63 @@ n B2 the press | пресса | la prensa | la presse | die Presse | 新闻界 |
 n B2 the fake news | фейковые новости | las noticias falsas | les fausses nouvelles | die Falschmeldungen | 假新闻 | الأخبار الكاذبة | as notícias falsas
 n B2 the censorship | цензура | la censura | la censure | die Zensur | 审查制度 | الرقابة | a censura
 n B2 the viewpoint | точка зрения | el punto de vista | le point de vue | der Standpunkt | 观点 | وجهة النظر | o ponto de vista
+n B1 the dialogue | диалог | el diálogo | le dialogue | der Dialog | 对话 | الحوار | o diálogo
+n B2 the interview, talk | беседа, переговоры | la entrevista, la conversación | l'entretien | das Gespräch, die Unterredung | 会谈, 谈话 | اللقاء, المحادثة | a conversa, a entrevista
+n B2 the slide | слайд | la diapositiva | la diapo, la diapositive | die Folie | 幻灯片 | الشريحة | o slide
+n B2 the chart, graph | график, диаграмма | el gráfico | le graphique | das Diagramm, die Grafik | 图表 | الرسم البياني | o gráfico
+n B2 the notice, report | сообщение, заявление | el aviso, la comunicación | l'annonce, l'avis | die Meldung, die Mitteilung | 通知, 消息 | الإبلاغ, الإشعار | o aviso, o comunicado
+n B2 the record, minutes | протокол, запись | el acta | le procès-verbal | das Protokoll | 记录 | المحضر | a ata
+n B2 the verb | глагол | el verbo | le verbe | das Verb | 动词 | الفعل | o verbo
+n B2 the noun | существительное | el sustantivo | le nom (grammaire), le substantif | das Substantiv, das Nomen | 名词 | الاسم (في النحو) | o substantivo
+n B2 the entry (in a dictionary) | словарная статья | la entrada (de diccionario) | l'entrée, l'article | der Eintrag | 词条 | المدخل | o verbete
+n B2 the line (of a poem) | строка, стих | el verso | le vers | der Vers, die Zeile | 诗句, 一行 | البيت (من الشعر) | o verso
+
+== tales B1 | Tales and legends | Сказки и легенды | Cuentos y leyendas | Contes et légendes | Märchen und Sagen | 故事与传说 | حكايات وأساطير | Contos e lendas
+n the emperor | император | el emperador | l'empereur | der Kaiser | 皇帝 | الإمبراطور | o imperador
+n the palace | дворец | el palacio | le palais | der Palast | 宫殿 | القصر | o palácio
+n the crown | корона | la corona | la couronne | die Krone | 王冠 | التاج | a coroa
+n the throne | трон | el trono | le trône | der Thron | 王位, 宝座 | العرش | o trono
+n the knight | рыцарь | el caballero | le chevalier | der Ritter | 骑士 | الفارس | o cavaleiro
+n the servant | слуга | el criado, el sirviente | le serviteur | der Diener, der Knecht | 仆人 | الخادم | o criado, o servo
+n the guard | стража, сторож | el guardia, el guardián | le garde, le gardien | die Wache, der Wächter | 卫兵 | الحارس | o guarda
+n the doorkeeper | привратник | el guardián de la puerta, el portero | le gardien de la porte, le portier | der Türhüter | 守门人 | حارس الباب, البواب | o porteiro
+n the merchant | купец, торговец | el comerciante, el mercader | le marchand | der Händler, der Kaufmann | 商人 | التاجر | o comerciante
+n the swindler | обманщик, мошенник | el estafador | l'escroc | der Betrüger | 骗子 | المحتال | o vigarista
+n the captain | капитан, старшина | el capitán | le capitaine | der Hauptmann, der Kapitän | 队长, 船长 | القائد, القبطان | o capitão
+n the fool | дурак, глупец | el tonto, el necio | le sot, l'idiot | der Dummkopf, der Narr | 傻瓜 | الأحمق | o tolo, o bobo
+n the hunter | охотник | el cazador | le chasseur | der Jäger | 猎人 | الصياد | o caçador
+n the butcher | мясник | el carnicero | le boucher | der Metzger, der Fleischer | 肉店老板, 屠夫 | الجزار | o açougueiro
+n the shepherd | пастух | el pastor | le berger | der Hirte, der Schäfer | 牧羊人 | الراعي | o pastor
+n the sailor | моряк, матрос | el marinero | le marin, le matelot | der Matrose, der Seemann | 水手 | البحار | o marinheiro
+n the fisherman | рыбак | el pescador | le pêcheur | der Fischer | 渔夫 | صياد السمك | o pescador
+n the peasant | крестьянин | el campesino | le paysan | der Bauer, der Landmann | 老农, 农夫 | الفلاح | o camponês
+n the prisoner | пленник, заключённый | el prisionero, el preso | le prisonnier | der Gefangene | 囚犯 | السجين, الأسير | o prisioneiro
+n the jug | кувшин | la jarra, el jarro | la cruche, le pot | der Krug | 罐子, 壶 | الجرة, الإبريق | o jarro, a jarra
+n the sack | мешок | el saco | le sac | der Sack | 口袋 | الكيس | o saco
+n the spear | копьё | la lanza | la lance | der Speer | 长矛 | الرمح | a lança
+n the cloth | ткань | la tela | l'étoffe, le tissu | der Stoff | 布 | القماش | o tecido, o pano
+n the stove | печка, печь, плита | la estufa, la cocina | le poêle, la cuisinière | der Ofen, der Herd | 炉子 | الموقد | o fogão
+n the gate | ворота, врата | la puerta, el portón | la porte, le portail | das Tor | 大门 | البوابة | o portão
+n the courtyard | двор | el patio | la cour | der Hof | 院子 | الفناء, الساحة | o pátio
+n the hut | хижина, избушка | la cabaña | la cabane | die Hütte | 小屋 | الكوخ | a cabana
+n the magic | волшебство, магия | la magia | la magie | der Zauber, die Magie | 魔法 | السحر | a magia
+n the fairy | фея | el hada | la fée | die Fee | 仙女 | الجنية | a fada
+n the angel | ангел | el ángel | l'ange | der Engel | 天使 | الملاك | o anjo
+n the devil | чёрт, дьявол | el diablo | le diable | der Teufel | 魔鬼 | الشيطان | o diabo
+n the spirit | дух | el espíritu | l'esprit | der Geist | 精神 | الروح | o espírito
+n the soul | душа | el alma | l'âme | die Seele | 灵魂 | النفس, الروح | a alma
+n the blessing | благословение, благо | la bendición | la bénédiction | der Segen | 福气 | النعمة, البركة | a bênção
+n the misfortune | беда, несчастье, несчастие | la desgracia | le malheur | das Unglück, die Not | 灾难, 不幸 | المصيبة | a desgraça, o azar
+n the fortune | состояние, удача | la fortuna | la fortune | das Vermögen, das Glück | 家产, 财富 | الثروة, الرزق | a fortuna
+n the evil | зло | el mal | le mal | das Böse | 邪恶 | الشر | o mal
+a magnificent | великолепный, роскошный | magnífico | magnifique | prächtig, prachtvoll | 华丽, 精美 | فاخر, رائع | magnífico
+a golden | золотой | dorado, de oro | doré, d'or | golden | 金色 | ذهبي | dourado, de ouro
+a eternal | вечный | eterno | éternel | ewig | 永恒 | أبدي, خالد | eterno
+a holy | святой | santo, sagrado | saint, sacré | heilig | 神圣 | مقدس | santo, sagrado
+a heartless | бессердечный | cruel, sin corazón | cruel, sans cœur | herzlos | 狠心 | قاس, بلا قلب | cruel, sem coração
+a powerful | могущественный, мощный | poderoso | puissant | mächtig | 强大 | قوي, جبار | poderoso
+a wicked, evil | злой | malvado, malo | méchant, mauvais | böse | 恶毒 | شرير | malvado, mau
+n B2 the phoenix | феникс | el fénix | le phénix | der Phönix | 凤凰 | العنقاء | a fênix
+n B2 the wand, rod | прут, палочка | la vara | la baguette | der Stab, die Rute | 棍子, 魔杖 | القضيب, العصا | a vara, a varinha
+n B2 the bell (small) | колокольчик, бубенец | el cascabel, la campanilla | le grelot, la clochette | das Glöckchen | 铃铛 | الجرس الصغير | o sininho, o guizo
+n B1 the slipper | тапочка | la zapatilla | la pantoufle, le chausson | der Hausschuh, der Pantoffel | 拖鞋 | الخف | o chinelo

@@ -40,6 +40,10 @@ n B1 the door handle | дверная ручка, ручка | el picaporte, la 
 n B1 the drill | дрель | el taladro | la perceuse | die Bohrmaschine | 电钻 | المثقاب | a furadeira
 n A2 the vase | ваза | el jarrón, el florero | le vase | die Vase | 花瓶 | المزهرية | o vaso || al-mazhariyya
 n B1 the chain | цепь, цепочка | la cadena | la chaîne | die Kette | 链子 | السلسلة | a corrente
+n B1 the brick | кирпич | el ladrillo | la brique | der Ziegel, der Backstein | 砖 | الطوب | o tijolo
+n B1 the attic | чердак | el ático, el desván | le grenier | der Dachboden | 阁楼, 顶楼 | العلية | o sótão
+n B1 the cradle | колыбель | la cuna | le berceau | die Wiege | 摇篮 | المهد | o berço
+n B1 the handle | ручка | el asa, el mango | la poignée | der Griff, die Klinke | 把手 | المقبض | a alça, a maçaneta
 
 == housework A2 | Housework | Домашние дела | Las tareas de la casa | Le ménage | Hausarbeit | 家务 | الأعمال المنزلية | As tarefas de casa
 + to-cook to-wash
@@ -155,6 +159,9 @@ n B1 the slice | ломтик | la rodaja | la tranche | die Scheibe | 片 | ا�
 a B1 vegetarian | вегетарианский | vegetariano | végétarien | vegetarisch | 素食的 | نباتي | vegetariano
 n B1 the seafood | морепродукты | el marisco | les fruits de mer | die Meeresfrüchte | 海鲜 | المأكولات البحرية | os frutos do mar
 n A2 the bread roll | булочка | el panecillo | le petit pain | das Brötchen | 小面包 | الخبزة الصغيرة | o pãozinho || al-khubza ṣ-ṣaghīra
+n B2 the broth | бульон | el caldo | le bouillon | die Brühe | 肉汤, 高汤 | المرق, المرقة | o caldo
+n B1 the crumb | крошка | la miga | la miette | der Krümel | 面包屑 | الفتات | a migalha
+n B1 the mixture, dough | тесто, смесь | la masa, la mezcla | la pâte, le mélange | der Teig, die Mischung | 面糊, 混合物 | الخليط, العجينة | a massa, a mistura
 
 == drinks A1 | Drinks | Напитки | Las bebidas | Les boissons | Getränke | 饮料 | المشروبات | As bebidas
 + water coffee tea milk to-drink bottle glass cup hot cold

@@ -48,6 +48,10 @@ n A2 the litre | литр | el litro | le litre | der Liter | 升 | اللتر |
 n A2 the gram | грамм | el gramo | le gramme | das Gramm | 克 | الغرام | o grama || al-ghrām
 n A2 the half hour | полчаса | la media hora | la demi-heure | die halbe Stunde | 半小时 | نصف الساعة | a meia hora || niṣf as-sāʿa
 d B1 per cent | процентов, процент | por ciento | pour cent | Prozent | 百分之 | بالمئة | por cento
+n B2 the mile | миля | la milla | le mille | die Meile | 英里, 里 | الميل | a milha
+n A2 the metre | метр | el metro | le mètre | der Meter | 米 | المتر | o metro || al-mitr
+n B1 the pile, heap | куча, груда | el montón | le tas | der Haufen | 堆, 一堆 | الكومة | o monte, a pilha
+a B2 minimum | минимальный | mínimo | minimum, minimal | Mindest-, minimal | 最低, 最少 | الحد الأدنى | mínimo
 
 == time A1 | Days, months, hours | Дни, месяцы, часы | Días, meses, horas | Jours, mois, heures | Tage, Monate, Stunden | 日期和时间 | الأيام والشهور والساعات | Dias, meses, horas
 + monday tuesday wednesday thursday friday saturday sunday today tomorrow yesterday week month hour minute day year morning afternoon evening night now weekend spring summer autumn winter past future
@@ -100,3 +104,10 @@ d A2 long ago | давно, давным-давно | hace mucho tiempo, hace mu
 d A2 for the first time | впервые, в первый раз | por primera vez | pour la première fois | zum ersten Mal | 第一次 | لأول مرة | pela primeira vez || li-awwali marra
 d B1 originally | изначально, первоначально | al principio, originalmente | à l'origine, au départ | ursprünglich | 本来, 原来 | في الأصل, أصلا | originalmente
 d B1 after all | всё-таки, в конце концов | al fin y al cabo, después de todo | après tout | schließlich, immerhin | 毕竟 | في نهاية المطاف | afinal, afinal de contas
+d B1 halfway | на полпути | a mitad de camino | à mi-chemin | auf halbem Weg | 半路上 | في منتصف الطريق | no meio do caminho
+d A2 the next day | на следующий день | al día siguiente | le lendemain | am nächsten Tag | 第二天 | في اليوم التالي | no dia seguinte || fī l-yawm at-tālī
+d B1 beforehand | заранее | de antemano, con antelación | à l'avance, d'avance | im Voraus, vorher | 提前, 事先 | مسبقا | de antemão, com antecedência
+d B2 once, long ago | когда-то, некогда | antaño, en otro tiempo | autrefois, jadis | einst, früher einmal | 从前, 当年 | في الماضي, فيما مضى | outrora, antigamente
+d A2 three times | трижды, три раза | tres veces | trois fois | dreimal | 三次 | ثلاث مرات | três vezes || thalāth marrāt
+c B1 whenever | когда бы ни, всякий раз когда | cada vez que, siempre que | chaque fois que | jedes Mal wenn, wann immer | 每当, 随时 | كلما | sempre que, toda vez que
+n B1 the moment, instant | мгновение, миг, момент | el instante, el momento | l'instant, le moment | der Augenblick, der Moment | 瞬间, 一刻 | اللحظة | o instante, o momento

@@ -74,6 +74,13 @@ n B1 the breakdown | поломка | la avería | la panne | die Panne | 故障
 n B1 the detour | объезд | el desvío | la déviation | der Umweg | 绕行 | التحويلة | o desvio
 n A2 the carriage (of a train) | вагон | el vagón | le wagon | der Waggon | 车厢 | العربة | o vagão || al-ʿaraba
 d A2 on the way | по дороге, в пути | de camino, en camino | en route, en chemin | unterwegs | 在路上, 路上 | في الطريق | a caminho, no caminho || fī ṭ-ṭarīq
+n B1 the sledge | сани, санки | el trineo | le traîneau | der Schlitten | 雪橇 | المزلجة | o trenó
+n B1 the sail | парус | la vela (de un barco) | la voile | das Segel | 帆 | الشراع | a vela (de um barco)
+n B1 the cart | телега, повозка | el carro | la charrette, le chariot | der Karren, der Wagen | 大车, 马车 | العربة | a carroça
+n B1 the railway | железная дорога | el ferrocarril | le chemin de fer | die Eisenbahn, die Bahn | 铁路 | السكك الحديدية, السكة الحديدية | a ferrovia
+n A2 the change of trains | пересадка | el transbordo | la correspondance, le changement | das Umsteigen | 换乘, 转车 | تبديل القطار | a baldeação, a conexão || tabdīl al-qiṭār
+n A2 the single ticket, one way | билет в один конец | la ida, el billete de ida | l'aller simple, l'aller | die einfache Fahrt, einfach | 单程, 单程票 | ذهاب فقط | a ida, só ida || dhahāb faqaṭ
+n B1 the direction | направление, сторона | la dirección | la direction | die Richtung | 方向 | الاتجاه | a direção
 
 == travel A2 | Travel | Путешествия | Los viajes | Les voyages | Reisen | 旅行 | السفر | As viagens
 + passport suitcase map beach hotel reservation reception single-room double-room holiday abroad border invitation photo ticket country
@@ -133,6 +140,10 @@ n B1 the peak | вершина | la cima | le sommet | der Gipfel | 山顶 | ا�
 n B1 the region | регион, область | la región | la région | die Region | 地区 | الإقليم | a região
 n B1 the ice cap, glacier | ледник | el glaciar | le glacier (montagne) | der Gletscher | 冰川 | النهر الجليدي | a geleira
 n B1 the distance | расстояние | la distancia | la distance | die Entfernung | 距离 | المسافة | a distância
+n B1 the rock | скала | la roca | le rocher, la roche | der Fels, der Felsen | 岩石 | الصخرة, الصخر | a rocha
+n B1 the stream | ручей | el arroyo | le ruisseau | der Bach | 小溪 | الجدول | o riacho
+n B1 the pond | пруд | el estanque | l'étang | der Teich | 池塘 | البركة | a lagoa
+n B1 the hole | яма, дыра, отверстие | el agujero, el hoyo | le trou | das Loch | 洞, 孔 | الحفرة, الثقب | o buraco, o furo
 
 == countries A1 | Countries and languages | Страны и языки | Países e idiomas | Pays et langues | Länder und Sprachen | 国家与语言 | البلدان واللغات | Países e idiomas
 + country language city to-speak
