@@ -134,7 +134,7 @@ for l in lines('words/forms.txt'):
 zh_keep = {w for l in lines('words/zh.txt') for w in l.split()}; pron.KEEP = zh_keep; pron.KNOWN = zh_words | zh_keep                   # words/zh.txt: more words that belong together
 zh, keep = cached(f"zh-{stamp}-{__import__('zlib').crc32(' '.join(sorted(pron.KNOWN)).encode())}")
 for s in every('zh'):
-    if s not in zh: zh[s] = pron.pinyin(s)
+    if s not in zh or s in pron.CUT or s in pron.VERSE: zh[s] = pron.pinyin(s)
 keep(); phon['zh'] = {s: zh[s][1] for s in every('zh')}; border = {s: zh[s][0] for s in every('zh')}
 ru, keep = cached(f'ru-{stamp}')
 for s in every('ru'):

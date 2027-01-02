@@ -8,7 +8,7 @@ between spaces; between invisible borders in Chinese). Item = parts joined by "+
     role: S who  V verb  O what  A when, where, how  L linking word  N not  Q question word  - part of the word next to it
 """
 import json, re
-import syntax
+import pron, syntax
 from collections import Counter, defaultdict
 from pathlib import Path
 CORE = 'en ru es fr de zh ar pt'.split(); K = {l: {} for l in CORE}; TOK = {l: {} for l in CORE}              # K: what the app gets ; TOK: the words, for the grammar rules
@@ -58,6 +58,12 @@ def tokens(l, s, row):
         else: out.append(Tok(a, b, t, lem, POS.get(pos, '?'), f, dep.lower(), head, i))
     ends, n = [], 0
     for w in split(l, s): n += len(w) + (l != 'zh'); ends.append(n)
+    if l == 'zh' and plain in pron.CUT:                                       # the words of a poem are given by hand: cut there too
+        at = {0}; [at.add(max(at) + len(w)) for w in pron.CUT[plain][0]]; new = []
+        for t in out:
+            b = [t.a, *sorted(c for c in at if t.a < c < t.b), t.b]
+            new += [Tok(x, y, plain[x:y], plain[x:y] if len(b) > 2 else t.lem, t.pos, t.f, t.dep, t.head, t.i) for x, y in zip(b, b[1:])]
+        out = new
     for t in out: t.word = next((i for i, e in enumerate(ends) if t.a < e), len(ends) - 1)
     return out
 

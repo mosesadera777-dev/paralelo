@@ -27,7 +27,7 @@ def read(B):
 
     # ---- library: tales, songs, poems, proverbs, tongue twisters ----
     for f in files('library'):
-        x = None
+        x = None; last = '。'
         for l in lines(f):
             if l.startswith('== '): h, r = head(l[3:]); p = h.split(); x = {'id': p[0], 'lv': p[1], 'kind': p[2], 't': name(r, p[0]), 'i': []}; lib.append(x); new = 1; p[3:] and x.update(lang=p[3]); continue
             where = f'{f} {x["id"]}'; k, _, r = l.partition(' ')
@@ -35,7 +35,11 @@ def read(B):
             elif k == 'by': x['by'] = r
             elif k == 'bpm': x['bpm'] = int(r)
             elif k == '--': new = 1
-            elif k == 'l': x['i'].append([add('lib', r, where), 0, new]); new = 0; x.get('lang') and only.update({x['i'][-1][0] % B['BIG']: x['lang']})
+            elif k == 'l':
+                if x.get('lang') == 'zh':                                   # words and readings can be given by hand ; a capital only where a sentence begins
+                    c = r.split(' | '); c[5] = B['pron'].given(c[5]) if '|' in c[5] else c[5]; r = ' | '.join(c)
+                    if x['kind'] in ('song', 'poem'): B['pron'].VERSE.setdefault(c[5], bool(new or last in '。！？')); last = c[5][-1]
+                x['i'].append([add('lib', r, where), 0, new]); new = 0; x.get('lang') and only.update({x['i'][-1][0] % B['BIG']: x['lang']})
             elif k == '~': x['i'][-1][1] = r; melody(r, where, bad)
             else: bad(where, 'unknown line', l[:50])
     # ---- conversations with choices ----
