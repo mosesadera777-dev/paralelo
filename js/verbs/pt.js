@@ -111,6 +111,7 @@ export function conj(text) {
   return cache[inf] = { inf, base: b, refl, t: T, parts: [inf, refl ? s.ger + '-se' : s.ger, s.part + (SHORT[b] ? ` / ${SHORT[b]}` : '')], raw: s, irr: s.irr, why: s.why };
 }
 
+export const passive = ['presente', 'passado', 'futuro'];
 export const rows = ['1s', '2t', '3m', '1p', '3p'], labels = ['eu', 'tu', 'você / ele / ela', 'nós', 'vocês / eles / elas'], impRows = ['2t', '2s', '1p', '2p'], impLabels = ['tu', 'você', 'nós', 'vocês'];
 export const tenses = [
   ['pres', 'Presente', 'pres', 'ind', 'A1'], ['prog', 'Presente contínuo', 'cont', 'ind', 'A1'], ['pret', 'Pretérito perfeito', 'past', 'ind', 'A2'], ['impf', 'Pretérito imperfeito', 'impf', 'ind', 'A2'], ['pprog', 'Passado contínuo', 'pcont', 'ind', 'A2'],
@@ -122,7 +123,7 @@ const SU = { '1s': 'eu', '2t': 'tu', '2s': 'você', '2u': 'você', '3m': 'ele', 
 export function say(v, slot, who, mode = 'a', own = '') {
   const c = conj(v.v); if (!c) return ''; const i = v.it || who === '3n' ? 2 : IDX[who], neg = mode === 'n', q = mode === 'q', obj = v.c || '', S = v.su || (v.it ? '' : SU[who]), T = c.t, s = c.raw;
   const wrap = x => tidy(cap(x) + (q ? '?' : '.')), no = neg ? 'não' : '', cl = (f, a = '') => join(S, a, no, f, obj), time = (t, x) => q ? wrap(join(x, t)) : wrap(`${t}, ${x}`.replace(/^(ontem|amanhã), /, '$1 '));
-  const st = v.st, them = who === '1s' || who === '1p', ger = c.parts[1]; if (st && (['late', 'plupc', 'futc', 'ever'].includes(slot) || /^(prog|pprog|ppc)$/.test(own))) return '';
+  const st = v.st, them = who === '1s' || who === '1p', ger = c.parts[1]; if (st && own === 'loose' && ['late', 'plupc', 'futc'].includes(slot)) return time({ late: 'ultimamente', plupc: 'antes de o telefone tocar', futc: 'amanhã a esta hora' }[slot], cl({ late: T.pres, plupc: T.impf, futc: T.near }[slot][i])); if (st && own !== 'loose' && (['late', 'plupc', 'futc', 'ever'].includes(slot) || /^(prog|pprog|ppc)$/.test(own))) return '';
   if (st && slot === 'cont') return wrap(join(cl(T.pres[i]), 'agora')); if (st && slot === 'pcont') return wrap(join(cl(T.impf[i]), 'quando o telefone tocou'));
   switch (slot) {
     case 'ever': return wrap(neg ? join(S, 'nunca', T.pret[i], obj) : join(S, 'já', T.pret[i], obj, q ? 'alguma vez' : 'antes'));
@@ -140,7 +141,7 @@ export function say(v, slot, who, mode = 'a', own = '') {
     case 'imp': { if (v.it || v.su || v.dat) return ''; const k = { '2t': 0, '2s': 1, '2u': 1, '1p': 2, '2p': 3, '3p': 3 }[who] ?? 1;
       if (q) return tidy(`${['Tu podes', 'Você pode', 'Nós podemos', 'Vocês podem'][k]} ${c.refl ? ['te', 'se', 'nos', 'se'][k] + ' ' : ''}${c.base} ${obj}, por favor?`);
       return tidy(cap(join(neg ? T.impn[k] : T.imp[k], obj)) + '!'); }
-    case 'pass': case 'passp': { if (!v.p) return ''; const f = v.p.includes('f'), n = v.p.includes('p') ? 4 : 2, ser = simple('ser'), x = join(v.s || v.c, no, (slot === 'pass' ? ser.pres : ser.pret)[n], (SHORT[c.base] || s.part).replace(/o$/, f ? 'a' : 'o') + (n > 2 ? 's' : ''), v.fx); return slot === 'pass' ? wrap(x) : time('ontem', x); }
+    case 'pass': case 'passp': case 'passf': { if (!v.p) return ''; const f = v.p.includes('f'), n = v.p.includes('p') ? 4 : 2, ser = simple('ser'), a = { pass: ser.pres, passp: ser.pret, passf: ser.fut }[slot][n], r = (SHORT[c.base] || s.part).replace(/o$/, f ? 'a' : 'o') + (n > 2 ? 's' : ''), x = join(v.s || v.c, no, a, r, v.fx); return own === 'form' ? join(a, r) : slot === 'pass' ? wrap(x) : time(slot === 'passf' ? 'amanhã' : 'ontem', x); }
   }
   return '';
 }

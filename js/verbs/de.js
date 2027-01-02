@@ -103,7 +103,7 @@ export const tenses = [
   ['pres', 'Präsens', 'pres', 'ind', 'A1'], ['perf', 'Perfekt', 'past', 'ind', 'A2'], ['prt', 'Präteritum', 'story', 'ind', 'B1'], ['plup', 'Plusquamperfekt', 'plup', 'ind', 'B2'], ['fut', 'Futur I', 'fut', 'ind', 'B1'], ['futp', 'Futur II', 'futp', 'ind', 'C1'],
   ['wuerde', 'Konjunktiv II mit würde', 'cond', 'cond', 'B1'], ['k2', 'Konjunktiv II', 'subi', 'cond', 'B2'], ['k2p', 'Konjunktiv II der Vergangenheit', 'condp', 'cond', 'B2'], ['k1', 'Konjunktiv I', 'rep', 'subj', 'C1'], ['imp', 'Imperativ', 'imp', 'imp', 'A2'], ['pass', 'Passiv', 'pass', 'pass', 'B1'],
 ];
-const SU = { '1s': 'ich', '2s': 'du', '2u': 'Sie', '3m': 'er', '3f': 'sie', '1p': 'wir', '2p': 'ihr', '3p': 'sie' }, IDX = { '1s': 0, '2s': 1, '2u': 5, '3m': 2, '3f': 2, '1p': 3, '2p': 4, '3p': 5 };
+const SU = { '1s': 'ich', '2s': 'du', '2u': 'Sie', '3m': 'er', '3f': 'sie', '3n': 'es', '1p': 'wir', '2p': 'ihr', '3p': 'sie' }, IDX = { '1s': 0, '2s': 1, '2u': 5, '3m': 2, '3f': 2, '1p': 3, '2p': 4, '3p': 5 };
 const PREP = /^(mit|zu|zur|zum|in|im|ins|auf|an|am|ans|aus|bei|beim|von|vom|nach|für|über|um|vor|unter|gegen|ohne|durch|seit|neben|zwischen|hinter|bis|als|wie|aufs|ums|übers) /;
 const kindOf = c => !c ? 'none' : /^ein(e[nmrs]?)? /.test(c) ? 'ein' : PREP.test(c) || /^[a-zäöü]/.test(c) && !/^(der|die|das|den|dem|des|dies\w*|mein\w*|dein\w*|sein\w*|ihr\w*|unser\w*|euer\w*|eur\w*|alle\w*|jed\w*|ihn|es|sie|ihm|viel\w*|etwas) ?/.test(c) ? 'adv' : /^[A-ZÄÖÜ]/.test(c) ? 'bare' : 'def';
 // the middle of the sentence: object, "schon/gerade" and nicht/kein in their usual places
@@ -130,7 +130,7 @@ export function say(v, slot, who, mode = 'a', own = '') {
   const sub = (fin, end, adv = '') => modal && end === c.rest && fin !== W.pres[i] ? join(S, neg && 'nicht', adv, fin, obj, end) : join(S, R, M(adv), end, fin, tail), sf = t => c.sep.replace(/ $/, ' ') + s[t][i];
   const own2 = ['sein', 'haben', 'wissen'].includes(c.rest) || c.modal;
   const already = neg ? 'noch' : 'schon';
-  const st = v.st, B = who === '1s' || who === '1p' ? 'ihnen' : 'mir'; if (st && ['late', 'plupc', 'futc', 'ever'].includes(slot)) return '';
+  const st = v.st, B = who === '1s' || who === '1p' ? 'ihnen' : 'mir'; if (st && own !== 'loose' && ['late', 'plupc', 'futc', 'ever'].includes(slot)) return '';
   switch (slot) {
     case 'ever': return wrap(main(hv.pres[i], P, neg ? 'noch nie' : 'schon einmal').replace(' nicht ', ' ').replace(/ kein(e|en|er|es)? /, (_, e) => e ? ` ein${e} ` : ' ein '));
     case 'plupc': return wrap(q ? main(s.prt[i], sep) + ', bevor das Telefon klingelte' : 'bevor das Telefon klingelte, ' + main(s.prt[i], sep, '', ' ').trim()); case 'futc': return wrap(q ? main(W.pres[i], I, 'morgen um diese Zeit') : main(W.pres[i], I, '', 'morgen um diese Zeit'));
@@ -149,11 +149,14 @@ export function say(v, slot, who, mode = 'a', own = '') {
     case 'imp': { if (v.it || v.su) return ''; const k = { '2s': 0, '2p': 1, '1p': 2, '2u': 3 }[who] ?? 0; if (s.imp[k] === '-') return ''; const rr = c.refl ? (c.dat ? w('dir euch uns sich') : w('dich euch uns sich'))[k] : '';
       if (q) return tidy(join(['Kannst du', 'Könnt ihr', 'Können wir', 'Können Sie'][k], rr, 'bitte', mid(obj, false), I, tail) + '?');
       return tidy(cap(join(s.imp[k], k === 2 ? 'wir' : k === 3 ? 'Sie' : '', rr, mid(obj, neg), sep, tail)) + '!'); }
-    case 'pass': case 'passp': { if (!v.p) return ''; const sj = v.s || obj.replace(/^den /, 'der ').replace(/^einen /, 'ein ').replace(/^diesen /, 'dieser '), n = /^ein/.test(sj) && neg ? '' : neg ? 'nicht' : '', x = /^ein/.test(sj) && neg ? 'k' + sj : sj, f = (slot === 'pass' ? W.pres : W.prt)[v.p.includes('p') ? 5 : 2], t = slot === 'pass' ? '' : 'gestern';
-      return wrap(q ? join(f, x, t, n, P) : t ? join(t, f, x, n, P) : join(x, f, n, P)); }
+    case 'pass': case 'passp': case 'passf': { if (!v.p) return ''; const sj = v.s || obj.replace(/^den /, 'der ').replace(/^einen /, 'ein ').replace(/^diesen /, 'dieser '), n = /^ein/.test(sj) && neg ? '' : neg ? 'nicht' : '', x = /^ein/.test(sj) && neg ? 'k' + sj : sj, f = (slot === 'passp' ? W.prt : W.pres)[v.p.includes('p') ? 5 : 2], t = slot === 'pass' ? '' : slot === 'passf' ? 'morgen' : 'gestern', e = join(P, slot === 'passf' && 'werden');
+      return own === 'form' ? join(f, e) : wrap(q ? join(f, x, t, n, e) : t ? join(t, f, x, n, e) : join(x, f, n, e)); }
   }
   return '';
 }
+export const passive = ['Präsens', 'Präteritum', 'Futur I'];
+/** "gefällt mir": the thing is the subject, the person is in the dative */
+export const mine = (v, c, id, who) => c.t[id][2].replace(/^\S+/, x => `${x} ${DP[who]}`);
 const DP = { '1s': 'mir', '2s': 'dir', '2u': 'Ihnen', '3m': 'ihm', '3f': 'ihr', '1p': 'uns', '2p': 'euch', '3p': 'ihnen' };
 function dative(v, c, slot, who, mode, own) {
   const s = c.raw, D = DP[who], pl = /^(die|diese) \S+(en|er|e|s)$/.test(v.c) && v.pl, i = pl ? 5 : 2, neg = mode === 'n', q = mode === 'q', X = v.c, W = AUX.werden, hv = AUX[c.sein ? 'sein' : 'haben'], sep = c.sep.trim(), wrap = x => tidy(cap(x) + (q ? '?' : '.')), nn = neg ? 'nicht' : '';
@@ -161,7 +164,8 @@ function dative(v, c, slot, who, mode, own) {
   switch (slot) {
     case 'pres': return wrap(main(s.pres[i], sep)); case 'cont': return wrap(main(s.pres[i], sep, 'gerade')); case 'past': return own === 'perf' ? wrap(main(hv.pres[i], s.part, '', 'gestern')) : wrap(main(s.prt[i], sep, '', 'gestern')); case 'story': return wrap(main(s.prt[i], sep, '', 'an jenem Tag')); case 'impf': return wrap(main(s.prt[i], sep, '', 'früher'));
     case 'pcont': return wrap(main(s.prt[i], sep, 'gerade') + ', als das Telefon klingelte'); case 'perf': return wrap(main(hv.pres[i], s.part, al)); case 'plup': return wrap(main(hv.prt[i], s.part, al)); case 'late': return wrap(main(s.pres[i], sep, '', 'in letzter Zeit'));
-    case 'near': return wrap(main(W.pres[i], c.base)); case 'fut': return wrap(main(W.pres[i], c.base, '', 'morgen')); case 'futp': return wrap(main(W.pres[i], `${s.part} ${c.sein ? 'sein' : 'haben'}`, al, 'bis dahin')); case 'cond': return wrap(q ? main(W.k2[i], c.base, 'in dem Fall') : main(W.k2[i], c.base, '', 'in dem Fall')); case 'condp': return wrap(q ? main(hv.k2[i], s.part, 'in dem Fall') : main(hv.k2[i], s.part, '', 'in dem Fall')); case 'ever': return v.st ? '' : wrap(main(hv.pres[i], s.part, neg ? 'noch nie' : 'schon einmal').replace(' nicht ', ' '));
+    case 'plupc': return wrap(q ? main(s.prt[i], sep) + ', bevor das Telefon klingelte' : 'bevor das Telefon klingelte, ' + main(s.prt[i], sep, '', ' ').trim()); case 'futc': return wrap(main(W.pres[i], c.base, '', 'morgen um diese Zeit'));
+    case 'near': return wrap(main(W.pres[i], c.base)); case 'fut': return wrap(main(W.pres[i], c.base, '', 'morgen')); case 'futp': return wrap(main(W.pres[i], `${s.part} ${c.sein ? 'sein' : 'haben'}`, al, 'bis dahin')); case 'cond': return wrap(q ? main(W.k2[i], c.base, 'in dem Fall') : main(W.k2[i], c.base, '', 'in dem Fall')); case 'condp': return wrap(q ? main(hv.k2[i], s.part, 'in dem Fall') : main(hv.k2[i], s.part, '', 'in dem Fall')); case 'ever': return v.st && own !== 'loose' ? '' : wrap(main(hv.pres[i], s.part, neg ? 'noch nie' : 'schon einmal').replace(' nicht ', ' '));
     case 'subj': return wrap((q ? 'ist es' : 'es ist') + ' wichtig, dass ' + sub(sf('pres'), '')); case 'subp': return wrap((q ? 'ist es' : 'es ist') + ' gut, dass ' + sub(hv.pres[i], s.part)); case 'subl': return wrap((q ? 'war es' : 'es war') + ' wichtig, dass ' + sub(sf('prt'), '')); case 'subi': return wrap((q ? 'wäre es' : 'es wäre') + ' gut, wenn ' + (own === 'k2' ? sub(sf('k2'), '') : sub(W.k2[i], c.base)));
     case 'subpp': return wrap((q ? 'wäre es' : 'es wäre') + ' besser gewesen, wenn ' + sub(hv.k2[i], s.part)); case 'pinf': return wrap((q ? 'ist es' : 'es ist') + ' besser, wenn ' + sub(sf('pres'), '')); case 'when': return wrap((q ? 'sagst du mir' : 'sag mir') + ' Bescheid, wenn ' + sub(sf('pres'), ''));
     case 'rep': return own === 'k1' ? wrap((q ? 'sagt man' : 'man sagt') + ', ' + join(D, s.k1[i], X, nn, sep)) : wrap((q ? 'sagt man' : 'man sagt') + ', dass ' + sub(sf('pres'), ''));

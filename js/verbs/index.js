@@ -1,7 +1,13 @@
 // The verb hub's brain: one engine per language behind one door. Engines are fetched only for the two languages in use.
-import { agree } from './common.js';
+import { agree, join } from './common.js';
 const mod = {}, data = {}, about = {}; let meta = null;
-const FALL = { '2f': '2s', '2d': '2p', '3md': '3p', '3fd': '3p', '2fp': '2p', '3fp': '3p', '2t': '2s', '3n': '3m' };
+// Persons that only some languages have, and what the others say instead. '3np' = several things ("they cost a lot").
+const FALL = { '2f': '2s', '2d': '2p', '3md': '3p', '3fd': '3p', '2fp': '2p', '3fp': '3p', '2t': '2s' };
+const person = (lang, who) => who === '3np' ? (lang === 'zh' ? who : lang === 'ar' ? '3f' : '3p') : lang === 'ar' && who !== '2t' || lang === 'pt' && who === '2t' ? who : FALL[who] || who;
+const seven = s => /\|.*\|.*\|.*\|/.test(s || '');                                // "{my|your|his|her|our|your|their} head": the person is inside
+// "this was read": the passive of the gender that the verb's own example doesn't have
+const THIS = { en: { s: 'this', pl: 0 }, es: { s: 'esto', p: 'm', fx: '' }, fr: { s: 'cela', p: 'm' }, de: { s: 'das', p: 'x' }, pt: { s: 'isto', p: 'm', fx: '' }, ru: { s: 'э́то', c: 'э́то', g: 'n' }, zh: { c: '这个', cr: 'zhège' } };
+const these = (lang, c) => lang !== 'ar' ? THIS[lang] : { i: undefined, ...(c.g === 'f' || c.g === 'p' ? { c: 'هذا', r: 'hādhā', g: 'm' } : { c: 'هذه', r: 'hādhihi', g: 'f' }) };
 const json = async f => { const r = await fetch(f); if (!r.ok) throw new Error(`${f}: ${r.status}`); return r.json(); };
 export async function load(lang, base = '') {
   [mod[lang], data[lang], meta] = await Promise.all([mod[lang] || import(`./${lang}.js`), data[lang] || json(`${base}data/verbs/${lang}.json`), meta || json(`${base}data/verbs/meta.json`)]);
@@ -10,10 +16,12 @@ export async function load(lang, base = '') {
 /** what each tense is for and why a verb is irregular, in the learner's own language */
 export async function loadAbout(lang, base = '') { return about[lang] ||= await json(`${base}data/verbs/about-${lang}.json`); }
 export const use = (lang, known, tense) => about[lang]?.use[tense]?.[known] || '', why = (lang, known, code) => code ? (about[lang]?.why[code]?.[known] || '') : (about[lang]?.why.regular?.[known] || '');
+/** why the forms look like this: first who stands where ("me gusta", "у меня есть"), then the pattern of the verb itself */
+export const whys = (lang, known, cell, c) => [lang === 'ru' ? (cell.have ? 'have' : cell.acc ? (cell.v.startsWith('болеть') ? 'hurt' : 'acc') : cell.dat ? 'dat' : '') : cell.on ? 'on' : cell.dat ? 'dat' : ''].filter(Boolean).concat(lang === 'ru' && cell.have ? [] : [c.why || 'regular']).map(x => why(lang, known, x)).filter(Boolean);
 export function put(lang, engine, list, m) { mod[lang] = engine; data[lang] = list; if (m) meta = m; }       // for tests and tools
 export const engine = lang => mod[lang], list = lang => data[lang] || [], info = () => meta || [];
 /** conjugate a list entry (or {v: 'any verb'}); null when the text can't be a verb */
-export const conj = (lang, cell) => { try { return lang === 'zh' ? mod.zh.conj(cell.v, cell.vr, cell) : mod[lang].conj(cell.v); } catch { return null; } };
+export const conj = (lang, cell) => { try { return lang === 'zh' ? mod.zh.conj(cell.v, cell.vr, cell) : mod[lang].conj(cell.v, cell); } catch { return null; } };
 /** the name of a verb as the learner should see it: "se lever", "писать / написать", "كتب" */
 export const name = (lang, cell) => {
   if (cell.n) return cell.n; if (cell.l) return cell.l; const v = cell.v;
@@ -22,19 +30,55 @@ export const name = (lang, cell) => {
   return v.replace(/_/g, ' ').replace(/~\w+$/, '').replace('|', '');
 };
 export const reading = (lang, cell) => cell?.nr || '';                      // Latin letters or pinyin for the name
-/** the sentence of one language: {t: text, r: pinyin or Latin letters when the engine knows them} */
+/** The sentence of one language: {t: text, r: pinyin or Latin letters when the engine knows them}.
+    A verb with a subject of its own ("the phone rings") keeps it with '3m'; every other person takes its pronoun, '3m+' is "he / it". */
 export function say(lang, cell, slot, who, mode = 'a', own = '') {
-  const E = mod[lang]; if (!E || !cell) return null; const w = lang === 'ar' ? who : FALL[who] && !(lang === 'pt' && who === '2t') ? FALL[who] : who, c = {}; for (const k in cell) c[k] = typeof cell[k] === 'string' ? agree(cell[k], cell.sw && !/\|.*\|.*\|.*\|/.test(cell[k]) ? cell.sw : w) : cell[k];
+  const E = mod[lang]; if (!E || !cell) return null;
+  if (who === 'this') cell = { ...cell, ...these(lang, cell) }; else if (cell.su && who && who !== '3m' && !seven(cell.su)) { cell = { ...cell }; delete cell.su; delete cell.sur; delete cell.sw; }
+  const w = person(lang, who === 'this' || who === '3m+' ? '3m' : who), c = {}; for (const k in cell) c[k] = typeof cell[k] === 'string' ? agree(cell[k], cell.sw && !seven(cell[k]) ? cell.sw : w) : cell[k];
+  if (cell.ci && /^imp/.test(slot)) { const n = mode === 'n' ? 1 : 0; c.c = cell.ci[n]; if (cell.cir) c.r = c.cr = cell.cir[n]; }          // not "have time!" but "have patience!", "don't have fear!"
   let x; try { x = E.say(c, slot, c.sw || w, mode, own); } catch { return null; } if (!x) return null; const [t, r = ''] = x.split('||'); return /(^|[\s'’])-(?=[\s.?!]|$)/.test(t) ? null : { t, r };          // a form that doesn't exist
 }
-// A form nobody can illustrate in the other language ("I had been sneezing" has no Russian twin) falls back to its nearest neighbour.
-const NEAR = { plupc: ['plup', 'pcont'], futc: ['fut'], futp: ['fut'], late: ['perf', 'cont'], ever: ['perf', 'past'], perf: ['past'], story: ['past'], plup: ['past'], near: ['fut'], fut: ['near'], futi: ['fut'], impi: ['imp'], condp: ['cond'], cont: ['pres'], pcont: ['impf', 'past'], impf: ['past'], subi: ['cond'], subl: ['subj'], subp: ['subj'], subpp: ['subl', 'condp'], pinf: ['subj'], when: ['fut'], juss: ['past'], rep: ['pres'], pass: ['passp'], passp: ['pass'] };
-/** the same sentence in both languages: {T: {t, r}, K: {t, r}} */
+// Two tenses here, one there: "читай" and "прочитай" are both "read!". And the nearest thing to say where a verb has no such form at all.
+const SAME = { futi: 'fut', impi: 'imp' }, NEAR = { near: ['fut'], rep: ['pres', 'cont'], pinf: ['subj', 'pres'], imp: ['subj', 'pinf'], subj: ['pinf'], subl: ['subj'], pres: ['cont', 'near'], when: ['fut'], pass: ['passp'], passf: ['fut'], passp: ['past'] };
+/** the same sentence in both languages: {T: {t, r}, K: {t, r}}. T always holds the form that was asked for. */
 export function pair(target, known, i, slot, who, mode = 'a', own = '') {
   const a = data[target]?.[i], b = data[known]?.[i]; if (!a || !b) return null;
-  const T = say(target, a, slot, who, mode, own); if (!T) return null;
-  for (const s of [slot, ...(NEAR[slot] || [])]) { const K = say(known, b, s, who, mode); if (K) return s === slot ? { T, K } : { T: say(target, a, s, who, mode) || T, K }; }
+  const T = say(target, a, slot, who, mode, own); if (!T) return null; if (a.su && !seven(a.su) && !/[hg]/.test(meta[i][2]) && /^3(m\+|f|n)$/.test(who)) who = '3n';          // not "she costs a lot" but "it"
+  const s = SAME[slot] || slot; for (const x of [s, ...(NEAR[s] || [])]) { const K = say(known, b, x, who, mode) || say(known, b, x, who, mode, 'loose'); if (K) return { T, K }; }
   return { T, K: null };
+}
+
+// ---------- the tables ----------
+const rowsOf = (E, id) => E.rowsOf ? E.rowsOf(id) : /^impn?$/.test(id) ? [E.impRows, E.impLabels] : [E.rows, E.labels], first = x => String([].concat(x ?? '')[0] ?? '');
+const NONE = { en: 'it', de: 'es', fr: 'il', ar: 'هو' }, PREP = /^(bi-|bil?-|li-|lil?-|ʿal|maʿ|min |ilā|ʿan |fī )/;
+/** What the tables of a verb show: [{id, name, slot, group, level, rows: [{who, f: form, r: reading, p: person, m: a | n | q, slot}]}].
+    Only what is really said, so that every form has a sentence of its own: no "I am being", no "I ring" but "the phone rings, they ring";
+    "me gusta", "у меня есть", "يجب عليّ" carry their person in front. ids: only these tenses (quick). */
+export function table(lang, cell, i = -1, ids = null) {
+  const E = mod[lang], c = conj(lang, cell); if (!c?.t) return [];
+  const kind = i >= 0 ? meta[i][2] : '', front = E.mine && (cell.dat || cell.on || cell.have && lang === 'ru'), out = [];
+  for (const [id, name, slot, group, level] of E.tenses) {
+    if (ids && !ids.includes(id) || /z/.test(kind) && group === 'imp' || /m/.test(kind) && (group === 'imp' || /^(cont|pcont|late|plupc|futc)$/.test(slot))) continue; let rows = [];           // nobody "is being able", nobody says "must!"
+    if (id === 'pass' && E.passive) rows = !cell.p ? [] : ['pass', 'passp', 'passf'].map((s, r) => ({ who: E.passive[r], f: say(lang, cell, s, '3m', 'a', 'form')?.t || '', r: '', p: '3m', m: 'a', slot: s }));
+    else {
+      const f = c.t[id], tr = c.tr?.[id] || []; if (!f) continue; const [who, labels] = rowsOf(E, id), it = r => r < 0 ? who.indexOf('3m') : r;
+      if (lang === 'zh') rows = who.map((m, r) => ({ who: labels[r], f: first(f[r]), r: tr[r] || '', p: '3m', m, slot }));
+      else if (front || seven(cell.su)) {
+        if (/^(imp|pass)/.test(id) || id === 'juss' && cell.on) continue;
+        rows = E.rows.map((w, r) => { const n = who.indexOf('3m'), bare = c.base === 'كان' && id === 'pres', [a, b = ''] = front ? E.mine(cell, c, id, w).split('||') : [join(agree(cell.su, w), !bare && first(f[n])), join(agree(cell.sur, w), !bare && tr[n])]; return { who: E.labels[r], f: a, r: b, p: w, m: id === 'juss' ? 'n' : 'a', slot: id === 'juss' ? 'past' : slot }; });
+      } else {
+        rows = who.map((w, r) => ({ w, who: labels[r], f: first(f[r]), r: tr[r] || '', p: lang === 'es' && w === '2f' ? '2u' : w, m: id === 'impn' || id === 'juss' ? 'n' : 'a', slot: id === 'juss' ? 'past' : c.base === 'كان' && id === 'pres' ? 'when' : slot }));
+        if (cell.it) { const x = rows[it(who.indexOf({ m: '3m', f: '3f', n: '3n', p: '3p' }[cell.g]))]; rows = x && group !== 'imp' ? [{ ...x, who: NONE[lang] || '—', p: '3m' }] : []; }
+        else if (cell.su) {
+          const own = rows[it(who.indexOf(cell.sw))], free = /h/.test(kind), many = /g/.test(kind); if (!free && !many && group === 'imp') continue;
+          rows = rows.map(x => x === own ? { ...x, who: free ? x.who : agree(cell.su, cell.sw), p: '3m' } : free || many && /p$/.test(x.w) ? { ...x, p: x.w === '3m' ? '3m+' : x.p } : /^3[mfn]$/.test(x.w) ? { ...x, p: x.w === '3m' ? '3m+' : x.w } : x.w === '3p' && lang !== 'ar' ? { ...x, p: '3np' } : null).filter(Boolean);
+        } else if (lang === 'ar' && group === 'pass') { const g = /^[fp]$/.test(cell.g) ? '3f' : '3m'; rows = !cell.p ? [] : PREP.test(cell.r || '') ? rows.slice(0, 1) : rows.slice(0, 2).map(x => x.w === g ? { ...x, p: '3m' } : { ...x, p: 'this' }); }
+      }
+    }
+    rows = rows.filter(x => x.f && !/(^|\s)-$/.test(x.f) && say(lang, cell, x.slot, x.p, x.m, id)); if (rows.length) out.push({ id, name, slot, group, level, rows });
+  }
+  return out;
 }
 
 // ---------- looking verbs up ----------
@@ -55,7 +99,7 @@ export function forms(lang) {
   return index[lang] ||= (async () => {
     const m = new Map(), L = list(lang), add = (s, i) => { s = bare(lang, s); if (!s || s === '-') return; const a = m.get(s); if (!a) m.set(s, [i]); else if (!a.includes(i)) a.push(i); };
     for (let i = 0; i < L.length; i++) {
-      const c = conj(lang, L[i]); if (c && lang !== 'zh') for (const f of flat([c.t, lang === 'ar' ? c.tr : 0, c.parts, c.partsr])) for (const g of f.split(/\s*[/,;]\s*/)) { add(g, i); const p = PRE[lang]; let h = bare(lang, g); while (p && p.test(h)) { h = h.replace(p, ''); add(h, i); } }
+      const c = conj(lang, L[i]); if (c && L[i].have && lang === 'ru') table(lang, L[i], i).forEach(x => x.rows.forEach(y => { add(y.f, i); add(y.f.replace(/^у \S+ /, ''), i); })); else if (c && lang !== 'zh') for (const f of flat([c.t, lang === 'ar' ? c.tr : 0, c.parts, c.partsr])) for (const g of f.split(/\s*[/,;]\s*/)) { add(g, i); const p = PRE[lang]; let h = bare(lang, g); while (p && p.test(h)) { h = h.replace(p, ''); add(h, i); } }
       if (i % 40 === 39) await new Promise(r => setTimeout(r));
     }
     return m;

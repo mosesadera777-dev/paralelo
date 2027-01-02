@@ -45,24 +45,24 @@ export const tile = (cls, ic, name, tip, href) => `<a class="tilec ${cls}" href=
 // ---------- one verb ----------
 function page(root, { i = -1, v }, go, want) {
   const l = state.target, cell = i >= 0 ? V.list(l)[i] : { v }, other = i >= 0 ? V.list(state.known)[i] : null, c = V.conj(l, cell); if (!c) { location.hash = 'verbs'; return; }
-  const E = V.engine(l), id = i >= 0 ? V.info()[i][0] : '', name = V.name(l, cell), p = V.reading(l, cell), kinds = i >= 0 ? V.kindsOf(l, i) : [], ts = E.tenses.filter(x => c.t[x[0]]), groups = GROUPS.filter(g => ts.some(x => x[3] === g)), s = id ? strength(id) : 0;
-  const parts = Object.values(c.parts || {}).flat().filter(x => typeof x === 'string' && x && x !== '-'), irr = kinds.includes('irregular') || Array.isArray(c.irr) && c.irr.length > 0;
+  const id = i >= 0 ? V.info()[i][0] : '', name = V.name(l, cell), p = V.reading(l, cell), kinds = i >= 0 ? V.kindsOf(l, i) : [], ts = V.table(l, cell, i), groups = GROUPS.filter(g => ts.some(x => x.group === g)), s = id ? strength(id) : 0;
+  const parts = cell.have ? [] : Object.values(c.parts || {}).flat().filter(x => typeof x === 'string' && x && x !== '-'), irr = kinds.includes('irregular') || Array.isArray(c.irr) && c.irr.length > 0;
   root.innerHTML = `<section class="vhero one"><div class="wrap" data-t="${esc(name)}" data-k="${esc(other ? V.name(state.known, other) : '')}" data-p="${esc(p)}" data-s="${esc(t('verb'))}"><a class="link" href="#verbs">${t('allverbs')}</a><div class="vtop"><div>${tt(esc(name), 'tx', 'h1')}${p ? `<p class="ph" dir="ltr">${esc(p)}</p>` : ''}${other ? kt(esc(V.name(state.known, other)), 'vm', 'p') : '<p class="vm aim"></p>'}</div>${id ? reg(s, `${Math.round(s * 100)}%`, 'big') : ''}</div>
     <div class="vmeta">${i >= 0 ? `<span class="tag">${V.info()[i][1]}</span>` : ''}${kinds.map(k => `<span class="tag">${t('k_' + k)}</span>`).join('')}${irr ? '' : `<span class="tag">${t('regular')}</span>`}${tools(name, { save: true })}</div></div></section>
-  <div class="wrap vh"><div class="vinfo">${V.why(l, state.known, c.why) ? `<p>${esc(V.why(l, state.known, c.why))}</p>` : ''}${parts.length ? `<p class="parts"><b>${t('parts')}</b> ${parts.map(x => `<button type="button" class="cell tt" lang="${l}" data-say="${esc(x)}">${esc(x)}</button>`).join(' ')}</p>` : ''}<p class="use"></p></div>
+  <div class="wrap vh"><div class="vinfo">${V.whys(l, state.known, cell, c).map(x => `<p>${esc(x)}</p>`).join('')}${parts.length ? `<p class="parts"><b>${t('parts')}</b> ${parts.map(x => `<button type="button" class="cell tt" lang="${l}" data-say="${esc(x)}">${esc(x)}</button>`).join(' ')}</p>` : ''}<p class="use"></p></div>
     <div class="acts">${id ? btn(t('drillthis'), 'drill', 'sun') : ''}${id ? btn(course().cards['v:' + id] ? t('incards') : t('tocards'), 'cards', 'line', course().cards['v:' + id] ? 'disabled' : '') : ''}</div>
     <div class="seg" id="v-group" role="tablist">${groups.map((g, n) => `<button type="button" role="tab" data-g="${g}" class="${n ? '' : 'on'}">${t('m_' + g)}</button>`).join('')}</div><div class="tenses"></div></div><div class="panel" hidden></div>`;
   wire(root); $$('.cell', root).forEach(b => { b.onclick = () => play(b, b.dataset.say); });
   const box = $('.tenses', root), panel = $('.panel', root);
-  const draw = g => { box.innerHTML = ts.filter(x => x[3] === g).map(x => tense(x)).join(''); arrive($$('.tense', box)); $$('.form', box).forEach(b => { b.onclick = () => showForm(b); }); };
-  function tense([tid, own, slot]) {
-    const f = c.t[tid], zh = l === 'zh', [who, labels] = E.rowsOf ? E.rowsOf(tid) : /^impn?$/.test(tid) ? [E.impRows, E.impLabels] : [E.rows, E.labels], use = V.use(l, state.known, tid), tr = c.tr?.[tid];
-    return `<section class="tense"><h3>${tt(esc(own))}${tenseName(tid) !== own ? `<small>${esc(tenseName(tid))}</small>` : ''}</h3>${use ? `<p class="tuse">${esc(use)}</p>` : ''}<ul>${who.map((w, r) => { const x = [].concat(f[r] ?? '')[0]; if (x === undefined) return ''; const none = !x || x === '-'; return `<li><button type="button" class="form" data-t="${tid}" data-s="${slot}" data-w="${zh ? '3m' : w}" data-m="${zh ? w : 'a'}" data-f="${esc(none ? '' : x)}" ${none ? 'disabled' : ''}><span class="who tt" lang="${l}">${esc(labels[r] || '')}</span><span class="fm tt" lang="${l}">${none ? '—' : esc(x)}${tr?.[r] && !none ? `<small class="ph" dir="ltr">${esc([].concat(tr[r])[0])}</small>` : ''}</span></button></li>`; }).join('')}</ul></section>`;
+  const draw = g => { box.innerHTML = ts.filter(x => x.group === g).map(tense).join(''); arrive($$('.tense', box)); $$('.form', box).forEach(b => { b.onclick = () => showForm(b); }); };
+  function tense({ id: tid, name: own, rows }) {
+    const use = V.use(l, state.known, tid);
+    return `<section class="tense"><h3>${tt(esc(own))}${tenseName(tid) !== own ? `<small>${esc(tenseName(tid))}</small>` : ''}</h3>${use ? `<p class="tuse">${esc(use)}</p>` : ''}<ul>${rows.map(x => `<li><button type="button" class="form" data-t="${tid}" data-s="${x.slot}" data-w="${x.p}" data-m="${x.m}" data-f="${esc(x.f)}"><span class="who tt" lang="${l}">${esc(x.who || '')}</span><span class="fm tt" lang="${l}">${esc(x.f)}${x.r ? `<small class="ph" dir="ltr">${esc(x.r)}</small>` : ''}</span></button></li>`).join('')}</ul></section>`;
   }
   // every form: its sound and three sentences, in both languages
   function showForm(b) {
     $$('.form.on', box).forEach(x => x.classList.remove('on')); b.classList.add('on'); play(b, b.dataset.f.split(/\s*[/,;]\s*/)[0]);
-    const { s: slot, w, t: tid } = b.dataset, ex = ['a', 'n', 'q'].map(m => [m, i >= 0 ? V.pair(l, state.known, i, slot, w, m) : { T: V.say(l, cell, slot, w, m) }]).filter(([, x]) => x?.T), seen = new Set();
+    const { s: slot, w, t: tid, m: own } = b.dataset, ex = ['a', 'n', 'q'].sort((x, y) => (y === own) - (x === own)).map(m => [m, i >= 0 ? V.pair(l, state.known, i, slot, w, m) : { T: V.say(l, cell, slot, w, m) }]).filter(([, x]) => x?.T), seen = new Set();
     panel.hidden = false; panel.innerHTML = `<div class="wrap"><button type="button" class="ic x" data-act="shut" aria-label="${t('close')}">${icon.close}</button><p class="pf">${tt(esc(b.dataset.f), 'tx')} <small>${esc(tenseName(tid))} · ${esc($('.who', b).textContent)}</small></p>
       <div class="three">${ex.filter(([, x]) => !seen.has(x.T.t) && seen.add(x.T.t)).map(([m, x]) => `<article class="ex-${m}"><h4>${t({ a: 'says', n: 'saysnot', q: 'asks' }[m])}</h4>${freePair({ t: x.T.t, r: x.T.r, k: x.K?.t })}</article>`).join('')}</div></div>`;
     gsap.from(panel, { yPercent: 40, duration: .35, ease: 'back.out(1.2)', clearProps: 'transform' }); $('[data-act=shut]', panel).onclick = () => { panel.hidden = true; b.classList.remove('on'); b.focus(); };
@@ -74,7 +74,7 @@ function page(root, { i = -1, v }, go, want) {
 /** a verb outside the list: the rules give the forms; meaning and translated sentences come from Claude where he is there */
 async function unknown(root, name, ts) {
   const m = $('.aim', root); m.textContent = t('byrules'); if (!await hasAi()) return; m.textContent = t('thinking');
-  const a = await verbHelp(name, ts.slice(0, 6).map(x => x[1]).join(', ')).catch(() => null); if (!root.isConnected) return; if (!a) { m.textContent = t('byrules'); return; }
+  const a = await verbHelp(name, ts.slice(0, 6).map(x => x.name).join(', ')).catch(() => null); if (!root.isConnected) return; if (!a) { m.textContent = t('byrules'); return; }
   m.innerHTML = a.exists === false ? t('noverb') : kt(esc(a.means || '')); $('.use', root).innerHTML = a.use ? kt(esc(a.use)) : ''; if (a.examples?.length) $('.vinfo', root).insertAdjacentHTML('beforeend', `<div class="pairs">${a.examples.map(x => freePair({ t: x.t, k: x.k })).join('')}</div>`);
 }
 

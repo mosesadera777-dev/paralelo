@@ -113,10 +113,12 @@ export function norm(text) {
 }
 const agr = (p, who) => p + ({ [isF(who) ? who : '3f']: /[^s]$/.test(p) || /s$/.test(p) ? 'e' : '', '1p': /s$/.test(p) ? '' : 's', '2p': /s$/.test(p) ? '' : 's', '3p': /s$/.test(p) ? '' : 's' }[who] || '');
 const agrT = (p, i) => p + ['(e)', '(e)', '(e)', /s$/.test(p) ? '(es)' : '(e)s', /s$/.test(p) ? '(es)' : '(e)s', /s$/.test(p) ? '(es)' : '(e)s'][i];
-export function conj(text) {
-  const inf = norm(text); if (!inf) return null; if (cache[inf]) return cache[inf];
-  const refl = /^(se |s')/.test(inf), en = /^s'en /.test(inf), b = inf.replace(/^(se |s'en |s')/, ''), s = simple(b);      // s'en aller: je m'en vais if (!s) return null;
-  const et = refl || ETRE.has(b), ax = simple(et ? 'être' : 'avoir'), P = refl ? en ? REFEN : REF : null, r = a => P ? a.map((f, i) => f === '-' ? f : el(P[i], f)) : a;
+// with an object these take avoir: je suis sorti, but j'ai sorti le portefeuille
+const BOTH = /^(passer|sortir|monter|descendre|rentrer|retourner)$/, direct = v => !!v && (!!v.p || /^((une?|les?|la|des) |l')/.test(v.c || ''));
+export function conj(text, v) {
+  const inf = norm(text); if (!inf) return null; const has = BOTH.test(inf) && direct(v), key = inf + (has ? ' +' : ''); if (cache[key]) return cache[key];
+  const refl = /^(se |s')/.test(inf), en = /^s'en /.test(inf), b = inf.replace(/^(se |s'en |s')/, ''), s = simple(b); if (!s) return null;      // s'en aller: je m'en vais
+  const et = refl || ETRE.has(b) && !has, ax = simple(et ? 'être' : 'avoir'), P = refl ? en ? REFEN : REF : null, r = a => P ? a.map((f, i) => f === '-' ? f : el(P[i], f)) : a;
   const c = t => ax[t].map((h, i) => s.pres[i] === '-' ? '-' : (P ? el(P[i], h) : h) + ' ' + (et ? agrT(s.part, i) : s.part)), go = simple('aller'), be = simple('être');
   const inP = i => P ? el(P[i], b) : b, T = {
     pres: r(s.pres), prog: be.pres.map((f, i) => `${f} en train ${el('de', inP(i))}`), pc: c('pres'), impf: r(s.impf), pprog: be.impf.map((f, i) => `${f} en train ${el('de', inP(i))}`), plup: c('impf'), ps: s.ps ? r(s.ps) : null,
@@ -124,9 +126,12 @@ export function conj(text) {
     imp: en ? [`${s.imp[0]}-t'en`, `${s.imp[1]}-nous-en`, `${s.imp[2]}-vous-en`] : refl ? [`${s.imp[0]}-toi`, `${s.imp[1]}-nous`, `${s.imp[2]}-vous`] : s.imp, impn: (en ? ["t'en", 'nous en', 'vous en'] : ['te', 'nous', 'vous']).map((p, i) => s.imp[i] === '-' ? '-' : `${refl ? 'ne ' + el(p, s.imp[i]) : el('ne', s.imp[i])} pas`),
   };
   for (const k in T) if (!T[k]) delete T[k];
-  return cache[inf] = { inf, base: b, refl: P, et, t: T, parts: [inf, 'en ' + (refl ? el(P[2], s.ger) : s.ger), s.part], raw: s, irr: s.irr, why: s.why };
+  return cache[key] = { inf, base: b, refl: P, et, t: T, parts: [inf, 'en ' + (refl ? el(P[2], s.ger) : s.ger), s.part], raw: s, irr: s.irr, why: s.why };
 }
 
+export const passive = ['présent', 'passé', 'futur'];
+/** "il me manque": the thing is the subject, the person stands in front */
+export const mine = (v, c, id, who) => el({ '1s': 'me', '2s': 'te', '3m': 'lui', '1p': 'nous', '2p': 'vous', '3p': 'leur' }[who], [].concat(c.t[id][2])[0]);
 export const rows = ['1s', '2s', '3m', '1p', '2p', '3p'], labels = SU, impRows = ['2s', '1p', '2p'], impLabels = ['tu', 'nous', 'vous'];
 export const tenses = [
   ['pres', 'Présent', 'pres', 'ind', 'A1'], ['prog', 'Être en train de', 'cont', 'ind', 'A2'], ['pc', 'Passé composé', 'past', 'ind', 'A2'], ['impf', 'Imparfait', 'impf', 'ind', 'A2'], ['pprog', "J'étais en train de", 'pcont', 'ind', 'B1'],
@@ -139,10 +144,10 @@ const tidy = s => s.replace(/\s+/g, ' ').replace(/ ([.,])/g, '$1').replace(/\s*(
 const que = (a, s) => /que$/.test(a) && vow(s) ? a.slice(0, -1) + "'" + s : `${a} ${s}`;
 
 export function say(v, slot, who, mode = 'a', own = '') {
-  const c = conj(v.v); if (!c) return '';
-  const pers = who; if (v.dat) { v = { ...v, su: v.c, c: '' }; who = /^les /.test(v.su) ? '3p' : '3m'; }
+  const c = conj(v.v, v); if (!c) return '';
+  if (who === '2u') who = '2p'; const pers = who; if (v.dat) { v = { ...v, su: v.c, c: '' }; who = /^les /.test(v.su) ? '3p' : '3m'; }
   if (v.it || who === '3n') who = '3m';
-  const i = IDX[who], neg = mode === 'n', q = mode === 'q', s = c.raw, sub = v.su || SUBJ[who], et = c.et && !v.p && !(!c.refl && /^(passer|sortir|monter|descendre|rentrer|retourner)$/.test(c.base) && /^((une?|les?|la|des) |l')/.test(v.c || '')), ax = simple(et ? 'être' : 'avoir'), P = v.dat ? { '1s': 'me', '2s': 'te', '2u': 'vous', '3m': 'lui', '3f': 'lui', '1p': 'nous', '2p': 'vous', '3p': 'leur' }[pers] : c.refl ? c.refl[i] : '';
+  const i = IDX[who], neg = mode === 'n', q = mode === 'q', s = c.raw, sub = v.su || SUBJ[who], et = c.et, ax = simple(et ? 'être' : 'avoir'), P = v.dat ? { '1s': 'me', '2s': 'te', '2u': 'vous', '3m': 'lui', '3f': 'lui', '1p': 'nous', '2p': 'vous', '3p': 'leur' }[pers] : c.refl ? c.refl[i] : '';
   let obj = v.c || ''; if (obj[0] === '=') obj = obj.slice(1); else if (neg && c.base !== 'être') obj = obj.replace(/^(une?|des|du|de la|de l') ?(\S)/, (_, a, x) => vow(x) ? "d'" + x : 'de ' + x);
   const wrap = x => tidy(cap(x) + (q ? '?' : '.'));
   // subject + (ne) + pronoun + verb + (pas)
@@ -151,7 +156,7 @@ export function say(v, slot, who, mode = 'a', own = '') {
   const inf = P ? el(P, c.base) : c.base, be = simple('être'), go = simple('aller');
   const pcl = (f, rest) => { let x = f; if (neg) x = el('ne', f) + ' pas'; return join(el(sub, x), rest, obj); };       // no reflexive pronoun on the first verb
   const Q = x => q ? wrap(que('est-ce que', x)) : wrap(x), time = (t, x) => q ? wrap(join(que('est-ce que', x), t)) : wrap(`${t}, ${x}`);
-  const st = v.st, them = who === '1s' || who === '1p'; if (st && (['late', 'plupc', 'futc', 'ever'].includes(slot) || /^(prog|pprog)$/.test(own))) return '';
+  const st = v.st, them = who === '1s' || who === '1p'; if (st && own === 'loose' && slot === 'futc') return time('demain à la même heure', cl(s.fut[i])); if (st && own !== 'loose' && (['late', 'plupc', 'futc', 'ever'].includes(slot) || /^(prog|pprog)$/.test(own))) return '';
   if (st && slot === 'cont') return Q(join(cl(s.pres[i]), 'en ce moment')); if (st && slot === 'pcont') return Q(join(cl(s.impf[i]), 'quand le téléphone a sonné'));
   switch (slot) {
     case 'late': return time('ces derniers temps', cl(s.pres[i]));
@@ -184,9 +189,9 @@ export function say(v, slot, who, mode = 'a', own = '') {
       if (q) return tidy(['Tu peux', 'Nous pouvons', 'Vous pouvez'][k] + ' ' + join(c.refl ? el([c.refl[1], c.refl[3], c.refl[4]][k], c.base) : c.base, obj) + (k ? ", s'il vous plaît ?" : ", s'il te plaît ?"));
       return tidy(cap(join(neg ? c.t.impn[k] : c.t.imp[k], obj)) + ' !');
     }
-    case 'pass': case 'passp': {
-      if (!v.p) return ''; const f = v.p.includes('f'), n = v.p.includes('p') ? 5 : 2, a = slot === 'pass' ? be.pres[n] : simple('avoir').pres[n], x = neg ? el('ne', a) + ' pas' : a, sj = v.s || v.c;
-      const sen = join(sj, x, slot === 'pass' ? '' : 'été', s.part + (f ? 'e' : '') + (n > 2 && !/s$/.test(s.part + (f ? 'e' : '')) ? 's' : '')); return slot === 'pass' ? Q(sen) : time('hier', sen);
+    case 'pass': case 'passp': case 'passf': {
+      if (!v.p) return ''; const f = v.p.includes('f'), n = v.p.includes('p') ? 5 : 2, a = slot === 'pass' ? be.pres[n] : slot === 'passf' ? be.fut[n] : simple('avoir').pres[n], x = neg ? el('ne', a) + ' pas' : a, sj = v.s || v.c;
+      const rest = join(slot === 'passp' && 'été', s.part + (f ? 'e' : '') + (n > 2 && !/s$/.test(s.part + (f ? 'e' : '')) ? 's' : '')), sen = join(sj, x, rest); return own === 'form' ? join(a, rest) : slot === 'pass' ? Q(sen) : time(slot === 'passf' ? 'demain' : 'hier', sen);
     }
   }
   return '';

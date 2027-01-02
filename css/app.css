@@ -184,7 +184,8 @@ h1.tt:lang(ar) { font-size: clamp(2.375rem, 1.6rem + 3vw, 3.75rem); line-height:
 .kind { display: flex; align-items: center; gap: 8px; font-weight: 600; margin-bottom: 8px }
 .now .btn.sun { background: light-dark(var(--ink), var(--sun)); color: light-dark(#fff, var(--on-sun)); box-shadow: var(--o) var(--o) 0 light-dark(var(--l), var(--k)) }
 .stats { padding-block: 26px 22px }
-.stats .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 18px clamp(20px, 4vw, 44px) }
+.stats .wrap { display: grid; grid-template-columns: repeat(7, auto); align-items: center; justify-content: space-between; gap: 18px clamp(14px, 2.4vw, 30px) } .stats .st { max-width: 11em }
+@media (max-width: 900px) { .stats .wrap { grid-template-columns: repeat(4, auto) } }
 .ring { position: relative; width: 104px; height: 104px } .ring svg { width: 100%; height: 100%; rotate: -90deg }
 .ring circle { stroke-width: 9 } .r0 { stroke: var(--rule) } .r1, .r2 { stroke-dasharray: 100 100; stroke-linecap: butt } .r1 { stroke: var(--l) } .r2 { stroke: var(--k) }
 .ring b { position: absolute; inset: 0; display: grid; place-items: center; font-weight: 900; font-size: 1.5rem }

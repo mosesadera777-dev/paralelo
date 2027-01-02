@@ -1,6 +1,7 @@
 s | be (somewhere) :: at home | быть (где-то) :: дома | estar (en un lugar) :: en casa | être (quelque part) :: à la maison | sein (irgendwo) :: zu Hause | 在 :: 家 | كان kawn :: في البيت=fī l-bayt | estar (num lugar) :: em casa
 s | be (someone) :: {a doctor|a doctor|doctors} | быть (кем-то) :: {врач|врач|врач+и}>{врач+ом|врач+ом|врач+ами} | ser :: {médico|médica|médicos} | être (quelqu'un) :: {médecin|médecin|médecins} | sein (jemand) :: {Arzt~m|Ärztin~f|Ärzte~p} | 是 :: 医生 | كان kawn :: {طبيب|طبيبة|أطباء}>{طبيبًا|طبيبة|أطباء}={ṭabīb|ṭabība|aṭibbāʾ}>{ṭabīban|ṭabība|aṭibbāʾ} | ser :: {médico|médica|médicos}
 s | have :: time | есть (у кого-то) :: время>времени | tener :: tiempo | avoir :: le temps | haben :: Zeit~f | 有 :: 时间 | لدى :: وقت=waqt | ter :: tempo
+! have | patience>fear | - | paciencia>miedo | de la patience>peur | Geduld~f>Angst~f | 耐心>顾虑 | - | paciência>medo
 m | want :: a coffee | хотеть/захотеть :: кофе | querer :: un café | vouloir :: un café | wollen :: einen Kaffee | 想要 :: 咖啡 | أراد :: قهوة=qahwa | querer :: um café
 m | can :: come | мочь/смочь :: прийти | poder :: venir | pouvoir :: venir | können :: kommen | 能 :: 来 | استطاع :: المجيء=al-majīʾ | poder :: vir
 m | know how to :: swim | уметь/суметь :: плавать | saber :: nadar | savoir :: nager | können (gelernt haben) :: schwimmen | 会 :: 游泳 | أجاد :: السباحة=as-sibāḥa | saber :: nadar

@@ -124,15 +124,37 @@ def pinyin(s, words=None):
 
 RU = dict(zip('абвгдежзийклмнопрстуфхцчшщъыьэю', 'a b v g d e zh z i y k l m n o p r s t u f kh ts ch sh shch _ y ’ e yu'.split())); RU.update({'я': 'ya', 'ё': 'yo', 'ъ': ''})
 _ru = {}
-FIX_RU = (('б+ольшим +умом', 'больш+им ум+ом'), ('б+ольшим ум+ом', 'больш+им ум+ом'))
+RU_LET = '[А-Яа-яЁё+]+'
+def _fixes():
+    out = {}
+    for n, line in enumerate((Path(__file__).parent / 'stress-ru.txt').read_text('utf-8').splitlines()):
+        w = re.sub('(.)\u0301', r'+\1', line.split('#')[0]).split()
+        for i, x in enumerate(w):
+            if '+' in x or x[0] == '-': out.setdefault(x.lower().replace('+', '').strip('-'), []).append((n, i, [y.lower().replace('+', '').strip('-') if len(y) > 1 else y for y in w], x.strip('-').lower()))
+    return out
+FIX_RU = _fixes()
+def _readings(s):
+    """the corrections of stress-ru.txt"""
+    at = [(m.start(), m.end(), m[0].lower().replace('+', '')) for m in re.finditer(RU_LET, s)]; w = ['^', *(x for *_, x in at), '$']; new = {}
+    for j, x in enumerate(w):
+        for n, i, want, form in FIX_RU.get(x, ()):
+            a = j - i
+            if a >= 0 and a + len(want) <= len(w) and all(y in ('*', w[a + k]) for k, y in enumerate(want)): new[j - 1] = form
+    for j in sorted(new, reverse=True):
+        a, b, _ = at[j]; old = s[a:b].replace('+', ''); f = new[j]; k = f.find('+')
+        s = s[:a] + (old if k < 0 else old[:k] + '+' + old[k:]) + s[b:]
+    return s
 def accent(s):
     """Russian text -> the same with + before every stressed vowel"""
     if not _ru:
         from silero_stress import load_accentor
         _ru['a'] = load_accentor()
     own = [w if '\u0301' in w else '' for w in re.findall('[А-Яа-яЁё\u0301]+', s)] if '\u0301' in s else []       # stress written by the author: за́мок, замо́к
-    s = _ru['a'](s.replace('\u0301', ''))
-    for a, b in FIX_RU: s = s.replace(a, b)
+    src = s.replace('\u0301', ''); s = _ru['a'](src); i = 0; out = ''
+    for c in s:          # the tool may not change a letter: все (everybody) is not всё (everything)
+        if c == '+' and (i == len(src) or src[i] != '+'): out += c; continue
+        out += src[i] if i < len(src) and c in 'ёЁ' and src[i] in 'еЕ' else c; i += 1
+    s = _readings(out)
     if any(own): own = iter(own); s = re.sub('[А-Яа-яЁё+]+', lambda m: re.sub('(.)\u0301', r'+\1', w) if (w := next(own, '')) else m[0], s)
     return s
 def marks(s):

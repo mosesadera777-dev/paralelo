@@ -186,8 +186,11 @@ export const tenses = [
   ['imp', 'Imperativo', 'imp', 'imp', 'A2'], ['impn', 'Imperativo negativo', 'imp', 'imp', 'B1'], ['pass', 'Pasiva', 'pass', 'pass', 'B2'],
 ];
 
-const SUB = { '3m': 'él', '3f': 'ella' };
-const IDX = { '1s': 0, '2s': 1, '2f': 1, '3m': 2, '3f': 2, '1p': 3, '2p': 4, '3p': 5 };
+const SUB = { '3m': 'él', '3f': 'ella', '2u': 'usted' }, DAT = { '1s': 'me', '2s': 'te', '2u': 'le', '3m': 'le', '3f': 'le', '1p': 'nos', '2p': 'os', '3p': 'les' };
+export const passive = ['presente', 'pasado', 'futuro'];
+/** "me gusta": the thing is the subject, the person stands in front */
+export const mine = (v, c, id, who) => `${DAT[who]} ${c.t[id][2]}`;
+const IDX = { '1s': 0, '2s': 1, '2f': 1, '2u': 2, '3m': 2, '3f': 2, '1p': 3, '2p': 4, '3p': 5 };
 /** One sentence. v = {v: verb, c: rest of the sentence, dat: "me gusta" verb, it: weather verb}; mode a = yes, n = no, q = question. */
 export function say(v, slot, who, mode = 'a', own = '') {
   const c = conj(v.v); if (!c) return '';
@@ -201,7 +204,8 @@ export function say(v, slot, who, mode = 'a', own = '') {
   const P1 = () => { const g = c.parts[1], w = v.dat ? dat : v.le ? v.le : c.refl ? ['me', 'te', 'se', 'nos', 'os', 'se'][i] : ''; return !w ? g : /(se|me)$/.test(g) && c.refl ? g.slice(0, -2) + w : g.replace(/([ai]|ie|e)ndo$/, x => x.replace(/([ae])(?=ndo)/, y => ({ a: 'á', e: 'é' })[y])) + w; };
   const core = (t, extra = '') => join(S, neg ? 'no' : '', f(t), extra, obj);
   const st = v.st, me = who === '1s' || who === '1p' ? 'les' : 'me';
-  if (st && (['late', 'plupc', 'futc', 'ever'].includes(slot) || /^(prog|pprog|late)$/.test(own))) return '';
+  if (st && own === 'loose' && ['late', 'plupc', 'futc'].includes(slot)) { const x = core({ late: 'pres', plupc: 'impf', futc: 'fut' }[slot]), at = { late: 'últimamente', plupc: 'antes de que sonara el teléfono', futc: 'mañana a esta hora' }[slot]; return wrap(q ? join(x, at) : at + (slot === 'plupc' ? ', ' : ' ') + x); }
+  if (st && own !== 'loose' && (['late', 'plupc', 'futc', 'ever'].includes(slot) || /^(prog|pprog|late)$/.test(own))) return '';
   if (slot === 'cont') return wrap(st ? join(core('pres'), 'ahora') : join(core('prog'), 'ahora mismo'));
   if (slot === 'ever') return wrap(neg ? join(S, 'nunca', f('perf'), obj) : join(core('perf'), q ? 'alguna vez' : 'antes'));
   if (slot === 'plupc') return wrap(q ? join(S, conj('estar').t.plup[i], P1(), obj, 'antes de que sonara el teléfono') : 'antes de que sonara el teléfono, ' + join(S, neg ? 'no' : '', conj('estar').t.plup[i], P1(), obj));
@@ -222,14 +226,14 @@ export function say(v, slot, who, mode = 'a', own = '') {
   if (slot === 'when') return wrap(join(q ? me + ' avisas cuando' : me === 'me' ? 'avísame cuando' : 'avísales cuando', S, neg ? 'no' : '', f('subj'), obj));
   if (slot === 'pinf') return wrap(join('es mejor que', S, neg ? 'no' : '', f('subj'), obj));
   if (slot === 'imp') { if (v.dat || v.it || v.su) return '';
-    const k = { '2s': 0, '2f': 1, '1p': 2, '2p': 3, '3p': 4 }[who] ?? 0;
+    const k = { '2s': 0, '2f': 1, '2u': 1, '1p': 2, '2p': 3, '3p': 4 }[who] ?? 0;
     if (q) return tidy(`¿${['Puedes', 'Puede', 'Podemos', 'Podéis', 'Pueden'][k]} ${c.refl ? c.base + ['te', 'se', 'nos', 'os', 'se'][k] : c.base + (v.le || '')} ${obj}, por favor?`);
     return tidy(`¡${cap(join(neg ? (v.le ? c.t.impn[k].replace(/^no /, `no ${v.le} `) : c.t.impn[k]) : v.le ? attach(c.t.imp[k], v.le) : c.t.imp[k], obj))}!`);
   }
-  if (slot === 'pass' || slot === 'passp') {
+  if (/^pass/.test(slot)) {
     if (!v.p) return '';
     const fem = v.p.includes('f'), n = v.p.includes('p') ? 5 : 2, s = simple('ser'), part = c.raw.part.replace(/o$/, fem ? 'a' : 'o') + (n > 2 ? 's' : '');
-    return wrap(join(v.s || obj, neg ? 'no' : '', slot === 'pass' ? s.pres[n] : s.pret[n], part, v.fx, slot === 'passp' ? 'ayer' : ''));
+    const f = { pass: s.pres, passp: s.pret, passf: s.fut }[slot][n]; return own === 'form' ? join(f, part) : wrap(join(v.s || obj, neg ? 'no' : '', f, part, v.fx, { passp: 'ayer', passf: 'mañana' }[slot]));
   }
   return '';
 }

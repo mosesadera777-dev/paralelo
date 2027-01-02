@@ -99,15 +99,14 @@ export function grammarQuiz(g, lv) {
 // ---------- verbs: the drill, the speed round, the irregular challenge ----------
 /** "nosotros ___ (comer · past)"; kind: forms from the table */
 export function verbQuestions(list, n, { tenses, irregular } = {}) {
-  const E = V.engine(state.target), zh = state.target === 'zh', out = [];
+  const l = state.target, zh = l === 'zh', E = V.engine(l), out = [], forms = x => x.rows.map(r => r.f.split(/\s*[/,;]\s*/)[0]);
+  const ts = E.tenses.filter(x => x[3] !== 'pass' && (tenses ? tenses.includes(x[0]) : LEVELS.indexOf(x[4]) <= Math.max(1, LEVELS.indexOf(course().level)))).map(x => x[0]);
   for (let k = 0; k < n * 8 && out.length < n; k++) {
-    const i = pick(list), cell = V.list(state.target)[i], c = V.conj(state.target, cell); if (!c?.t) continue;
-    const ts = E.tenses.filter(x => c.t[x[0]] && (tenses ? tenses.includes(x[0]) : LEVELS.indexOf(x[4]) <= Math.max(1, LEVELS.indexOf(course().level)))), T0 = pick(ts); if (!T0) continue;
-    const [id, , slot] = T0, [who, labels] = E.rowsOf ? E.rowsOf(id) : /^impn?$/.test(id) ? [E.impRows, E.impLabels] : [E.rows, E.labels], r = Math.random() * who.length | 0, form = String([].concat(c.t[id][r] || '')[0] || '').split(/\s*[/,;]\s*/)[0]; if (!form || form === '-') continue;
-    if (irregular && Array.isArray(c.irr) && !c.irr.length) continue;
-    const s = V.pair(state.target, state.known, i, slot, zh ? pick(['1s', '2s', '3m', '1p']) : who[r], zh ? ['a', 'n', 'q'][r] || 'a' : 'a'), other = [...c.t[id], ...Object.entries(c.t).filter(([x]) => x !== id && ts.some(y => y[0] === x)).flatMap(([, f]) => shuffle(f).slice(0, 2))].flatMap(f => String([].concat(f)[0] || '').split(/\s*[/,;]\s*/)[0]).filter(f => f && f !== '-');
-    const o = zh ? options(form, shuffle(other)) : options(form, shuffle(other)); if (o.length < 3) continue;
-    out.push({ type: 'gap', before: zh ? '' : `${labels[r]} `, after: '', answer: form, options: o, t: s?.T?.t || `${zh ? '' : labels[r] + ' '}${form}`, k: s?.K?.t || '', p: s?.T?.r || '', hint: `${tt(esc(V.name(state.target, cell)))} · ${esc(tenseName(id))}`, verb: [V.info()[i][0], id], drill: true });
+    const i = pick(list), cell = V.list(l)[i], c = V.conj(l, cell); if (!c?.t || irregular && Array.isArray(c.irr) && !c.irr.length) continue;
+    const near = V.table(l, cell, i, shuffle(ts).slice(0, 4)), T0 = pick(near); if (!T0) continue;
+    const row = pick(T0.rows), form = row.f.split(/\s*[/,;]\s*/)[0], s = V.pair(l, state.known, i, row.slot, zh ? pick(['1s', '2s', '3m', '1p']) : row.p, row.m);
+    const o = options(form, [...shuffle(forms(T0)), ...shuffle(near.filter(x => x !== T0).flatMap(x => shuffle(forms(x)).slice(0, 2)))]); if (o.length < 3) continue;
+    out.push({ type: 'gap', before: zh ? '' : `${row.who} `, after: '', answer: form, options: o, t: s?.T?.t || `${zh ? '' : row.who + ' '}${form}`, k: s?.K?.t || '', p: s?.T?.r || '', hint: `${tt(esc(V.name(l, cell)))} · ${esc(tenseName(T0.id))}`, verb: [V.info()[i][0], T0.id], drill: true });
   }
   return out;
 }

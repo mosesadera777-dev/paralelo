@@ -24,7 +24,9 @@ def ru_subject(acc, hint=''):
                 f = ps[0].inflect({'nomn'}); w[i] = f.word if f else x
     if head is None: return acc, 'm'
     return ' '.join(w), 'p' if head.tag.number == 'plur' else {'masc': 'm', 'femn': 'f', 'neut': 'n'}[head.tag.gender]
-def ru_stress(s): return s if not s else pron.marks(s) if "+" in s else pron.marks(pron.accent(s))
+def ru_stress(s):
+    if s and '{' in s: return re.sub(r'(^|(?<=[{|}]))[^{|}]+', lambda m: ru_stress(m[0]), s)          # {учителем|учительницей|учителями}
+    return s if not s else pron.marks(s) if "+" in s else pron.marks(pron.accent(s))
 def gender(lang, c):
     m = re.search(r'~(fp|mp|f|m|n|p)$', c)
     if m: return c[:m.start()], m[1]
@@ -75,6 +77,7 @@ def cell(lang, text, tags, where):
         if c and not r: bad(where, 'no Arabic romanisation', c)
         if v == 'لدى': o['have'] = 1; o['v'] = 'لدى'
         c, g = gender('ar', c)
+        if 'P' in tags and re.match(r'(لل|بال|(على|إلى|عن|في|من|مع) )', c): g = 'm'          # يُخطَّط للرحلة: nothing for the passive to agree with
         if o.get('dat') or o.get('have') or 'P' in tags: o['g'] = {'fp': 'f'}.get(g, g)
         if 'P' in tags: o['p'] = 1
         if c: o['c'] = c; o['r'] = r
@@ -102,6 +105,8 @@ def cell(lang, text, tags, where):
         if c: o['c'], o['cr'] = pron.pinyin(c)
         for k in ('cr', 'br'):
             if k in o: o[k] = re.sub(r'^\W+', '', o[k])
+        if 'P' in tags and b and not c:          # 把这张纸翻过来: the paper is what was turned
+            o['p'] = 1; o['pv'], o['pvr'] = '被' + parts[0], 'bèi ' + word; o['ps'], o['psr'] = pron.pinyin(b[1:]); o['psr'] = re.sub(r'^\W+', '', o['psr'])
         if 'P' in tags and c:          # 信写好了; two syllables without a result: 被 + verb
             o['p'] = 1; two = len(parts) == 1 and len(parts[0]) == 2 and 'pv' not in o
             o.setdefault('pv', '被' + parts[0] if two else parts[0]); o.setdefault('pvr', 'bèi ' + word if two else word)
@@ -122,6 +127,12 @@ for lv in LEVELS:
     for n, line in enumerate(f.read_text('utf-8').splitlines(), 1):
         if not line.strip() or line.startswith('#'): continue
         head, *cells = [x.strip() for x in line.split(' | ')]; tags = head.split(); where = f'{lv}:{n}'
+        if head.startswith('!'):          # "! have | patience>fear | …": another object in commands, yes>no
+            out = next((r for k, _, _, r in rows if k == head[1:].strip()), None)
+            if not out or len(cells) != 8: bad(where, 'no verb for', head); continue
+            for lang, x in zip(LANGS, cells):
+                if x != '-': y = [cell(lang, f"{'有' if lang == 'zh' else 'x'} :: {z}", [], where) for z in x.split('>')]; out[lang]['ci'] = [z['c'] for z in y]; out[lang].update({'cir': [z.get('cr') or z.get('r') for z in y]} if lang in ('zh', 'ar') else {})
+            continue
         if len(cells) != 8: bad(where, len(cells), 'cells:', line[:60]); continue
         out = {}
         for lang, x in zip(LANGS, cells):
@@ -133,7 +144,7 @@ for lv in LEVELS:
         if 'e' in tags: out['en'].pop('st', None)
         en = out['en']; key = (en.get('l') or en['v']) + (f" {en['h']}" if 'h' in en else ''); key = re.sub(r'\W+', '-', key.lower()).strip('-')
         if key in seen: bad(where, 'twice:', key)
-        seen.add(key); rows.append((key, lv, ''.join(t[0] for t in tags if t in ('a', 's', 'm', 'v', 'w')), out))
+        seen.add(key); rows.append((key, lv, ''.join(t[0] for t in tags if t in ('a', 's', 'm', 'v', 'w', 'h', 'g', 'z')), out))
 if errors: print('\n'.join(errors)); sys.exit(1) if '--strict' in sys.argv else None
 OUT.mkdir(parents=True, exist_ok=True)
 dump = lambda p, x: p.write_text(json.dumps(x, ensure_ascii=False, separators=(',', ':')), 'utf-8')
