@@ -159,7 +159,8 @@ for l in CORE:
     dump(f'{l}/ui.json', ui[l])
     for c in CHUNKS:
         dump(f'{l}/{c}.json', [border[s] for s in text[c][l]] if l == 'zh' else text[c][l])
-        dump(f'{l}/{c}.x.json', {'p': [roman[c][i] if l == 'ar' else phon[l][s] for i, s in enumerate(text[c][l])], 'k': gloss.K[l][c], **({'g': G[l][c]} if any(G[l][c]) else {})})
+        mine = lambda i: c != 'lib' or extras.only.get(i, l) == l                # a translation nobody learns from needs no word data
+        dump(f'{l}/{c}.x.json', {'p': [(roman[c][i] if l == 'ar' else phon[l][s]) if mine(i) else '' for i, s in enumerate(text[c][l])], 'k': [k if mine(i) else '' for i, k in enumerate(gloss.K[l][c])], **({'g': G[l][c]} if any(G[l][c]) else {})})
 print('\n'.join(problems)); size = sum(p.stat().st_size for p in OUT.rglob('*.json')) / 1e6
 print(f'{sum(len(u) for _, u in course)} units, {sum(len(x["i"]) for x in struct.values())} items, {len(rows)} words, {len(pairs)} word partners, {size:.1f} MB; problems: {len(problems)}')
 sys.exit(1 if problems and '--strict' in sys.argv else 0)

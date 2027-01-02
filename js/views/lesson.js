@@ -109,12 +109,12 @@ export function verbRow(i) {
 // ---------- writing ----------
 export function writing(root, c) {
   const w = map.write[c.rest], u = unitOf(c.rest), key = 'paralelo.draft.' + state.target + c.rest; let draft = ''; try { draft = sessionStorage.getItem(key) || ''; } catch { /* no storage: the draft lives only on the page */ }
-  const f = frame(root, { ...c, kind: 'write', name: t('write'), lead: esc(K(u.t)), body: `<div class="rulebox"><h2>${t('task')}</h2>${kt(esc(K(w.p)), '', 'p')}</div>
-    <h2 class="sub">${t('helpful')}</h2><div class="hints">${w.h.map(r => `<button type="button" class="hintb" data-r="${r}"><span>${tt(esc(T(r)))}${kt(esc(K(r)))}</span></button>`).join('')}</div>
+  const f = frame(root, { ...c, kind: 'write', own: T(u.t), name: K(u.t), body: `<div class="rulebox"><h2>${t('task')}</h2>${kt(esc(K(w.p)), '', 'p')}</div>
+    <h2 class="sub">${t('helpful')}</h2><div class="hints">${w.h.map(r => `<button type="button" class="hintb" data-r="${r}"><span>${tt(esc(T(r)))}${phon(r) ? `<span class="ph" dir="ltr">${esc(phon(r))}</span>` : ''}${kt(esc(K(r)))}</span></button>`).join('')}</div>
     <label class="paper"><span>${t('yourtext')}</span><textarea class="tt" lang="${target().code}" dir="${target().dir}" rows="7" spellcheck="true" placeholder="…">${esc(draft)}</textarea></label><p class="nt count"></p><div class="acts">${btn(t('compare'), 'compare', 'sun big', 'disabled')}</div><div class="after"></div>` });
   const a = $('textarea', f.body), b = $('[data-act=compare]', f.body), cnt = $('.count', f.body), n = () => (a.value.match(/[^.!?。！？؟]+[.!?。！？؟]*/g) || []).filter(x => x.trim().length > 1).length;
   const look = () => { try { sessionStorage.setItem(key, a.value); } catch { /* see above */ } const k = n(), low = a.value.toLowerCase(); cnt.textContent = t('sentences', { x: k, y: w.n }); b.disabled = a.value.trim().length < 3; $$('.hintb', f.body).forEach(x => x.classList.toggle('used', plain(T(+x.dataset.r)).toLowerCase().split(/[\s…]+/).filter(y => y.length > 2).slice(0, 2).every(y => low.includes(trim(y))) && a.value.length > 2)); };
-  a.oninput = look; look(); $$('.hintb', f.body).forEach(x => { x.onclick = () => { const s = plain(T(+x.dataset.r)).replace(/…/g, ' '); a.setRangeText(s, a.selectionStart, a.selectionEnd, 'end'); a.focus(); look(); }; });
+  a.oninput = look; look(); $$('.hintb', f.body).forEach(x => { x.onclick = () => { const s = plain(T(+x.dataset.r)).replace(/…/g, ' '); a.setRangeText(s, a.selectionStart, a.selectionEnd, 'end'); a.focus(); look(); play(null, plain(T(+x.dataset.r)), 1, undefined, undefined, true); }; });
   b.onclick = async () => {
     const box = $('.after', f.body); b.disabled = true; box.innerHTML = `<h2 class="sub">${t('model')}</h2><p class="tip">${t('modeltip')}</p><div class="pairs">${w.m.map(r => pair(r)).join('')}</div><div class="fixes"></div>${goQuiz(t('finish'))}`; arrive($$('.pair', box));
     $('[data-act=quiz]', box).onclick = () => done(f, { ...c, score: Math.min(1, n() / w.n) });

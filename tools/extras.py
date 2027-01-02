@@ -10,6 +10,7 @@ SRC = Path(__file__).resolve().parent.parent / 'content'
 
 CORE = 'en ru es fr de zh ar pt'.split()
 lib, role, write, talks, grammar, sounds, terms = [], [], {}, {}, {}, {}, {}
+only = {}                                                                       # row of the library -> the only language that learns from it (songs, poems, proverbs)
 
 def read(B):
     """B = the names of build.py"""
@@ -34,7 +35,7 @@ def read(B):
             elif k == 'by': x['by'] = r
             elif k == 'bpm': x['bpm'] = int(r)
             elif k == '--': new = 1
-            elif k == 'l': x['i'].append([add('lib', r, where), 0, new]); new = 0
+            elif k == 'l': x['i'].append([add('lib', r, where), 0, new]); new = 0; x.get('lang') and only.update({x['i'][-1][0] % B['BIG']: x['lang']})
             elif k == '~': x['i'][-1][1] = r; melody(r, where, bad)
             else: bad(where, 'unknown line', l[:50])
     # ---- conversations with choices ----
@@ -235,6 +236,7 @@ def rules(B, TOK):
         G = grammar[l]; R = out[l] = {c: [''] * len(B['text'][c][l]) for c in CHUNKS}; hits = [[] for _ in G]
         for c, got in found_[l]:
             for n, mine, h in got:
+                if c == 'lib' and only.get(n, l) != l: continue
                 R[c][n] = mine
                 for gi, x in h: hits[gi].append((c, n, *x))
         rare = {gi: len(h) for gi, h in enumerate(hits)}
