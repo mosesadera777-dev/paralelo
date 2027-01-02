@@ -45,6 +45,15 @@ n B1 the practice | практика | la práctica | la pratique | die Übung, 
 n B1 the phrase | фраза, выражение | la frase, la expresión | l'expression | die Redewendung | 短语 | العبارة | a frase, a expressão
 n B1 the rule of thumb | простое правило | la regla práctica | la règle pratique | die Faustregel | 经验法则 | القاعدة العملية | a regra prática
 n A2 the Chinese character | иероглиф | el carácter chino | le caractère chinois | das chinesische Schriftzeichen | 汉字 | الحرف الصيني | o caractere chinês || al-ḥarf aṣ-ṣīnī
+n A1 the language course | языковой курс | el curso de idiomas | le cours de langue | der Sprachkurs | 语言课 | دورة اللغة | o curso de idiomas || dawrat al-lugha
+n A1 the language school | языковая школа | la escuela de idiomas | l'école de langues | die Sprachschule | 语言学校 | مدرسة اللغات | a escola de idiomas || madrasat al-lughāt
+n A2 the student card | студенческий билет, студенческий | el carné de estudiante, el carné | la carte d'étudiant | der Studentenausweis | 学生证 | بطاقة الطالب | a carteirinha de estudante || biṭāqat aṭ-ṭālib
+n A2 medicine (the science) | медицина | la medicina | la médecine | die Medizin | 医学 | الطب | a medicina || aṭ-ṭibb
+n B2 the learner | учащийся | el aprendiz | l'apprenant | der Lernende | 学习者 | المتعلم | o aprendiz
+v B1 to sign up (for a course, a visit) | записаться, записываться | apuntarse, inscribirse | s'inscrire | sich anmelden | 报名, 预约 | سجل اسمه | inscrever-se
+n C1 the thesis (at a university) | диссертация, дипломная работа | la tesis | la thèse, le mémoire | die Doktorarbeit, die Abschlussarbeit | 论文 | الأطروحة | a tese, a dissertação
+n C1 the doctorate | докторская степень | el doctorado | le doctorat | der Doktortitel | 博士学位 | الدكتوراه | o doutorado
+n C1 the margin | поля (страницы), поле | el margen | la marge | der Rand | 页边 | الهامش | a margem
 
 == jobs A1 | Jobs | Профессии | Las profesiones | Les métiers | Berufe | 职业 | المهن | As profissões
 + teacher doctor engineer driver student artist author scientist lawyer judge police boss colleague profession to-work
@@ -92,6 +101,20 @@ n B1 the resident | житель | el residente, el habitante | l'habitant, le r
 n B2 the tailor, dressmaker | портной, портниха | el sastre, la costurera | le tailleur, la couturière | der Schneider, die Näherin | 裁缝 | الخياط | o alfaiate, a costureira
 n B2 the weaver | ткач | el tejedor | le tisserand | der Weber | 织布工 | النساج | o tecelão
 n B2 the governor | губернатор | el gobernador | le gouverneur | der Gouverneur, der Statthalter | 总督, 州长 | الحاكم, الوالي | o governador
+n A2 the lunch break | обеденный перерыв | la pausa para comer | la pause déjeuner | die Mittagspause | 午休 | استراحة الغداء | o intervalo do almoço || istirāḥat al-ghadāʾ
+n B1 the porter (at a hotel) | портье | el portero, el recepcionista de noche | le portier, le veilleur de nuit | der Portier | 门房 | البواب | o porteiro
+n B1 the reporter | репортёр | el reportero | le reporter | der Reporter | 采访记者 | المراسل | o repórter
+n B2 the interpreter | устный переводчик | el intérprete | l'interprète | der Dolmetscher | 口译员 | المترجم الفوري | o intérprete
+n B2 the bookseller | книготорговец | el librero | le libraire | der Buchhändler | 书商 | بائع الكتب | o livreiro
+n B2 the historian | историк | el historiador | l'historien | der Historiker | 历史学家 | المؤرخ | o historiador
+n B2 the photographer | фотограф | el fotógrafo | le photographe | der Fotograf | 摄影师 | المصور | o fotógrafo
+n B2 the psychologist | психолог | el psicólogo | le psychologue | der Psychologe | 心理学家 | عالم النفس | o psicólogo
+n B2 the trade (a skilled job) | ремесло | el oficio | le métier | das Handwerk | 手艺, 行当 | الحرفة | o ofício
+d B2 part-time | на полставки | a tiempo parcial | à temps partiel | in Teilzeit | 兼职 | بدوام جزئي | em meio período
+n C1 the blacksmith | кузнец | el herrero | le forgeron | der Schmied | 铁匠 | الحداد | o ferreiro
+n C1 the competitor | конкурент | el competidor | le concurrent | der Konkurrent, der Mitbewerber | 竞争对手 | المنافس | o concorrente
+n C1 the representative | представитель | el representante | le représentant | der Vertreter | 代表 | الممثل | o representante
+n B1 the shift (at work) | смена | el turno | l'équipe de travail | die Schicht | 值班 | الوردية، المناوبة | o turno
 
 == office B1 | At the office | В офисе | En la oficina | Au bureau | Im Büro | 办公室 | في المكتب | No escritório
 + office company computer meeting salary colleague boss experience deadline contract task career break appointment plan letter form signature message to-hire to-resign application job-interview promotion pay-rise employer employee working-hours cv
@@ -119,3 +142,13 @@ n B2 the dismissal | увольнение | el despido | le licenciement | die K
 n B2 the agenda | повестка дня | el orden del día | l'ordre du jour | die Tagesordnung | 议程 | جدول الأعمال | a pauta
 n B2 the feedback | обратная связь | la opinión, la valoración | le retour (d'information) | die Rückmeldung | 反馈 | التعقيب | o retorno
 n B1 the certificate | справка, свидетельство | el certificado | le certificat, l'attestation | die Bescheinigung, das Zeugnis | 证明, 证书 | الشهادة, الإفادة | o certificado, o atestado
+n B1 the envelope | конверт | el sobre | l'enveloppe | der Umschlag, der Briefumschlag | 信封 | الظرف | o envelope
+n B2 the file (papers about a case) | дело, досье | el expediente | le dossier | die Akte | 档案 | ملف القضية | o processo, o dossiê
+v B2 to consult (a document) | ознакомиться, знакомиться | consultar | consulter | einsehen | 查阅 | اطلع على | consultar
+v C1 to process (an application) | обработать, рассмотреть | tramitar | traiter | bearbeiten | 处理 | عالج | processar
+v C1 to chair (a meeting) | вести собрание | presidir | présider | den Vorsitz führen | 主持 | ترأس | presidir
+n C1 the approval | одобрение | la aprobación | l'approbation | die Zustimmung, die Genehmigung | 批准 | الموافقة | a aprovação
+v B1 to turn to (somebody for help) | обращаться, обратиться | dirigirse a, acudir a | s'adresser à | sich wenden an | 求助 | توجه إلى | dirigir-se a, recorrer a
+v B2 to address (a letter to somebody) | адресовать | dirigir una carta | adresser | adressieren | 写给 | وجه رسالة إلى | endereçar
+a B2 written, in writing | письменный, письменно | por escrito | par écrit, écrit | schriftlich | 书面 | خطي, كتابي | por escrito
+n B1 the slip of paper | бумажка, листок | el papelito | le bout de papier | der Zettel | 纸条 | قصاصة الورق | o papelzinho

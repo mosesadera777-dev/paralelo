@@ -129,6 +129,31 @@ a B2 precious | драгоценный, ценный | precioso, preciado | pré
 a B1 scary | страшный, жуткий | que da miedo, terrorífico | effrayant | unheimlich, gruselig | 吓人, 可怕 | مخيف, مرعب | assustador
 n B1 the opposite | противоположность, обратное | lo contrario | le contraire | das Gegenteil | 相反, 反面 | العكس, النقيض | o contrário, o oposto
 n B2 the duration | продолжительность, длительность | la duración | la durée | die Dauer | 时长, 期限 | المدة | a duração
+a B1 unknown | неизвестный | desconocido | inconnu | unbekannt | 未知 | مجهول | desconhecido
+a B1 additional, extra | дополнительный | adicional | supplémentaire | zusätzlich | 额外 | إضافي | adicional, extra
+a B2 predictable | предсказуемый | previsible | prévisible | vorhersehbar | 可以预料的 | متوقع | previsível
+a B2 unexpected | неожиданный | inesperado | inattendu | unerwartet | 意想不到 | غير متوقع | inesperado
+a B2 amusing | забавный, занятный | gracioso | amusant | amüsant | 好笑 | طريف | engraçado, divertido
+a B2 attractive | привлекательный | atractivo | attirant, séduisant | attraktiv | 吸引人 | جذاب | atraente
+a B2 convenient | удобный, подходящий | conveniente, cómodo | pratique, commode | praktisch | 方便 | ملائم | conveniente, cômodo
+a B2 original (from the beginning) | первоначальный | original, originario | d'origine, original, originaire | ursprünglich, original | 原来的, 原装 | أصلي | original, originário
+a B2 forced (to do something) | вынужденный, вынужден | obligado | contraint, obligé | gezwungen | 被迫 | مضطر | obrigado a, forçado
+a B2 brilliant | блестящий | brillante | brillant | brillant, glänzend | 精彩, 出色 | باهر | brilhante
+a C1 false | ложный | falso | faux, fausse | falsch, unwahr | 错误的, 虚假 | زائف | falso
+a C1 unfinished | незаконченный | inacabado | inachevé | unvollendet | 未完成 | غير مكتمل | inacabado
+a C1 undue, unjustified | неоправданный | indebido, injustificado | injustifié, indu | unangemessen, unbegründet | 无故 | غير مبرر | indevido, injustificado
+a C1 undisturbed | беспрепятственный | tranquilo, pacífico | paisible | ungestört | 不受打扰 | دون إزعاج | tranquilo, sem perturbação
+a C1 faint | слабый, едва заметный | tenue | ténu | schwach, leise | 微弱 | خافت | tênue
+a C1 genuine | подлинный | genuino, auténtico | authentique, véritable | echt, aufrichtig | 真正的 | أصيل | genuíno, autêntico
+a C1 accidental | случайный | casual, accidental | accidentel, fortuit | zufällig | 偶然 | عرضي | casual, acidental
+a C1 outrageous | возмутительный | escandaloso | scandaleux | unerhört, unverschämt | 离谱 | شنيع | escandaloso
+a C1 unfamiliar | непривычный | poco familiar | peu familier | ungewohnt | 陌生 | غير مألوف | pouco familiar
+a C1 threatening | угрожающий | amenazador | menaçant | bedrohlich | 有威胁的 | مهدد | ameaçador
+a C1 prompt (answer) | скорый, быстрый | pronto | prompt | baldig, umgehend | 及时 | عاجل | pronto, rápido
+a B2 inconvenient | неудобный | incómodo | peu pratique | unpraktisch | 不便 | غير ملائم | inconveniente
+a B2 dreadful | ужасный, жуткий | espantoso | affreux, épouvantable | scheußlich, grässlich | 糟糕透顶 | فظيع | horrível, pavoroso
+a C1 incompatible | несовместимый | incompatible | incompatible | unvereinbar | 不相容 | متعارض | incompatível
+a B2 empty-handed | с пустыми руками | con las manos vacías | les mains vides | mit leeren Händen | 空手 | خالي اليدين | de mãos vazias
 
 == adverbs A2 | How, when, how much | Как, когда, насколько | Cómo, cuándo, cuánto | Comment, quand, combien | Wie, wann, wie sehr | 怎样、何时、多少 | كيف ومتى وكم | Como, quando, quanto
 + always often sometimes never early late today tomorrow yesterday now soon suddenly again-once-more together alone exactly probably maybe-perhaps of-course almost-nearly especially otherwise
@@ -221,3 +246,30 @@ d B2 apparently, evidently | по-видимому, очевидно, видно
 d B2 namely | а именно | a saber, es decir | à savoir | nämlich | 即, 也就是 | أي, وهو | a saber, ou seja
 d B2 indeed | действительно, в самом деле, воистину | en efecto, de hecho | en effet, en vérité | in der Tat, tatsächlich | 的确, 果真 | بالفعل, حقا | de fato, com efeito
 d B1 by no means, not at all | вовсе не, отнюдь не, совсем не | en absoluto, para nada | pas du tout, nullement | überhaupt nicht, keineswegs | 绝不, 一点也不 | على الإطلاق, إطلاقا | de modo algum, nem um pouco
+d A2 on top | сверху | encima, arriba | dessus, au-dessus | obendrauf, oben | 上面 | فوق | em cima || fawq
+d A2 underneath | снизу | debajo, abajo | dessous, en dessous, au-dessous | darunter, unten | 下面 | تحت | embaixo || taḥt
+d B1 outdoors | на свежем воздухе | al aire libre | en plein air | im Freien | 户外 | في الهواء الطلق | ao ar livre
+d B1 carefully, attentively | внимательно | atentamente, con atención | attentivement | aufmerksam | 仔细 | بانتباه | com atenção, atentamente
+d B2 in private | наедине | en privado, a solas | en privé | unter vier Augen | 私下 | على انفراد | em particular, a sós
+d B2 in one go | разом, за один раз | de un tirón, de una vez | d'un coup, d'une traite | in einem Zug | 一口气 | دفعة واحدة | de uma vez só
+d B2 at most | не больше чем | como máximo | au plus, au maximum | höchstens, maximal | 最多, 至多 | على الأكثر | no máximo
+d B2 definitely (whatever happens) | непременно | sin falta, a toda costa | à tout prix | unbedingt | 务必 | حتما | sem falta
+d B2 extremely | чрезвычайно, крайне | extremadamente | extrêmement | äußerst, extrem | 极其 | للغاية | extremamente
+d B2 ideally | в идеале | idealmente | idéalement | idealerweise, im Idealfall | 最好是 | في أحسن الأحوال | idealmente
+d B2 beautifully | прекрасно | maravillosamente | magnifiquement | wunderschön, wunderbar | 优美地 | بشكل جميل | lindamente
+d B2 closely (looking) | вблизи | de cerca | de près | aus der Nähe | 近看 | عن كثب | de perto
+d B2 gratefully | благодарно, с благодарностью | con gratitud, agradecido | avec reconnaissance | dankbar | 感激地 | بامتنان | com gratidão
+d B2 absolutely | абсолютно | absolutamente | absolument | absolut | 绝对 | قطعا | absolutamente
+d B2 on earth (in a question) | собственно | en realidad | au juste | eigentlich | 到底, 究竟 | يا ترى | afinal
+d C1 remarkably | на редкость | extraordinariamente, notablemente | remarquablement | bemerkenswert, außerordentlich | 非同寻常地 | بشكل ملحوظ | notavelmente
+d C1 curiously | как ни странно | curiosamente | curieusement | merkwürdigerweise, seltsamerweise | 奇怪的是 | الغريب أن | curiosamente
+d C1 strictly speaking | строго говоря | estrictamente hablando, en rigor | à proprement parler, strictement parlant | streng genommen | 严格来说 | بالمعنى الدقيق | a rigor, estritamente falando
+d C1 in the long run | в долгосрочной перспективе | a largo plazo | à long terme | langfristig, auf lange Sicht | 从长远来看 | على المدى البعيد | a longo prazo
+d C1 in return | взамен | a cambio | en échange, en retour | im Gegenzug | 作为交换 | في المقابل | em troca
+d C1 off the record | не для протокола | extraoficialmente | officieusement | inoffiziell | 私下说 | بشكل غير رسمي | extraoficialmente
+d C1 thereby | тем самым | de ese modo | par là même | dadurch | 从而 | بذلك | desse modo
+d B2 at all (in "not at all") | вовсе, совсем | en absoluto | du tout | überhaupt | 根本 | على الإطلاق | em absoluto, de forma alguma
+d B1 aside | в сторону | aparte, a un lado | de côté | beiseite | 一边, 到一边 | جانبا | de lado
+d B2 wherever | где бы ни, куда бы ни | dondequiera que | où que | wo auch immer, wohin auch immer | 无论哪里 | أينما | onde quer que
+r B2 contrary to | вопреки | al contrario de, contrariamente a | contrairement à | entgegen | 与……相反 | خلافا لـ | ao contrário de
+r B1 onto | на | sobre, encima de | sur | auf | 到……上 | على | sobre, em cima de

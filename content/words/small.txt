@@ -251,6 +251,9 @@ d B1 besides, moreover | кроме того, к тому же | además | en pl
 d A2 definitely, surely | обязательно, наверняка | seguro, sin falta | certainement, sûrement | bestimmt, sicher | 一定, 肯定 | بالتأكيد, حتما | com certeza || bi-t-taʾkīd
 d A2 at all | вообще, совсем | en absoluto, para nada | du tout | überhaupt, gar | 根本, 完全 | على الإطلاق, أبدا | de jeito nenhum, absolutamente || ʿalā l-iṭlāq
 d B1 further, on | дальше, вперёд | más adelante, más allá | plus loin | weiter | 继续, 往前 | إلى الأمام, أبعد | mais adiante
+d A2 somewhere | где-то, куда-то, где-нибудь, куда-нибудь | en algún lugar, en alguna parte, a algún sitio | quelque part | irgendwo, irgendwohin | 某个地方、某处、哪儿 | في مكان ما | em algum lugar || fī makān mā
+d B1 secondly | во-вторых | en segundo lugar | deuxièmement | zweitens | 其次、第二 | ثانيًا | em segundo lugar
+
 == helpers A1 | Helper words without a translation | Слова-помощники без перевода | Palabras auxiliares sin traducción | Mots-outils sans traduction | Hilfswörter ohne Übersetzung | 没有对应词的助词 | كلمات مساعدة بلا ترجمة | Palavras auxiliares sem tradução
 x 's | (кого? чего? — родительный падеж) | de (Ana) | de (Anna) | von, Annas | 的 | (الإضافة) | de (Ana)
 x to (before a verb) | (стоит перед глаголом: to go) | (va delante del verbo: to go) | (devant le verbe : to go) | zu | （放在动词前：to go） | أن | (antes do verbo: to go) || an
@@ -283,6 +286,7 @@ x A2 it is worth it | стоит, оно того стоит | vale la pena, mer
 x A2 it would be better, had better | лучше | más vale, sería mejor, es mejor | il vaut mieux, mieux vaut, il valait mieux, il vaudrait mieux | lieber | 最好, 还是 | من الأفضل, الأفضل | é melhor, seria melhor || mina l-afḍal
 x A2 it turns out that | оказывается | resulta que | il s'avère que | es stellt sich heraus | 原来 | اتضح أن | acontece que, resulta que || ittaḍaḥa anna
 v have (helper for the past: I have seen) | (помогает образовать прошедшее время) | haber (he visto, había visto) | avoir (j'ai vu) | haben (ich habe gesehen) | （帮助构成过去时） | (تساعد في صيغة الماضي) | ter (tinha visto)
+v A2 have (helper for the past of verbs like go and become) | (помогает образовать прошедшее время глаголов движения) | haber (he ido) | être (je suis allé, il est devenu) | sein (ich bin gegangen, er ist geworden) | （帮助去、来、成为等动词构成过去时） | (تساعد في تكوين ماضي أفعال مثل ذهب وأصبح) | (ajuda a formar o passado de verbos como ir e tornar-se)
 x B1 really? surely not? | разве, неужели | acaso | est-ce vraiment | etwa | 难道 | أحقا | será que, por acaso
 x A2 (after a verb: down, or it stays like that) | (после глагола: вниз или «так и осталось») | (tras el verbo: hacia abajo, o se queda así) | (après le verbe : vers le bas, ou cela reste ainsi) | (nach dem Verb: herunter, oder es bleibt so) | 下来, 下去 | (بعد الفعل: إلى أسفل، أو بقي كذلك) | (depois do verbo: para baixo, ou fica assim)
 x A2 (after a verb: up, or it begins) | (после глагола: вверх или «начал») | (tras el verbo: hacia arriba, o empieza) | (après le verbe : vers le haut, ou cela commence) | (nach dem Verb: hoch, oder es beginnt) | 起来, 起 | (بعد الفعل: إلى أعلى، أو بدأ) | (depois do verbo: para cima, ou começa)
@@ -290,4 +294,110 @@ x A2 (after a verb: out) | (после глагола: наружу) | (tras el 
 x A2 (after a verb: into) | (после глагола: внутрь) | (tras el verbo: hacia dentro) | (après le verbe : vers l'intérieur) | (nach dem Verb: herein, hinein) | 进来, 进去, 进 | (بعد الفعل: إلى الداخل) | (depois do verbo: para dentro)
 x A2 (after a verb: over here, over there) | (после глагола: сюда, туда) | (tras el verbo: hacia aquí, hacia allá) | (après le verbe : par ici, là-bas) | (nach dem Verb: herüber, hinüber) | 过来, 过去 | (بعد الفعل: إلى هنا، إلى هناك) | (depois do verbo: para cá, para lá)
 x A2 (after a verb: it succeeds, it gets there) | (после глагола: получилось, дошло) | (tras el verbo: se consigue, llega) | (après le verbe : cela réussit, cela arrive) | (nach dem Verb: es gelingt, es kommt an) | 到, 见, 着 | (بعد الفعل: نجح، وصل) | (depois do verbo: dá certo, chega)
+x A2 (after a verb: cannot) | (после глагола: не получается) | (tras el verbo: no se puede) | (après le verbe : ne pas pouvoir) | (nach dem Verb: nicht können) | 不了 | (بعد الفعل: لا يمكن) | (depois do verbo: não dá)
+x B1 la la la (in songs, without a meaning) | ля-ля-ля, люли-люли, ай-люли, баю-баюшки-баю | la la la, larala | la la la, tralala | la la la, trallala | 啦啦啦 | لا لا لا | lá lá lá
 x B1 (one of this kind) | (один такой предмет) | (uno de este tipo) | (un objet de ce genre) | (ein Stück von dieser Art) | 颗, 朵, 匹, 棵, 盘, 步, 堵, 艘, 封, 滴, 粒, 座, 幅, 场, 阵, 卷, 排, 串 | (واحد من هذا النوع) | (um deste tipo)
+
+== names A1 | Names of people and cities | Имена и города | Nombres y ciudades | Prénoms et villes | Namen und Städte | 人名和城市 | أسماء الأشخاص والمدن | Nomes e cidades
+N A1 Berlin | Берлин | Berlín | Berlin | Berlin | 柏林 | برلين | Berlim || Barlīn
+N A1 Paris | Париж | París | Paris | Paris | 巴黎 | باريس | Paris || Bārīs
+N A1 London | Лондон | Londres | Londres | London | 伦敦 | لندن | Londres || Landan
+N A1 Moscow | Москва | Moscú | Moscou | Moskau | 莫斯科 | موسكو | Moscou || Mūskū
+N A1 Rome | Рим | Roma | Rome | Rom | 罗马 | روما | Roma || Rūmā
+N A1 Cairo | Каир | El Cairo | Le Caire | Kairo | 开罗 | القاهرة | o Cairo || al-Qāhira
+N A1 Nairobi | Найроби | Nairobi | Nairobi | Nairobi | 内罗毕 | نيروبي | Nairóbi || Nayrūbī
+N A2 Vienna | Вена | Viena | Vienne | Wien | 维也纳 | فيينا | Viena || Fiyinnā
+N A2 Munich | Мюнхен | Múnich | Munich | München | 慕尼黑 | ميونخ | Munique || Myūnikh
+N A2 Cologne | Кёльн | Colonia | Cologne | Köln | 科隆 | كولونيا | Colônia || Kūlūniyā
+N A2 Avignon | Авиньон | Aviñón | Avignon | Avignon | 阿维尼翁 | أفينيون | Avignon || Afīnyūn
+N B1 Geneva | Женева | Ginebra | Genève | Genf | 日内瓦 | جنيف | Genebra
+N B1 Lyon | Лион | Lyon | Lyon | Lyon | 里昂 | ليون | Lyon
+N B1 Lisbon | Лиссабон | Lisboa | Lisbonne | Lissabon | 里斯本 | لشبونة | Lisboa
+N B1 Amsterdam | Амстердам | Ámsterdam | Amsterdam | Amsterdam | 阿姆斯特丹 | أمستردام | Amsterdã
+N B1 Naples | Неаполь | Nápoles | Naples | Neapel | 那不勒斯 | نابولي | Nápoles
+N B1 Aleppo | Алеппо | Alepo | Alep | Aleppo | 阿勒颇 | حلب | Alepo
+N B1 Baghdad | Багдад | Bagdad | Bagdad | Bagdad | 巴格达 | بغداد | Bagdá
+N B1 Ulm | Ульм | Ulm | Ulm | Ulm | 乌尔姆 | أولم | Ulm
+N B2 Haarlem | Харлем | Haarlem | Haarlem | Haarlem | 哈勒姆 | هارلم | Haarlem
+N B2 Harfleur | Арфлёр | Harfleur | Harfleur | Harfleur | 阿夫勒尔 | أرفلور | Harfleur
+n B2 the Ottoman Empire | Османская империя | el Imperio otomano | l'Empire ottoman | das Osmanische Reich | 奥斯曼帝国 | الدولة العثمانية | o Império Otomano
+N C1 Leningrad | Ленинград | Leningrado | Leningrad | Leningrad | 列宁格勒 | لينينغراد | Leningrado
+N C1 the Orinoco (river) | Ориноко | el Orinoco | l'Orénoque | der Orinoco | 奥里诺科河 | أورينوكو | o Orinoco
+N C2 Gettysburg | Геттисберг | Gettysburg | Gettysburg | Gettysburg | 葛底斯堡 | غيتيسبيرغ | Gettysburg
+N C2 Waitangi | Вайтанги | Waitangi | Waitangi | Waitangi | 怀唐伊 | وايتانغي | Waitangi
+N C2 the Jordan (river) | Иордан | el Jordán | le Jourdain | der Jordan | 约旦河 | الأردن | o Jordão
+N C2 Gilead (a land in the Bible) | Галаад | Galaad | Galaad | Gilead | 基列 | جلعاد | Gileade
+N C2 Ephraim | Ефрем | Efraín | Éphraïm | Ephraim | 以法莲 | أفرايم | Efraim
+n C2 the Māori (the first people of New Zealand) | маори | los maoríes | les Maoris | die Māori | 毛利人 | الماوري | os maoris
+n C1 the Atures (a people on the Orinoco) | атуры | los atures | les Atures | die Aturen | 阿图雷人 | الأتوريس | os atures
+n B2 the Bashkirs (a people in Russia) | башкиры | los baskires | les Bachkirs | die Baschkiren | 巴什基尔人 | البشكير | os basquires
+N A1 Alex | Алекс | Alex | Alex | Alex | 亚历克斯 | أليكس | Alex || Alīks
+N A1 Anna, Ana | Анна, Ана | Anna, Ana | Anna, Ana | Anna, Ana | 安娜 | آنا | Anna, Ana || Ānā
+N A1 Daniel | Даниэль | Daniel | Daniel | Daniel | 丹尼尔 | دانيال | Daniel || Dānyāl
+N A1 Karim | Карим | Karim | Karim | Karim | 卡里姆 | كريم | Karim || Karīm
+N A1 Leila, Layla | Лейла | Leila, Layla | Leïla, Layla | Leila, Laila | 莱拉 | ليلى | Leila, Layla || Laylā
+N A1 Mei | Мэй | Mei | Mei | Mei | 小梅 | مي | Mei || May
+N A1 Nina | Нина | Nina | Nina | Nina | 妮娜 | نينا | Nina || Nīnā
+N A1 Omar | Омар | Omar | Omar | Omar | 奥马尔 | عمر | Omar || ʿUmar
+N A1 Sofia | София | Sofía | Sofia | Sofia | 索菲亚 | صوفيا | Sofia || Ṣūfiyā
+N A1 Vera | Вера | Vera | Vera | Vera | 薇拉 | فيرا | Vera || Fīrā
+N A1 Novak | Новак | Novak | Novak | Novak | 诺瓦克 | نوفاك | Novak || Nūfāk
+N A2 Amina | Амина | Amina | Amina | Amina | 阿米娜 | أمينة | Amina || Amīna
+N A2 Carlos | Карлос | Carlos | Carlos | Carlos | 卡洛斯 | كارلوس | Carlos || Kārlūs
+N A2 Jacques, James | Жак | Jacques | Jacques | Jakob | 雅克 | جاك | Jacques || Jāk
+N A2 Julia | Юлия | Julia | Julia | Julia | 朱莉娅 | جوليا | Julia, Júlia || Jūliyā
+N A2 Martin | Мартин | Martin | Martin | Martin | 马丁 | مارتن | Martin || Mārtin
+N A2 Masha | Маша | Masha | Macha | Mascha | 玛莎 | ماشا | Masha || Māshā
+N A2 Pablo, Pablito | Паблито | Pablito | Pablito | Pablito | 巴勃罗 | بابليتو | Pablito || Bāblītū
+N A2 Paul | Пауль | Paul | Paul | Paul | 保罗 | بول | Paul || Būl
+N A2 Pierrot | Пьеро | Pierrot | Pierrot | Pierrot | 皮埃罗 | بييرو | Pierrô || Biyīrū
+N A2 Rosa | Роза | Rosa | Rosa | Rosa | 罗莎 | روزا | Rosa || Rūzā
+N A2 Yusuf | Юсуф | Yusuf | Yusuf | Yusuf | 优素福 | يوسف | Yusuf || Yūsuf
+N A2 Clementine | Клементина | Clementina | Clémentine | Clementine | 克莱门汀 | كليمنتاين | Clementina || Klīmintāyn
+N B1 Elena | Елена | Elena | Elena | Elena | 埃琳娜 | إيلينا | Elena
+N B1 Laura | Лаура | Laura | Laura | Laura | 劳拉 | لورا | Laura
+N B1 Leo | Лео | Leo | Léo | Leo | 里奥 | ليو | Léo
+N B1 Nora | Нора | Nora | Nora | Nora | 诺拉 | نورا | Nora
+N B1 Rafael | Рафаэль | Rafael | Rafael | Rafael | 拉斐尔 | رافاييل | Rafael
+N B1 Tom | Том | Tom | Tom | Tom | 汤姆 | توم | Tom
+N B1 Tomás | Томас | Tomás | Tomás | Tomás | 托马斯 | توماس | Tomás
+N B1 Viktor | Виктор | Viktor | Viktor | Viktor | 维克托 | فيكتور | Viktor
+N B1 Sasha | Саша | Sasha | Sacha | Sascha | 萨沙 | ساشا | Sasha
+N B1 Rima | Рима | Rima | Rima | Rima | 丽玛 | ريما | Rima
+N B1 Karl | Карл | Karl | Karl | Karl | 卡尔 | كارل | Karl
+N B1 Klara | Клара | Klara | Klara | Klara | 克拉拉 | كلارا | Klara
+N B1 Fritz | Фриц | Fritz | Fritz | Fritz | 弗里茨 | فريتس | Fritz
+N B1 Khalil | Халиль | Jalil | Khalil | Khalil | 哈利勒 | خليل | Khalil
+N B1 Harb | Харб | Harb | Harb | Harb | 哈尔卜 | حرب | Harb
+N B1 Peter Piper | Питер Пайпер | Peter Piper | Peter Piper | Peter Piper | 彼得·派珀 | بيتر بايبر | Peter Piper
+N A2 Brown | Браун | Brown | Brown | Brown | 布朗 | براون | Brown || Brāwn
+N A2 Haddad | Хаддад | Haddad | Haddad | Haddad | 哈达德 | حداد | Haddad || Ḥaddād
+N A2 Klein | Кляйн | Klein | Klein | Klein | 克莱因 | كلاين | Klein || Klāyn
+N A2 Rossi | Росси | Rossi | Rossi | Rossi | 罗西 | روسي | Rossi || Rūssī
+N A2 Santos | Сантос | Santos | Santos | Santos | 桑托斯 | سانتوس | Santos || Sāntūs
+N A2 Weber | Вебер | Weber | Weber | Weber | 韦伯 | فيبر | Weber || Fībar
+N B1 Keller | Келлер | Keller | Keller | Keller | 凯勒 | كيلر | Keller
+N B1 Lang | Ланг | Lang | Lang | Lang | 朗 | لانغ | Lang
+N B1 Rivera | Ривера | Rivera | Rivera | Rivera | 里维拉 | ريفيرا | Rivera
+N B2 Roth | Рот | Roth | Roth | Roth | 罗特 | روت | Roth
+N C1 Okafor | Окафор | Okafor | Okafor | Okafor | 奥卡福 | أوكافور | Okafor
+N B1 Little Red Riding Hood | Красная Шапочка | Caperucita Roja | le Petit Chaperon rouge | Rotkäppchen | 小红帽 | ذات الرداء الأحمر | Chapeuzinho Vermelho
+N B1 Juha (the clever fool of Arab jokes) | Джуха | Yuha | Djeha | Dschuha | 朱哈 | جحا | Juha
+N B1 Dido (queen of Carthage) | Дидона | Dido | Didon | Dido | 狄多 | ديدون | Dido
+N B1 Meng Jiang (from a Chinese legend) | Мэн Цзяннюй | Meng Jiang | Meng Jiang | Meng Jiang | 孟姜女 | منغ جيانغ | Meng Jiang
+N B2 Pakhom | Пахом | Pajom | Pakhom | Pachom | 帕霍姆 | باخوم | Pakhom
+N B2 Alexander | Александр | Alexander | Alexander | Alexander | 亚历山大 | ألكسندر | Alexander
+N B2 Fleming | Флеминг | Fleming | Fleming | Fleming | 弗莱明 | فلمنغ | Fleming
+N B2 Louis | Луи | Louis | Louis | Louis | 路易 | لويس | Louis
+N B2 Pasteur | Пастер | Pasteur | Pasteur | Pasteur | 巴斯德 | باستور | Pasteur
+N B2 Percy | Перси | Percy | Percy | Percy | 珀西 | بيرسي | Percy
+N B2 Spencer | Спенсер | Spencer | Spencer | Spencer | 斯宾塞 | سبنسر | Spencer
+N C1 Humboldt, von Humboldt | Гумбольдт, фон Гумбольдт | Humboldt, von Humboldt | Humboldt, von Humboldt | Humboldt, von Humboldt | 洪堡, 冯·洪堡 | هومبولت, فون هومبولت | Humboldt, von Humboldt
+N C1 Nikolai | Николай | Nikolái | Nikolaï | Nikolai | 尼古拉 | نيكولاي | Nikolai
+N C1 Vavilov | Вавилов | Vavílov | Vavilov | Wawilow | 瓦维洛夫 | فافيلوف | Vavilov
+N C2 Abraham | Авраам | Abraham | Abraham | Abraham | 亚伯拉罕 | أبراهام | Abraham
+N C2 Lincoln | Линкольн | Lincoln | Lincoln | Lincoln | 林肯 | لينكولن | Lincoln
+N C2 Edward | Эдвард | Edward | Edward | Edward | 爱德华 | إدوارد | Edward
+N C2 Everett | Эверетт | Everett | Everett | Everett | 埃弗里特 | إيفرت | Everett
+N C2 Nasreddin (the wise fool of many tales) | Насреддин | Nasredín | Nasreddine | Nasreddin | 纳斯尔丁 | جحا | Nasrudin
+N C2 Theseus (a hero of Greek myth) | Тесей | Teseo | Thésée | Theseus | 忒修斯 | ثيسيوس | Teseu

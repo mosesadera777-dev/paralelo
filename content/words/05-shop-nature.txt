@@ -31,6 +31,16 @@ n B1 the delivery | доставка | la entrega, el envío | la livraison | di
 n B1 the copy | копия | la copia | la copie | die Kopie | 副本, 复印件 | النسخة | a cópia
 n B1 the quarrel over the bill | спор из-за счёта | la pelea por la cuenta | la dispute pour l'addition | der Streit um die Rechnung | 抢着买单 | الخلاف على الفاتورة | a briga pela conta
 n B2 the barcode, label | этикетка, ярлык | la etiqueta | l'étiquette | das Etikett | 标签 | الملصق, البطاقة | a etiqueta, o rótulo
+n A2 the bag (from a shop) | пакет | la bolsa de la compra | le sac, le sachet | die Tüte | 袋子 | الكيس | a sacola || al-kīs
+n B1 the order (in a shop, from a customer) | заказ | el pedido | la commande | die Bestellung, der Auftrag | 订单 | الطلبية | o pedido
+n B2 the sales (what a company sells) | продажи | las ventas | les ventes | der Umsatz, der Absatz | 销售额 | المبيعات | as vendas
+n B2 the auction | аукцион | la subasta | la vente aux enchères, les enchères | die Versteigerung, die Auktion | 拍卖会 | المزاد | o leilão
+n B2 the invoice | счёт-фактура | la factura | la facture | die Rechnung | 发票 | الفاتورة | a fatura
+a B1 included | включён, включено | incluido | compris, inclus | inklusive, inbegriffen | 包括在内 | مشمول | incluído, incluso
+v B2 to afford | позволить себе, позволять себе | permitirse | s'offrir, se permettre | sich leisten | 买得起, 负担得起 | قدر على ثمن | dar-se ao luxo de
+a B2 profitable | выгодный | rentable | rentable | rentabel, lohnend | 有利可图, 划算 | مربح | rentável, lucrativo
+a B2 broke (without money) | на мели | sin blanca | fauché | pleite | 身无分文 | مفلس | sem grana
+n B1 the price list | прайс-лист | la lista de precios | la liste de prix | die Preisliste | 价目表 | قائمة الأسعار | a lista de preços
 
 == clothes A1 | Clothes | Одежда | La ropa | Les vêtements | Kleidung | 衣服 | الملابس | As roupas
 + shirt trousers dress jacket shoes hat glasses
@@ -144,6 +154,8 @@ n B1 the little bird | птичка, пташка | el pajarito, el pajarillo | 
 n B1 the beak | клюв | el pico | le bec | der Schnabel | 鸟嘴 | المنقار | o bico
 n A2 the paw | лапа | la pata | la patte | die Pfote | 爪子 | المخلب | a pata || al-mikhlab
 n B1 the trace, footprint | след | la huella, el rastro | la trace, l'empreinte | die Spur | 脚印, 痕迹 | الأثر | o rastro, a pegada
+n B1 the worm | червяк, червь | el gusano | le ver | der Wurm | 虫子, 虫 | الدودة | a minhoca, o verme
+n B2 the tusk | бивень | el colmillo (de elefante) | la défense (d'éléphant) | der Stoßzahn | 象牙 | الناب | a presa (de elefante)
 
 == plants A2 | Plants | Растения | Las plantas | Les plantes | Pflanzen | 植物 | النباتات | As plantas
 + tree flower garden forest
@@ -177,6 +189,10 @@ n B1 the bouquet | букет | el ramo | le bouquet | der Strauß | 花束 | ا
 n B2 the jasmine | жасмин | el jazmín | le jasmin | der Jasmin | 茉莉花 | الياسمين | o jasmim
 n B2 the cypress | кипарис | el ciprés | le cyprès | die Zypresse | 柏树 | السرو | o cipreste
 n B2 the clay, mud | глина | el barro, la arcilla | l'argile, la boue | der Lehm, der Ton | 泥土, 黏土 | الطين | o barro, a argila
+v B2 to bloom | цвести, расцвести | florecer | fleurir | blühen | 开花 | تفتح | florescer
+n B2 the variety (of a plant, of goods) | сорт | la variedad | la variété | die Sorte | 品种 | الصنف | a variedade
+n C1 hemp | конопля | el cáñamo | le chanvre | der Hanf | 麻 | القنب | o cânhamo
+n C1 the ear of wheat | колос | la espiga | l'épi | die Ähre | 麦穗 | السنبلة | a espiga
 
 == weather A2 | Weather | Погода | El tiempo | La météo | Das Wetter | 天气 | الطقس | O tempo
 + weather rain snow wind cloud sky sun hot cold spring summer autumn winter
@@ -202,3 +218,6 @@ n B1 the earthquake | землетрясение | el terremoto | le tremblement
 n B1 the hurricane | ураган | el huracán | l'ouragan | der Orkan | 飓风 | الإعصار | o furacão
 n B1 the moonlight | лунный свет | la luz de la luna | le clair de lune | das Mondlicht, der Mondschein | 月光 | ضوء القمر | o luar
 n B1 the dusk | сумерки | el anochecer, el crepúsculo | le crépuscule | die Dämmerung | 傍晚, 黄昏 | الغسق | o anoitecer, o crepúsculo
+a A2 windy | ветреный | ventoso | venteux | windig | 刮风 | عاصف | ventoso || ʿāṣif
+a B2 rainy | дождливый | lluvioso | pluvieux | regnerisch | 多雨, 下雨的 | ممطر | chuvoso
+v B1 to set (of the sun) | садиться, заходить | ponerse | se coucher | untergehen | 落山, 下山 | غرب, غاب | se pôr

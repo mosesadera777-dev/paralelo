@@ -1,6 +1,6 @@
 // Letters, stress and melody of the new language. One lesson = blocks: text, letters with an example word, pairs that sound alike, sentences with a melody line.
 import { t, T, K, target, plain, first } from '../content.js';
-import { $, $$, esc, tt, kt, pair, play, icon, rich } from '../ui.js';
+import { $, $$, esc, tt, kt, pair, play, phon, icon, rich } from '../ui.js';
 import { table } from './lesson.js';
 import { shuffle } from '../quiz.js';
 
@@ -25,7 +25,8 @@ export function letterDrill(s) {
   const L = s.i.filter(x => x.k === 'l').flatMap(x => x.l), out = []; if (L.length < 5) return [];
   const big = x => x[0].split(' ')[0], pick = (right, wrong) => shuffle([right, ...shuffle([...new Set(wrong)].filter(x => x !== right)).slice(0, 3)]);
   shuffle(L).slice(0, 8).forEach((x, i) => {
-    const [, sound, ref] = x, word = ref ? first(T(ref)) : big(x), other = L.filter(y => y[1] !== sound && big(y) !== big(x)); if (new Set(other.map(big)).size < 2) return;       // "ee" and "ea" sound the same: never ask to tell them apart
+    const [, sound, ref] = x, word = ref ? first(T(ref)) : big(x), flat = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''), bare = flat(word + ' ' + (ref ? phon(ref) : ''));
+    const other = L.filter(y => y[1] !== sound && big(y) !== big(x) && (i % 2 || !y[0].split(' ').some(c => bare.includes(flat(c))))); if (new Set(other.map(big)).size < 2) return;       // "ee" and "ea" sound the same: never ask to tell them apart ; nor two letters of the same word
     if (i % 2) out.push({ type: 'choose', big: true, prompt: big(x), t: `${big(x)}${ref ? ' · ' + first(T(ref)) : ''}`, k: ref ? first(K(ref)) : sound, say: word, answer: sound, options: pick(sound, other.map(y => y[1])), ask: 'qsound' });
     else out.push({ type: 'listen', big: true, t: word, k: ref ? first(K(ref)) : sound, answer: big(x), options: pick(big(x), other.map(big)), ask: 'qletter' });
   });

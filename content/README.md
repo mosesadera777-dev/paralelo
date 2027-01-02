@@ -64,8 +64,10 @@ The first letter says what it is: `n` noun, `a` adjective, `d` adverb, `v` verb,
 - English nouns take "the" when they can be counted. Spanish, French, German and Portuguese nouns take their article, because that shows the gender. Arabic nouns take ال.
 - Several forms in one cell are separated by ", ".
 - `chunks.txt` holds words that belong together. After ` ~` stands what sounds wrong: `A1 to take a photo ~to make a photo/to do a photo | …`
-- `forms.txt` holds more base forms that lead to an entry. They are never shown. They only help to find the right entry when somebody taps a word.
+- `forms.txt` holds more base forms that lead to an entry. They are never shown. They only help to find the right entry when somebody taps a word. `=word` is another form of the same word (went for go). `?word` counts only when at least three languages have this entry in the sentence.
 - `zh.txt` lists Chinese words that must not be cut into single characters.
+- Names have a row too (`N`, at the end of `small.txt`), so that a tap on Кёльн shows Cologne. A name without a row is treated like an ordinary word.
+- A word that is made of others needs no row when its parts have one: `Freitagabend`, `vingt-cinq`, `dámelo` and `二十五` are explained by their parts.
 
 ## Verbs
 
@@ -75,7 +77,11 @@ a | buy :: a new car | покупать/купить :: новую машину 
 
 Left of `::` stands the verb, right of it what follows in the example. From this the app builds sentences in every tense, with yes, no and question. The engine in `js/verbs/` knows the rules and the exceptions, so a line needs no tables. After a change run `python3 tools/verbs.py`.
 
-The first letters say what kind of verb it is: `a` action, `s` state, `m` modal, `v` motion, `w` weather, `x` happens in one moment, `e` a state that still takes the "-ing" form. If the verb can be passive, a `P` follows after a blank: `a P | open :: the door | …`.
+The first letters say what kind of verb it is: `a` action, `s` state, `m` modal, `v` motion, `w` weather, `x` happens in one moment, `e` a state that still takes the "-ing" form, `h` people can do it although the subject is given, `g` several people do it together, `z` nobody is ever told to do it. If the verb can be passive, a `P` follows after a blank: `a P | open :: the door | …`.
+
+A line that starts with `!` belongs to the verb above it and gives the example for commands: `! have | patience>fear | …`. Left of `>` stands what follows after yes, right of it what follows after no.
+
+`about/<language>.txt` says what each tense is for, `about/why.txt` why some verbs need another case or another helper.
 
 Signs inside a cell:
 
@@ -106,6 +112,8 @@ g el|la                                   words to choose from in the exercise
 x I am a doctor. | …                      an example of its own
 ```
 
+Words that the dictionary has in one piece count as one word here, too: `peut-être`, `что-нибудь`.
+
 In tables `{name}` is a word from `terms.txt` or from the dictionary (`{w:house}`), `*…*` is a form that can be heard, and a cell that starts with `~` is not read aloud.
 
 ### The `?` lines
@@ -125,7 +133,7 @@ They tell the app where a rule is at work. From them come the examples, the exer
 | `_` | any word |
 | `!x\|y` | none of these |
 | `a&b` | both at once |
-| `..` | up to seven words in between |
+| `..` | up to seven words in between, but no comma |
 | `[ … ]` | the part that is marked in the example |
 
 ## Sounds
@@ -141,6 +149,18 @@ T / -                                     a table, as in grammar
 ```
 
 `*بيت=bayt*` or `*得=de*` says how something is read where the machine would get it wrong.
+
+## How things are read
+
+The builder writes the pronunciation itself. Where it is wrong, correct it here:
+
+| File | What it corrects |
+|---|---|
+| `tools/say.txt` | the phonetic spelling of English, Spanish, French, German and Portuguese words: `de Hotel = /hoˈtɛl/` |
+| `tools/stress-ru.txt` | the stress of Russian words, also for one context only: `*` any word, `^` the start, `$` the end, `-word` no stress |
+| `tools/pron.py` | Chinese characters with more than one reading, and Chinese names |
+
+A stress mark in a Russian text (`замо́к`) always wins. Arabic up to A2, and Arabic originals at every level, are spelled in Latin letters by hand after `||`.
 
 ## Conversations with choices
 
@@ -168,7 +188,7 @@ A step without answers ends the conversation. A step whose name starts with `x` 
 about | …                                 a word about it, in the learner's own language
 by …                                      author and year, shown to everybody
 bpm 116                                   the speed of the melody
-l A line | …                              one line
+l A line | …                              one line (Chinese originals: 白日|依|山|尽=jìn，)
 ~ G4 1 A4 1 B4 .5 - .5                    its melody: note and length in beats, "-" is a rest
 --                                        a new verse or paragraph
 ```

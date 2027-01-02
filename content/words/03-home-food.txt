@@ -48,6 +48,16 @@ n B1 the basket | корзина, корзинка | la cesta | le panier, la co
 n B2 the barrel | бочка | el barril, el tonel | le tonneau, le baril | das Fass | 桶, 木桶 | البرميل | o barril
 n B2 the ribbon | лента, ленточка | la cinta | le ruban | das Band | 丝带, 带子 | الشريط | a fita
 n B2 the stain, spot | пятно | la mancha | la tache | der Fleck | 斑点, 污渍 | البقعة | a mancha
+n A2 the lawn | газон | el césped | la pelouse | der Rasen | 草坪 | المرج | o gramado || al-marj
+n B1 the utilities (bills for a flat) | коммунальные услуги, коммунальные | los gastos de la casa | les charges | die Nebenkosten | 水电费 | فواتير الخدمات | as contas da casa
+n B2 the sheet (for a bed) | простыня | la sábana | le drap | das Laken, das Bettlaken | 床单 | الشرشف, الملاءة | o lençol
+n B1 the sewing machine | швейная машина, швейная машинка | la máquina de coser | la machine à coudre | die Nähmaschine | 缝纫机 | ماكينة الخياطة | a máquina de costura
+n B1 the step (of a staircase) | ступень, ступенька | el escalón | la marche (d'escalier) | die Stufe | 台阶 | الدرجة | o degrau
+n C1 the leak | протечка, утечка | la gotera, la fuga | la fuite | das Leck | 漏水 | التسرب | o vazamento, a goteira
+a B1 on (of a light, a machine) | включённый | encendido | allumé | eingeschaltet | 亮着, 亮, 开着 | مضاء | aceso, ligado
+n B1 the shed | сарай | el cobertizo | la remise | der Schuppen | 棚子 | السقيفة | o galpão
+v B2 to leak, drip | протекать, капать | gotear | fuir, goutter | tropfen, lecken | 漏 | تسرب | vazar, pingar
+n B1 the two-room flat | двухкомнатная квартира, двушка | el piso de dos habitaciones | le deux-pièces | die Zweizimmerwohnung | 两居室 | شقة من غرفتين | o apartamento de dois cômodos
 
 == housework A2 | Housework | Домашние дела | Las tareas de la casa | Le ménage | Hausarbeit | 家务 | الأعمال المنزلية | As tarefas de casa
 + to-cook to-wash
@@ -77,6 +87,11 @@ n B1 the paint | краска | la pintura (para paredes) | la peinture (pour mu
 n B1 the light bulb | лампочка | la bombilla | l'ampoule | die Glühbirne | 灯泡 | المصباح الكهربائي | a lâmpada
 n B1 the glue | клей | el pegamento | la colle | der Kleber | 胶水 | الغراء | a cola
 n B1 the mould | плесень | el moho | la moisissure | der Schimmel | 霉 | العفن | o mofo
+v B1 to mow | косить, скосить | segar | tondre | mähen | 割 | جز | cortar a grama
+v B1 to empty | опустошить, освободить | vaciar | vider | leeren, ausräumen | 清空, 清理 | أفرغ | esvaziar
+v B1 to assemble | собрать, собирать | montar | assembler | zusammenbauen, montieren | 组装 | ركب | montar
+v B2 to dry up | сохнуть, высохнуть, засохнуть | secarse | sécher, dessécher | vertrocknen, austrocknen | 干涸 | جف | secar
+n A2 the washing-up | мытьё посуды | los platos sucios | la vaisselle | der Abwasch | 洗碗 | غسل الصحون | a louça para lavar || ghasl aṣ-ṣuḥūn
 
 == fruit A1 | Fruit and vegetables | Фрукты и овощи | Frutas y verduras | Fruits et légumes | Obst und Gemüse | 水果蔬菜 | الفواكه والخضروات | Frutas e verduras
 + apple vegetables potato onion tomato fresh sweet
@@ -168,6 +183,11 @@ n B2 the broth | бульон | el caldo | le bouillon | die Brühe | 肉汤, �
 n B1 the crumb | крошка | la miga | la miette | der Krümel | 面包屑 | الفتات | a migalha
 n B1 the mixture, dough | тесто, смесь | la masa, la mezcla | la pâte, le mélange | der Teig, die Mischung | 面糊, 混合物 | الخليط, العجينة | a massa, a mistura
 n A2 the canteen | столовая | el comedor, la cantina | la cantine | die Kantine, die Mensa | 食堂 | المقصف | o refeitório, a cantina || al-maqṣaf
+n A2 half a kilo | полкило | medio kilo | un demi-kilo | ein halbes Kilo | 半公斤 | نصف كيلو | meio quilo || niṣf kīlū
+n A2 the sweet bun | булочка | el bollo | la brioche | das süße Brötchen | 甜面包 | الكعكة الحلوة | o pãozinho doce || al-kaʿka al-ḥulwa
+n B2 the cake tin | форма для выпечки | el molde | le moule | die Kuchenform | 蛋糕模子, 模子 | قالب الكعك | a forma de bolo
+n B1 steam | пар | el vapor | la vapeur | der Dampf | 热气, 蒸汽 | البخار | o vapor
+v B2 to roast | жарить, зажарить | asar | rôtir | braten | 烤 | شوى | assar
 
 == drinks A1 | Drinks | Напитки | Las bebidas | Les boissons | Getränke | 饮料 | المشروبات | As bebidas
 + water coffee tea milk to-drink bottle glass cup hot cold
@@ -179,6 +199,7 @@ n the ice | лёд | el hielo | la glace (eau gelée) | das Eis (gefrorenes Wass
 n A2 the lemonade | лимонад | la limonada | la limonade | die Limonade | 柠檬水 | عصير الليمون | a limonada || ʿaṣīr al-laymūn
 n A2 the hot chocolate | какао | el chocolate caliente | le chocolat chaud | die heiße Schokolade | 热巧克力 | الشوكولاتة الساخنة | o chocolate quente || ash-shūkūlāta as-sākhina
 n A2 the cocktail | коктейль | el cóctel | le cocktail | der Cocktail | 鸡尾酒 | الكوكتيل | o coquetel || al-kūktayl
+n B1 champagne | шампанское | el champán | le champagne | der Sekt, der Champagner | 香槟 | الشمبانيا | o champanhe
 
 == restaurant A1 | At the table | За столом | En la mesa | À table | Am Tisch | 餐桌上 | على المائدة | À mesa
 + bill cup glass breakfast lunch dinner to-eat to-drink tasty reservation

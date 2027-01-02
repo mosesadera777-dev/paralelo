@@ -53,6 +53,19 @@ n A2 the metre | метр | el metro | le mètre | der Meter | 米 | المتر 
 n B1 the pile, heap | куча, груда | el montón | le tas | der Haufen | 堆, 一堆 | الكومة | o monte, a pilha
 a B2 minimum | минимальный | mínimo | minimum, minimal | Mindest-, minimal | 最低, 最少 | الحد الأدنى | mínimo
 n B2 the tonne | тонна | la tonelada | la tonne | die Tonne | 吨 | الطن | a tonelada
+m A2 three hundred | триста | trescientos | trois cents | dreihundert | 三百 | ثلاثمئة | trezentos || thalāthumiʾa
+m A2 four hundred | четыреста | cuatrocientos | quatre cents | vierhundert | 四百 | أربعمئة | quatrocentos || arbaʿumiʾa
+m A2 five hundred | пятьсот | quinientos | cinq cents | fünfhundert | 五百 | خمسمئة | quinhentos || khamsumiʾa
+m A2 six hundred | шестьсот | seiscientos | six cents | sechshundert | 六百 | ستمئة | seiscentos || sittumiʾa
+m A2 seven hundred | семьсот | setecientos | sept cents | siebenhundert | 七百 | سبعمئة | setecentos || sabʿumiʾa
+m A2 eight hundred | восемьсот | ochocientos | huit cents | achthundert | 八百 | ثمانمئة | oitocentos || thamānumiʾa
+m A2 nine hundred | девятьсот | novecientos | neuf cents | neunhundert | 九百 | تسعمئة | novecentos || tisʿumiʾa
+n B2 dozens (of) | десятки | decenas, docenas | dizaines | Dutzende | 几十 | العشرات | dezenas
+n B2 hundreds (of) | сотни | cientos, centenares | centaines | Hunderte | 数百, 几百 | المئات | centenas
+n B2 the handful | горстка, горсть | el puñado | la poignée | die Handvoll | 少数几个 | الحفنة | o punhado
+n B2 the hectare | гектар | la hectárea | l'hectare | der Hektar | 公顷 | الهكتار | o hectare
+n B1 thousands (of) | тысячи | miles | des milliers | Tausende | 成千上万 | الآلاف | milhares
+n A1 years old (after a number) | лет (о возрасте) | años (de edad) | ans (âge) | Jahre alt | 岁 | عاما | anos de idade || ʿāman
 
 == time A1 | Days, months, hours | Дни, месяцы, часы | Días, meses, horas | Jours, mois, heures | Tage, Monate, Stunden | 日期和时间 | الأيام والشهور والساعات | Dias, meses, horas
 + monday tuesday wednesday thursday friday saturday sunday today tomorrow yesterday week month hour minute day year morning afternoon evening night now weekend spring summer autumn winter past future
@@ -112,3 +125,13 @@ d B2 once, long ago | когда-то, некогда | antaño, en otro tiempo 
 d A2 three times | трижды, три раза | tres veces | trois fois | dreimal | 三次 | ثلاث مرات | três vezes || thalāth marrāt
 c B1 whenever | когда бы ни, всякий раз когда | cada vez que, siempre que | chaque fois que | jedes Mal wenn, wann immer | 每当, 随时 | كلما | sempre que, toda vez que
 n B1 the moment, instant | мгновение, миг, момент | el instante, el momento | l'instant, le moment | der Augenblick, der Moment | 瞬间, 一刻 | اللحظة | o instante, o momento
+n B1 the anniversary | годовщина | el aniversario | l'anniversaire (de mariage) | der Jahrestag | 纪念日 | الذكرى السنوية | o aniversário (de casamento)
+n B2 the stroke (of the clock) | удар (часов) | la campanada | le coup (de l'horloge) | der Glockenschlag | 钟声 | دقة الساعة, الدقة | a badalada
+n B1 half a day | полдня | medio día | une demi-journée | ein halber Tag | 半天 | نصف يوم | meio dia (de trabalho)
+n B2 the early hours (after midnight) | предрассветные часы | la madrugada | le petit matin | die frühen Morgenstunden | 凌晨 | ساعات الفجر الأولى | a madrugada
+d B1 overnight | за одну ночь | de la noche a la mañana | du jour au lendemain | über Nacht | 一夜之间 | بين عشية وضحاها | da noite para o dia
+d B1 regularly | регулярно | regularmente, con regularidad | régulièrement | regelmäßig | 定期 | بانتظام | regularmente
+d B1 this time | на этот раз | esta vez | cette fois | diesmal | 这次, 这一次 | هذه المرة | desta vez
+d A2 next time | в следующий раз | la próxima vez | la prochaine fois | das nächste Mal | 下次 | المرة القادمة | da próxima vez || al-marra al-qādima
+n A2 Christmas | Рождество | la Navidad | Noël | Weihnachten | 圣诞节 | عيد الميلاد | o Natal || ʿīd al-mīlād
+n B1 New Year's Eve | канун Нового года | la Nochevieja | le réveillon | Silvester | 除夕 | ليلة رأس السنة | a véspera de Ano-Novo

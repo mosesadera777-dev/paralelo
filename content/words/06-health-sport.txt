@@ -41,6 +41,12 @@ n B2 the immune system | иммунная система | el sistema inmunitari
 n B2 the penicillin | пенициллин | la penicilina | la pénicilline | das Penicillin | 青霉素 | البنسلين | a penicilina
 a B2 allergic | у меня аллергия, аллергический | alérgico | allergique | allergisch | 过敏 | مصاب بالحساسية | alérgico
 n B1 the care (looking after) | уход, забота | la atención, los cuidados | les soins | die Pflege | 照顾, 护理 | الرعاية | o cuidado, os cuidados
+n A2 the doctor's practice | кабинет врача, кабинет | la consulta | le cabinet, le cabinet médical | die Arztpraxis, die Praxis | 诊所 | العيادة | o consultório || al-ʿiyāda
+a B1 fit (in good shape) | в хорошей форме | en forma | en forme | fit | 身体好, 健壮 | لائق بدنيا | em forma
+v B1 to put on weight | поправиться, толстеть | engordar | grossir, prendre du poids | zunehmen | 长胖, 发胖 | ازداد وزنه | engordar
+n B2 the care home | дом престарелых | la residencia de ancianos | la maison de retraite | das Pflegeheim, das Altersheim | 养老院 | دار المسنين | a casa de repouso
+a A2 asleep | спящий | dormido | endormi | schlafend | 睡着, 睡着了 | نائم | dormindo, adormecido || nāʾim
+v B1 to pay attention to | обращать внимание, обратить внимание | fijarse en, prestar atención | faire attention, prêter attention | achten auf | 注意, 留意 | انتبه إلى | prestar atenção
 
 == sport A2 | Sport | Спорт | El deporte | Le sport | Sport | 运动 | الرياضة | O esporte
 + training team match goal to-run to-swim to-win to-lose strong swimming-pool
@@ -70,3 +76,7 @@ n B1 the hiking | поход | el senderismo | la randonnée | das Wandern | 徒
 n B1 the exercise | упражнение | el ejercicio | l'exercice | die Übung | 练习 | التمرين | o exercício
 n B1 the record (best result) | рекорд | el récord | le record | der Rekord | 纪录 | الرقم القياسي | o recorde
 n A2 the turn (my turn) | очередь | el turno | le tour | die Reihe | 轮次 | الدور | a vez || ad-dawr
+n B1 running (as a sport) | бег | correr (como deporte) | la course à pied | das Laufen | 跑步 | الجري | a corrida
+n B1 the marathon | марафон | el maratón | le marathon | der Marathon | 马拉松 | الماراثون | a maratona
+n B1 the finish line | финиш, финишная черта | la línea de meta, la meta | la ligne d'arrivée | die Ziellinie | 终点线, 终点 | خط النهاية | a linha de chegada
+n B2 the round (one of several) | раунд | la ronda | la manche, la tournée | die Runde | 轮 | الجولة | a rodada

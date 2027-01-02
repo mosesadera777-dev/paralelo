@@ -24,6 +24,23 @@ n C1 the eloquence | красноречие | la elocuencia | l'éloquence | die
 n C1 the sarcasm | сарказм | el sarcasmo | le sarcasme | der Sarkasmus | 讽刺挖苦 | التهكم | o sarcasmo
 n C1 the allusion | намёк, аллюзия | la alusión | l'allusion | die Anspielung | 影射、暗指 | التلميح | a alusão
 n C1 the euphemism | эвфемизм | el eufemismo | l'euphémisme | der Euphemismus | 委婉语 | التلطيف | o eufemismo
+n B2 pronunciation | произношение | la pronunciación | la prononciation | die Aussprache | 发音 | النطق | a pronúncia
+n B2 the translation | перевод | la traducción | la traduction | die Übersetzung | 译文, 翻译 | الترجمة | a tradução
+n B2 the repetition | повторение | la repetición | la répétition | die Wiederholung | 重复 | التكرار | a repetição
+n B2 the adjective | прилагательное | el adjetivo | l'adjectif | das Adjektiv | 形容词 | الصفة | o adjetivo
+n C1 the semicolon | точка с запятой | el punto y coma | le point-virgule | das Semikolon, der Strichpunkt | 分号 | الفاصلة المنقوطة | o ponto e vírgula
+n C1 the decimal point | десятичная запятая | la coma decimal | la virgule décimale | das Dezimalkomma | 小数点 | الفاصلة العشرية | a vírgula decimal
+n C1 the term (the word for something) | термин | el término | le terme | der Fachbegriff, der Terminus | 术语 | المصطلح | o termo
+n C1 rhetoric | риторика | la retórica | la rhétorique | die Rhetorik | 修辞 | البلاغة | a retórica
+n C1 the speaker (of a language) | носитель языка, носитель | el hablante | le locuteur | der Sprecher | 使用者 | الناطق باللغة | o falante
+n B1 the shout, scream | крик | el grito | le cri | der Schrei | 喊声 | الصيحة | o grito
+v B2 to offend | обидеть, обижать | ofender | vexer, offenser | kränken | 冒犯 | أساء إلى | ofender
+v C1 to swear (use bad words) | ругаться | decir palabrotas, jurar | jurer | fluchen | 骂人 | شتم | xingar
+v C1 to urge | настоятельно призывать | instar | exhorter | dringend auffordern | 敦促 | حث | instar, exortar
+v C1 to decline (an offer, an invitation) | отклонить, отклонять | declinar, rechazar | décliner | dankend ablehnen | 谢绝 | اعتذر عن | recusar, declinar
+e C1 touché! | один-ноль в твою пользу! | ¡touché! | touché ! | touché! | 说得好！ | أصبت! | touché!
+e B2 for heaven's sake! | ради бога! | ¡por el amor de Dios! | pour l'amour du ciel ! | um Himmels willen! | 看在老天的份上！ | بالله عليك! | pelo amor de Deus!
+v C1 to object | возразить, возражать | objetar | objecter | einwenden | 反对 | اعترض | objetar, opor-se
 
 == science B2 | Science and research | Наука и исследования | Ciencia e investigación | Sciences et recherche | Wissenschaft und Forschung | 科学与研究 | العلم والبحث | Ciência e pesquisa
 + research scientist invention discovery experiment evidence hypothesis theory survey sample conclusion limitation significant risk progress energy planet to-invent to-discover to-develop
@@ -57,6 +74,15 @@ a C1 comprehensive | всесторонний | exhaustivo | exhaustif | umfasse
 a C1 consistent | последовательный, непротиворечивый | coherente, constante | cohérent, constant | stimmig, beständig | 一致的 | متسق | coerente, constante
 n B2 the bacteria | бактерия, бактерии | la bacteria | la bactérie | die Bakterie, das Bakterium | 细菌 | البكتيريا | a bactéria
 n B2 the chemist (scientist) | химик | el químico | le chimiste | der Chemiker | 化学家 | الكيميائي | o químico
+n C1 precision | точность | la precisión | la précision | die Genauigkeit | 精确 | الدقة العلمية, الدقة | a precisão
+n B2 rust | ржавчина | el óxido | la rouille | der Rost | 锈, 铁锈 | الصدأ | a ferrugem
+n C1 the square (shape) | квадрат | el cuadrado | le carré | das Quadrat | 正方形 | المربع | o quadrado
+n C1 the matter (what things are made of) | материя | la materia | la matière | die Materie | 物质 | المادة | a matéria
+n C1 the laboratory dish | чашка Петри | la placa de Petri | la boîte de Petri | die Petrischale | 培养皿 | طبق المختبر | a placa de Petri
+n C1 the scholar | учёный | el erudito | l'érudit | der Gelehrte | 学者 | العلامة | o estudioso, o erudito
+n C1 the sceptic | скептик | el escéptico | le sceptique | der Skeptiker | 怀疑论者 | المشكك | o cético
+v C1 to presuppose | предполагать, предположить | presuponer | présupposer | voraussetzen | 预设 | افترض مسبقا | pressupor
+v C1 to compile | составлять, составить | compilar | compiler | zusammenstellen | 编写, 编 | جمع وألف | compilar
 
 == abstract C1 | The finer words | Тонкие слова | Palabras de matiz | Les mots nuancés | Die feineren Wörter | 精细的词 | كلمات دقيقة | Palavras de nuance
 + nuance irony ambiguous persuasive inevitable subtle concise elegant willpower temptation empathy instinct compromise nuance wisdom paradox dilemma virtue conscience
@@ -179,3 +205,47 @@ a B2 human | человеческий | humano | humain | menschlich | 人类, �
 a B1 satisfied | довольный | satisfecho | satisfait | zufrieden | 满意, 满足 | راض | satisfeito
 a B1 angry, annoyed | раздражённый | molesto, irritado | fâché, agacé | verärgert | 生气, 恼火 | منزعج | irritado, aborrecido
 a B2 delighted | в восторге | encantado, contentísimo | ravi, enchanté | begeistert, entzückt | 非常高兴 | مسرور, مبتهج | encantado
+n B1 the impression | впечатление | la impresión | l'impression | der Eindruck | 印象 | الانطباع | a impressão
+n B1 the interest (in something) | интерес | el interés | l'intérêt | das Interesse | 兴趣 | الاهتمام | o interesse
+n B1 the trouble, effort | труд, хлопоты | la molestia | la peine | die Mühe | 麻烦 | العناء | o trabalho, o incômodo
+n B2 the point (what matters) | суть, смысл | lo importante, la cuestión | l'essentiel | worum es geht | 关键, 重点 | المقصود | o importante, a questão
+n B2 the sign (of something) | признак, знак | la señal, el signo | le signe | das Zeichen, das Anzeichen | 标志, 迹象 | العلامة | o sinal
+n B2 the lack | нехватка, отсутствие | la falta | le manque | der Mangel | 缺乏 | النقص | a falta
+n B2 the ease | лёгкость | la facilidad | la facilité | die Leichtigkeit | 轻松 | السهولة | a facilidade
+n B2 the encounter | встреча, знакомство | el encuentro | la rencontre | die Begegnung | 相遇 | اللقاء | o encontro
+n B2 the action, deed | поступок | el acto, la acción | l'acte, l'action | die Tat, die Handlung | 行动, 行为 | الفعل, العمل | o ato, a ação
+n B2 the waste (of time, of money) | трата | la pérdida (de tiempo) | la perte (de temps) | die Verschwendung | 浪费 | المضيعة | o desperdício
+n B2 the broken pieces | осколки | los pedazos, los añicos | les débris | die Scherben | 碎片 | الشظايا | os cacos
+n C1 the presence | присутствие | la presencia | la présence | die Anwesenheit | 在场 | الحضور | a presença
+n C1 the absence | отсутствие (кого-то) | la ausencia | l'absence | die Abwesenheit | 缺席 | الغياب | a ausência
+n C1 the interruption | перерыв, прерывание | la interrupción | l'interruption | die Unterbrechung | 中断 | الانقطاع, المقاطعة | a interrupção
+n C1 the conviction (belief) | убеждение | la convicción | la conviction | die Überzeugung | 信念 | القناعة | a convicção
+n C1 the core | ядро, суть | el núcleo | le noyau, le cœur | der Kern | 核心 | الجوهر | o cerne, o núcleo
+n C1 the shade (of a colour) | оттенок | el tono | la nuance, la teinte | der Farbton | 色调 | درجة اللون | o tom
+n C1 obscurity | неясность | la oscuridad (de un texto) | l'obscurité (d'un texte) | die Unklarheit | 晦涩 | الغموض | a obscuridade
+n C1 invisibility | невидимость, незаметность | la invisibilidad | l'invisibilité | die Unsichtbarkeit | 隐形 | الاختفاء | a invisibilidade
+v B1 to tear (out) | рвать, порвать, вырвать | arrancar, rasgar | déchirer, arracher | reißen, zerreißen, herausreißen | 撕, 撕掉 | مزق, نزع | rasgar, arrancar
+v B1 to go down | спускаться, спуститься | bajar | descendre, redescendre | hinuntergehen | 下去 | نزل | descer
+v B1 to go out (of a light, a fire) | гаснуть, погаснуть | apagarse | s'éteindre | ausgehen, erlöschen | 熄灭 | انطفأ | apagar-se
+n B1 the power cut | отключение электричества | el apagón | la panne de courant | der Stromausfall | 停电 | انقطاع التيار | a queda de energia
+v B1 to blush, go red | краснеть, покраснеть | sonrojarse, ponerse rojo | rougir | rot werden, erröten | 脸红 | احمر وجهه | corar, ficar vermelho
+v B2 to go wrong | пойти не так | salir mal | mal tourner, mal se passer | schiefgehen | 出错, 出问题 | ساء | dar errado
+v B2 to be fooled | попасться на удочку | caer en la trampa, picar | se faire avoir, se faire avoir comme un bleu | hereinfallen | 上当 | انخدع | cair na pegadinha
+v B2 to stare | уставиться | mirar fijamente | fixer du regard | starren, anstarren | 盯着, 盯 | حدق | encarar
+v B2 to beam (with joy) | сиять, просиять | estar radiante | rayonner | strahlen | 笑容满面 | ابتهج | ficar radiante
+v B2 to favour | благоприятствовать | favorecer | favoriser | begünstigen | 偏爱 | حالف | favorecer
+v B2 to cherish | дорожить | apreciar, valorar | chérir | hüten, wertschätzen | 珍惜 | اعتز | prezar, valorizar
+v C1 to appreciate | ценить, оценить | apreciar, agradecer | apprécier, savoir gré | zu schätzen wissen | 感激, 重视 | قدر | apreciar, agradecer
+v C1 to apply to (be valid for) | касаться | aplicarse a, ser aplicable a | s'appliquer à | gelten für, zutreffen auf | 适用, 适用于 | انطبق على | aplicar-se a
+v C1 to outweigh | перевешивать, перевесить | pesar más que | l'emporter sur | überwiegen | 超过 | رجح على | superar, pesar mais que
+v C1 to house, shelter | вмещать, хранить | albergar | abriter | beherbergen | 收藏 | ضم | abrigar
+v C1 to spare (somebody) | щадить, пощадить | ahorrar un disgusto | ménager, épargner | schonen, verschonen | 体谅, 饶过 | راعى | poupar
+v C1 to glitter | блестеть | relucir, brillar | briller, scintiller | glitzern, glänzen | 闪光, 闪闪发光 | لمع | reluzir, brilhar
+v C1 to cling to | держаться за, цепляться за | aferrarse a | s'accrocher à | sich klammern an | 紧抓不放 | تمسك | agarrar-se a, apegar-se a
+v C1 to constitute | представлять собой | constituir | constituer | darstellen, bilden | 构成 | شكل | constituir
+v C1 to carve | высечь, высекать, вырезать | esculpir, tallar, grabar | graver, sculpter | meißeln, schnitzen | 雕刻, 刻 | نحت | esculpir, entalhar
+v C1 to overlook | не заметить | pasar por alto | passer à côté de | übersehen | 忽略 | أغفل | deixar passar
+v C1 to renovate | ремонтировать, отремонтировать | renovar, reformar | rénover | renovieren | 翻修 | رمم, جدد | reformar, renovar
+v C1 to jump the queue | лезть без очереди | colarse | passer devant les autres | sich vordrängeln | 插队 | تخطى الدور | furar a fila
+v C1 to be slow (of a clock) | отставать, отстать | atrasarse, ir atrasado | retarder | nachgehen | 走慢 | تأخرت الساعة | atrasar
+n C1 the extent | мера, степень | la medida | la mesure | das Ausmaß | 程度 | المدى | a medida, a extensão

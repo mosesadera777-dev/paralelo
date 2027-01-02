@@ -18,6 +18,9 @@ n B1 the entertainment | развлечение | el entretenimiento | le divert
 n B2 the trick, ruse | трюк, хитрость, уловка | el truco, la treta | l'astuce, la ruse, le truc | der Trick, die List | 诀窍, 计谋, 花招 | الحيلة, الخدعة | o truque, a artimanha
 n B2 the arrow | стрела, стрелка | la flecha | la flèche | der Pfeil | 箭, 箭头 | السهم | a flecha, a seta
 n B2 the wreath | венок | la corona (de flores), la guirnalda | la couronne (de fleurs) | der Kranz | 花环 | الإكليل | a coroa (de flores), a grinalda
+v B1 to take place | состояться | tener lugar | avoir lieu | stattfinden | 举行 | أقيم | acontecer, ter lugar
+n B1 the festival | фестиваль, праздник | el festival, la fiesta | le festival, la fête | das Fest | 节日 | العيد | o festival
+v C1 to inaugurate | торжественно открыть | inaugurar | inaugurer | einweihen | 落成, 揭幕 | دشن | inaugurar
 
 == music A2 | Music and art | Музыка и искусство | Música y arte | Musique et art | Musik und Kunst | 音乐与艺术 | الموسيقى والفن | Música e arte
 + concert painting exhibition artist novel author stage audience review masterpiece museum to-dance to-listen
@@ -47,6 +50,7 @@ n B1 the pottery | керамика | la cerámica | la poterie | die Keramik | 
 n B2 the sculpture | скульптура | la escultura | la sculpture | die Skulptur | 雕塑 | النحت | a escultura
 n B2 the taste (in art) | вкус (в искусстве) | el gusto | le bon goût | der Geschmack (Stil) | 品味 | الذوق | o bom gosto
 n A2 the sound | звук | el sonido | le son | der Klang, der Laut | 声音 | الصوت | o som || aṣ-ṣawt
+n B1 the record (with music) | пластинка | el disco | le disque | die Schallplatte | 唱片 | الأسطوانة | o disco
 
 == reading B1 | Books and stories | Книги и истории | Libros e historias | Livres et histoires | Bücher und Geschichten | 书和故事 | الكتب والقصص | Livros e histórias
 + book novel author character plot chapter newspaper page passage paragraph manuscript to-read library
@@ -74,6 +78,12 @@ n C2 the sermon | проповедь | el sermón | le sermon | die Predigt | �
 n B1 the reading | чтение | la lectura | la lecture | das Lesen, die Lektüre | 阅读 | القراءة, المطالعة | a leitura
 n B2 the symbol | символ | el símbolo | le symbole | das Symbol, das Sinnbild | 象征 | الرمز | o símbolo
 n B2 the writing | письменность, письмо | la escritura | l'écriture | die Schrift, das Schreiben | 写作, 文字 | الكتابة | a escrita
+n B2 the cover (of a book) | обложка | la cubierta, la portada | la couverture (d'un livre) | der Einband | 封面 | الغلاف | a capa
+n B2 the dedication | посвящение | la dedicatoria | la dédicace | die Widmung | 献词 | الإهداء | a dedicatória
+n B2 the plot (of a story) | сюжет, действие | la trama, la acción | l'intrigue, l'action | die Handlung | 情节 | الحبكة, الأحداث | a trama, a ação
+n B2 the work (of an artist, a writer) | произведение | la obra | l'œuvre | das Werk | 作品 | العمل الفني | a obra
+n C1 the brush stroke | мазок | la pincelada | le coup de pinceau, la touche | der Pinselstrich | 笔触 | لمسة الفرشاة | a pincelada
+n B1 the main character | главный герой | el protagonista | le personnage principal | die Hauptfigur | 主人公, 主角 | بطل القصة, الشخصية الرئيسية | o protagonista
 
 == technology A2 | Technology | Техника | La tecnología | La technologie | Technik | 科技 | التكنولوجيا | A tecnologia
 + phone computer app device battery file keyboard website programme button password screen network data search-engine artificial-intelligence electricity message to-charge to-install to-switch-on to-switch-off to-download to-share to-delete privacy
@@ -109,6 +119,11 @@ n B2 the fault, malfunction | неисправность, поломка | la av
 n B2 the screw | винт, шуруп | el tornillo | la vis | die Schraube | 螺丝 | البرغي | o parafuso
 n B2 the saw | пила | la sierra | la scie | die Säge | 锯子 | المنشار | a serra
 n B2 the fertiliser | удобрение | el abono | l'engrais | der Dünger | 肥料 | السماد | o adubo
+v B1 to restart | перезагрузить, перезапустить | reiniciar | redémarrer | neu starten | 重启 | أعاد التشغيل | reiniciar
+v B2 to dial (a number) | набрать, набирать | marcar un número | composer un numéro | wählen | 拨 | طلب رقما | discar
+n B2 the view (of a video on the internet) | просмотр | la visualización | la vue (d'une vidéo) | der Aufruf | 浏览量, 播放量 | المشاهدة | a visualização
+n B1 the part (of a machine) | деталь, запчасть | la pieza | la pièce (d'une machine) | das Ersatzteil, das Einzelteil | 零件 | قطعة الغيار | a peça
+n C1 the radar | радар | el radar | le radar | das Radar | 雷达 | الرادار | o radar
 
 == media B1 | News and media | Новости и СМИ | Noticias y medios | Actualités et médias | Nachrichten und Medien | 新闻与媒体 | الأخبار والإعلام | Notícias e mídia
 + newspaper advertising news source magazine message event
@@ -189,3 +204,4 @@ n B2 the phoenix | феникс | el fénix | le phénix | der Phönix | 凤凰 
 n B2 the wand, rod | прут, палочка | la vara | la baguette | der Stab, die Rute | 棍子, 魔杖 | القضيب, العصا | a vara, a varinha
 n B2 the bell (small) | колокольчик, бубенец | el cascabel, la campanilla | le grelot, la clochette | das Glöckchen | 铃铛 | الجرس الصغير | o sininho, o guizo
 n B1 the slipper | тапочка | la zapatilla | la pantoufle, le chausson | der Hausschuh, der Pantoffel | 拖鞋 | الخف | o chinelo
+e A1 once upon a time | жил-был, жили-были, жила-была | érase una vez, había una vez | il était une fois | es war einmal | 从前 | كان يا ما كان، في قديم الزمان | era uma vez || kān yā mā kān, fī qadīm az-zamān

@@ -63,6 +63,10 @@ e A2 yours sincerely | с уважением | atentamente, un cordial saludo | 
 a A2 dear (in a letter) | уважаемый, дорогой | estimado, querido | cher | sehr geehrter, lieber | 尊敬的, 亲爱的 | المحترم, العزيز | prezado, caro || al-muḥtaram
 n B1 the darling, my love | любимый, милый, дорогой | el cariño, el amor mío | le chéri, mon amour | der Schatz, der Liebling | 亲爱的, 宝贝, 爱人 | الحبيب | o querido, o meu amor
 n B2 the mate | приятель, дружище | el colega, el tío | le pote | der Kumpel | 哥们儿, 老兄 | الصاحب | o camarada, o parceiro
+e A2 no idea! | понятия не имею! | ¡ni idea! | aucune idée ! | keine Ahnung! | 不知道！ | لا فكرة لدي! | nem ideia! || lā fikra laday
+e A2 there is no need | не нужно, не надо | no hace falta | pas besoin | nicht nötig, nicht nötig sein | 不用, 不必 | لا داعي | não precisa || lā dāʿī
+v A2 to be left (over) | оставаться, остаться | sobrar, quedar | rester | übrig bleiben, übrig | 剩, 剩下 | تبقى | sobrar, restar || tabaqqā
+e C1 leave me alone! | отстань! | ¡déjame en paz! | fiche-moi la paix ! | lass mich in Ruhe! | 饶了我吧！ | حل عني! | me deixa em paz!
 
 == idioms B1 | Idioms | Идиомы | Modismos | Expressions imagées | Redewendungen | 俗语和成语 | التعابير الاصطلاحية | Expressões idiomáticas
 e a piece of cake | раз плюнуть | pan comido | c'est du gâteau | ein Kinderspiel | 小菜一碟 | أسهل من شرب الماء | moleza

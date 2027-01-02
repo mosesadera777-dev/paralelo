@@ -59,8 +59,8 @@ export const first = s => plain(s).split(/\s*[,،、，]\s*/)[0];
 let slugs = null;
 export const wordRef = slug => { slugs ||= new Map(map.words.map((w, i) => [w[0], i])); const i = slugs.get(slug); return i === undefined ? -1 : BIG + i; };
 export const wordInfo = ref => map.words[ref - BIG];      // [slug, level, [groups], part of speech]
-/** words worth a flashcard: not articles, particles or endings */
-export const drillable = ref => ![T(ref), K(ref)].some(s => /^\s*[(（]/.test(s)) && map.words[ref - BIG][3] !== 'x';
+/** words worth a flashcard: not articles, particles, endings or names */
+export const drillable = ref => ![T(ref), K(ref)].some(s => /^\s*[(（]/.test(s)) && !'xN'.includes(map.words[ref - BIG][3]);
 export const wordsOf = f => map.words.map((w, i) => [w, BIG + i]).filter(([w, r]) => f(w) && drillable(r)).map(([, r]) => r);
 export const POS = { n: 'noun', N: 'name', v: 'verb', a: 'adj', d: 'adv', p: 'pron', P: 'pron', q: 'qword', t: 'det', r: 'prep', c: 'conj', x: 'part', i: 'intj', m: 'number', e: 'phrase' };
 

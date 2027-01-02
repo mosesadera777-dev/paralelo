@@ -5,7 +5,7 @@
 to-have:  | иметь | | | | ?负有 | لدى |
 to-answer:  | | | | beantworten, ?erwidern | ?答 | ?استجاب |
 to-pay:  | заплатить, ?доплатить, ?расплатиться, ?расплачиваться | | | zahlen | 付, ?买单, ?付清, ?赔 | |
-to-stay: remain | остаться | permanecer, ?quedar yo | ?demeurer | | 留下, 留 | ظل | permanecer, ?restar, ?permaneçam
+to-stay: remain | остаться | permanecer, ?quedar | ?demeurer | | 留下, 留 | ظل | permanecer, ?restar, ?permaneçam
 to-eat:  | поесть, съесть, ?доесть | | | ?gegessen, ?fressen | 吃饭, ?吃掉 | | ?devorar
 to-drink:  | выпить, попить | | | | | |
 to-speak:  | заговорить | | | | 讲话, 讲 | ?كلم |
@@ -687,7 +687,7 @@ similar: ?alike | | | | | ?类似 | ?متشابه |
 six:  | ?шестеро | | | | | |
 size:  | | | | | | ?حجم |
 sledge: ?sleigh | ?саночки | | ?luge | | | |
-sleepiness-sleep:  | | | | | | ?نعاس |
+sleep-sleepiness:  | | | | | | ?نعاس |
 slice:  | | ?rebanada | | | | |
 slipper:  | ?тапочки | | | | | |
 smell:  | | | | ?duft | ?香味 | |
@@ -825,14 +825,14 @@ to-put:  | | ?pongámoslo | | | ?放进 | |
 to-recognise:  | | | | ?wiedererkennen | ?认得, ?辨认 | |
 to-recommend:  | ?порекомендовать | | | | | |
 to-reduce:  | ?уменьшить | | | ?verringern | | ?خفض |
-to-refuse:  | | ?negar él | | | | |
+to-refuse:  | | ?negar | | | | |
 to-repeat:  | | | | | | ?تكرر |
 to-row:  | | | | | ?划 | |
 to-save-money:  | ?сэкономить | | | | | |
 to-scold:  | | ?riñir | | ?schimpfen | ?训 | | ?ralhar
 to-share:  | | | | | ?转发 | ?تقاسم |
 to-shine:  | ?сиять | | | | | |
-to-show:  | | ?enseñar él | | | | |
+to-show:  | | ?enseñar | | | | |
 to-sign:  | ?расписаться | | | ?unterzeichnen | ?签署 | |
 to-smile:  | | | | ?lächelen | ?笑一笑 | |
 to-smoke:  | | | | | ?吸烟 | |
@@ -897,3 +897,169 @@ yellow:  | | | | | ?黄 | | ?amarela
 yesterday:  | ?вчерашний | | | | | |
 # ---- greetings
 thanks: =thank you | | | | | 多谢 | | =obrigada
+# ---- words of the stories and talks
+additional-extra:  |  |  |  | weiter, weitere |  |  | 
+as-if:  |  |  |  |  | 好比 |  | 
+aunt:  |  |  | tata |  |  |  | 
+bag:  |  |  |  |  |  |  | sacola
+bean:  |  |  | fève |  |  | فول | fava
+bible:  |  |  |  |  |  | التوراة | 
+bowl:  |  |  |  |  | 碗 |  | 
+brain:  |  |  |  |  | 脑子 |  | 
+bright:  |  |  |  |  | 亮 |  | 
+brother:  |  |  |  |  | 兄弟 |  | 
+cake:  |  |  |  | torte |  |  | 
+cheap:  | недорого |  |  |  |  |  | 
+clock:  |  |  |  |  | 钟表 |  | 
+corner:  |  |  |  |  |  |  | canto
+cost:  |  |  |  |  | 成本 |  | 
+counter-where-you-are-served:  |  |  |  |  |  |  | ?balcão
+cousin:  | двоюродный | =prima |  | =cousine | 表妹 |  | =prima
+eleven:  |  |  |  |  |  | =الحادية | 
+email: e-mail |  |  |  |  |  |  | 
+end:  |  |  | bout |  | 端 |  | 
+era:  |  |  |  | zeitalter |  |  | 
+excuse-me:  |  |  |  |  | 请问 |  | 
+film:  |  |  |  |  | 影片 |  | 
+fine:  |  |  |  | strafzettel |  |  | 
+free-of-charge:  |  |  |  |  | 白送 |  | 
+glasses:  | =очко |  |  |  |  |  | 
+good:  | неплохой |  |  |  |  |  | 
+grandfather:  |  |  |  |  |  | جدي | 
+hair:  |  |  |  |  | 黑发, 发 |  | 
+hi:  | =приветик |  |  |  | 嗨 |  | 
+hint:  | намёк | pista | indice | hinweis | 提示 |  | pista
+honesty:  |  | sinceridad |  |  |  | الصراحة | sinceridade
+hot:  | жарко, жаркий |  |  |  | 烫 |  | 
+how:  |  |  |  |  | 多么 |  | 
+idea:  |  |  |  | ahnung |  |  | 
+if:  |  |  |  |  | 要不是 |  | 
+ignorant:  |  |  |  |  | 一无所知 |  | 
+im-sorry:  |  |  | =désolée |  |  |  | 
+in:  |  |  |  |  | ?于 |  | 
+increase:  |  |  |  |  | 涨幅 |  | 
+kitchen:  | кухонный |  |  |  |  |  | 
+landlady:  |  |  |  |  | 房东太太 |  | 
+later:  |  |  |  |  | 待会儿 |  | 
+legal:  | юридический | jurídico | juridique |  |  |  | jurídico
+magnificent: =magnificently | =великолепно | =magníficamente | =magnifiquement |  |  |  | =magnificamente
+meeting:  |  |  |  |  | 开会 |  | 
+moment:  |  |  |  | zeitpunkt |  |  | 
+near:  | поблизости |  |  |  |  |  | 
+next-time:  |  |  |  |  | 下次 |  | 
+night:  | ночной |  |  |  |  |  | 
+nowhere:  | некуда |  |  |  |  |  | 
+number:  |  |  |  |  | 号 |  | 
+nurse:  |  |  |  | pflegekraft |  |  | 
+of: o' |  |  |  |  |  |  | 
+open:  |  |  |  |  | 营业 |  | 
+opposite:  |  |  |  |  |  | مقابل | 
+pair:  |  |  |  |  | 成双成对 |  | 
+past:  |  |  |  |  | 往事 |  | 
+petition:  |  |  |  |  | 请愿 |  | 
+pleased-to-meet-you:  |  |  | =enchantée |  |  | تشرفت | 
+prize: award |  |  |  |  |  |  | 
+report:  |  |  |  |  | 报道 |  | 
+return-ticket:  |  | ida y vuelta |  |  | 往返 | ذهاب وعودة | ida e volta
+reward:  |  |  |  |  | 回报 |  | 
+shop:  |  |  |  |  | 店 |  | 
+shopping:  |  |  |  | einkaufen |  |  | 
+sister:  |  |  |  |  | 姐妹 |  | 
+some:  | =какой-то |  |  |  |  |  | 
+something-anything:  | =что-нибудь, =что-то |  |  |  |  |  | 
+soon:  |  |  |  |  | 就要 |  | 
+sorry-regretful:  |  |  | =désolée |  |  |  | 
+stepmother:  |  |  |  |  | 后娘 |  | 
+tasty:  |  |  |  |  | 好喝 |  | 
+them:  |  |  |  |  |  | =هما | 
+there:  |  |  | ?là-bas |  |  |  | 
+this:  |  |  | =celle-ci, =celui-ci |  |  |  | 
+to-agree:  |  |  | s'accorder |  |  |  | 
+to-blush-go-red:  |  |  |  |  | 发红, 脸红 |  | 
+to-bring:  |  | ?llevar |  |  |  |  | 
+to-build:  |  |  |  |  | 造 |  | 
+to-carry:  |  |  |  |  | 扛 |  | 
+to-consider:  |  |  |  |  | 考虑 |  | 
+to-cook:  | варить |  |  |  |  |  | 
+to-die:  |  |  |  |  | 死去 |  | 
+to-divide:  |  |  | diviser |  |  |  | 
+to-escape:  | убежать |  | s'enfuir |  |  |  | 
+to-exclaim:  |  |  | s'écrier |  |  |  | 
+to-fall:  | ?выпасть |  |  |  |  |  | 
+to-go-up:  |  |  |  |  | 涨价 |  | 
+to-hang:  | висеть |  |  | ?hängen |  |  | 
+to-hurry:  | торопиться, спешить |  |  | eilen | 着急 |  | 
+to-improve:  |  |  |  |  |  | تحسن | 
+to-inform:  |  |  |  | mitteilen |  |  | 
+to-invite:  |  |  |  |  | ?请 |  | 
+to-last:  | ?занимать | tardar |  |  |  |  | ?levar
+to-make:  | ?заварить |  |  |  | ?泡 |  | 
+to-nod:  |  |  |  |  | 点点头 |  | 
+to-pay:  |  |  |  |  | 结账 |  | 
+to-pay-attention-to:  |  |  |  |  | 注意 |  | 
+to-receive:  |  |  |  |  |  | الحصول | 
+to-shine:  | блестеть | relucir |  | glänzen |  | لمع | reluzir
+to-should:  |  |  |  |  | 本该 |  | 
+to-spell:  | ?писаться |  |  |  |  |  | 
+to-suffer:  |  |  |  |  | 受 |  | 
+to-take:  |  |  | ?emmener |  |  |  | 
+to-understand:  |  |  |  |  | 懂得 |  | 
+to-wither:  |  |  |  |  | 零落 |  | 
+toilet:  |  |  |  |  | 洗手间 |  | 
+tower:  |  |  |  |  | 楼台 |  | 
+trial:  |  |  |  |  | 试行 |  | 
+tribe:  |  |  |  |  | 支派 |  | 
+trip-journey:  |  |  | trajet | fahrt |  |  | 
+under:  |  | ?debajo |  |  |  |  | 
+weather:  |  |  |  |  |  | الجو, جو | 
+wish:  |  | ?ganas |  |  |  |  | 
+guilty:  | виноватый |  |  |  | 有罪的 |  | 
+new-year:  |  |  | nouvel an | neue jahr | 元旦 | العام الجديد, السنة الجديدة | 
+excuse-me:  |  |  | =excuse-moi |  |  |  | 
+grandmother:  |  |  | =grands-mères |  |  |  | 
+grandfather:  |  |  | =grands-pères |  |  |  | 
+in-the-meantime:  |  |  |  |  |  |  | meio-tempo
+of: o |  |  |  |  |  |  | 
+east:  |  |  |  | ?morgenland |  |  | 
+nurse:  |  |  |  | pflegekräfte |  |  | 
+department:  |  |  |  | rechtsabteilung |  |  | 
+position:  |  |  |  | rechtsposition, rechtspositionen |  |  | 
+to-give: =gie |  |  |  |  |  |  | 
+bulb-of-a-flower: ?bulb |  |  |  | tulpenzwiebel, ?zwiebel |  |  | 
+myself-yourself-himself-herself-themselves-itself-ourselves:  |  |  | =nous-mêmes, =moi-même, =lui-même, =elle-même, =vous-même, =eux-mêmes, =soi-même |  |  |  | 
+up-upstairs:  |  |  | là-haut |  |  |  | 
+to-consider:  |  |  | envisager |  |  |  | 
+near: =closer, =closest, ?close |  |  |  |  |  |  | 
+hard-not-soft: ?harsh |  |  |  |  |  |  | 
+strict: ?harsh |  |  |  |  |  |  | 
+miner: forty-niner |  |  |  |  |  |  | 
+any:  | какой-либо, какая-либо, какое-либо, какие-либо, какого-либо, каких-либо, каким-либо, какую-либо |  |  |  |  |  | 
+gradually:  | мало-помалу |  |  |  | 慢慢 |  | 
+dark:  | =тёмно, =темно |  |  |  |  |  | 
+blue:  | тёмно-синий, тёмно-синее |  |  |  |  |  | 
+finally-at-last-in-the-end:  | =наконец-то |  |  |  |  |  | 
+someone-somebody-anyone-anybody:  | чей-то, чья-то, чьё-то, чьи-то, чьём-то, чьего-то |  |  |  |  |  | 
+big:  | =пребольшая, =пребольшой |  |  |  |  |  | 
+researcher:  | =исследовательница |  |  |  |  |  | 
+only:  | =всего-навсего |  |  |  |  |  | 
+soon:  | вот-вот |  |  |  |  |  | 
+because-of:  |  |  |  |  | 出于 |  | 
+to-cut:  |  |  |  |  | 剪 |  | 
+matter-affair:  |  |  |  |  | 回事 |  | 
+seriously:  |  |  |  |  | 当回事 |  | 
+childhood:  |  |  |  |  | 小时候 |  | 
+cabbage:  |  |  |  |  | 白菜 |  | 
+idea:  |  |  |  |  | 思路 |  | 
+to-carry:  |  |  |  |  | 扛 |  | 
+then-next-after-that:  |  |  |  |  | 接下来 |  | 
+to-add:  |  |  |  |  | 添 |  | 
+equal:  |  |  |  |  | 等于 |  | 
+to-sign:  |  |  |  |  | 签订 |  | 
+your-polite:  |  |  |  |  | ?贵 |  | 
+to-build:  |  |  |  |  | 造 |  | 
+shift-at-work:  |  |  |  | =nachtschicht | ?夜班 |  | 
+once-upon-a-time:  |  |  |  | =es waren einmal |  |  | 
+to-live:  |  |  | vivre | leben |  |  | viver
+to-turn-to-somebody-for-help:  |  | =diríjase |  |  |  |  | =dirija-se
+to-take-to-a-place-to-somebody: ?take | везти, отвести | =llévale | ?apporter | ?bringen | ?送 | ?أخذ | 
+somewhere:  | откуда-то |  |  |  |  |  | 

@@ -2,9 +2,18 @@
 
 A language course in two inks. The language you know is always coral, the one you are learning is always blue.
 
-Eight languages (English, Russian, Spanish, French, German, Chinese, Arabic, Portuguese), any of them from any other: 56 courses out of one set of lessons. 45 lessons from A1 to C2, each with a quiz.
+Eight languages (English, Russian, Spanish, French, German, Chinese, Arabic, Portuguese), any of them from any other: 56 courses out of one set of lessons, from A1 to C2. Free, without an account. Progress stays in the browser.
 
 Made by [mosesadera777-dev](https://github.com/mosesadera777-dev).
+
+## What is in it
+
+- **48 units** with words, conversations and stories, a goal and a test for every unit and an exam for every level. Every line stands beside its translation, every word can be tapped, and "Why?" explains how a sentence is built.
+- **Verbs:** 751 verbs with every tense and mood, each form with a sentence to hear. A rule-based engine conjugates any other verb that is typed in.
+- **Grammar:** 50 to 62 rules for each language, explained in the other seven, with examples and exercises from the course.
+- **Sounds and writing:** letters, stress, melody, and a pad to trace Cyrillic, Arabic and Chinese characters.
+- **Dictionary:** about 3,400 entries by theme, and words that belong together.
+- **20 conversations with choices**, 48 writing tasks with model answers, flashcards with spaced repetition, and a library of tales, traditional songs with their melodies, poems, proverbs and tongue twisters.
 
 ## Run it
 
@@ -27,37 +36,65 @@ It is ready for Cloudflare Workers as well (`npx wrangler deploy`); `.assetsigno
 | Path | What it does |
 |---|---|
 | `js/app.js` | Starts the app and switches screens |
-| `js/views/` | One file per screen: start, path, lesson, cards, practise/words/verbs, dialogs |
-| `js/quiz.js` | Writes and plays the four kinds of question, the verb drill and the placement test |
-| `js/motion.js` | All GSAP movement |
-| `js/voice.js` | Reading aloud and listening |
-| `js/store.js` | Progress, streak, spaced repetition, backup (localStorage) |
+| `js/views/` | One file per screen: start, path, lesson, sounds, verbs, role-play, practise, library, reference book, dialogs |
+| `js/verbs/` | The conjugation engine, one file per language |
+| `js/word.js` | What opens when a word is tapped, and "Why?" |
+| `js/quiz.js` | Writes and plays every kind of question, and the placement test |
 | `js/content.js` | Loads the languages and hands out texts |
-| `js/phrases.js` | "How do I say…?": finds the closest lesson phrases, or uses an AI answer where the page has one |
+| `js/store.js` | Progress, streak, spaced repetition, backup (localStorage) |
+| `js/voice.js` `js/music.js` | Reading aloud, listening to the learner, melodies |
+| `js/motion.js` | All GSAP movement |
+| `js/ai.js` `js/config.js` | Optional answers to free questions |
 | `css/app.css` | The whole look; colours are at the top |
-| `content/` | The lessons as plain text. Edit these |
+| `content/` | The lessons as plain text. Edit these; [content/README.md](content/README.md) explains the format |
 | `data/` | Built from `content/`. Don't edit these |
+| `tools/` | The builder |
 
-## Add a language each month
+## Change a lesson
 
-1. Make the worksheet, for example for Italian:
+Edit the text in `content/`, then build:
+
+```bash
+python3 tools/build.py
+```
+
+The builder names every line with a missing language, every broken reference and every rule without examples. New sentences also need a grammar analysis, so that their words can be tapped:
+
+```bash
+python3 tools/parse.py
+```
+
+Then build once more.
+
+The builder needs `pip install pypinyin jieba silero-stress pymorphy3` and the program `espeak-ng` for the pronunciation. The analysis needs spaCy with its large models and CAMeL Tools (the top of `tools/parse.py` lists them). The finished files are in `data/`, so the site itself needs none of this.
+
+## Free questions
+
+"How do I say …?", verbs that no rule covers, and feedback on writing work with the app's own dictionary, rules and model answers. If you want Claude to answer them, put the small service in `tools/worker.js` online. It keeps your key secret: the key never reaches the page or this repository.
+
+1. Write the name of a current Claude model into `MODEL` in `tools/worker.jsonc` ([list of models](https://platform.claude.com/docs/en/about-claude/models/overview)).
+2. Store your API key from the Claude Console with the service:
 
    ```bash
-   python3 tools/build.py --sheet it Italiano
+   npx wrangler secret put ANTHROPIC_API_KEY --config tools/worker.jsonc
    ```
 
-2. Fill in the third column of `content/add/it.txt` (641 lines, tab-separated). For a language written right to left, change `ltr` to `rtl` in the first line. Keep `{x}`, the `[brackets]` round verb forms and the numbers in the stories: the numbers link words that mean the same.
-
-3. Build:
+3. Put it online (Wrangler 4.36 or newer):
 
    ```bash
-   python3 tools/build.py
+   npx wrangler deploy --config tools/worker.jsonc
    ```
 
-   It names every missing line and every broken link. A language that isn't finished stays out of the site, so a half-done sheet does no harm.
+4. Copy the address that Wrangler prints into `AI_URL` in `js/config.js`.
 
-The new language then shows up in both lists on the first screen.
+Every answer costs a little money. The service only answers your own website and about ten questions a minute per visitor, but that count is approximate, so also set a monthly spend limit in the Claude Console.
 
-## Build tools
+## More languages
 
-`pip install jieba pypinyin silero-stress` and the `espeak-ng` program make the pronunciation guides. The finished files are in `data/`, so the site itself needs none of these.
+Every line in `content/` has one column per language. A new language needs that column everywhere, its own files in `content/grammar/` and `content/sounds/`, and its own conjugation rules in `js/verbs/`.
+
+## Fonts and libraries
+
+- Rubik, Noto Naskh Arabic and Noto Sans SC come from Google Fonts.
+- `vendor/fonts/` holds a small part of Noto Sans with the phonetic signs, under the SIL Open Font License (`OFL.txt`).
+- `vendor/gsap/` is [GSAP](https://gsap.com) 3.13, free to use under its own licence.

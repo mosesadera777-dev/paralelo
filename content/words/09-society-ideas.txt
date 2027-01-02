@@ -44,6 +44,20 @@ n B2 the tribe | племя | la tribu | la tribu | der Stamm | 部落 | الق�
 n B2 the liberty, freedom (ideal) | вольность | la libertad | la liberté | die Freiheit | 自由 | الحرية | a liberdade
 n B1 the fire (that burns a building) | пожар | el incendio | l'incendie | der Brand, das Feuer | 火灾 | الحريق | o incêndio
 n B1 the fire brigade | пожарная охрана, пожарная служба | los bomberos | les pompiers | die Feuerwehr | 消防队, 消防 | الإطفاء, فرقة الإطفاء | os bombeiros
+n B2 the concession | уступка | la concesión | la concession | das Zugeständnis | 让步 | التنازل | a concessão
+n B2 the order, instruction | распоряжение, приказ | la orden, la instrucción | l'ordre, l'instruction | die Anweisung, der Befehl | 命令, 指示 | الأمر | a ordem, a instrução
+v B2 to command, to order | приказать, распорядиться | ordenar | ordonner | anordnen, befehlen | 下令 | أمر | ordenar, mandar
+n C1 the general (in an army) | генерал | el general | le général | der General | 将军 | الجنرال | o general
+n C1 the siege | осада, блокада | el asedio, el sitio | le siège (d'une ville) | die Belagerung | 围城 | الحصار | o cerco, o sítio
+n C1 the bomb | бомба | la bomba | la bombe | die Bombe | 炸弹 | القنبلة | a bomba
+n C1 the guard post | сторожевой пост, пост | el puesto | le poste | der Posten | 岗位 | الموقع | o posto
+n C1 the assembly (of citizens) | собрание | la asamblea | l'assemblée | die Versammlung | 大会 | الاجتماع العام | a assembleia
+n C1 the authority (respect for somebody) | авторитет | la autoridad | l'autorité | die Autorität | 权威 | الهيبة | a autoridade
+n C1 the missionary | миссионер | el misionero | le missionnaire | der Missionar | 传教士 | المبشر | o missionário
+v C1 to preach | проповедовать | predicar | prêcher | predigen | 布道 | وعظ, خطب | pregar
+v C1 to wipe out (a people, a kind) | истребить, истреблять | exterminar, aniquilar | anéantir, exterminer | ausrotten, auslöschen | 消灭 | أباد | exterminar, aniquilar
+n C1 the Bible | Библия | la Biblia | la Bible | die Bibel | 圣经 | الكتاب المقدس | a Bíblia
+n C1 the ageing (of people) | старение | el envejecimiento | le vieillissement | die Alterung | 老化 | الشيخوخة | o envelhecimento
 
 == crime B2 | Law and crime | Закон и преступления | Ley y delito | Loi et délits | Recht und Verbrechen | 法律与犯罪 | القانون والجريمة | Lei e crime
 + court judge lawyer crime victim witness fine prison duty decision guilty innocent thief police law evidence justice to-steal to-accuse
@@ -60,6 +74,18 @@ n the tribunal | трибунал | el tribunal | le tribunal | das Tribunal | �
 n C1 the bribe | взятка | el soborno | le pot-de-vin | das Bestechungsgeld | 贿赂 | الرشوة | o suborno
 n C1 the amnesty | амнистия | la amnistía | l'amnistie | die Amnestie | 特赦 | العفو العام | a anistia
 n C1 the allegation | обвинение (недоказанное) | la acusación | l'allégation | die Anschuldigung | 指控 | الادعاء | a alegação
+n B2 the permit | пропуск | el permiso oficial | le permis, l'autorisation | die Genehmigung | 通行证, 许可证 | التصريح | a autorização, a licença
+v B2 to appeal (against a decision) | обжаловать | recurrir | faire appel, contester | Einspruch einlegen | 申诉, 上诉 | طعن في | recorrer
+v B2 to suspend | приостановить, приостанавливать | suspender | suspendre | aussetzen | 暂缓, 暂停 | علق | suspender
+a C1 legal (to do with the law) | юридический | jurídico | juridique | juristisch | 法务, 法律上的 | قضائي | jurídico
+n C1 the petition | петиция, прошение | la petición | la pétition | die Petition | 请愿书 | العريضة | a petição
+n C1 the confiscation | конфискация | la confiscación | la confiscation | die Beschlagnahmung, die Enteignung | 没收 | المصادرة | o confisco
+n C1 the obligation | обязательство | la obligación, el compromiso | l'obligation, l'engagement | die Verpflichtung | 义务 | الالتزام | a obrigação, o compromisso
+v C1 to cede | уступить, уступать | ceder | céder | abtreten | 让出 | تنازل عن | ceder
+v C1 to grant | предоставить, предоставлять | conceder | accorder | gewähren | 授予 | منح | conceder
+v C1 to invoke (a law) | сослаться, ссылаться | invocar | invoquer | sich berufen auf | 援引 | احتج بـ | invocar
+v C1 to adopt (a law, a plan) | принять закон | aprobar una ley, adoptar | adopter | verabschieden | 通过决议 | اعتمد قرارا | adotar, aprovar
+n B2 the chase | погоня | la persecución | la course-poursuite, la poursuite | die Verfolgungsjagd | 追逐戏、追逐 | المطاردة | a perseguição
 
 == environment B1 | Environment | Окружающая среда | El medio ambiente | L'environnement | Umwelt | 环境 | البيئة | O meio ambiente
 + environment climate-change pollution to-protect planet energy natural-disaster drought flood famine emission raw-material scarce sustainable forest
@@ -123,6 +149,12 @@ n B1 the product | продукт, изделие, товар | el producto | le
 n B2 the manufacturer | производитель, изготовитель | el fabricante | le fabricant | der Hersteller | 厂家, 制造商 | المصنّع, الشركة المصنعة | o fabricante
 n B2 the inheritance | наследство, наследие | la herencia | l'héritage | das Erbe, die Erbschaft | 遗产 | الميراث, الإرث | a herança
 n B1 the repair | ремонт, починка | la reparación, el arreglo | la réparation | die Reparatur | 修理, 维修 | الإصلاح, التصليح | o conserto, a reforma
+a C1 due (to be paid) | подлежащий оплате | pagadero | exigible | fällig | 到期应付 | مستحق | a vencer, devido
+v C1 to extend (a contract, a deadline) | продлить, продлевать | prorrogar | prolonger | verlängern | 延长 | مدد | prorrogar
+v C1 to expire | истечь, истекать | vencer, expirar | expirer | ablaufen | 到期, 过期 | انتهت صلاحيته | expirar
+v C1 to halve | сократить вдвое | reducir a la mitad | réduire de moitié | halbieren | 减半 | خفض إلى النصف | reduzir pela metade
+n B2 the deal (agreement) | уговор | el trato | le marché (accord) | die Abmachung | 约定 | الاتفاق | o trato
+a B2 long-term | долгосрочный | a largo plazo | à long terme | langfristig | 长期 | طويل المدى | a longo prazo
 
 == ideas B1 | Thoughts and reasons | Мысли и причины | Ideas y razones | Idées et raisons | Gedanken und Gründe | 想法和理由 | الأفكار والأسباب | Ideias e razões
 + decision advantage disadvantage solution mistake doubt reason truth argument conclusion theory wish hope memory progress goal misunderstanding prejudice experience
@@ -180,3 +212,11 @@ n C1 the outcome | исход, итог | el desenlace | l'issue | der Ausgang |
 n C1 the premise | предпосылка | la premisa | la prémisse | die Voraussetzung | 前提 | المقدمة المنطقية | a premissa
 n C1 the implication | следствие, подтекст | la implicación | l'implication | die Tragweite | 含义、影响 | الدلالة الضمنية | a implicação
 n B1 the goal (aim) | цель | el objetivo, la meta | l'objectif, le but | das Ziel | 目标 | الهدف, الغاية | o objetivo, a meta
+n B2 the proposal | предложение (на рассмотрение) | la propuesta | la proposition | der Vorschlag | 提案 | المقترح | a proposta
+n B2 the resolution (of a meeting) | резолюция | la resolución | la résolution | die Resolution | 决议 | القرار الرسمي | a resolução
+n B2 the grounds, basis | основание, основа | el motivo, la base | le motif, la base | die Grundlage, die Begründung | 依据, 基础 | الأساس | o fundamento, a base
+v B2 to be based on | опираться на, основываться на | basarse en | se baser sur, reposer sur | sich stützen auf, beruhen auf | 基于, 依据 | استند إلى | basear-se em
+v B2 to represent, stand for | представлять, обозначать | representar | représenter | vertreten, darstellen | 代表着 | مثل | representar
+n B1 the lesson (from life) | урок | la lección | la leçon | die Lehre | 教训, 道理 | العبرة | a lição
+n B2 the weak point | слабое место | el punto débil | le point faible | die Schwachstelle | 弱点 | نقطة الضعف | o ponto fraco
+n B2 the human world | мир людей | el mundo de los hombres | le monde des hommes | die Menschenwelt | 人间 | دنيا الناس | o mundo dos homens

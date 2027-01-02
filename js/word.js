@@ -10,7 +10,7 @@ import { open } from './views/dialogs.js';
 import { explainWord, explainSentence, hasAi } from './ai.js';
 
 export const ROLES = ['S', 'V', 'O', 'C', 'A', 'N', 'Q', 'L', 'X'];
-export const unpack = item => !item || item === '.' ? [] : item.split('+').map(p => {
+export const unpack = item => !item || item === '.' ? [] : item.split(/\+(?=[A-Z-][a-zA-Z?])/).map(p => {
   const m = p.match(/^(.)(.)(=?)([0-9a-z]*)('?)(?:~([^^]*))?(?:\^(.*))?$/); if (!m) return null;
   const n = m[4] ? parseInt(m[4], 36) : -1; return { role: m[1], pos: m[2], verb: m[3] ? n : -1, row: m[3] ? -1 : n, like: !!m[5], form: m[6] || '', cause: m[7] || '' };
 }).filter(Boolean);
@@ -22,6 +22,8 @@ export function entry(x) {
   if (x.row >= 0) { const w = map.words[x.row]; return { base: T(BIG + x.row), k: K(BIG + x.row), pos: t(POS[x.pos === 'N' ? 'N' : w[3]] || 'phrase'), lv: w[1], p: phon(BIG + x.row) }; }
   return null;
 }
+/** zum, am: two small words, but often one meaning */
+const once = l => l.filter(([p, e], i) => !e || l.findIndex(([q]) => q.row === p.row && q.verb === p.verb) === i);
 const short = s => first(s).replace(/^(the|a|an|to|el|la|los|las|un|una|le|les|l'|une|der|die|das|ein|eine|o|os|as|um|uma) (?=\S)/i, '');
 const CASE = 'ngdail', GEN = 'mfn';
 /** "afs" -> "accusative, feminine, singular" ; "pres.3m" -> "present · he/she" */
@@ -41,10 +43,10 @@ function causeText(x, w) { const m = x.cause.match(/^([a-z])(\d*)$/); if (!m) re
 let closePop = () => {};
 export async function pop(el, ref, at) {
   closePop(); await loadVerbs(); const w = words(ref), word = trim(w[at]), parts = unpack(links(ref)[at]), box = document.createElement('div'); box.className = 'pop'; box.setAttribute('role', 'dialog');
-  const spoken = target().code === 'ru' ? (P(ref).split(' ')[at] || '') : '', known_ = parts.map(p => [p, entry(p)]).filter(([, e]) => e);
-  const main = known_[0]?.[1], say = parts.length === 1 && main?.p ? '' : '';
+  const spoken = target().code === 'ru' ? (P(ref).split(' ')[at] || '') : '', known_ = once(parts.map(p => [p, entry(p)]).filter(([, e]) => e));
+  const main = known_[0]?.[1], mean = known_.length > 1 ? known_.map(([, e]) => short(e.k)).join(' + ') : main ? first(main.k) : '';      // Freitagabend: Friday + evening
   const block = ([p, e]) => `<div class="en">${kt(esc(e.k), 'mean', 'p')}<p class="meta"><b>${e.pos}</b> · ${e.lv}</p>${trim(plain(e.base)).toLowerCase() !== word.toLowerCase() ? `<p class="base">${t(p.like ? 'muchlike' : 'baseform')} ${tt(esc(e.base))}${e.p ? ` <span class="ph" dir="ltr">${esc(e.p)}</span>` : ''}</p>` : e.p ? `<p class="ph" dir="ltr">${esc(e.p)}</p>` : ''}${[formText(p), causeText(p, w)].filter(Boolean).length ? `<p class="fo">${[formText(p), causeText(p, w)].filter(Boolean).join(': ')}</p>` : ''}</div>`;
-  box.innerHTML = `<div class="popin" data-t="${esc(word)}" data-k="${esc(main ? first(main.k) : '')}" data-p="${esc(spoken ? phonOf(word, spoken) : '')}" data-s="${esc(main?.pos || '')}"><div class="ptop">${tt(esc(word), 'tx', 'p')}${tools(word, { say: false, save: !!main })}</div>
+  box.innerHTML = `<div class="popin" data-t="${esc(word)}" data-k="${esc(mean)}" data-p="${esc(spoken ? phonOf(word, spoken) : '')}" data-s="${esc(main?.pos || '')}"><div class="ptop">${tt(esc(word), 'tx', 'p')}${tools(word, { say: false, save: !!main })}</div>
     ${known_.length ? known_.map(block).join('') : parts[0]?.pos === 'N' ? `<p class="meta"><b>${t('name')}</b></p>` : `<p class="nt">${t('noentry')}</p>${kt(esc(K(ref)), '', 'p')}`}
     <div class="pacts">${known_.filter(([p]) => p.verb >= 0).slice(0, 1).map(([p, e]) => `<a class="link" href="#verbs/${V.info()[p.verb][0]}">${t('fulltable')}${p.like ? `: ${tt(esc(e.base))}` : ''}</a>`).join('')}<button type="button" class="link" data-why>${t('whysent')}</button></div></div>`;
   document.body.append(box); el.classList.add('hit'); wire(box);
@@ -76,8 +78,8 @@ export async function why(ref) {
   await Promise.all([loadVerbs(), pairFile('grammar')]); const w = words(ref), L = links(ref), text = plain(T(ref));
   const row = (x, i) => {
     const ps = unpack(L[i]), word = trim(x); if (!word) return '';
-    const es = ps.map(p => [p, entry(p)]), mean = es.map(([p, e]) => e ? short(e.k) : p.pos === 'N' ? t('name') : '').filter(Boolean), note = es.map(([p]) => [formText(p), causeText(p, w)].filter(Boolean).join(': ')).filter(Boolean);
-    const base = es.map(([, e]) => e?.base).filter(Boolean)[0], role = ps.map(p => p.role).find(r => ROLES.includes(r));
+    const es = once(ps.map(p => [p, entry(p)])), mean = es.map(([p, e]) => e ? short(e.k) : p.pos === 'N' ? t('name') : '').filter(Boolean), note = es.map(([p]) => [formText(p), causeText(p, w)].filter(Boolean).join(': ')).filter(Boolean);
+    const bases = es.map(([, e]) => e?.base).filter(Boolean), base = bases.length > 1 ? bases.map(b => first(b)).join(' + ') : bases[0], role = ps.map(p => p.role).find(r => ROLES.includes(r));
     return `<li class="${role ? 'r' + role : ''}"><span class="ww">${tt(esc(word))}${base && trim(plain(base)).toLowerCase() !== word.toLowerCase() ? tt(esc(base), 'bs') : ''}</span><span class="wm">${mean.length ? kt(esc(mean.join(' + '))) : ''}${note.length ? `<small>${note.join(' + ')}</small>` : ''}</span></li>`;
   };
   const rules = rulesFor(ref).slice(0, 6), p = phon(ref);

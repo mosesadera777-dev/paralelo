@@ -73,6 +73,17 @@ n A2 the visitor | посетитель, гость | el visitante | le visiteur
 a B1 older (brother, sister) | старший | mayor | aîné | älterer | 年长的 | أكبر سنا | mais velho
 a B1 younger (brother, sister) | младший | menor | cadet | jüngerer | 年幼的 | أصغر سنا | mais novo
 n A2 the old woman | старушка, старуха | la anciana | la vieille dame | die alte Frau | 老太太, 老奶奶 | العجوز | a senhora idosa || al-ʿajūz
+n A2 the dancer | танцор, танцовщик | el bailarín | le danseur | der Tänzer | 舞蹈演员 | الراقص | o dançarino || ar-rāqiṣ
+n A2 the young man | молодой человек, юноша | el joven | le jeune homme | der junge Mann | 小伙子 | الشاب | o rapaz, o moço || ash-shābb
+n B2 the flatmate | сосед по квартире | el compañero de piso | le colocataire | der Mitbewohner | 室友 | زميل السكن | o colega de apartamento
+n B2 the liar | лжец, врун | el mentiroso | le menteur | der Lügner | 说谎的人 | الكذاب | o mentiroso
+n B2 the survivor | выживший | el superviviente | le survivant | der Überlebende | 幸存者 | الناجي | o sobrevivente
+n B2 the lovers | влюблённые | los enamorados | les amoureux | die Verliebten, die Liebenden | 恋人 | العشاق | os namorados
+n B2 the people (of a country) | народ | el pueblo | le peuple | das Volk | 人民 | الشعب | o povo
+n C1 the fugitive | беглец | el fugitivo | le fugitif | der Flüchtige, der Flüchtende | 逃亡者 | الهارب | o fugitivo
+n C1 the descendant | потомок | el descendiente | le descendant | der Nachkomme, der Nachfahre | 后代 | السليل | o descendente
+n C1 the monk | монах | el monje | le moine | der Mönch | 僧侣 | الراهب | o monge
+n B1 the stepmother | мачеха | la madrastra | la belle-mère (femme du père) | die Stiefmutter | 继母, 后娘 | زوجة الأب | a madrasta
 
 == life A2 | Life | Жизнь | La vida | La vie | Das Leben | 人生 | الحياة | A vida
 + childhood youth wedding birthday memory
@@ -94,6 +105,15 @@ n B1 the failure | неудача, провал | el fracaso | l'échec | das Sc
 n B1 the opportunity | возможность | la oportunidad | l'occasion | die Gelegenheit | 机会 | الفرصة | a oportunidade
 n B1 the choice | выбор | la elección | le choix | die Wahl | 选择 | الاختيار | a escolha
 n B1 the change | перемена, изменение | el cambio | le changement | die Veränderung | 变化 | التغيير | a mudança
+v B1 to change one's mind | передумать, передумывать | cambiar de idea, cambiar de opinión | changer d'avis | es sich anders überlegen | 改变主意 | غير رأيه | mudar de ideia
+v B1 to experience, live through | пережить, переживать | experimentar | vivre, connaître | erleben | 经历, 体验 | عاش | vivenciar, passar por
+n B2 the experience (something that happens to you) | переживание, случай | la vivencia | l'expérience | das Erlebnis | 亲身经历 | التجربة | a vivência
+v B2 to get worse | ухудшаться, ухудшиться | empeorar | empirer, s'aggraver | sich verschlechtern | 变糟, 恶化 | تفاقم | piorar
+v B2 to die out | вымирать, вымереть | extinguirse | s'éteindre | aussterben | 灭绝, 消亡 | انقرض | extinguir-se
+v B2 to take turns | чередоваться | turnarse | se relayer | sich abwechseln | 轮流 | تناوب | revezar-se
+v B2 to risk | рисковать, рискнуть | arriesgar | risquer | riskieren | 冒险 | خاطر, جازف | arriscar
+n B1 retirement | пенсия | la jubilación | la retraite | der Ruhestand | 退休 | التقاعد | a aposentadoria
+v C1 to settle (in a place) | поселиться, селиться | asentarse | s'installer | sich niederlassen | 定居 | استقر | estabelecer-se
 
 == body A1 | The body | Тело | El cuerpo | Le corps | Der Körper | 身体 | الجسم | O corpo
 + head hand eye stomach back tooth hair beard face mouth
@@ -137,6 +157,8 @@ n B2 the nerve | нерв | el nervio | le nerf | der Nerv | 神经 | العصب
 n B2 the spine | позвоночник | la columna vertebral | la colonne vertébrale | die Wirbelsäule | 脊柱 | العمود الفقري | a coluna
 n B2 the claw | коготь | la garra | la griffe | die Kralle | 爪子 | المخلب | a garra
 n B1 the sweat | пот | el sudor | la sueur | der Schweiß | 汗, 汗水 | العرق | o suor
+n B1 the stomach (the organ) | желудок | el estómago | l'estomac | der Magen | 胃 | المعدة | o estômago
+n B2 the memory (what the mind can keep) | память | la memoria | la mémoire | das Gedächtnis | 记忆力 | الذاكرة | a memória
 
 == looks A2 | Looks | Внешность | El aspecto | L'apparence | Aussehen | 外貌 | المظهر | A aparência
 + tall slim beautiful young old hair beard glasses face
@@ -201,6 +223,15 @@ n B2 the coward | трус | el cobarde | le lâche, le froussard | der Feigling
 a B2 greedy | жадный | avaricioso, codicioso | avide, cupide | gierig, habgierig | 贪心 | جشع, طماع | ganancioso
 a B2 cunning, sly | хитрый | astuto, listo | rusé, malin | schlau, listig | 狡猾 | ماكر, داهية | astuto, esperto
 a B1 lucky | везучий, удачливый | afortunado, con suerte | chanceux, veinard | vom Glück begünstigt | 幸运 | محظوظ | sortudo, com sorte
+a B1 impatient | нетерпеливый | impaciente | impatient | ungeduldig | 不耐烦 | نافد الصبر | impaciente
+a B2 sceptical | скептический | escéptico | sceptique | skeptisch | 怀疑的 | متشكك | cético
+a C1 careless | небрежный | descuidado, negligente | négligent | nachlässig, achtlos | 粗心 | مهمل | descuidado, negligente
+a C1 thoughtless | бездумный | irreflexivo | irréfléchi | gedankenlos | 不假思索 | طائش | irrefletido
+a C1 pedantic | педантичный, придирчивый | pedante | pointilleux, pédant | pedantisch, kleinlich | 迂腐 | متزمت | pedante
+a C1 ignorant | невежественный | ignorante | ignorant | unwissend | 无知 | جاهل | ignorante
+n B2 politeness | вежливость | la cortesía, la educación | la politesse | die Höflichkeit | 礼貌 | المجاملة, الأدب | a cortesia, a educação
+n B2 punctuality | пунктуальность | la puntualidad | la ponctualité | die Pünktlichkeit | 守时 | الالتزام بالمواعيد | a pontualidade
+n B2 sincerity | искренность | la sinceridad | la sincérité | die Aufrichtigkeit | 真诚 | الصراحة | a sinceridade
 
 == feelings A2 | Feelings | Чувства | Los sentimientos | Les sentiments | Gefühle | 感情 | المشاعر | Os sentimentos
 + happy sad angry afraid proud surprised jealous calm lonely disappointed hope empathy
@@ -218,7 +249,7 @@ n the joy | радость | la alegría | la joie | die Freude | 快乐 | ال�
 n the anger | гнев, злость | la ira, el enfado | la colère | die Wut | 愤怒 | الغضب | a raiva || al-ghaḍab
 n the hunger | голод | el hambre | la faim | der Hunger | 饥饿 | الجوع | a fome || al-jūʿ
 n the thirst | жажда | la sed | la soif | der Durst | 口渴 | العطش | a sede || al-ʿaṭash
-n the sleepiness, sleep | сон | el sueño (dormir) | le sommeil | der Schlaf | 睡眠 | النوم | o sono || an-nawm
+n sleep, sleepiness | сон | el sueño (dormir) | le sommeil | der Schlaf | 睡眠 | النوم | o sono || an-nawm
 n the mood | настроение | el humor, el ánimo | l'humeur | die Stimmung, die Laune | 心情 | المزاج | o humor || al-mazāj
 a B1 anxious | встревоженный | inquieto | anxieux | unruhig | 焦虑 | مضطرب | ansioso
 a B1 embarrassed | смущённый | avergonzado | gêné | verlegen | 尴尬 | محرج | envergonhado
@@ -249,3 +280,16 @@ n B1 the hurry | спешка | la prisa | la hâte | die Eile | 匆忙 | الع
 n B1 the curiosity | любопытство | la curiosidad | la curiosité | die Neugier | 好奇心 | الفضول | a curiosidade
 n B1 the fault, the guilt | вина | la culpa | la faute, la culpabilité | die Schuld | 过错 | الذنب | a culpa
 n B1 the look, the glance | взгляд | la mirada | le regard | der Blick | 目光, 眼神 | النظرة | o olhar
+v B1 to be bored | скучать | aburrirse | s'ennuyer | sich langweilen | 感到无聊 | شعر بالملل | entediar-se
+a B1 exhausted | измученный | agotado | épuisé, crevé | erschöpft | 筋疲力尽, 累坏了 | منهك | exausto, esgotado
+a B1 dissatisfied | недовольный | descontento, insatisfecho | mécontent | unzufrieden | 不满意, 不满 | غير راض | insatisfeito, descontente
+a B2 amazed | изумлённый, удивлённый | asombrado | étonné | erstaunt, verblüfft | 惊讶 | مندهش | espantado, admirado
+a B2 horrified | в ужасе | horrorizado | horrifié | entsetzt | 惊恐 | مذعور | horrorizado
+n B2 amazement | изумление, удивление | el asombro | l'étonnement | das Erstaunen | 惊奇 | الدهشة | o espanto
+n B2 confidence, trust | доверие, уверенность | la confianza | la confiance | das Vertrauen, die Zuversicht | 信心, 信任 | الثقة | a confiança
+v B2 to move (touch the feelings) | тронуть, растрогать | emocionar, conmover | émouvoir | rühren | 感动 | أثر في | emocionar, comover
+v B2 to please (somebody) | угодить, порадовать | complacer, agradar | faire plaisir | eine Freude machen | 取悦 | أرضى | agradar
+v B2 to care about | волноваться о | preocuparse por | se soucier de | wichtig nehmen | 在乎, 在意 | اهتم | importar-se com
+n C1 admiration | восхищение | la admiración | l'admiration | die Bewunderung | 钦佩 | الإعجاب | a admiração
+a C1 uneasy | тревожный, неприятный | inquieto | mal à l'aise | unbehaglich | 不安 | قلق | inquieto, desconfortável
+n C1 the declaration of love | признание в любви | la declaración de amor | la déclaration d'amour | die Liebeserklärung | 表白 | الاعتراف بالحب | a declaração de amor

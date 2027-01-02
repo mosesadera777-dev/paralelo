@@ -1,6 +1,6 @@
 // The reference book: dictionary by theme and level, my words with export, the whole grammar, sounds and writing, words that go together.
 import { state, course, learn, masteredVerbs, strength, day, inBank } from '../store.js';
-import { t, T, K, map, LEVELS, need, needLevel, needRefs, pairFile, pairData, BIG, plain, target, known } from '../content.js';
+import { t, T, K, map, LEVELS, need, needLevel, needRefs, pairFile, pairData, BIG, plain, target, known, drillable } from '../content.js';
 import { $, $$, esc, tt, kt, btn, icon, saveFile, toast, wire, phon, freePair, switches } from '../ui.js';
 import { right } from '../motion.js';
 import { frame, quiz, goQuiz } from './frame.js';
@@ -30,7 +30,7 @@ const SHOW = {
       let l = map.words.map((w, i) => [w, BIG + i]).filter(([w]) => (!filter.lv || w[1] === filter.lv) && (!filter.topic || w[2].includes(filter.topic)));
       if (s) l = l.map(x => { const a = key(T(x[1])), b = key(K(x[1])), c = key(phon(x[1]) || ''), r = [a, b, c].map(y => y === s ? 0 : y.split(/[\s,،、]+/).includes(s) ? 1 : y.startsWith(s) ? 2 : s.length > 2 && y.includes(s) ? 3 : 9); return [...x, Math.min(...r)]; }).filter(x => x[2] < 9).sort((a, b) => a[2] - b[2]);
       out.innerHTML = l.length ? `<div class="wcount"><p class="nt">${t('nwords', { x: l.length })}</p>${filter.topic || filter.lv ? btn(t('learnthese'), 'learn', 'line') : ''}</div><div class="wlist">${l.slice(0, shown).map(x => wordRow(x[1])).join('')}</div>${l.length > shown ? btn(t('more'), 'more', 'line') : ''}` : `<p class="nt">${t('nothing')}</p>`;
-      const m = $('[data-act=more]', out); if (m) m.onclick = () => { shown += 200; draw(); }; const a = $('[data-act=learn]', out); if (a) a.onclick = () => { const n = learn(l.slice(0, 20).map(x => 'w:' + x[0][0])); toast(t('newcards', { x: n })); right(a); };
+      const m = $('[data-act=more]', out); if (m) m.onclick = () => { shown += 200; draw(); }; const a = $('[data-act=learn]', out); if (a) a.onclick = () => { const n = learn(l.filter(x => drillable(x[1])).slice(0, 20).map(x => 'w:' + x[0][0])); toast(t('newcards', { x: n })); right(a); };
     };
     let wait; q.oninput = () => { filter.q = q.value; shown = 80; clearTimeout(wait); wait = setTimeout(draw, 140); }; $$('#w-lv button', box).forEach(b => { b.onclick = () => { filter.lv = b.dataset.v; shown = 80; draw(); }; }); $('#w-topic', box).onchange = e => { filter.topic = e.target.value; shown = 80; draw(); }; draw(); root.dataset.on = 'words';
   },

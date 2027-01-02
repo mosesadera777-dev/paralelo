@@ -42,6 +42,13 @@ n A2 the side | сторона | el lado | le côté | die Seite | 边, 一边 |
 n B1 the hall | зал | la sala, el salón | la salle, la halle | der Saal, die Halle | 大厅 | القاعة, الصالة | o salão, a sala
 n B1 the cemetery | кладбище | el cementerio | le cimetière | der Friedhof | 公墓, 墓地 | المقبرة | o cemitério
 n A2 the post, mail | почта | el correo | le courrier, la poste | die Post | 邮件, 邮政 | البريد | o correio || al-barīd
+n A2 the last stop | конечная остановка, конечная | la última parada | le terminus | die Endstation | 终点站 | المحطة الأخيرة | o ponto final || al-maḥaṭṭa al-akhīra
+n A2 the counter (where you are served) | стойка, окошко | la ventanilla, el mostrador | le guichet, le comptoir | der Schalter, die Theke | 柜台 | الشباك | o balcão, o guichê || ash-shubbāk
+n B1 the barrier | ограждение, барьер | la barrera, la valla | la barrière | die Absperrung, die Schranke | 护栏 | الحاجز | a barreira, a grade
+n B1 building work, repairs | ремонт, строительные работы | las obras | les travaux | die Bauarbeiten | 施工, 维修 | أعمال الصيانة, الصيانة | as obras
+a B2 neighbouring | соседний | vecino | voisin | benachbart | 邻近的, 隔壁的 | مجاور | vizinho
+d B2 somewhere else | в другом месте | en otro lugar, en otra parte | ailleurs | woanders, anderswo | 别处, 别的地方 | في مكان آخر | em outro lugar
+n B1 the way home | дорога домой | el camino a casa | le chemin du retour | der Heimweg | 回家的路 | طريق العودة | o caminho de casa
 
 == transport A1 | Transport | Транспорт | El transporte | Les transports | Verkehr | 交通 | المواصلات | O transporte
 + bus car train ticket station bus airport driver to-go bridge
@@ -85,6 +92,13 @@ n A2 the change of trains | пересадка | el transbordo | la correspondan
 n A2 the single ticket, one way | билет в один конец | la ida, el billete de ida | l'aller simple, l'aller | die einfache Fahrt, einfach | 单程, 单程票 | ذهاب فقط | a ida, só ida || dhahāb faqaṭ
 n B1 the direction | направление, сторона | la dirección | la direction | die Richtung | 方向 | الاتجاه | a direção
 n B1 the van | фургон | la furgoneta | la camionnette | der Lieferwagen, der Transporter | 面包车, 货车 | الشاحنة الصغيرة | a van, a caminhonete
+a A2 direct (without a change) | прямой, без пересадки | directo | direct | direkt | 直达 | مباشر | direto || mubāshir
+n B1 the stopover | пересадка | la escala | l'escale, la correspondance | der Zwischenstopp, der Umstieg | 转机, 中转 | التوقف | a escala, a conexão
+n B1 the dining car | вагон-ресторан | el vagón restaurante | le wagon-restaurant | der Speisewagen | 餐车 | عربة المطعم | o vagão-restaurante
+n B1 the scooter (you push with your foot) | самокат | el patinete | la trottinette | der Roller | 滑板车 | السكوتر | o patinete
+n B2 the airline | авиакомпания | la aerolínea | la compagnie aérienne | die Fluggesellschaft | 航空公司 | شركة الطيران | a companhia aérea
+n C1 the river crossing | переправа | el vado | le gué | der Flussübergang, die Furt | 渡口 | المعبر | a travessia, o vau
+v A2 to take (to a place, to somebody) | отнести, относить, отвезти, отвозить | llevar | emporter, emmener | hinbringen | 送去, 带去 | أخذ إلى | levar || akhadha ilā
 
 == travel A2 | Travel | Путешествия | Los viajes | Les voyages | Reisen | 旅行 | السفر | As viagens
 + passport suitcase map beach hotel reservation reception single-room double-room holiday abroad border invitation photo ticket country
@@ -109,6 +123,15 @@ n B1 the journey home | дорога домой | el viaje de vuelta | le trajet
 n B1 the delay | задержка, опоздание | el retraso | le retard | die Verspätung | 延误 | التأخير | o atraso
 n B1 the inn | постоялый двор | la posada | l'auberge | das Gasthaus | 客栈 | النُزُل | a estalagem
 n A2 the visit | визит, посещение | la visita | la visite | der Besuch | 访问, 参观 | الزيارة | a visita || az-ziyāra
+v A2 to sunbathe | загорать | tomar el sol | prendre le soleil, bronzer | sich sonnen | 晒太阳 | تشمس | tomar sol || tashammasa
+v A2 to bathe (in a river, in the sea) | купаться, искупаться | bañarse | se baigner | baden | 下水游泳 | سبح في البحر | banhar-se, tomar banho de mar || sabaḥa fī l-baḥr
+v A2 to lie down | лечь, ложиться | tumbarse, acostarse | s'allonger | sich hinlegen | 躺下 | استلقى | deitar-se || istalqā
+n B2 the explorer | первооткрыватель | el explorador | l'explorateur | der Entdecker, der Forschungsreisende | 探险家 | المستكشف, الرحالة | o explorador
+n C1 the rapids | речные пороги | los rápidos | les rapides | die Stromschnellen | 急流 | المنحدرات المائية | as corredeiras
+v B1 to accompany, keep company | сопровождать | acompañar | accompagner, tenir compagnie | begleiten | 陪, 陪伴 | رافق | acompanhar, fazer companhia
+n A2 the window seat | место у окна | el asiento de ventanilla | la place côté fenêtre | der Fensterplatz | 靠窗的座位 | مقعد بجانب النافذة | o assento na janela || maqʿad bi-jānib an-nāfidha
+n B1 the starting point | отправная точка | el punto de partida | le point de départ | der Ausgangspunkt | 起点 | نقطة الانطلاق | o ponto de partida
+n B1 the Great Wall of China, the Great Wall | Великая Китайская стена, Великая стена | la Gran Muralla | la Grande Muraille | die Chinesische Mauer, die Große Mauer | 长城 | سور الصين العظيم, السور العظيم | a Grande Muralha
 
 == geography A2 | Countries and nature | Страны и природа | Países y paisajes | Pays et paysages | Länder und Landschaften | 国家与地理 | البلدان والطبيعة | Países e paisagens
 + country city mountain river lake forest beach sun moon sky fire water planet border
@@ -194,3 +217,19 @@ a A2 Brazilian | бразильский | brasileño | brésilien | brasilianisc
 a A2 American | американский | estadounidense | américain | amerikanisch | 美国的 | أمريكي | americano || amrīkī
 a A2 African | африканский | africano | africain | afrikanisch | 非洲的 | أفريقي | africano || afrīqī
 a A2 European | европейский | europeo | européen | europäisch | 欧洲的 | أوروبي | europeu || ūrūbbī
+n B1 Ethiopia | Эфиопия | Etiopía | l'Éthiopie | Äthiopien | 埃塞俄比亚 | إثيوبيا | a Etiópia
+n B1 Wales | Уэльс | Gales | le pays de Galles | Wales | 威尔士 | ويلز | o País de Gales
+a B1 British | британский | británico | britannique | britisch | 英国的 | بريطاني | britânico
+d B2 worldwide | во всём мире | en todo el mundo | dans le monde entier | weltweit | 全世界, 全球 | حول العالم | no mundo inteiro
+n C1 the empire | империя | el imperio | l'empire | das Reich | 帝国 | الإمبراطورية | o império
+n A2 Morocco | Марокко | Marruecos | le Maroc | Marokko | 摩洛哥 | المغرب | Marrocos || al-maghrib
+n A2 Norway | Норвегия | Noruega | la Norvège | Norwegen | 挪威 | النرويج | a Noruega || an-narwīj
+n B1 Denmark | Дания | Dinamarca | le Danemark | Dänemark | 丹麦 | الدنمارك | a Dinamarca
+n B1 Holland | Голландия | Holanda | la Hollande | Holland | 荷兰 | هولندا | a Holanda
+n B1 Bulgaria | Болгария | Bulgaria | la Bulgarie | Bulgarien | 保加利亚 | بلغاريا | a Bulgária
+n B1 New Zealand | Новая Зеландия | Nueva Zelanda | la Nouvelle-Zélande | Neuseeland | 新西兰 | نيوزيلندا | a Nova Zelândia
+a A2 Italian | итальянский | italiano | italien | italienisch | 意大利的 | إيطالي | italiano || īṭālī
+a A2 Egyptian | египетский | egipcio | égyptien | ägyptisch | 埃及的, 埃及话 | مصري | egípcio || maṣrī
+a B1 Greek | греческий | griego | grec | griechisch | 希腊的, 希腊人 | يوناني | grego
+a B1 Roman | римский | romano | romain | römisch | 罗马的, 罗马人 | روماني | romano
+a C2 Levantine (from Syria, Lebanon, Jordan or Palestine) | левантийский | levantino | levantin | levantinisch | 黎凡特的, 黎凡特话 | شامي | levantino
