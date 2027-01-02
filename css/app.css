@@ -2,6 +2,9 @@
    Coral (k) is always the language you know. Blue (l) is always the one you are learning.
    --o is how far the two inks are out of line; when an answer is right, js/motion.js brings it to 0. */
 
+/* Phonetic letters with their accents in one file (tools/font.py): for pronunciation lines, and wherever Rubik lacks a letter. */
+@font-face { font-family: Phonetic; src: url(../vendor/fonts/noto-sans-phonetic.woff2) format('woff2'); font-weight: 400 700; font-display: swap }
+
 @property --o { syntax: '<length>'; inherits: true; initial-value: 4px }
 @property --v { syntax: '<number>'; inherits: true; initial-value: 0 }
 
@@ -24,7 +27,7 @@
   --bub-l: var(--r) var(--r) var(--r) 5px;  /* speech-bubble corner: every surface has one */
   --bub-r: var(--r) var(--r) 5px var(--r);
   --wrap: 1080px;
-  --ui: Rubik, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+  --ui: Rubik, Phonetic, 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
 }
 :root[data-theme=light] { color-scheme: light }
 :root[data-theme=dark] { color-scheme: dark; --blend: screen }
@@ -56,6 +59,7 @@ h1 { font-size: clamp(2rem, 1.3rem + 3vw, 3.25rem) }
 h1.tt:lang(ar) { font-size: clamp(2.375rem, 1.6rem + 3vw, 3.75rem); line-height: 1.4 }
 /* titles and questions start on the side the page starts on, whatever script they are in */
 :is(.head, .nowtx, .ask) .tt { text-align: left } [dir=rtl] :is(.head, .nowtx, .ask) .tt { text-align: right } [dir=rtl] .ask .ph { text-align: right }
+.ph, .sd, .rp { font-family: Phonetic, var(--ui) }
 .ph { color: var(--soft); font-size: .9375rem; line-height: 1.45; text-align: start }
 [dir=rtl] > .ph, .side:has([dir=rtl]) > .ph { text-align: end }
 .side.a:has(.tt[dir=rtl]) .ph, .reply:has(.tt[dir=rtl]) .ph { text-align: right }
@@ -140,9 +144,10 @@ h1.tt:lang(ar) { font-size: clamp(2.375rem, 1.6rem + 3vw, 3.75rem); line-height:
   body.v-tab { padding-bottom: calc(72px + env(safe-area-inset-bottom)) }
   #nav .asknav { margin-inline-start: auto }
   .tabs { position: fixed; inset: auto 0 0; background: var(--card); border-top: 1.5px solid var(--rule); padding: 6px 8px calc(6px + env(safe-area-inset-bottom)); margin: 0 }
-  .tabs a { flex: 1; min-width: 0; flex-direction: column; gap: 2px; padding: 5px 2px; font-size: .75rem; line-height: 1.25; justify-content: center; min-height: 54px }
+  .tabs a { flex: 1 1 auto; min-width: 0; flex-direction: column; gap: 2px; padding: 5px 2px; font-size: .75rem; line-height: 1.25; justify-content: center; min-height: 54px }
   .tabs a span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
 }
+@media (max-width: 345px) { .tabs { padding-inline: 4px } .tabs a { font-size: .6875rem } }
 
 /* ---------- first screen ---------- */
 .start { min-height: 100dvh; display: flex; flex-direction: column }

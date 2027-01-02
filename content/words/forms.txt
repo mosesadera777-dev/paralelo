@@ -895,3 +895,5 @@ wood:  | ?дров, ?дрова | | | | | |
 wool:  | | | | | ?毛线 | |
 yellow:  | | | | | ?黄 | | ?amarela
 yesterday:  | ?вчерашний | | | | | |
+# ---- greetings
+thanks: =thank you | | | | | 多谢 | | =obrigada

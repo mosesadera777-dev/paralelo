@@ -172,7 +172,8 @@ def side_by_side(f, jobs):
     with mp.get_context('fork').Pool(min(4, os.cpu_count())) as pool: yield from pool.imap(_call, jobs)
 def content(toks): return [t for t in toks if t.pos != '.']
 def variants(s):
-    """a cell -> [(start, end)] of its variants; remarks in brackets are left out"""
+    """a cell -> [(start, end)] of its variants; remarks in brackets are left out ; a whole sentence (Estoy bien, gracias.) is one"""
+    if re.search(r'[.!?。！？؟]$', s): return [(0, len(s))]
     out, depth, a = [], 0, 0
     for i, c in enumerate(s + ','):
         depth += (c in '(（') - (c in ')）')
@@ -188,11 +189,11 @@ def keys(l, toks, s, pos):
         if not t: continue
         if l == 'ar':
             w = [ab(x.text) for x in t]; out |= {tuple(w), tuple(re.sub('^ال(?=..)', '', x) for x in w)}
-            if len(t) == 1 and pos not in 'tPpqrcxd': out.update((ab(z[1]),) for z in t[0].alt[:1])
+            if len(t) == 1 and pos not in 'tPpqrcxdi': out.update((ab(z[1]),) for z in t[0].alt[:1])
             continue
         out.add(tuple(low(x.text) for x in t))
         if l == 'fr' and "'" in plain[a:b] and ' ' not in plain[a:b].strip(): out.add((low(plain[a:b].strip()),))      # j', n'
-        if pos != 'P' and not (pos in 'rcqx' and len(t) == 1 and l != 'ru') and not any(x.f.get('Degree') in ('Cmp', 'Sup') for x in t): out.add(tuple(x.lem for x in t))
+        if pos != 'P' and not (pos in 'rcqxi' and len(t) == 1 and l != 'ru') and not any(x.f.get('Degree') in ('Cmp', 'Sup') for x in t): out.add(tuple(x.lem for x in t))
     return out
 def verbkeys(l, c):
     v = c['v']
@@ -227,7 +228,7 @@ def run(G):
             own = keys(l, tk, src(l, text['dict'][l][i]), r[3] or 'e') if tk and alias.get(i) else ks
             for k in sorted(ks): index[l][k[0]].append((k, -1 - asverb[i] if i in asverb else i)); k in own or also[l].add((k, -1 - asverb[i] if i in asverb else i))
             if not r[3] and l in ('en', 'de', 'ru', 'es'): t = content(tk); t and guess.update([(i, 'n' if l in ('en', 'de', 'es') and low(t[0].text) in ('the', 'der', 'die', 'das', 'el', 'la', 'los', 'las') else 'v' if l == 'en' and low(t[0].text) == 'to' else 'e' if len(t) > 1 and l in ('en', 'es') else t[0].pos)])
-        if not r[3]: best = [(n, p) for (j, p), n in guess.items() if j == i]; r[3] = max(best)[1] if best else '?'
+        if not r[3]: best = [(n, p) for (j, p), n in guess.items() if j == i]; r[3] = max(best)[1] if best else '?'; en = text['dict']['en'][i]; r[3] = r[3] if en[-1] not in '.!?' or r[3] == 'x' else 'e' if ' ' in en else 'i'
     for l in CORE:
         for i, c in enumerate(verbs[l]):
             for k in sorted(verbkeys(l, c)): index[l][k[0]].append((k, -1 - i)); avail[-1 - i] = 8; also[l].discard((k, -1 - i))
@@ -261,6 +262,7 @@ def run(G):
             for f in sorted(first):
                 for k, e in index[l].get(f, ()):
                     if e >= 0 and rows[e][3] in 'Prcqxi' and l not in ('ru', 'ar', 'zh') and form != k[0] and len(k) == 1: continue
+                    if e >= 0 and rows[e][3] == 'i' and len(k) == 1 and x.pos == 'a' and i + 1 < n and t[i + 1].pos in 'nN': continue
                     if len(k) > 1:                                        # the other words follow, for verbs with a gap
                         at = i; got = [x]
                         for w in k[1:]:
@@ -302,6 +304,12 @@ def run(G):
         v, what = max(sorted(c), key=lambda x: (votes[-1 - x[0]], -'A1 A2 B1 B2 C1 C2'.split().index(vlv[x[0]])))
         if l != 'ar' and what not in ('part', 'inf', 'pinf') and (prev is None or prev.pos not in 'tranm'): t.pos = 'v'; t.lem = low(re.sub(r"^(se |s'|sich[³]? )", '', verbs[l][v]['v'].split('/')[0]))
         return v
+    W = G['words']; GREET = {W[x] for x in 'hi hello good-morning good-afternoon good-evening good-night see-you-soon see-you-tomorrow bye goodbye welcome thanks thank-you-very-much please pleased-to-meet-you'.split()}
+    YES = {W['yes'], W['no']}; CALL = GREET | {W[x] for x in 'hey oh oh-ah hmm haha well-so ok-all-right congratulations cheers bless-you help'.split()}
+    def calls(l, t, toks, e):
+        """Hola!, Привет!, Gut.: a call, not a noun or a verb ; but "dar las gracias", "谢谢你的帮助", "so good" """
+        i = next(j for j, x in enumerate(toks) if x is t); stop = lambda x: not x or x[0].pos == '.'; first, last = stop(toks[max(0, i - 1):i]), stop(toks[i + 1:i + 2])
+        if (last or l != 'zh' or t.text == '请') and (first or toks[i - 1].pos != 't' and (last or e in GREET)): t.pos = 'i'; t.f = {}
     def work(c, lo, hi):
         """sentences lo ... hi of a chunk ; runs in several processes side by side"""
         k_, tok_ = {l: [] for l in CORE}, {l: [] for l in CORE}; miss.update({l: Counter() for l in CORE}); total.clear(); hit.clear()
@@ -327,9 +335,13 @@ def run(G):
                     if not b and l in ('en', 'ru', 'es', 'fr', 'de', 'pt') and (t.pos in 'v?' or t.pos in 'nat' and prev is not None and low(prev.text) in PERSON[l]) and (v := byform(l, low(t.text))) is not None: b = (0, -1 - v, [t]); t.lem = low(re.sub(r"^(se |s'|sich[³]? )", '', verbs[l][v]['v'].split('/')[0])); t.pos = 'v'
                     if not b and l != 'zh' and (v := spare(l, t, prev, votes)) is not None: b = (0, -1 - v, [t])
                     prev = t
+                    if b and b[1] in CALL and len(b[2]) == 1 and t.pos in 'nNadvx?': calls(l, t, tk[l], b[1])
                     if b: t.ref = b[1]; hit[l] += 1; t.like = "'" if b[3:] and b[3] and not (b[1] < 0 and l in INSIDE and -1 - b[1] in INSIDE[l].get(ab(t.text) if l == 'ar' else low(t.text), ())) else ''
                     else: miss[l][(t.lem, t.pos)] += 1
-                syntax.roles(l, tk[l], S[l]); syntax.forms(l, tk[l]); k_[l].append(write(l, S[l], tk[l])); tok_[l].append(tk[l])
+                syntax.roles(l, tk[l], S[l]); syntax.forms(l, tk[l])
+                for j, t in enumerate(tk[l]):                            # a greeting, a thank-you, yes and no have no job in the sentence
+                    if t.ref in GREET and not (l == 'zh' and t.pos == 'v') and (len(tk[l]) == 1 or t.pos == 'i' or any(x is not t and x.ref == t.ref for x in tk[l][max(0, j - 2):j + 3])) or t.ref in YES and t.role != 'N' and tk[l][j + 1:j + 2] and tk[l][j + 1].pos == '.': t.role = ''
+                k_[l].append(write(l, S[l], tk[l])); tok_[l].append(tk[l])
         return c, k_, tok_, {l: dict(x) for l, x in miss.items()}, dict(total), dict(hit)
     for c in ('names', 'dict'):
         for l in CORE: K[l][c] = [''] * len(text[c][l]); TOK[l][c] = [[] for _ in text[c][l]]

@@ -3,8 +3,8 @@
 import fs from 'node:fs'; import path from 'node:path'; import { execFileSync } from 'node:child_process'; import { fileURLToPath } from 'node:url';
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..'), out = path.resolve(process.argv[2] || ''), at = f => path.join(root, f), to = f => path.join(out, f);
 if (!process.argv[2]) { console.error('usage: node tools/preview.mjs <folder>'); process.exit(1); }
-for (const d of ['css', 'js', 'data', 'vendor/gsap']) fs.mkdirSync(to(d), { recursive: true });
-for (const f of ['icon.svg', 'css/app.css', ...fs.readdirSync(at('vendor/gsap')).filter(f => f.endsWith('.js')).map(f => 'vendor/gsap/' + f)]) fs.copyFileSync(at(f), to(f));
+for (const d of ['css', 'js', 'data', 'vendor/gsap', 'vendor/fonts']) fs.mkdirSync(to(d), { recursive: true });
+for (const f of ['icon.svg', 'css/app.css', 'vendor/fonts/noto-sans-phonetic.woff2', 'vendor/fonts/OFL.txt', ...fs.readdirSync(at('vendor/gsap')).filter(f => f.endsWith('.js')).map(f => 'vendor/gsap/' + f)]) fs.copyFileSync(at(f), to(f));
 execFileSync('npx', ['--yes', 'esbuild@0.25.0', at('js/app.js'), '--bundle', '--format=iife', '--minify-whitespace', '--minify-syntax', '--target=es2022', '--log-level=warning', '--outfile=' + to('js/app.js')], { stdio: 'inherit' });
 
 const packs = {};                                                              // en/A1.json -> pack-en.json {"en/A1": ...}

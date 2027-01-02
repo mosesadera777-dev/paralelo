@@ -10,13 +10,13 @@ from pathlib import Path
 C = 'bdfɡkhlmnpstvxzçðŋɣɲɾʁʃʎʒʝβθ'                                              # consonants
 def _r(*pairs): return [(re.compile(a), b) for a, b in pairs]
 RULES = {
-    'en': _r((r'(?<!s)w([ˈˌ]?)ɒn(s?)(?!\S)', r'w\1ʌn\2'), ('ɹ', 'r'), ('ɐ', 'ə'), (r'a(?![ɪʊ])', 'æ'), ('ɛ', 'e'), (r'(?<=[ˈˌ])iə', 'ɪə'), (r'(?<![aeɔˈˌ])ɪ(?=ə|(?!\S))', 'i'), (r'(?<!\S)([ˈˌ]?ɪ|kə)ŋ(?=[ˈˌ]?k\S)', r'\1n')),
+    'en': _r((r'(?<!s)w([ˈˌ]?)ɒn(s?)(?!\S)', r'w\1ʌn\2'), ('ɹ', 'r'), ('ɐ', 'ə'), (r'a(?![ɪʊ])', 'æ'), ('ɛ', 'e'), (r'(?<=[ˈˌ])iə', 'ɪə'), (r'(?<![aeɔˈˌ])ɪ(?=ə|(?!\S))', 'i'), (r'(?<!\S)([ˈˌ]?ɪ|kə)ŋ(?=[ˈˌ]?k\S)', r'\1n'), (r'(?<!\S)(fr|w)ʌ([mz])(?!\S)', r'\1ə\2')),
     'es': _r(('ː', ''), ('ʎ', 'ʝ'), ('ɛ', 'e'), (r'(?<=[aeou])ɪ', 'j'), (r'(?<=[aeo])ʊ', 'w'), ('ɪ', 'i'), ('ʊ', 'u'), (r'(?<!\S)([ˈˌ]?)j(?=[ˈˌ]?[aeou])', r'\1ʝ'), (r'(?<![ˈˌ])i(?=[ˈˌ]?[aeou])', 'j'),
              (r'(?<![ˈˌ])u(?=[ˈˌ]?[aeio])', 'w'), (r'n(?=[ˈˌ]?[kɡɣx])', 'ŋ'), (r'd(?!\S)', 'ð'), (r'(?<=[ln])ð', 'd'), (r'r(?!\S)', 'ɾ'), (r'ɡ(?=[ˈˌ]?[nm])', 'ɣ')),
     'fr': _r(('ː', ''), (r'w(?!\S)', 'u'), (r'œ(?!\S)', 'ø'), (r'ɔ(?=z|(?!\S))', 'o'), (r'b(?=[ˈˌ]?[stʃ])', 'p'), (r'(?<!\S)pɛ(?=[ˈˌ]i)', 'pe'),
              (r'y(?=[ˈˌ]?i)', 'ɥ'), (r'(?<![bdfɡkptv][ʁl])y(?=[ˈˌ]?[aeɛœøɔoɑə])', 'ɥ'), (r'(?<=[bdfɡkptv][ʁl])i(?=[ˈˌ]?[aeɛœøɔoɑ])', 'ij'), (r'(?<=\S)i(?=[ˈˌ]?[aeɛœøɔoɑ])', 'j'), (r'(?<![bdfɡkptv][ʁl])u(?=[ˈˌ]?[aeɛiɑ])', 'w'),
              (r'(?<=[' + C + 'j])([ˈˌ]?)ø(?=[nvlpbfɡj]|ʁ(?![oɔ]))', r'\1œ')),
-    'pt': _r((r'mw([ˈˌ]?)iŋ(?=t)', r'm\1ũj̃'), ('ʊ̃', 'w̃'), ('ɐ̃y', 'ɐ̃j̃'), ('õj', 'õj̃'), (r'eɪŋ(?=s?(?!\S)|z(?!\S))', 'ẽj̃'), (r'eɪ(?:ŋ|m(?=[pb]))', 'ẽ'), (r'([aeiouɛɔ])(?:ŋ|m(?=[pb]))', '\\1\u0303'), (r'(?<=\u0303)(?:ŋ|m(?=[pb]))', ''),
+    'pt': _r(('ː', ''), (r'mw([ˈˌ]?)iŋ(?=t)', r'm\1ũj̃'), ('ʊ̃', 'w̃'), ('ɐ̃y', 'ɐ̃j̃'), ('õj', 'õj̃'), (r'eɪŋ(?=s?(?!\S)|z(?!\S))', 'ẽj̃'), (r'eɪ(?:ŋ|m(?=[pb]))', 'ẽ'), (r'([aeiouɛɔ])(?:ŋ|m(?=[pb]))', '\\1\u0303'), (r'(?<=\u0303)(?:ŋ|m(?=[pb]))', ''),
              (r'ɾə(?=[ˈˌ]?[' + C + '])', 'ɾ'), (r'æ(?=s?(?!\S)|z(?!\S))', 'ɐ'), ('æ', 'a'), ('y', 'i'), (r'(?<=[aeiouɛɔ])ʊ', 'w'), (r'(?<=[aeouɛɔɐ])ɪ', 'j'), ('ʊ', 'u'), ('ɪ', 'i'), ('x', 'h'), ('r', 'ɾ'),
              (r'l(?=[ˈˌ]?[' + C + r']|(?!\S))', 'w'), (r'(?<=[' + C + r'])j(?!\S)', 'i'), (r'(?<=[' + C + r'])w(?!\S)', 'u')),
     'de': _r((r'\?\?', 'ʊɾ'), ('ɔø', 'ɔʏ'), ('ɜ', 'ɐ'), ('ɑ(?!\u0303)', 'a'), (r'(?<!a)ɪ(?=[əɐ])', 'i'), (r'y(?![ːˈˌ])', 'ʏ'), ('r', 'ɾ'),
@@ -102,7 +102,9 @@ def read(voice, lines):
     def one(s): return ' '.join(subprocess.run(['espeak-ng', '-q', '--ipa', '-v', voice, s], capture_output=True, text=True).stdout.split()) if s else ''
     with ThreadPoolExecutor(8) as ex: return list(ex.map(one, lines))
 def light(l, w):                                                                  # one strong syllable a word is enough; German and English compounds keep their second one
-    if l in ('es', 'fr', 'pt') and 'ˈ' in w: a, _, b = w.rpartition('ˈ'); w = re.sub('[ˈˌ]', '', a) + 'ˈ' + b
+    if l == 'fr' and 'ˈ' in w:                                                    # the last full syllable, also in rendez-vous and dites-moi
+        w = re.sub('[ˈˌ]', '', w); v = [m.start() for m in re.finditer('[aeiouyɑɔɛœø]', w)] or [w.find('ə')]; return place(l, w[:v[-1]] + 'ˈ' + w[v[-1]:])
+    if l in ('es', 'pt') and 'ˈ' in w: a, _, b = w.rpartition('ˈ'); w = re.sub('[ˈˌ]', '', a) + 'ˈ' + b
     return w
 def ipa(l, raw, text):
     r = ' '.join(light(l, place(l, w)) for w in tidy(l, raw, text).split(' ')) if raw else ''

@@ -50,7 +50,8 @@ def roles(l, toks, s):
         if d in ('cc', 'mark', 'cp', 'cd', 'cm', 'ju', 'preconj') and t.pos in 'cxdr?' and low(t.text) not in ('zu', 'to', 'à', 'de', 'a'): return 'L'
         if d == 'mark' and t.pos in 'rx': return 'V' if low(t.text) in ('zu', 'to') else role(h, depth + 1) if h is not None and depth < 9 else 'L'
         if t.pos == 'v' and (d in CLAUSE or MAP.get(d) == 'V'): return 'V'
-        if h is None or h is t or d == 'root': return 'V' if t.pos == 'v' else 'C'
+        if h is None or h is t or d == 'root':                                     # no verb: На курсы? In the morning. (but: Du pain, s'il vous plaît.)
+            return 'V' if t.pos == 'v' else 'A' if t.pos == 'r' or any(x.dep == 'case' and low(x.text) not in ('de', 'du', 'des', "d'", 'del', 'do', 'da', 'dos', 'das') for x in kid) else 'C'
         if d in ('conj', 'cj', 'cd', 'appos', 'app') and depth < 9:
             while h.dep in ('cd', 'cj') and head(h) is not None and head(h) is not h: h = head(h)     # Hemd und Hose: both belong to the verb
             return role(h, depth + 1) if t.pos != 'v' and h.pos != 'v' or t.pos == '?' else 'V' if t.pos == 'v' else 'O' if t.pos in 'nNp' else 'A'
@@ -63,6 +64,7 @@ def roles(l, toks, s):
         if h.pos == 'v' and t.pos in 'nNpP' and d in ('nmod', 'xcomp', 'dep', 'ccomp', 'fixed', 'flat', 'appos', 'punct', 'compound', 'advcl', 'acl', 'amod'):
             return 'O' if not kid or l == 'fr' and all(low(x.text) in ('de', "d'", 'du', 'des') for x in kid) else 'A'
         if d == 'mnr' or d in ('acl', 'relcl', 'rc') and t.pos != 'v': return role(h, depth + 1) if depth < 9 else 'A'
+        if h.pos == 'i' and any(x.dep == 'case' for x in kid): return 'A'               # Merci pour le conseil !
         return role(h, depth + 1) if depth < 9 else ''
     for t in T: t.role = role(t)
 def heads(l, toks):
@@ -181,6 +183,7 @@ def zh_roles(toks):
         head = [None] * n                                                # words before 的 + noun belong to that noun
         while i < n:
             t = C[i]; x = t.text; nx = C[i + 1].text if i + 1 < n else ''
+            if t.pos == 'i': t.role = ''; i += 1; continue
             if t.lem in QW['zh'] or x in QW['zh']: r = 'Q'; seen = seen or 'S'
             elif x in ZNEG and (x not in ('没有',) or i + 1 < n and verb(C[i + 1])): r = 'N'
             elif x in ('吗', '呢', '吧', '啊', '呀', '嘛', '啦'): r = 'X'
@@ -216,6 +219,7 @@ def ar_roles(toks):
             else: group = ''
             prev = None; continue
         x = t.lem or t.text
+        if t.pos == 'i': t.role = ''; continue
         if t.pos == 'q': t.role = 'Q'; group = ''
         elif x in ('لا', 'لم', 'لن', 'ليس', 'ما') and t.pos in 'xv': t.role = 'N'; group = ''
         elif t.pos == 'c' or t.pos == 'x' and x in ('إن', 'أن', 'لأن', 'لكن'): t.role = 'L'; group = ''
