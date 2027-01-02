@@ -1,6 +1,5 @@
-"""Pronunciation guides: pinyin for Chinese, stress marks and Latin letters for Russian, IPA for the languages in Latin letters."""
-import logging, re, subprocess, warnings
-from concurrent.futures import ThreadPoolExecutor
+"""Pronunciation guides: pinyin for Chinese, stress marks and Latin letters for Russian (the languages in Latin letters: ipa.py)."""
+import logging, re, warnings
 from pathlib import Path
 warnings.simplefilter('ignore')
 
@@ -174,15 +173,3 @@ def latin(s):
         for a, b in (('yego', 'yevo'), ('segódnya', 'sevódnya'), ('Segódnya', 'Sevódnya'), ('Chto', 'Shto'), ('chto', 'shto'), ('konéchno', 'konéshno'), ('Konéchno', 'Konéshno')): r = r.replace(a, b)
         return re.sub(r'(ogo|ego|ógo|égo|ogó|egó|o\u0301go|e\u0301go|ogo\u0301|ego\u0301)$', lambda x: x.group(0).replace('g', 'v') if len(w) > 4 and not w.lower().replace('+', '').endswith('много') else x.group(0), r)
     return re.sub(r'[А-Яа-яЁё+]+', word, s)
-
-# espeak writes the stress mark before the vowel (pˈan); the usual place is before the syllable (ˈpan)
-CON = 'bdfɡghkmnpstvxzçðŋɟɣɲɹɾʀʁʃʎʒʝβθrlwjɥɱɭɫʔ'
-def _place(w):
-    w = re.sub(rf'^([{CON}ːʲ]+)([ˈˌ])', r'\2\1', w.replace('-', ''))
-    return re.sub(rf'((?:tʃ|dʒ|dz|ts|pf|[{CON}])?[jwɥɹɾʁrl]?)([ˈˌ])', r'\2\1', w) if not re.match(r'[ˈˌ]', w) or re.search(r'.[ˈˌ]', w) else w
-def ipa(voice, lines):
-    def one(s):
-        if not s: return ''
-        r = subprocess.run(['espeak-ng', '-q', '--ipa', '-v', voice, s], capture_output=True, text=True).stdout
-        r = ' '.join(_place(w) for w in re.sub(r'\(.*?\)', '', r).split()); return f"/{r.replace('ɐ', 'ə') if voice.startswith('en') else r}/" if r else ''
-    with ThreadPoolExecutor(8) as ex: return list(ex.map(one, lines))

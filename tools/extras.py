@@ -11,6 +11,7 @@ SRC = Path(__file__).resolve().parent.parent / 'content'
 CORE = 'en ru es fr de zh ar pt'.split()
 lib, role, write, talks, grammar, sounds, terms = [], [], {}, {}, {}, {}, {}
 only = {}                                                                       # row of the library -> the only language that learns from it (songs, poems, proverbs)
+mute = set()                                                                    # rows of the chunk names that are explanations: nobody learns from them, so they need no word data
 
 def read(B):
     """B = the names of build.py"""
@@ -23,7 +24,8 @@ def read(B):
             if not y or y == '-' and x != l: bad(where, 'has no text in', x, ':', rest[:60])
         return c
     for l in lines('terms.txt'): k, v = l.split(' = ', 1); terms[k] = eight(v, f'terms {k}')
-    note = lambda r, where: (eight(r, where), name(r, where))[1]
+    def note(r, where):                                                         # an explanation: read in the learner's own language only
+        eight(r, where); i = name(r, where); mute.add(i % B['BIG']); return i
 
     # ---- library: tales, songs, poems, proverbs, tongue twisters ----
     for f in files('library'):

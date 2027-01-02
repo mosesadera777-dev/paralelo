@@ -140,8 +140,11 @@ ru, keep = cached(f'ru-{stamp}')
 for s in every('ru'):
     if s not in ru: ru[s] = pron.marks(pron.accent(s))
 keep(); phon['ru'] = {s: ru[s] for s in every('ru')}
-for l in ('en', 'es', 'fr', 'de', 'pt'):
-    d, keep = cached(f'ipa-{META[l][3]}-{stamp}'); new = [s for s in every(l) if s not in d]; d.update(zip(new, pron.ipa(META[l][3], [plain(s) for s in new]))); keep(); phon[l] = d
+import ipa
+for l in ipa.RULES:
+    d, keep = cached(f'espeak-{META[l][3]}'); S = {s: ipa.spell(l, plain(s)) for s in every(l)}          # the raw output is kept; rules and exceptions are applied each time
+    new = [x for x in dict.fromkeys(S.values()) if x not in d]; d.update(zip(new, ipa.read(META[l][3], new))); new and keep()
+    phon[l] = {s: ipa.ipa(l, d[x], plain(s)) for s, x in S.items()}
 
 # ---------- 6. what every word is: dictionary entry, form, job in the sentence ----------
 import gloss
@@ -159,7 +162,7 @@ for l in CORE:
     dump(f'{l}/ui.json', ui[l])
     for c in CHUNKS:
         dump(f'{l}/{c}.json', [border[s] for s in text[c][l]] if l == 'zh' else text[c][l])
-        mine = lambda i: c != 'lib' or extras.only.get(i, l) == l                # a translation nobody learns from needs no word data
+        mine = lambda i: extras.only.get(i, l) == l if c == 'lib' else c != 'names' or i not in extras.mute          # a text that nobody learns from needs no word data
         dump(f'{l}/{c}.x.json', {'p': [(roman[c][i] if l == 'ar' else phon[l][s]) if mine(i) else '' for i, s in enumerate(text[c][l])], 'k': [k if mine(i) else '' for i, k in enumerate(gloss.K[l][c])], **({'g': G[l][c]} if any(G[l][c]) else {})})
 print('\n'.join(problems)); size = sum(p.stat().st_size for p in OUT.rglob('*.json')) / 1e6
 print(f'{sum(len(u) for _, u in course)} units, {sum(len(x["i"]) for x in struct.values())} items, {len(rows)} words, {len(pairs)} word partners, {size:.1f} MB; problems: {len(problems)}')
