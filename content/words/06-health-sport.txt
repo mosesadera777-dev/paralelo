@@ -47,6 +47,8 @@ v B1 to put on weight | поправиться, толстеть | engordar | gr
 n B2 the care home | дом престарелых | la residencia de ancianos | la maison de retraite | das Pflegeheim, das Altersheim | 养老院 | دار المسنين | a casa de repouso
 a A2 asleep | спящий | dormido | endormi | schlafend | 睡着, 睡着了 | نائم | dormindo, adormecido || nāʾim
 v B1 to pay attention to | обращать внимание, обратить внимание | fijarse en, prestar atención | faire attention, prêter attention | achten auf | 注意, 留意 | انتبه إلى | prestar atenção
+a B1 injured, hurt | раненый, пострадавший | herido | blessé | verletzt | 受伤 | مصاب, جريح | ferido
+a B1 dental | зубной, стоматологический | dental | dentaire | zahnärztlich | 牙科 | للأسنان | dentário, odontológico
 
 == sport A2 | Sport | Спорт | El deporte | Le sport | Sport | 运动 | الرياضة | O esporte
 + training team match goal to-run to-swim to-win to-lose strong swimming-pool
@@ -80,3 +82,5 @@ n B1 running (as a sport) | бег | correr (como deporte) | la course à pied |
 n B1 the marathon | марафон | el maratón | le marathon | der Marathon | 马拉松 | الماراثون | a maratona
 n B1 the finish line | финиш, финишная черта | la línea de meta, la meta | la ligne d'arrivée | die Ziellinie | 终点线, 终点 | خط النهاية | a linha de chegada
 n B2 the round (one of several) | раунд | la ronda | la manche, la tournée | die Runde | 轮 | الجولة | a rodada
+n B1 the movement | движение | el movimiento | le mouvement | die Bewegung | 动作, 运动 | الحركة | o movimento
+v B1 to join (a club, a group) | вступать, вступить, присоединиться | unirse a | adhérer à, rejoindre | beitreten | 加入 | انضم إلى | entrar em, juntar-se a

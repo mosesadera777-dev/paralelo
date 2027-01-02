@@ -66,6 +66,13 @@ n B2 the handful | горстка, горсть | el puñado | la poignée | die
 n B2 the hectare | гектар | la hectárea | l'hectare | der Hektar | 公顷 | الهكتار | o hectare
 n B1 thousands (of) | тысячи | miles | des milliers | Tausende | 成千上万 | الآلاف | milhares
 n A1 years old (after a number) | лет (о возрасте) | años (de edad) | ans (âge) | Jahre alt | 岁 | عاما | anos de idade || ʿāman
+m B1 eleventh | одиннадцатый | undécimo | onzième | elfter | 第十一 | الحادي عشر | décimo primeiro
+m B1 twelfth | двенадцатый | duodécimo | douzième | zwölfter | 第十二 | الثاني عشر | décimo segundo
+m B1 thirteenth | тринадцатый | decimotercero | treizième | dreizehnter | 第十三 | الثالث عشر | décimo terceiro
+m B1 nineteenth | девятнадцатый | decimonoveno | dix-neuvième | neunzehnter | 第十九 | التاسع عشر | décimo nono
+m B1 twentieth | двадцатый | vigésimo | vingtième | zwanzigster | 第二十 | العشرون | vigésimo
+m B1 thirtieth | тридцатый | trigésimo | trentième | dreißigster | 第三十 | الثلاثون | trigésimo
+m A2 ten thousand | десять тысяч | diez mil | dix mille | zehntausend | 一万, 万 | عشرة آلاف | dez mil || ʿasharat ālāf
 
 == time A1 | Days, months, hours | Дни, месяцы, часы | Días, meses, horas | Jours, mois, heures | Tage, Monate, Stunden | 日期和时间 | الأيام والشهور والساعات | Dias, meses, horas
 + monday tuesday wednesday thursday friday saturday sunday today tomorrow yesterday week month hour minute day year morning afternoon evening night now weekend spring summer autumn winter past future
@@ -135,3 +142,5 @@ d B1 this time | на этот раз | esta vez | cette fois | diesmal | 这次
 d A2 next time | в следующий раз | la próxima vez | la prochaine fois | das nächste Mal | 下次 | المرة القادمة | da próxima vez || al-marra al-qādima
 n A2 Christmas | Рождество | la Navidad | Noël | Weihnachten | 圣诞节 | عيد الميلاد | o Natal || ʿīd al-mīlād
 n B1 New Year's Eve | канун Нового года | la Nochevieja | le réveillon | Silvester | 除夕 | ليلة رأس السنة | a véspera de Ano-Novo
+d A2 on time | вовремя | a tiempo, puntual | à l'heure | pünktlich, rechtzeitig | 准时, 按时 | في الموعد المحدد | na hora, pontual || fī l-mawʿid al-muḥaddad
+d B1 early in the morning | рано утром | de madrugada | de bon matin | am frühen Morgen | 清晨, 一大早 | في الصباح الباكر | de manhã cedo

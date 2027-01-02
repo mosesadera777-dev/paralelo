@@ -67,6 +67,33 @@ e A2 no idea! | понятия не имею! | ¡ni idea! | aucune idée ! | ke
 e A2 there is no need | не нужно, не надо | no hace falta | pas besoin | nicht nötig, nicht nötig sein | 不用, 不必 | لا داعي | não precisa || lā dāʿī
 v A2 to be left (over) | оставаться, остаться | sobrar, quedar | rester | übrig bleiben, übrig | 剩, 剩下 | تبقى | sobrar, restar || tabaqqā
 e C1 leave me alone! | отстань! | ¡déjame en paz! | fiche-moi la paix ! | lass mich in Ruhe! | 饶了我吧！ | حل عني! | me deixa em paz!
+v B2 to let through | пропускать, пропустить | dejar pasar | laisser passer | vorlassen, durchlassen | 让…先过 | سمح بالمرور | deixar passar
+v B2 to switch, change over (to something else) | переходить, перейти | pasarse a | passer à | umsteigen auf, umstellen | 改用 | تحول إلى | mudar para
+d B2 by turns, alternately | попеременно | por turnos, alternativamente | à tour de rôle | abwechselnd | 轮流 | بالتناوب | alternadamente
+v B2 to look around | оглядеться, осмотреться | mirar alrededor | regarder autour de soi | sich umsehen, sich umschauen | 环顾四周 | تلفت حوله | olhar em volta
+v B2 to think up | придумывать, придумать | idear | imaginer, inventer | sich ausdenken, ausdenken | 想出 | ابتكر | bolar
+v B2 to get out of the way | посторониться | apartarse | s'écarter | Platz machen | 让开 | ابتعد | sair da frente, afastar-se
+v B2 to go round (something) | обходить, обойти | rodear | contourner, faire le tour de | umgehen, herumgehen um | 绕行, 绕一圈 | دار حول | contornar
+v B2 to grow weak, weaken | слабеть, ослабевать | debilitarse | s'affaiblir, faiblir | schwächer werden | 衰退, 变弱 | ضعف | enfraquecer
+v B2 to be stuck | застревать, застрять | estar atascado | être bloqué | stecken, feststecken | 卡住, 困住 | علق | ficar preso
+v B2 to lean, slope | наклоняться, наклониться | inclinarse | s'incliner, pencher | sich neigen | 倾斜 | مال | inclinar-se
+d B2 from afar | издалека, издали | de lejos, desde lejos | de loin | von Weitem | 从远处 | من بعيد | de longe
+d B2 several times, repeatedly | неоднократно | repetidamente, varias veces | à plusieurs reprises | mehrmals, wiederholt | 多次 | مرارا | várias vezes, repetidamente
+d B2 in between | в промежутке | en medio | entre les deux | dazwischen | 两者之间 | فيما بينهما | no meio
+e B1 it's a pity | жаль, жалко | es una lástima | c'est dommage | es ist schade, schade | 真可惜 | من المؤسف | é uma pena
+a B2 safe and sound | цел и невредим | sano y salvo | sain et sauf | wohlbehalten | 平平安安, 平安无事 | سالم | são e salvo
+a B2 meant for, intended for | предназначенный | destinado | destiné | bestimmt | 专为…准备的 | مخصص | destinado
+a B2 fixed | фиксированный | fijo | fixe | fest | 固定 | ثابت | fixo
+a B1 upper, top | верхний | superior | supérieur | obere, oberste | 上面的, 最上面的 | علوي | superior
+a B2 uncomplicated | несложный | poco complicado | peu compliqué | unkompliziert | 不复杂 | غير معقد | descomplicado
+a C1 award-winning | удостоенный премии | galardonado, premiado | primé | preisgekrönt | 获奖的 | حائز على جائزة | premiado
+a C1 sealed | запечатанный | sellado | scellé, cacheté | versiegelt | 密封的 | مختوم | lacrado, selado
+n B2 the routine | распорядок | la rutina | la routine | die Routine | 惯例 | الروتين | a rotina
+n C1 the echo | эхо | el eco | l'écho | das Echo, der Nachhall | 回声 | الصدى | o eco
+n B2 rubbish, junk (bad quality) | дрянь, барахло | la porquería | la camelote | der Schrott | 破烂 | شيء رديء | a porcaria
+n B2 the blow, beating | побои | el golpe, la paliza | les coups | der Schlag, die Schläge | 毒打 | الضرب | a pancada, a surra
+n B1 the miracle, wonder | чудо | el milagro | le miracle | das Wunder | 奇迹 | المعجزة | o milagre
+e B1 Agreed. | Согласен. | De acuerdo. | D'accord. | Einverstanden. | 同意。 | اتفقنا. | De acordo.
 
 == idioms B1 | Idioms | Идиомы | Modismos | Expressions imagées | Redewendungen | 俗语和成语 | التعابير الاصطلاحية | Expressões idiomáticas
 e a piece of cake | раз плюнуть | pan comido | c'est du gâteau | ein Kinderspiel | 小菜一碟 | أسهل من شرب الماء | moleza

@@ -457,7 +457,11 @@ def run(G):
                     q = PRO[l].get(low(back[-1].text), '') if back else ''
                     if not q and h is not None and (h.f.get('VerbForm') == 'Inf' or re.search('(er|ir|re|oir)$', low(h.text)) and not h.f.get('Person')): q = next((PRO[l][low(x.text)] for x in reversed(back) if low(x.text) in PRO[l]), '')
                     elif not q and h is not None: q = p if p[0] == '2' and (not back or T[i - 1].a > T[i - 1].b - 9 and low(T[i - 1].text) in ('ne', "n'") and (len(back) == 0 or back[-1].b < T[i - 1].a - 1)) else '3'           # ne t'inquiète pas
-                else: q = who(h) if h is not None else ''; q = q or next((who(x) for x in reversed(T[:i]) if who(x)), '')
+                else:
+                    w = next((low(x.text) for x in T[i + 1:i + 5] if low(x.text) not in CLING[l]), '') if l == 'es' else ''; q = who(h) if h is not None else ''             # the Spanish ending says who: hubieras, levantamos, acompaño
+                    q = '1p' if w.endswith('mos') else '2p' if re.search('[áéaeí]is$|ís$', w) else '2s' if w.endswith('s') and w != 'es' else '3p' if w.endswith('n') else '1s' if re.search('..o$', w) or w in ('he', 'soy', 'doy', 'voy', 'estoy', 'sé') else q
+                    if h is not None and h.f.get('VerbForm') in ('Inf', 'Ger') and low(h.text) == w: q = ''
+                    q = q or next((who(x) for x in reversed(T[:i]) if who(x)), '')
             own = h is not None and h.ref is not None and h.ref < 0 and refl(l, verbs[l][-1 - h.ref]['v'])
             if h is not None and t.ref is not None and t.ref == h.ref and not own: continue                   # s'il vous plaît
             t.ref = SELF if q == p or own and (not q or h.f.get('VerbForm') == 'Inf') else pick(OTHER[p], votes)

@@ -41,6 +41,8 @@ v B2 to afford | позволить себе, позволять себе | perm
 a B2 profitable | выгодный | rentable | rentable | rentabel, lohnend | 有利可图, 划算 | مربح | rentável, lucrativo
 a B2 broke (without money) | на мели | sin blanca | fauché | pleite | 身无分文 | مفلس | sem grana
 n B1 the price list | прайс-лист | la lista de precios | la liste de prix | die Preisliste | 价目表 | قائمة الأسعار | a lista de preços
+n B1 the model (of a product) | модель | el modelo | le modèle | das Modell | 型号 | الطراز, الموديل | o modelo
+n B2 the design | дизайн | el diseño | le design | das Design | 设计 | التصميم | o design
 
 == clothes A1 | Clothes | Одежда | La ropa | Les vêtements | Kleidung | 衣服 | الملابس | As roupas
 + shirt trousers dress jacket shoes hat glasses
@@ -70,6 +72,10 @@ n B1 the cotton | хлопок | el algodón | le coton | die Baumwolle | 棉 | 
 n B1 the wool | шерсть | la lana | la laine | die Wolle | 羊毛 | الصوف | a lã
 n B1 the leather | кожа (материал) | el cuero | le cuir | das Leder | 皮革 | الجلد المدبوغ | o couro
 n B1 the silk | шёлк | la seda | la soie | die Seide | 丝绸 | الحرير | a seda
+n B2 the hood | капюшон, шапочка | la caperuza, la capucha | le chaperon, la capuche | die Kapuze, das Käppchen | 风帽 | غطاء الرأس | o capuz
+n B1 the pattern (on cloth) | узор | el estampado | le motif | das Muster | 花纹, 图案 | النقش | a estampa
+n B1 the zip | молния | la cremallera | la fermeture éclair | der Reißverschluss | 拉链 | السحاب | o zíper
+n B2 evening dress | вечерний наряд | el traje de gala | la tenue de soirée | die Abendkleidung | 礼服 | ثياب السهرة | o traje de gala
 
 == colours A1 | Colours and shapes | Цвета и формы | Colores y formas | Couleurs et formes | Farben und Formen | 颜色和形状 | الألوان والأشكال | Cores e formas
 + red blue green yellow black white
@@ -156,6 +162,8 @@ n A2 the paw | лапа | la pata | la patte | die Pfote | 爪子 | المخلب
 n B1 the trace, footprint | след | la huella, el rastro | la trace, l'empreinte | die Spur | 脚印, 痕迹 | الأثر | o rastro, a pegada
 n B1 the worm | червяк, червь | el gusano | le ver | der Wurm | 虫子, 虫 | الدودة | a minhoca, o verme
 n B2 the tusk | бивень | el colmillo (de elefante) | la défense (d'éléphant) | der Stoßzahn | 象牙 | الناب | a presa (de elefante)
+n A2 the baby bear | медвежонок | el osito | l'ourson | der kleine Bär | 熊宝宝 | الدب الصغير | o ursinho || ad-dubb aṣ-ṣaghīr
+n B2 the trunk (of an elephant) | хобот | la trompa | la trompe | der Rüssel | 象鼻子, 象鼻 | الخرطوم | a tromba
 
 == plants A2 | Plants | Растения | Las plantas | Les plantes | Pflanzen | 植物 | النباتات | As plantas
 + tree flower garden forest
@@ -193,6 +201,9 @@ v B2 to bloom | цвести, расцвести | florecer | fleurir | blühen 
 n B2 the variety (of a plant, of goods) | сорт | la variedad | la variété | die Sorte | 品种 | الصنف | a variedade
 n C1 hemp | конопля | el cáñamo | le chanvre | der Hanf | 麻 | القنب | o cânhamo
 n C1 the ear of wheat | колос | la espiga | l'épi | die Ähre | 麦穗 | السنبلة | a espiga
+n B1 the stick | палка | el palo | le bâton | der Stock | 棍子 | العصا | o pau
+v B1 to pick (flowers, fruit) | рвать | coger | cueillir | pflücken | 采, 摘 | قطف | colher
+v B2 to weave, plait | плести, сплести | trenzar | tresser | flechten | 编 | ضفر, جدل | trançar
 
 == weather A2 | Weather | Погода | El tiempo | La météo | Das Wetter | 天气 | الطقس | O tempo
 + weather rain snow wind cloud sky sun hot cold spring summer autumn winter
@@ -221,3 +232,7 @@ n B1 the dusk | сумерки | el anochecer, el crepúsculo | le crépuscule |
 a A2 windy | ветреный | ventoso | venteux | windig | 刮风 | عاصف | ventoso || ʿāṣif
 a B2 rainy | дождливый | lluvioso | pluvieux | regnerisch | 多雨, 下雨的 | ممطر | chuvoso
 v B1 to set (of the sun) | садиться, заходить | ponerse | se coucher | untergehen | 落山, 下山 | غرب, غاب | se pôr
+a B1 northern | северный | del norte | du nord | nördlich | 北方的 | شمالي | do norte
+a B2 icy, freezing cold | ледяной | helado, glacial | glacial | eisig | 冰冷 | جليدي | gélido
+n B2 the solstice, midsummer | солнцестояние | el solsticio | le solstice | die Sonnenwende, die Sommersonnenwende | 夏至, 仲夏 | الانقلاب الصيفي | o solstício
+v B1 to warm up, get warm | греться, согреваться, нагреваться | calentarse | se réchauffer, tiédir | sich aufwärmen, warm werden | 变暖 | سخن, دفئ | esquentar, aquecer-se

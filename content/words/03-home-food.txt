@@ -58,6 +58,17 @@ a B1 on (of a light, a machine) | включённый | encendido | allumé | e
 n B1 the shed | сарай | el cobertizo | la remise | der Schuppen | 棚子 | السقيفة | o galpão
 v B2 to leak, drip | протекать, капать | gotear | fuir, goutter | tropfen, lecken | 漏 | تسرب | vazar, pingar
 n B1 the two-room flat | двухкомнатная квартира, двушка | el piso de dos habitaciones | le deux-pièces | die Zweizimmerwohnung | 两居室 | شقة من غرفتين | o apartamento de dois cômodos
+n B1 the pipe (for water) | труба | la tubería | le tuyau | das Rohr | 水管 | الأنبوب | o cano
+a B1 damp | сырой | húmedo | humide | feucht | 潮湿 | رطب | úmido
+n B1 damp, moisture | сырость, влажность | la humedad | l'humidité | die Feuchtigkeit | 潮气, 湿气 | الرطوبة | a umidade
+n B1 the window pane | оконное стекло | el cristal | la vitre | die Scheibe, die Fensterscheibe | 窗玻璃 | زجاج النافذة | a vidraça
+n B1 the cushion | диванная подушка | el cojín | le coussin | das Kissen, das Sitzkissen | 坐垫, 靠垫 | الوسادة | a almofada
+n B1 the tea towel | кухонное полотенце | el paño de cocina | le torchon | das Geschirrtuch | 茶巾, 擦碗布 | منشفة المطبخ | o pano de prato
+n B2 the hook, peg | крючок | el gancho, la percha | le crochet | der Haken | 钩子 | الخطاف, المشجب | o gancho
+n B2 the plank, board | доска | la tabla | la planche | das Brett, die Planke | 木板 | اللوح | a tábua
+v B2 to supply (with) | снабжать, снабдить | abastecer | approvisionner | versorgen | 供应 | زود | abastecer
+a B1 drinking (water), safe to drink | питьевой | potable | potable | trinkbar | 可饮用的 | صالح للشرب | potável
+n B1 glass (the material) | стекло | el cristal, el vidrio | le verre | das Glas | 玻璃 | الزجاج | o vidro
 
 == housework A2 | Housework | Домашние дела | Las tareas de la casa | Le ménage | Hausarbeit | 家务 | الأعمال المنزلية | As tarefas de casa
 + to-cook to-wash
@@ -92,6 +103,9 @@ v B1 to empty | опустошить, освободить | vaciar | vider | le
 v B1 to assemble | собрать, собирать | montar | assembler | zusammenbauen, montieren | 组装 | ركب | montar
 v B2 to dry up | сохнуть, высохнуть, засохнуть | secarse | sécher, dessécher | vertrocknen, austrocknen | 干涸 | جف | secar
 n A2 the washing-up | мытьё посуды | los platos sucios | la vaisselle | der Abwasch | 洗碗 | غسل الصحون | a louça para lavar || ghasl aṣ-ṣuḥūn
+n A2 the dishes | посуда | la vajilla | la vaisselle | das Geschirr | 碗碟, 餐具 | الأطباق, الصحون | a louça || al-aṭbāq
+n B1 the cooking | готовка, кулинария | la cocina | la cuisine | das Kochen | 烹饪 | الطبخ | a culinária
+v B2 to burst | лопнуть, прорвать | reventar | éclater | platzen | 爆裂 | انفجر | estourar
 
 == fruit A1 | Fruit and vegetables | Фрукты и овощи | Frutas y verduras | Fruits et légumes | Obst und Gemüse | 水果蔬菜 | الفواكه والخضروات | Frutas e verduras
 + apple vegetables potato onion tomato fresh sweet

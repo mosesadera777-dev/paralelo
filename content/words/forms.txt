@@ -1063,3 +1063,176 @@ to-live:  |  |  | vivre | leben |  |  | viver
 to-turn-to-somebody-for-help:  |  | =diríjase |  |  |  |  | =dirija-se
 to-take-to-a-place-to-somebody: ?take | везти, отвести | =llévale | ?apporter | ?bringen | ?送 | ?أخذ | 
 somewhere:  | откуда-то |  |  |  |  |  | 
+# ---- words of the talks and the library, second round
+dancer: | танцовщица | bailarina | danseuse | tänzerin | 舞者 | راقصة | dançarina
+tailor-dressmaker: seamstress | швея | | | | 女工 | |
+auditor: | | | | | 审计 | |
+to-taste: ?try | | | | kosten | 尝尝 | ذاق | ?experimentar
+coincidence: ?chance | случайность | azar | hasard | | 偶然 | صدفة | acaso
+undue-unjustified: groundless | необоснованный | | | ungerechtfertigt | | | injustificado
+in-return: | | | ?contrepartie | | 作为回报 | | ?contrapartida
+to-beam-with-joy: | просияв | radiante | rayonnant | strahlend | 眉开眼笑, 容光焕发 | أشرق | radiante
+gratitude: | | agradecimiento | remerciement | dank | 致谢, 谢意 | شكر | agradecimento
+outrageous: | немыслимый | indignante | monstrueux, énormité | ungeheuerlich, ?unglaublich | 惊人 | فاضح | ultrajante
+extremely: | | sumamente | infiniment | überaus | 万分 | بالغ | sumamente, imensamente
+supposedly: allegedly | | presuntamente | | | | |
+noun: | существительные, существительных, существительное | | | | | |
+mrs: madam, ms | сударыня | | | gnädige | | سيدتي |
+to-buy: purchase | закупать, закупить | ?adquirir | ?acquérir | ?beziehen | 采购 | | ?adquirir
+fishing: fishery, fisheries | рыболовство | | | fischerei | 渔业 | |
+tribe: | =племенем, =племени | | | volksstamm | | |
+roman: | римлянин | | | römer | | |
+guard: ?watch | охрана, дежурство | | | | 守卫 | حراسة | ?vigia
+to-devote: ?dedicate | | | ?dédier, dédié | gewidmet | 献给 | ?دشن | dedicado
+to-jump-the-queue: | | | resquiller | vordrängeln, vorzudrängeln | | |
+to-transform: ?turn | превращать, превратить | convertir | | | | |
+to-stretch-out: | вытягивать, вытянуть | estirar | étendre | ausgestreckt | | | esticar, estendido
+river-crossing: crossing | брод | | | übergang | | مخاضة | vau
+wild: | полевой | silvestre | | | 野 | | silvestre
+trick-ruse: | | astucia | | | 妙计 | | astúcia
+to-establish: ?determine | | determinar | déterminer | ermitteln | | |
+brush-stroke: ?stroke | | | | strich | | لمسة |
+company: | | compañía | compagnie | | | | companhia
+railway: | железнодорожный | ferroviario | ferroviaire | | | | ferroviário
+evening: | вечерний | | | | | مسائي |
+dear: | уважаемый | estimado | cher | geehrt | 尊敬的 | | prezado
+to-hurry: rush | | | | | 别急, ?急 | | ?apressar
+harbour: | портовый | portuario | portuaire | | | | portuário
+to-consist: | | | | | 组成 | |
+bird: | | | | | | طير |
+colleague: | | | confrère | | 同行 | |
+friend: | | | | befreundet | | |
+to-repeat: | | repetido | répété | | | متكرر | repetido
+huge: | необычайный | | énormément | | | هائل |
+careless: | бездумный | | | | | |
+warning: | предостережение | | | | | |
+psychologist: | | psicóloga | | psychologin | | | psicóloga
+word: | словечко | palabrita | | wörtchen | | | palavrinha
+to-sow: | высевать, высеять | | | aussäen, ausgesät | | |
+terrible: | | pésimo | | miserabel | ?要命 | ?فاشل | péssimo
+name: | | | | | 名称, 称呼 | |
+to-cut: | | | découper | | ?划 | |
+custom: | | | | sitte | | |
+at-all: whatsoever | | | | | | إطلاق |
+brilliant: | | | | brillante | | ?روعة |
+dead: | | | | tote | | |
+to-owe: | обязанный | | | | 负有 | |
+funeral: | | | | | | | funeral
+to-pay-attention-to: | присмотреться | ?advertir | | beachten | | التفت |
+feeling: | ощущение | | | | | | sensação
+better: | | | | bessere, besseres | | |
+in-vain: | | | | | | سدى |
+to-act: | поступать, поступить | | | | | |
+to-shake: | качать, покачивание | | | | 摇, 摇摇头 | |
+apparently-evidently: | | | ?évidence | | | |
+something-anything: | нечто | | | | 某件事, 某事 | |
+to-deny: | | desmentir | démentir | dementieren | | | desmentir
+delay: | | demora | ?délai | verzögerung, verspätung | | | demora
+opinion: | | | | ansicht | ?依 | |
+full: | | pleno | | | | | pleno
+power: | | | | ?gewalt | | |
+to-cherish: | | | | | 珍视 | |
+convinced: | убежден | | persuadé | | | |
+side: | | | partie | | | | 
+every-each: | | | | | 各自, 凡是 | |
+arrival: | приход | | | | | |
+polite: | | cortés | courtois | | | | cortês
+grateful: | признательный | | | | 不胜感激 | |
+please: | | | | | 敬请 | |
+soldier: | воин | | | | | |
+defeat: | | | vaincu | | 战胜 | انتصار |
+verdict: | | ?sentencia | ?arrêt | | | |
+fugitive: | | | | flüchtende, flüchtenden | | |
+to-understand: ?get | | ?pillar | | | 搞懂 | |
+thing: | штука | | | | ?物 | |
+to-escape: | скрыться, скрываться | | enfuir, enfui | entkommen | 逃走 | |
+knowledge: | ученье | ?saber | savoir | | | | ?saber
+hen: chicken | =куры, =кур | | | | 鸡 | |
+goodbye: | | adiós | adieu | | | | adeus
+farmer: | крестьянин | | paysan | | | | camponês
+elephant: | | | | | 象 | |
+smooth: | | | | | 滑 | |
+special: | особый, особое | | | besondere | | |
+guy: fellow | | sujeto | gaillard | | | | sujeito
+brave: | | | | | | | valente
+low: | | | | untere, unterste | | أدنى |
+to-miss: | упускать, упустить | | | versäumen, versäumt | | |
+to-go-out: | | | | ?erlöschen | | |
+to-note-down: | | | | eintragen, eingetragen | 登记 | سجل | ?marcar
+stain-spot: patch | | | | | 水印 | |
+up-upstairs: | | | | | | | ?cima
+half: | | | | anderthalb | | |
+angry-annoyed: | | | énervé | | | |
+refund: | | | | | 退钱 | |
+im-sorry: | | | | | | | =desculpe
+exchange: | | | | umtausch | | استبدال |
+test: | тестирование | | | | | |
+resident: | | | riverain | | | |
+interesting: | | | | | | مثير |
+to-fall: | дешеветь, подешеветь | | baisser | | | |
+decrease: | | | baisse | | | |
+to-persuade: | | | | | | إقناع |
+responsible: | | | | | 负责 | |
+damage: | | | dommage | | | |
+to-inherit: | | | | vererben, vererbt | | |
+loan: | | | emprunt | | | |
+advantage: | выгода | | | | | |
+proof: | | | | nachweis | 检验 | |
+disappointed: | | | | | | |
+cool: | =прохладно | | | | | |
+soon: | | próximamente | prochainement | | 近期 | |
+to-mention: | | | | ?angeführt | | مذكور |
+to-suffer: | | ?afectado | pâtir | | | تضرر |
+end: | | | | | 结尾 | ختام |
+to-continue: | продолжаться | proseguir | | | | |
+grandmother: grandma | бабуля | abuelita | mamie | oma | | | vovó
+to-keep: | | | | | | احتفظ |
+to-inform: | | comunicar | | | 告知 | | informar
+to-arrive: | | | | | 抵达 | |
+because-of: | | ?debido | | aufgrund | 因 | |
+if: | | | | | 若 | |
+to-ask-for: | | rogar | | | | |
+training: | | | formation | ausbildung | | |
+club: | | | | | 社团 | |
+washing-up: | | ?fregar | | | | |
+leather: | | | | | 皮 | |
+festival: | | | | | 节 | |
+free-of-charge: | | gratuitamente | gratuitement, gratuité | | | مجان | ?graça
+according-to: | | | | ?angaben | | |
+cable: | проводка | | | | | | fiação
+free: freely | =свободно | | librement | | | |
+school: | школьный | escolar | scolaire | | | مدرسي | escolar
+device: | прибор | | | | | |
+stranger: | незнакомка | desconocida | inconnue | | | | desconhecida
+nurse: | медбрат | enfermero | infirmier | krankenpfleger | | ممرض | enfermeiro
+driver: | | | conducteur | | | | condutor
+amount: | | importe | | | | مبلغ |
+sum: | | | | | | مبلغ |
+whole-entire: | | | totalité | | 全部 | | integral
+to-demand: | требуемый | | réclamer, réclamé | fordern | | |
+increase: | | subida | hausse | erhöhung | | |
+sales-what-a-company-sells: | | | | | 销售 | |
+to-should: | | | | | 应当 | |
+to-examine: | рассматривать, рассматриваться | | | | 探讨 | |
+to-influence: | | | influer | | | |
+hardly-barely: | ?вряд | difícilmente | difficilement | | | | dificilmente
+effect: | | | | effekt | | |
+further-on: | дальнейший | | | | | |
+there-is-there-are: | | | | | | ?ثمة |
+bad: | | =mala, =malas | | | | |
+t-shirt: | | | ?tee, ?shirt | | T恤 | |
+outside-out: | ?вне | | ?hors | | | |
+to-write: | | | rédiger | | | |
+to-switch-off: | гасить, погасить | | | | | |
+to-postpone: | переносить, перенести | | | | | |
+reliable: | достоверный | | | | | |
+legal: | правовой | | | | | |
+to-describe: | | ?calificar | | | | |
+available: | | | | erhältlich | | متوفر |
+deep: deeply | | =profundamente | =profondément | | 深感 | | =profundamente
+kind: | любезный | | aimable | | | |
+opportunity: | | ocasión | | | | |
+day: | | | | | 日 | |
+factory: ?mill | | | | | 厂 | |
+to-apologise: | | | | verzeihung | 致歉, 深表歉意 | |
+to-help: | | | | | 帮 | |

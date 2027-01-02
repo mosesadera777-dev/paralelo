@@ -159,6 +159,8 @@ n B2 the claw | коготь | la garra | la griffe | die Kralle | 爪子 | ال
 n B1 the sweat | пот | el sudor | la sueur | der Schweiß | 汗, 汗水 | العرق | o suor
 n B1 the stomach (the organ) | желудок | el estómago | l'estomac | der Magen | 胃 | المعدة | o estômago
 n B2 the memory (what the mind can keep) | память | la memoria | la mémoire | das Gedächtnis | 记忆力 | الذاكرة | a memória
+n B2 the side (of the body) | бок | el costado | le flanc | die Flanke | 身子一侧 | الجنب | o flanco
+n B1 eyesight | зрение | la vista | la vue | das Sehvermögen | 视力 | البصر | a visão
 
 == looks A2 | Looks | Внешность | El aspecto | L'apparence | Aussehen | 外貌 | المظهر | A aparência
 + tall slim beautiful young old hair beard glasses face
@@ -232,6 +234,15 @@ a C1 ignorant | невежественный | ignorante | ignorant | unwissend 
 n B2 politeness | вежливость | la cortesía, la educación | la politesse | die Höflichkeit | 礼貌 | المجاملة, الأدب | a cortesia, a educação
 n B2 punctuality | пунктуальность | la puntualidad | la ponctualité | die Pünktlichkeit | 守时 | الالتزام بالمواعيد | a pontualidade
 n B2 sincerity | искренность | la sinceridad | la sincérité | die Aufrichtigkeit | 真诚 | الصراحة | a sinceridade
+n C1 carelessness | небрежность | el descuido, la negligencia | la négligence | die Nachlässigkeit | 粗心, 疏忽 | الإهمال | o descuido, a negligência
+n C1 the perfectionist | перфекционист | el perfeccionista | le perfectionniste | der Perfektionist | 完美主义者 | الساعي إلى الكمال | o perfeccionista
+a B1 unfriendly | недружелюбный, неприветливый | antipático | désagréable | unfreundlich | 不友好 | غير ودود | antipático
+a B2 harsh, abrupt | резкий | brusco | brusque | schroff | 生硬 | قاس, جاف | brusco
+n B2 the reputation | репутация | la reputación | la réputation | der Ruf | 名声, 名誉 | السمعة | a reputação
+n B2 discipline | дисциплина | la disciplina | la discipline | die Disziplin | 自律, 纪律 | الانضباط | a disciplina
+n B2 modesty | скромность | la modestia | la modestie | die Bescheidenheit | 谦虚 | التواضع | a modéstia
+a C1 provocative | провокационный, вызывающий | provocador, provocativo | provocateur, provocant | provokant | 挑衅的, 尖锐 | استفزازي | provocador, provocativo
+n C1 the provocation | провокация | la provocación | la provocation | die Provokation | 挑衅 | الاستفزاز | a provocação
 
 == feelings A2 | Feelings | Чувства | Los sentimientos | Les sentiments | Gefühle | 感情 | المشاعر | Os sentimentos
 + happy sad angry afraid proud surprised jealous calm lonely disappointed hope empathy
@@ -293,3 +304,10 @@ v B2 to care about | волноваться о | preocuparse por | se soucier de
 n C1 admiration | восхищение | la admiración | l'admiration | die Bewunderung | 钦佩 | الإعجاب | a admiração
 a C1 uneasy | тревожный, неприятный | inquieto | mal à l'aise | unbehaglich | 不安 | قلق | inquieto, desconfortável
 n C1 the declaration of love | признание в любви | la declaración de amor | la déclaration d'amour | die Liebeserklärung | 表白 | الاعتراف بالحب | a declaração de amor
+a B2 radiant, beaming | сияющий | radiante | rayonnant, radieux | strahlend | 眉开眼笑, 容光焕发 | مشرق | radiante
+a C1 torn (between two things) | разрываться | dividido | partagé, tiraillé | hergerissen, hin- und hergerissen | 左右为难, 摇摆 | ممزق | dividido
+v B1 to feel sorry for, pity | жалеть, пожалеть | sentir lástima por | avoir pitié de | Mitleid haben mit, bemitleiden | 可怜 | أشفق على | ter pena de
+n B2 pity | жалость | la lástima | la pitié | das Mitleid | 怜悯 | الشفقة | a piedade
+n C1 unease | беспокойство | la inquietud, el malestar | le malaise | das Unbehagen | 不安 | عدم الارتياح | a inquietação, o mal-estar
+v B2 to provoke, cause (a feeling) | вызывать, вызвать | provocar, suscitar | provoquer, susciter | hervorrufen | 引起, 惹 | أثار | provocar
+v B2 to tempt | искушать, соблазнять | tentar | tenter | reizen, in Versuchung führen | 诱惑 | أغرى | tentar

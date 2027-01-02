@@ -143,6 +143,7 @@ examhint = 25 questions from the whole level. 80% passes. | 25 вопросов 
 passneed = You need {x}% to pass. Look at the lines below and try again. | Нужно набрать {x}%. Посмотрите на строки ниже и попробуйте ещё раз. | Necesitas un {x} %. Repasa las frases de abajo e inténtalo otra vez. | Il faut {x} % pour réussir. Relisez les phrases ci-dessous et réessayez. | Du brauchst {x} %. Sieh dir die Sätze unten an und versuche es noch einmal. | 需要 {x}% 才能通过。看看下面的句子，再试一次。 | تحتاج إلى {x}٪ للنجاح. راجع الجمل أدناه وحاول مرة أخرى. | Você precisa de {x}%. Veja as frases abaixo e tente de novo.
 perfect = All correct! | Всё верно! | ¡Todo perfecto! | Tout est juste ! | Alles richtig! | 全对！ | كل شيء صحيح! | Tudo certo!
 donet = Well done! | Отлично! | ¡Bien hecho! | Bien joué ! | Gut gemacht! | 做得好！ | أحسنت! | Muito bem!
+through = Exercise done. | Упражнение пройдено. | Ejercicio terminado. | Exercice terminé. | Übung geschafft. | 练习完成。 | انتهى التمرين. | Exercício concluído.
 notyet = Not quite yet | Пока не получилось | Todavía no | Pas encore | Noch nicht ganz | 还差一点 | ليس بعد | Ainda não
 lookagain = Look at these again | Посмотрите ещё раз | Repasa estas | À revoir | Schau dir das noch einmal an | 再看看这些 | راجع هذه مرة أخرى | Veja estas de novo
 newcards = {x} new cards for your review. | Новых карточек для повторения: {x}. | {x} tarjetas nuevas para repasar. | {x} nouvelles cartes à réviser. | {x} neue Karten zum Wiederholen. | 复习中新增 {x} 张卡片。 | {x} بطاقات جديدة للمراجعة. | {x} cartões novos para revisar.

@@ -154,6 +154,8 @@ a B2 inconvenient | неудобный | incómodo | peu pratique | unpraktisch 
 a B2 dreadful | ужасный, жуткий | espantoso | affreux, épouvantable | scheußlich, grässlich | 糟糕透顶 | فظيع | horrível, pavoroso
 a C1 incompatible | несовместимый | incompatible | incompatible | unvereinbar | 不相容 | متعارض | incompatível
 a B2 empty-handed | с пустыми руками | con las manos vacías | les mains vides | mit leeren Händen | 空手 | خالي اليدين | de mãos vazias
+a B1 pointed, sharp | острый | puntiagudo | pointu | spitz | 尖 | مدبب | pontudo
+a B1 close (friends, relatives) | близкий | cercano, íntimo | proche, intime | eng, nahestehend | 亲密, 亲 | مقرب | próximo, chegado
 
 == adverbs A2 | How, when, how much | Как, когда, насколько | Cómo, cuándo, cuánto | Comment, quand, combien | Wie, wann, wie sehr | 怎样、何时、多少 | كيف ومتى وكم | Como, quando, quanto
 + always often sometimes never early late today tomorrow yesterday now soon suddenly again-once-more together alone exactly probably maybe-perhaps of-course almost-nearly especially otherwise
@@ -273,3 +275,5 @@ d B1 aside | в сторону | aparte, a un lado | de côté | beiseite | 一�
 d B2 wherever | где бы ни, куда бы ни | dondequiera que | où que | wo auch immer, wohin auch immer | 无论哪里 | أينما | onde quer que
 r B2 contrary to | вопреки | al contrario de, contrariamente a | contrairement à | entgegen | 与……相反 | خلافا لـ | ao contrário de
 r B1 onto | на | sobre, encima de | sur | auf | 到……上 | على | sobre, em cima de
+d B2 slightly | слегка | ligeramente | légèrement | leicht, geringfügig | 略, 稍微 | قليلا | ligeiramente, levemente
+d B2 surprisingly | удивительно | sorprendentemente | étonnamment | überraschend, erstaunlich | 出乎意料 | بشكل مفاجئ | surpreendentemente

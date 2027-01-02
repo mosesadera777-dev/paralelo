@@ -58,6 +58,19 @@ v C1 to preach | проповедовать | predicar | prêcher | predigen | �
 v C1 to wipe out (a people, a kind) | истребить, истреблять | exterminar, aniquilar | anéantir, exterminer | ausrotten, auslöschen | 消灭 | أباد | exterminar, aniquilar
 n C1 the Bible | Библия | la Biblia | la Bible | die Bibel | 圣经 | الكتاب المقدس | a Bíblia
 n C1 the ageing (of people) | старение | el envejecimiento | le vieillissement | die Alterung | 老化 | الشيخوخة | o envelhecimento
+n B2 the ban, prohibition | запрет | la prohibición | l'interdiction | das Verbot | 禁令 | الحظر, المنع | a proibição
+n C1 the fallen (in a war) | павшие | los caídos | les morts au combat | die Gefallenen | 阵亡者 | قتلى الحرب | os mortos em combate
+a B2 disabled | с инвалидностью | discapacitado, con discapacidad | handicapé | behindert | 残疾 | معاق | deficiente, com deficiência
+n B2 mobility | мобильность | la movilidad | la mobilité | die Mobilität | 出行, 流动性 | التنقل | a mobilidade
+n B2 control | контроль | el control | le contrôle | die Kontrolle | 控制 | السيطرة, الرقابة | o controle
+a B2 joint, shared | совместный | conjunto | conjoint | gemeinsam | 共同的, 共有 | مشترك | conjunto
+n B2 the use (of something) | использование | el uso | l'utilisation, l'usage | die Nutzung, der Gebrauch | 使用, 利用 | الاستخدام | o uso
+n B2 the monastery | монастырь | el monasterio, el convento | le monastère | das Kloster | 修道院 | الدير | o mosteiro
+v B2 to keep watch | дежурить, сторожить | hacer guardia | monter la garde | Wache halten | 守夜, 站岗 | تولى الحراسة | ficar de guarda
+v C1 to descend from | происходить от | proceder de, descender de | être issu de | abstammen von | 是…的后代 | انحدر من | descender de
+n B2 the scandal | скандал | el escándalo | le scandale | der Skandal | 丑闻 | الفضيحة | o escândalo
+n B2 the association | объединение, ассоциация | la asociación | l'association | der Verband | 协会, 社团 | الجمعية | a associação
+a B2 mutual | взаимный | mutuo, recíproco | mutuel, réciproque | gegenseitig | 相互 | متبادل | mútuo, recíproco
 
 == crime B2 | Law and crime | Закон и преступления | Ley y delito | Loi et délits | Recht und Verbrechen | 法律与犯罪 | القانون والجريمة | Lei e crime
 + court judge lawyer crime victim witness fine prison duty decision guilty innocent thief police law evidence justice to-steal to-accuse
@@ -86,6 +99,7 @@ v C1 to grant | предоставить, предоставлять | conceder 
 v C1 to invoke (a law) | сослаться, ссылаться | invocar | invoquer | sich berufen auf | 援引 | احتج بـ | invocar
 v C1 to adopt (a law, a plan) | принять закон | aprobar una ley, adoptar | adopter | verabschieden | 通过决议 | اعتمد قرارا | adotar, aprovar
 n B2 the chase | погоня | la persecución | la course-poursuite, la poursuite | die Verfolgungsjagd | 追逐戏、追逐 | المطاردة | a perseguição
+v B2 to break into (a house) | забраться, вломиться | entrar a robar | cambrioler, s'introduire | einbrechen | 闯入 | اقتحم | arrombar
 
 == environment B1 | Environment | Окружающая среда | El medio ambiente | L'environnement | Umwelt | 环境 | البيئة | O meio ambiente
 + environment climate-change pollution to-protect planet energy natural-disaster drought flood famine emission raw-material scarce sustainable forest
@@ -155,6 +169,27 @@ v C1 to expire | истечь, истекать | vencer, expirar | expirer | ab
 v C1 to halve | сократить вдвое | reducir a la mitad | réduire de moitié | halbieren | 减半 | خفض إلى النصف | reduzir pela metade
 n B2 the deal (agreement) | уговор | el trato | le marché (accord) | die Abmachung | 约定 | الاتفاق | o trato
 a B2 long-term | долгосрочный | a largo plazo | à long terme | langfristig | 长期 | طويل المدى | a longo prazo
+n C1 the index (of prices) | индекс | el índice | l'indice | der Index | 指数 | المؤشر | o índice
+v C1 to link, tie (to an index) | привязывать, привязать | vincular | indexer | koppeln | 挂钩 | ربط | atrelar, vincular
+v C2 to cap, limit | ограничивать | poner un tope a | plafonner | deckeln | 封顶 | وضع سقفا ل | pôr um teto em
+n B2 the sacrifice | жертва | el sacrificio | le sacrifice | das Opfer, die Abstriche | 牺牲 | التضحية | o sacrifício
+n B2 the share (of something) | доля | la proporción | la part | der Anteil | 份额, 比重 | الحصة, النسبة | a parcela
+n C1 prosperity | благополучие, благосостояние | la prosperidad | la prospérité | der Wohlstand | 繁荣, 富裕 | الرخاء, الازدهار | a prosperidade
+n B2 the taxpayer | налогоплательщик | el contribuyente | le contribuable | der Steuerzahler | 纳税人 | دافع الضرائب | o contribuinte
+n C1 the tax office | налоговая | Hacienda | le fisc | das Finanzamt | 税务局 | مصلحة الضرائب | a Receita Federal
+n C1 the giver, donor | даритель | el donante | le donateur | der Geber, der Spender | 捐助者 | المانح, المتبرع | o doador
+n C1 liability (for damage) | материальная ответственность | la responsabilidad civil | la responsabilité civile | die Haftung | 赔偿责任 | المسؤولية القانونية | a responsabilidade civil
+v C1 to profit (from) | наживаться, нажиться | beneficiarse de, lucrarse con | tirer profit de | profitieren von | 获利 | استفاد من | lucrar com
+a C1 unsold | нераспроданный | sin vender | invendu | unverkauft | 积压 | غير مباع | encalhado
+a B2 acceptable | приемлемый | aceptable, asumible | acceptable | akzeptabel, vertretbar | 可以接受的 | مقبول | aceitável
+a B2 stable | стабильный | estable | stable | stabil | 稳定 | مستقر | estável
+a B2 bearable | терпимый, сносный | soportable | supportable | erträglich | 可以忍受的 | محتمل | suportável
+n B2 plenty, abundance | достаток, изобилие | la abundancia | l'abondance | der Überfluss | 丰盛, 富足 | الوفرة | a fartura, a abundância
+n B2 the rouble | рубль | el rublo | le rouble | der Rubel | 卢布 | الروبل | o rublo
+a C1 textile | текстильный | textil | textile | textil | 纺织的 | نسيجي | têxtil
+n C1 the dye | краситель | el tinte | la teinture, le colorant | der Farbstoff | 染料 | الصبغة | o corante
+n B2 the negotiation | переговоры | la negociación | la négociation | die Verhandlung | 谈判 | المفاوضات | a negociação
+v B2 to go down, decrease | снижаться, снизиться, уменьшаться | disminuir, bajar | baisser, diminuer | sinken, zurückgehen | 下降, 减少 | انخفض | diminuir, baixar
 
 == ideas B1 | Thoughts and reasons | Мысли и причины | Ideas y razones | Idées et raisons | Gedanken und Gründe | 想法和理由 | الأفكار والأسباب | Ideias e razões
 + decision advantage disadvantage solution mistake doubt reason truth argument conclusion theory wish hope memory progress goal misunderstanding prejudice experience
@@ -220,3 +255,20 @@ v B2 to represent, stand for | представлять, обозначать | 
 n B1 the lesson (from life) | урок | la lección | la leçon | die Lehre | 教训, 道理 | العبرة | a lição
 n B2 the weak point | слабое место | el punto débil | le point faible | die Schwachstelle | 弱点 | نقطة الضعف | o ponto fraco
 n B2 the human world | мир людей | el mundo de los hombres | le monde des hommes | die Menschenwelt | 人间 | دنيا الناس | o mundo dos homens
+n C1 brilliance | блеск | la brillantez | le brio | die Brillanz | 精彩, 才华 | الروعة | o brilho
+n C1 the merit | заслуга, достоинство | el mérito | le mérite | das Verdienst | 优点, 功绩 | الميزة, الفضل | o mérito
+v C1 to lie in (of a reason, a difficulty) | заключаться в, крыться в | residir en, radicar en | résider dans | liegen in, bestehen in | 在于 | كمن في | residir em
+n C1 frequency | частота | la frecuencia | la fréquence | die Häufigkeit | 频率, 次数 | التكرار | a frequência
+n C1 the most, the maximum | максимум, предел | el máximo | le maximum | das Äußerste, das Maximum | 极限, 最大限度 | الحد الأقصى | o máximo
+n B2 ignorance | невежество, неученье | la ignorancia | l'ignorance | die Unwissenheit, das Unwissen | 无知 | الجهل | a ignorância
+n B2 the aspect | аспект | el aspecto | l'aspect | der Aspekt | 方面 | الجانب, الناحية | o aspecto
+a B2 concrete, specific | конкретный | concreto | concret | konkret | 具体 | محدد, ملموس | concreto
+a C1 legitimate | законный, обоснованный | legítimo | légitime | berechtigt, legitim | 合理, 正当 | مشروع | legítimo
+n C1 the definition | определение, толкование | la definición | la définition | die Definition | 定义 | التعريف | a definição
+a C1 constructive | конструктивный | constructivo | constructif | konstruktiv | 建设性的 | بناء | construtivo
+n B2 the stage, phase | стадия, этап | la fase, la etapa | le stade, la phase | das Stadium, die Phase | 阶段 | المرحلة | a fase, a etapa
+v C1 to follow (as a result) | следовать, вытекать | deducirse, seguirse | s'ensuivre, découler | sich ergeben | 由此得出 | ترتب على | decorrer
+d C1 from this, from it | из этого, отсюда | de ello | de cela | daraus | 由此 | من ذلك | daí, disso
+n B1 the level | уровень | el nivel | le niveau | das Niveau, die Ebene | 水平, 层面 | المستوى | o nível
+n B2 the quality, property | свойство | la cualidad, la propiedad | la propriété | die Eigenschaft | 特点, 特性 | الخاصية, الصفة | a propriedade
+d C1 in principle | в принципе | en principio, inicialmente | en principe | grundsätzlich, im Prinzip | 原则上 | من حيث المبدأ | em princípio

@@ -99,6 +99,10 @@ n B1 the scooter (you push with your foot) | самокат | el patinete | la t
 n B2 the airline | авиакомпания | la aerolínea | la compagnie aérienne | die Fluggesellschaft | 航空公司 | شركة الطيران | a companhia aérea
 n C1 the river crossing | переправа | el vado | le gué | der Flussübergang, die Furt | 渡口 | المعبر | a travessia, o vau
 v A2 to take (to a place, to somebody) | отнести, относить, отвезти, отвозить | llevar | emporter, emmener | hinbringen | 送去, 带去 | أخذ إلى | levar || akhadha ilā
+n B1 transport | транспорт | el transporte | le transport, les transports | der Verkehr, der Nahverkehr | 交通, 运输 | النقل, المواصلات | o transporte
+d B1 on board | на борту | a bordo | à bord | an Bord | 在船上 | على متن | a bordo
+a B1 electric | электрический | eléctrico | électrique | elektrisch | 电动 | كهربائي | elétrico
+n B2 the track (of a railway) | путь, рельсы | la vía | la voie | das Gleis | 轨道 | السكة | o trilho, a via
 
 == travel A2 | Travel | Путешествия | Los viajes | Les voyages | Reisen | 旅行 | السفر | As viagens
 + passport suitcase map beach hotel reservation reception single-room double-room holiday abroad border invitation photo ticket country

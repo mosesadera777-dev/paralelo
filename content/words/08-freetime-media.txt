@@ -154,6 +154,11 @@ n B2 the verb | глагол | el verbo | le verbe | das Verb | 动词 | الف�
 n B2 the noun | существительное | el sustantivo | le nom (grammaire), le substantif | das Substantiv, das Nomen | 名词 | الاسم (في النحو) | o substantivo
 n B2 the entry (in a dictionary) | словарная статья | la entrada (de diccionario) | l'entrée, l'article | der Eintrag | 词条 | المدخل | o verbete
 n B2 the line (of a poem) | строка, стих | el verso | le vers | der Vers, die Zeile | 诗句, 一行 | البيت (من الشعر) | o verso
+n B2 the column (in a newspaper) | колонка | la columna | la chronique | die Kolumne | 专栏 | العمود | a coluna, a crônica
+n B2 the bang | грохот, хлопок | el estruendo | la détonation | der Knall | 巨响 | الدوي | o estrondo
+v B2 to break out (of a fire, a war) | вспыхивать, вспыхнуть | declararse, estallar | se déclarer, éclater | ausbrechen | 突然发生, 爆发 | اندلع | irromper
+r B2 shortly before | незадолго до | poco antes de | peu avant | kurz vor | …前不久 | قبيل | pouco antes de
+v B1 to report (in the news) | сообщать, сообщить | informar, relatar | rapporter | berichten | 报道, 反映 | أفاد | relatar, noticiar
 
 == tales B1 | Tales and legends | Сказки и легенды | Cuentos y leyendas | Contes et légendes | Märchen und Sagen | 故事与传说 | حكايات وأساطير | Contos e lendas
 n the emperor | император | el emperador | l'empereur | der Kaiser | 皇帝 | الإمبراطور | o imperador

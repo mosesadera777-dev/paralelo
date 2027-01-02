@@ -41,6 +41,19 @@ v C1 to decline (an offer, an invitation) | отклонить, отклонят
 e C1 touché! | один-ноль в твою пользу! | ¡touché! | touché ! | touché! | 说得好！ | أصبت! | touché!
 e B2 for heaven's sake! | ради бога! | ¡por el amor de Dios! | pour l'amour du ciel ! | um Himmels willen! | 看在老天的份上！ | بالله عليك! | pelo amor de Deus!
 v C1 to object | возразить, возражать | objetar | objecter | einwenden | 反对 | اعترض | objetar, opor-se
+v C1 to deny (a report) | опровергать, опровергнуть | desmentir | démentir | dementieren | 否认 | نفى | desmentir
+v C1 to counter, reply sharply | возражать, возразить | replicar | rétorquer, répliquer | entgegnen, kontern | 反驳 | رد | rebater, retrucar
+v B2 to assure | заверять, заверить | asegurar | assurer | versichern | 向…保证, 保证 | أكد ل | assegurar, garantir
+v C1 to refer to | ссылаться на, сослаться на | referirse a | se référer à | sich beziehen auf | 提及 | أشار إلى | referir-se a
+v C1 to remark, note | отмечать, отметить | señalar, observar | remarquer, noter | anmerken | 指出 | نوه ب | observar
+v C1 to take note of | принимать к сведению, принять к сведению | tomar nota de | prendre note de, prendre acte de | zur Kenntnis nehmen | 获悉 | أخذ علما ب | tomar nota de
+v C1 to raise (a question) | поднимать, поднять | plantear | soulever | aufwerfen | 引出, 提出 | طرح | levantar
+v B2 to agree (a date, a plan) | согласовывать, согласовать | acordar | convenir de | vereinbaren | 商定 | اتفق على | combinar
+v C2 to coin (a word) | придумать | acuñar | forger | prägen | 造 | صاغ | cunhar
+d B1 fluently | свободно, бегло | con fluidez | couramment | fließend | 流利 | بطلاقة | com fluência, fluentemente
+n B2 the inconvenience | беспокойство, неудобство | la molestia | le dérangement, le désagrément | die Unannehmlichkeit, die Umstände | 不便 | الإزعاج | o transtorno, o incômodo
+n B1 Dr (before a name) | доктор | Dr. | Dr, docteur | Dr. | 博士 | الدكتور | Dr.
+a B2 formal | официальный, формальный | formal | formel | förmlich, formell | 正式 | رسمي | formal
 
 == science B2 | Science and research | Наука и исследования | Ciencia e investigación | Sciences et recherche | Wissenschaft und Forschung | 科学与研究 | العلم والبحث | Ciência e pesquisa
 + research scientist invention discovery experiment evidence hypothesis theory survey sample conclusion limitation significant risk progress energy planet to-invent to-discover to-develop
@@ -83,6 +96,10 @@ n C1 the scholar | учёный | el erudito | l'érudit | der Gelehrte | 学者
 n C1 the sceptic | скептик | el escéptico | le sceptique | der Skeptiker | 怀疑论者 | المشكك | o cético
 v C1 to presuppose | предполагать, предположить | presuponer | présupposer | voraussetzen | 预设 | افترض مسبقا | pressupor
 v C1 to compile | составлять, составить | compilar | compiler | zusammenstellen | 编写, 编 | جمع وألف | compilar
+n C1 the membrane, thin skin | мембрана, плёнка | la membrana | la membrane | die Membran | 薄膜, 膜 | الغشاء | a membrana
+n C1 the pore | пора | el poro | le pore | die Pore | 孔 | المسام | o poro
+n B2 the filter | фильтр | el filtro | le filtre | der Filter | 过滤器 | المرشح, الفلتر | o filtro
+n B2 the measurement | измерение | la medición | la mesure | die Messung | 测量 | القياس | a medição
 
 == abstract C1 | The finer words | Тонкие слова | Palabras de matiz | Les mots nuancés | Die feineren Wörter | 精细的词 | كلمات دقيقة | Palavras de nuance
 + nuance irony ambiguous persuasive inevitable subtle concise elegant willpower temptation empathy instinct compromise nuance wisdom paradox dilemma virtue conscience
@@ -249,3 +266,26 @@ v C1 to renovate | ремонтировать, отремонтировать | 
 v C1 to jump the queue | лезть без очереди | colarse | passer devant les autres | sich vordrängeln | 插队 | تخطى الدور | furar a fila
 v C1 to be slow (of a clock) | отставать, отстать | atrasarse, ir atrasado | retarder | nachgehen | 走慢 | تأخرت الساعة | atrasar
 n C1 the extent | мера, степень | la medida | la mesure | das Ausmaß | 程度 | المدى | a medida, a extensão
+a C1 philosophical | философский | filosófico | philosophique | philosophisch | 哲学的 | فلسفي | filosófico
+c C1 whereupon | после чего | tras lo cual | sur quoi | woraufhin, worauf | 于是 | وعندها | ao que
+r C2 for want of, for lack of | за неимением | a falta de | faute de | mangels, in Ermangelung | 由于没有 | لعدم وجود, لعدم | na falta de
+e C2 by a hair's breadth | на волосок | por un pelo | d'un cheveu | um Haaresbreite | 一丝一毫 | بمقدار شعرة | por um fio
+n C1 the outrage, impudence | наглость | la desfachatez | l'insolence | die Unverschämtheit | 无礼 | الوقاحة | o descaramento
+n C2 the shibboleth | шибболет | el shibolet, el sibolet | le schibboleth, le sibboleth | das Schibboleth, das Sibboleth | 示播列, 西播列 | شبولت, سبولت | o xibolete, o sibolete
+a C2 anatomical | анатомический | anatómico | anatomique | anatomisch | 解剖学的 | تشريحي | anatômico
+r C1 in the event of | в случае | en caso de | en cas de | im Falle | 如遇, 遇 | في حال | em caso de
+r C1 irrespective of | независимо от | con independencia de, independientemente de | indépendamment de | unabhängig von, ungeachtet | 不论, 与…无关 | بغض النظر عن | independentemente de
+r C2 without prejudice to | без ущерба для | sin perjuicio de | sans préjudice de | unbeschadet | 在不影响…的前提下 | دون المساس ب | sem prejuízo de
+a C1 respective | соответствующий | respectivo | respectif | jeweilig | 各自的 | كل من | respectivo
+a C1 entitled (to something) | имеющий право | con derecho a | en droit de | berechtigt | 有权 | له الحق في | com direito a
+n C1 disposal (being free to use) | распоряжение | la disposición | la disposition | die Verfügung | 支配 | التصرف | a disposição
+v C1 to have (at one's disposal) | располагать | disponer de, contar con | disposer de | verfügen über | 拥有, 设有 | امتلك | dispor de
+d C1 exclusively | исключительно | exclusivamente | exclusivement | ausschließlich | 仅限于 | حصرا | exclusivamente
+d C1 as soon as possible (formal) | в ближайшее время | a la mayor brevedad | dans les meilleurs délais | baldmöglichst | 尽早 | في أقرب وقت ممكن | com a maior brevidade
+a C1 knackered (slang) | вымотанный | hecho polvo | crevé | platt | 累趴下 | منهك | acabado
+n C2 Excellency | Превосходительство | Excelencia | Excellence | Exzellenz | 阁下 | صاحب السعادة | Excelência
+v C1 to shower, bombard (with questions) | засыпать | acribillar | bombarder | überschütten | 连珠炮似地问 | أمطر, انهال على | bombardear
+v C1 to stream, pour out | литься, струиться | brotar, manar | jaillir | strömen | 涌出, 射 | تدفق, انبعث | jorrar
+v C1 to run to (so many pages) | занимать, насчитывать | ocupar, abarcar | compter, s'étendre sur | umfassen | 长达 | امتد على | ocupar, abranger
+v C1 to catch (in the act) | застать врасплох | pillar, sorprender | surprendre, prendre sur le fait | ertappen | 当场抓住 | ضبط متلبسا | flagrar
+r B2 as for | что касается | en cuanto a | quant à | was … betrifft | 至于 | أما | quanto a

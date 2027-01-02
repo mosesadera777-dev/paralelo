@@ -115,6 +115,7 @@ n C1 the blacksmith | кузнец | el herrero | le forgeron | der Schmied | �
 n C1 the competitor | конкурент | el competidor | le concurrent | der Konkurrent, der Mitbewerber | 竞争对手 | المنافس | o concorrente
 n C1 the representative | представитель | el representante | le représentant | der Vertreter | 代表 | الممثل | o representante
 n B1 the shift (at work) | смена | el turno | l'équipe de travail | die Schicht | 值班 | الوردية، المناوبة | o turno
+n B1 the technician, repairman | мастер, техник | el técnico | le technicien | der Techniker | 技术人员 | الفني | o técnico
 
 == office B1 | At the office | В офисе | En la oficina | Au bureau | Im Büro | 办公室 | في المكتب | No escritório
 + office company computer meeting salary colleague boss experience deadline contract task career break appointment plan letter form signature message to-hire to-resign application job-interview promotion pay-rise employer employee working-hours cv
@@ -152,3 +153,20 @@ v B1 to turn to (somebody for help) | обращаться, обратиться
 v B2 to address (a letter to somebody) | адресовать | dirigir una carta | adresser | adressieren | 写给 | وجه رسالة إلى | endereçar
 a B2 written, in writing | письменный, письменно | por escrito | par écrit, écrit | schriftlich | 书面 | خطي, كتابي | por escrito
 n B1 the slip of paper | бумажка, листок | el papelito | le bout de papier | der Zettel | 纸条 | قصاصة الورق | o papelzinho
+n B2 the code | код | el código | le code | der Code | 密码, 代码 | الشفرة, الرمز | o código
+v C1 to delegate | делегировать | delegar | déléguer | delegieren | 委派 | فوض | delegar
+n C1 the leeway, room to manoeuvre | пространство для манёвра | el margen de maniobra | la marge de manœuvre | der Spielraum | 余地 | هامش المناورة | a margem de manobra
+n B2 the table (of figures) | таблица | la tabla | le tableau | die Tabelle | 表格 | الجدول | a tabela
+n B2 the reference (from a landlord, an employer) | отзыв | la referencia | la référence | die Referenz | 推荐信 | التوصية | a referência
+n B2 the workplace | рабочее место | el lugar de trabajo | le lieu de travail | der Arbeitsplatz | 工作场所 | مكان العمل | o local de trabalho
+n B2 the unemployed person | безработный | el desempleado, el parado | le chômeur | der Arbeitslose | 失业者 | العاطل عن العمل | o desempregado
+n B1 the weekday, working day | будний день | el día laborable | le jour ouvrable | der Werktag | 工作日 | يوم العمل | o dia útil
+n C1 the archive | архив | el archivo | les archives | das Archiv | 档案馆, 档案 | الأرشيف | o arquivo
+n C1 the postponement | перенос, отсрочка | el aplazamiento | le report | die Verschiebung | 延期 | التأجيل | o adiamento
+n B1 the event (organised) | мероприятие | el evento | la manifestation | die Veranstaltung | 活动 | الفعالية | o evento
+a B2 planned, expected | запланированный | previsto | prévu | geplant, vorgesehen | 预定的 | مقرر, متوقع | previsto
+d B2 at the latest | не позднее, самое позднее | a más tardar | au plus tard | spätestens | 最迟 | على أقصى تقدير | no máximo, o mais tardar
+d B1 at any time | в любое время, в любой момент | en cualquier momento | à tout moment | jederzeit | 随时 | في أي وقت | a qualquer momento
+v B2 to hand in | сдавать, сдать | entregar | rendre | abgeben | 交, 上交 | قدم | entregar
+n B2 the schedule (of a day) | график | la agenda | l'emploi du temps | der Zeitplan, der Terminplan | 日程, 日程安排 | جدول المواعيد | a agenda
+a B2 technical | технический | técnico | technique | technisch | 技术的 | تقني | técnico
