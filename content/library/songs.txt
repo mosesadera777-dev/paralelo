@@ -46,6 +46,35 @@ l When the blazing sun is gone, | Когда жаркое солнце ушло,
 l when he nothing shines upon, | когда оно уже ничего не освещает, | cuando ya no alumbra nada, | quand il n'éclaire plus rien, | wenn sie nichts mehr bescheint, | 当它不再照耀大地， | حين لا تضيء شيئًا، | quando já não ilumina nada, || ḥīna lā tuḍīʾ shayʾan,
 l then you show your little light, | ты показываешь свой маленький свет, | entonces muestras tu lucecita, | alors tu montres ta petite lumière, | dann zeigst du dein kleines Licht, | 你就亮出你小小的光， | عندها تظهرين نوركِ الصغير، | então você mostra a sua luzinha, || ʿindahā tuẓhirīna nūraki ṣ-ṣaghīr,
 l twinkle, twinkle, all the night. | мерцаешь, мерцаешь всю ночь. | brillas, brillas toda la noche. | tu brilles, tu brilles toute la nuit. | funkelst, funkelst die ganze Nacht. | 整夜闪呀，闪呀。 | تتلألئين، تتلألئين طوال الليل. | brilha, brilha a noite inteira. || tatalaʾlaʾīna, tatalaʾlaʾīna ṭawāla l-layl.
+== jingle A2 song en | Jingle Bells | Звените, бубенцы | Sonad, cascabeles | Sonnez, grelots | Klingt, Glöckchen | 铃儿响叮当 | رنّي يا أجراس | Toquem, sininhos
+about | The whole world sings it at Christmas, but Christmas is not in the text at all: it is about a fast ride through the snow. "O'er" is "over". | На Рождество её поёт весь мир, но Рождества в тексте вообще нет: это песня о быстрой езде по снегу. «O'er» — это «over». | El mundo entero la canta en Navidad, pero la Navidad no aparece en la letra: habla de un paseo veloz por la nieve. «O'er» es «over». | Le monde entier la chante à Noël, mais Noël n'est pas du tout dans le texte : elle parle d'une course rapide dans la neige. « O'er », c'est « over ». | Die ganze Welt singt es zu Weihnachten, aber Weihnachten kommt im Text gar nicht vor: Es geht um eine schnelle Fahrt durch den Schnee. „O'er“ ist „over“. | 全世界都在圣诞节唱它，可是歌词里根本没有圣诞节：唱的是坐着雪橇在雪地里飞跑。“o'er”就是“over”。 | يغنيها العالم كله في عيد الميلاد، لكن العيد لا يرد في الكلمات أبدًا: إنها عن جولة سريعة على الثلج. «o'er» هي «over». | O mundo inteiro a canta no Natal, mas o Natal nem aparece na letra: ela fala de um passeio veloz pela neve. “O'er” é “over”.
+by James Lord Pierpont, 1857
+bpm 168
+l Dashing through the snow | Мчимся по снегу | Corriendo por la nieve | Filant à travers la neige | Wir sausen durch den Schnee | 冲过雪地， | نندفع عبر الثلج | Correndo pela neve || nandafiʿ ʿabr ath-thalj
+~ D4 1 B4 1 A4 1 G4 1 D4 3
+l in a one-horse open sleigh, | в открытых санях с одной лошадкой, | en un trineo abierto de un caballo, | dans un traîneau ouvert à un cheval, | in einem offenen Schlitten mit einem Pferd, | 坐在一匹马拉的雪橇上， | في زلاجة مكشوفة يجرها حصان واحد، | num trenó aberto de um cavalo, || fī zallāja makshūfa yajurruhā ḥiṣān wāḥid,
+~ D4 .5 D4 .5 D4 1 B4 1 A4 1 G4 1 E4 4
+l o'er the fields we go, | мы едем по полям | vamos por los campos | nous allons par les champs | über die Felder geht's, | 我们越过田野， | نمضي فوق الحقول | vamos pelos campos || namḍī fawq al-ḥuqūl
+~ E4 1 C5 1 B4 1 A4 1 F#4 4
+l laughing all the way. | и смеёмся всю дорогу. | riendo todo el camino. | en riant tout le long du chemin. | und wir lachen den ganzen Weg. | 一路欢笑。 | ضاحكين طوال الطريق. | rindo o caminho todo. || ḍāḥikīn ṭawāl aṭ-ṭarīq.
+~ D5 1 D5 1 C5 1 A4 1 B4 4
+l Bells on bobtail ring, | Бубенцы звенят, | Suenan los cascabeles | Les grelots tintent | Am Pferd klingen Glöckchen, | 马儿身上铃铛响， | ترن الأجراس على الحصان | Tocam os sininhos || tarinn al-ajrās ʿalā l-ḥiṣān
+~ D4 1 B4 1 A4 1 G4 1 D4 4
+l making spirits bright; | и на душе светло; | y alegran el corazón; | et mettent le cœur en joie ; | das macht uns froh; | 大家心里真高兴； | فتفرح القلوب؛ | e alegram o coração; || fa-tafraḥ al-qulūb;
+~ D4 1 B4 1 A4 1 G4 1 E4 3
+l what fun it is to ride and sing | как весело ехать и петь | qué divertido es viajar y cantar | quel plaisir de rouler en chantant | was für ein Spaß, zu fahren und zu singen, | 一边坐雪橇一边唱歌多开心， | ما أمتع أن نركب ونغني | que divertido é andar e cantar || mā amtaʿ an narkab wa-nughannī
+~ E4 1 E4 1 C5 1 B4 1 A4 1 D5 1 D5 1 D5 1
+l a sleighing song tonight! | песню о санях этим вечером! | una canción de trineo esta noche! | une chanson de traîneau ce soir ! | heute Abend ein Schlittenlied! | 今晚唱一首雪橇歌！ | أغنية الزلاجة هذه الليلة! | uma canção de trenó hoje à noite! || ughniyat az-zallāja hādhihi l-layla!
+~ D5 1 E5 1 D5 1 C5 1 A4 1 G4 4
+--
+l Jingle bells, jingle bells, | Звените, бубенцы, звените, бубенцы, | Sonad, cascabeles, sonad, cascabeles, | Sonnez, grelots, sonnez, grelots, | Klingt, Glöckchen, klingt, Glöckchen, | 铃儿响，铃儿响， | رنّي يا أجراس، رنّي يا أجراس، | Toquem, sininhos, toquem, sininhos, || rinnī yā ajrās, rinnī yā ajrās,
+~ B4 1 B4 1 B4 2 B4 1 B4 1 B4 2
+l jingle all the way! | звените всю дорогу! | ¡sonad todo el camino! | sonnez tout le long du chemin ! | klingt den ganzen Weg! | 一路响个不停！ | رنّي طوال الطريق! | toquem o caminho todo! || rinnī ṭawāl aṭ-ṭarīq!
+~ B4 1 D5 1 G4 1.5 A4 .5 B4 4
+l Oh, what fun it is to ride | Ах, как весело ехать | ¡Ay, qué divertido es ir | Oh, quel plaisir de rouler | Ach, was für ein Spaß, zu fahren | 噢，坐着一匹马拉的雪橇 | آه، ما أمتع أن نركب | Ah, que divertido é andar || āh, mā amtaʿ an narkab
+~ C5 1 C5 1 C5 1.5 C5 .5 C5 1 B4 1 B4 1
+l in a one-horse open sleigh! | в открытых санях с одной лошадкой! | en un trineo abierto de un caballo! | dans un traîneau ouvert à un cheval ! | in einem offenen Schlitten mit einem Pferd! | 是多么开心！ | في زلاجة مكشوفة يجرها حصان واحد! | num trenó aberto de um cavalo! || fī zallāja makshūfa yajurruhā ḥiṣān wāḥid!
+~ B4 .5 B4 .5 D5 1 D5 1 C5 1 A4 1 G4 4
 == clementine B1 song en | Oh My Darling, Clementine | О моя дорогая Клементина | Ay, mi querida Clementina | Oh ma chère Clémentine | O mein Liebling Clementine | 噢，亲爱的克莱门汀 | يا حبيبتي كليمنتاين | Ah, minha querida Clementina
 about | A song of the gold rush: "forty-niners" were the people who came to California in 1849 to look for gold. It sounds sad, but it is a joke. | Песня времён золотой лихорадки: «сорокдевятниками» называли тех, кто в 1849 году приехал в Калифорнию искать золото. Звучит грустно, но это шутка. | Una canción de la fiebre del oro: los «forty-niners» eran quienes llegaron a California en 1849 en busca de oro. Suena triste, pero es una broma. | Une chanson de la ruée vers l'or : les « forty-niners » étaient ceux qui vinrent en Californie en 1849 chercher de l'or. Elle semble triste, mais c'est une plaisanterie. | Ein Lied aus der Zeit des Goldrauschs: „Forty-niners“ nannte man die Leute, die 1849 nach Kalifornien kamen, um Gold zu suchen. Es klingt traurig, ist aber ein Scherz. | 这是淘金热时代的歌：“forty-niner”指1849年到加利福尼亚淘金的人。听起来很悲伤，其实是个玩笑。 | أغنية من زمن حمى الذهب: كان «أهل التسعة والأربعين» هم من جاؤوا إلى كاليفورنيا عام 1849 بحثًا عن الذهب. تبدو حزينة، لكنها مزحة. | Uma canção da corrida do ouro: os “forty-niners” eram as pessoas que foram para a Califórnia em 1849 procurar ouro. Parece triste, mas é uma brincadeira.
 by Percy Montrose, 1884
@@ -136,6 +165,18 @@ l I'll cut three little rods | Срежу с берёзы три пруточк�
 ~ E5 .5 E5 .5 E5 .5 E5 .5 D5 1 C5 .5 C5 .5 B4 1 A4 1
 l and make myself three little pipes. | Сделаю себе три гудочка. | y me haré tres flautitas. | et je me ferai trois petits pipeaux. | und mache mir drei Pfeifchen. | 给自己做三支小笛子。 | وأصنع لنفسي ثلاثة مزامير. | e fazer para mim três flautinhas. || wa-aṣnaʿ li-nafsī thalāthat mazāmīr.
 ~ E5 .5 E5 .5 G5 .5 E5 .5 D5 .5 D5 .5 C5 .5 C5 .5 B4 1 A4 1
+== bayu A2 song ru | Bayu-bayushki-bayu | Баю-баюшки-баю | Bayu-báyushki-bayú | Bayou-bayouchki-bayou | Baju-bajuschki-baju | 巴尤，巴尤，快睡吧 | بايو بايوشكي بايو | Bayu-báyushki-bayú
+about | The lullaby of Russia. "Баю-бай" has no meaning, it is what you hum to a baby. Notice how almost every word becomes small and tender: волк, волчок; бок, бочок; лес, лесок. | Главная русская колыбельная. Почти каждое слово здесь становится маленьким и ласковым: волк — волчок, бок — бочок, лес — лесок. | La nana de Rusia. «Баю-бай» no significa nada: es lo que se tararea a un bebé. Fíjate en que casi todas las palabras se hacen pequeñas y tiernas: волк, волчок; бок, бочок; лес, лесок. | La berceuse de la Russie. « Баю-бай » ne veut rien dire : c'est ce qu'on fredonne à un bébé. Remarquez que presque chaque mot devient petit et tendre : волк, волчок ; бок, бочок ; лес, лесок. | Das Wiegenlied Russlands. „Баю-бай“ bedeutet nichts, man summt es einem Baby vor. Beachte, dass fast jedes Wort klein und zärtlich wird: волк, волчок; бок, бочок; лес, лесок. | 俄罗斯人人会唱的摇篮曲。“баю-бай”没有意思，是哄宝宝时哼的。注意，几乎每个词都变得又小又亲切：волк，волчок；бок，бочок；лес，лесок。 | تهويدة روسيا. «баю-бай» بلا معنى، وهي ما نهمهم به للرضيع. لاحظ أن كل كلمة تقريبًا تصبح صغيرة وحنونة: волк، волчок؛ бок، бочок؛ лес، лесок. | A cantiga de ninar da Rússia. “Баю-бай” não quer dizer nada: é o que se cantarola para um bebê. Repare que quase toda palavra fica pequena e carinhosa: волк, волчок; бок, бочок; лес, лесок.
+by Русская народная колыбельная
+l Hush, hush, hushaby, | Баю-баюшки-баю, | Ea, ea, a dormir, | Dodo, dodo, fais dodo, | Eia, eia, schlafe ein, | 巴尤，巴尤，快睡吧， | نم، نم يا صغيري، | Nana, nana, vá dormir, || nam, nam yā ṣaghīrī,
+l don't lie down at the edge of the bed: | не ложися на краю: | no te acuestes en el borde: | ne te couche pas au bord du lit : | leg dich nicht an den Rand: | 不要睡在床边上： | لا تنم على حافة السرير: | não se deite na beirada: || lā tanam ʿalā ḥāffat as-sarīr:
+l a little grey wolf will come | придёт серенький волчок | vendrá un lobito gris | un petit loup gris viendra | es kommt ein graues Wölflein | 会来一只小灰狼， | سيأتي ذئب رمادي صغير | vem um lobinho cinzento || sa-yaʾtī dhiʾb ramādī ṣaghīr
+l and grab you by your little side. | и ухватит за бочок. | y te agarrará del costadito. | et t'attrapera par le côté. | und packt dich an der Seite. | 一口咬住你的腰， | ويمسكك من جنبك. | e agarra você pelo ladinho. || wa-yumsikuka min janbik.
+l It will drag you off into the wood, | Он утащит во лесок, | Te llevará al bosquecillo, | Il t'emportera dans le petit bois, | Es schleppt dich in das Wäldchen | 把你拖进小树林， | سيجرّك إلى الغابة | Leva você para o bosque, || sa-yajurruka ilā l-ghāba
+l under a willow bush. | под ракитовый кусток. | debajo de un sauce. | sous un buisson de saule. | unter einen Weidenstrauch. | 拖到柳树丛下面。 | تحت شجيرة صفصاف. | para baixo de um salgueirinho. || taḥta shujayrat ṣafṣāf.
+--
+l Don't come to us, little wolf, | К нам, волчок, не ходи, | No vengas a casa, lobito, | Ne viens pas chez nous, petit loup, | Komm nicht zu uns, kleiner Wolf, | 小灰狼，别来我们家， | لا تأتِ إلينا يا ذئب، | Não venha à nossa casa, lobinho, || lā taʾti ilaynā yā dhiʾb,
+l don't wake our Masha. | нашу Машу не буди. | no despiertes a nuestra Masha. | ne réveille pas notre Macha. | weck unsere Mascha nicht. | 别吵醒我们的玛莎。 | لا توقظ ماشا الصغيرة. | não acorde a nossa Masha. || lā tūqiẓ māshā ṣ-ṣaghīra.
 == kalinka B1 song ru | Kalinka | Калинка | Kalinka | Kalinka | Kalinka | 卡林卡 | كالينكا | Kalinka
 about | The most famous Russian song in the world. Kalinka is the snowball tree with its red berries, malinka the raspberry: the endings -ka make the words tender. | Самая известная в мире русская песня. Её написал Иван Ларионов в 1860 году. | La canción rusa más famosa del mundo. Kalinka es el sauquillo, con sus bayas rojas, y malinka, la frambuesa: la terminación -ka hace cariñosas las palabras. | La chanson russe la plus célèbre du monde. Kalinka est la viorne aux baies rouges, malinka la framboise : la terminaison -ka rend les mots tendres. | Das bekannteste russische Lied der Welt. Kalinka ist der Schneeball mit seinen roten Beeren, Malinka die Himbeere: Die Endung -ka macht die Wörter zärtlich. | 世界上最有名的俄罗斯歌曲。卡林卡是结红果子的荚蒾，玛林卡是树莓：词尾-ka让词语听起来很亲切。 | أشهر أغنية روسية في العالم. كالينكا شجيرة ذات ثمار حمراء، ومالينكا توت العليق: اللاحقة -ka تجعل الكلمات لطيفة. | A canção russa mais famosa do mundo. Kalinka é o viburno, de frutinhas vermelhas, e malinka, a framboesa: a terminação -ka torna as palavras carinhosas.
 by Иван Ларионов, 1860
@@ -418,3 +459,488 @@ l I wish the rose | Я хотел бы, чтобы роза | Quisiera que la ro
 l were still on the rose bush, | всё ещё была на кусте, | siguiera en el rosal, | fût encore au rosier, | wäre noch am Strauch, | 还开在枝头上， | ما زالت على غصنها، | ainda estivesse na roseira,
 l and that my sweetheart | и чтобы моя милая подруга | y que mi dulce amiga | et que ma douce amie | und meine süße Liebste | 也希望我温柔的爱人， | وليت حبيبتي الحلوة | e que minha doce amada
 l still loved me. | всё ещё любила меня. | me siguiera queriendo. | fût encore à m'aimer. | liebte mich noch. | 还爱着我。 | ما زالت تحبني. | ainda me amasse.
+
+# ---- Deutsch
+== entchen A1 song de | All My Little Ducks | Все мои утята | Todos mis patitos | Tous mes petits canards | Alle meine Entchen | 我所有的小鸭子 | كل بطاتي الصغيرات | Todos os meus patinhos
+about | The first song that many German children can sing. The ending -chen makes everything small and dear: die Ente, das Entchen. | Первая песня, которую умеют петь многие немецкие дети. Окончание -chen делает всё маленьким и милым: die Ente, das Entchen. | La primera canción que saben cantar muchos niños alemanes. La terminación -chen hace las cosas pequeñas y queridas: die Ente, das Entchen. | La première chanson que savent chanter beaucoup d'enfants allemands. La terminaison -chen rend tout petit et mignon : die Ente, das Entchen. | Das erste Lied, das viele Kinder in Deutschland singen können. | 很多德国孩子会唱的第一首歌。词尾-chen让东西变得又小又可爱：die Ente，das Entchen。 | أول أغنية يستطيع كثير من الأطفال الألمان غناءها. النهاية -chen تجعل كل شيء صغيرًا ولطيفًا: die Ente، ‏das Entchen. | A primeira canção que muitas crianças alemãs sabem cantar. A terminação -chen deixa tudo pequeno e fofo: die Ente, das Entchen.
+by Volkslied, 19. Jahrhundert
+bpm 112
+l All my little ducks | Все мои утята | Todos mis patitos | Tous mes petits canards | Alle meine Entchen | 我所有的小鸭子 | كل بطاتي الصغيرات | Todos os meus patinhos || kull baṭṭātī ṣ-ṣaghīrāt
+~ C4 .5 D4 .5 E4 .5 F4 .5 G4 1 G4 1
+l swim on the lake, | плавают по озеру, | nadan en el lago, | nagent sur le lac, | schwimmen auf dem See, | 在湖上游泳， | تسبح في البحيرة، | nadam no lago, || tasbaḥ fī l-buḥayra,
+~ A4 .5 A4 .5 A4 .5 A4 .5 G4 2
+l swim on the lake, | плавают по озеру, | nadan en el lago, | nagent sur le lac, | schwimmen auf dem See, | 在湖上游泳， | تسبح في البحيرة، | nadam no lago, || tasbaḥ fī l-buḥayra,
+~ A4 .5 A4 .5 A4 .5 A4 .5 G4 2
+l little heads in the water, | головки в воде, | la cabecita en el agua, | la petite tête dans l'eau, | Köpfchen in das Wasser, | 小脑袋扎进水里， | رؤوسها الصغيرة في الماء، | a cabecinha na água, || ruʾūsuhā ṣ-ṣaghīra fī l-māʾ,
+~ F4 .5 F4 .5 F4 .5 F4 .5 E4 1 E4 1
+l little tails in the air. | хвостики кверху. | la colita hacia arriba. | la petite queue en l'air. | Schwänzchen in die Höh. | 小尾巴翘上天。 | وذيولها الصغيرة إلى أعلى. | o rabinho para cima. || wa-dhuyūluhā ṣ-ṣaghīra ilā aʿlā.
+~ D4 .5 D4 .5 D4 .5 D4 .5 C4 2
+--
+l All my little doves | Все мои голубки | Todas mis palomitas | Toutes mes petites colombes | Alle meine Täubchen | 我所有的小鸽子 | كل حماماتي الصغيرات | Todas as minhas pombinhas || kull ḥamāmātī ṣ-ṣaghīrāt
+~ C4 .5 D4 .5 E4 .5 F4 .5 G4 1 G4 1
+l coo on the roof, | воркуют на крыше, | arrullan en el tejado, | roucoulent sur le toit, | gurren auf dem Dach, | 在屋顶上咕咕叫， | تهدل على السطح، | arrulham no telhado, || tahdil ʿalā s-saṭḥ,
+~ A4 .5 A4 .5 A4 .5 A4 .5 G4 2
+l coo on the roof, | воркуют на крыше, | arrullan en el tejado, | roucoulent sur le toit, | gurren auf dem Dach, | 在屋顶上咕咕叫， | تهدل على السطح، | arrulham no telhado, || tahdil ʿalā s-saṭḥ,
+~ A4 .5 A4 .5 A4 .5 A4 .5 G4 2
+l if one flies up into the air, | взлетит одна в небо — | si una vuela por los aires, | si l'une s'envole dans les airs, | fliegt eins in die Lüfte, | 一只飞上了天， | إذا طارت واحدة في الهواء | se uma voa pelos ares, || idhā ṭārat wāḥida fī l-hawāʾ
+~ F4 .5 F4 .5 F4 .5 F4 .5 E4 1 E4 1
+l they all fly after it. | все летят следом. | todas vuelan detrás. | toutes s'envolent derrière. | fliegen alle nach. | 大家都跟着飞。 | طارت كلها خلفها. | todas voam atrás. || ṭārat kulluhā khalfahā.
+~ D4 .5 D4 .5 D4 .5 D4 .5 C4 2
+--
+l All my hens | Все мои курочки | Todas mis gallinas | Toutes mes poules | Alle meine Hühner | 我所有的母鸡 | كل دجاجاتي | Todas as minhas galinhas || kull dajājātī
+~ C4 .5 D4 .5 E4 .5 F4 .5 G4 1 G4 1
+l scratch in the straw, | роются в соломе, | escarban en la paja, | grattent dans la paille, | scharren in dem Stroh, | 在稻草里刨， | تنبش في القش، | ciscam na palha, || tanbush fī l-qashsh,
+~ A4 .5 A4 .5 A4 .5 A4 .5 G4 2
+l scratch in the straw, | роются в соломе, | escarban en la paja, | grattent dans la paille, | scharren in dem Stroh, | 在稻草里刨， | تنبش في القش، | ciscam na palha, || tanbush fī l-qashsh,
+~ A4 .5 A4 .5 A4 .5 A4 .5 G4 2
+l if they find a little grain, | найдут зёрнышко — | si encuentran un granito, | si elles trouvent un petit grain, | finden sie ein Körnchen, | 找到一粒小谷子， | إذا وجدت حبة صغيرة | se acham um grãozinho, || idhā wajadat ḥabba ṣaghīra
+~ F4 .5 F4 .5 F4 .5 F4 .5 E4 1 E4 1
+l they are all happy. | все рады. | todas están contentas. | elles sont toutes contentes. | sind sie alle froh. | 大家都高兴。 | فرحت كلها. | todas ficam contentes. || fariḥat kulluhā.
+~ D4 .5 D4 .5 D4 .5 D4 .5 C4 2
+== tannenbaum A2 song de | O Fir Tree | О ёлочка | Oh, abeto | Ô sapin | O Tannenbaum | 哦，冷杉树 | يا شجرة التنوب | Ó pinheiro
+about | The Christmas tree came into the world's living rooms from Germany, and this song travelled with it. | Рождественская ёлка пришла в дома всего мира из Германии, а вместе с ней пришла и эта песня. | El árbol de Navidad llegó de Alemania a las casas de todo el mundo, y esta canción viajó con él. | Le sapin de Noël est venu d'Allemagne dans les maisons du monde entier, et cette chanson a voyagé avec lui. | Der Weihnachtsbaum kam aus Deutschland in die Wohnzimmer der Welt, und dieses Lied reiste mit. | 圣诞树从德国走进了全世界的客厅，这首歌也跟着它一起旅行。 | انتقلت شجرة عيد الميلاد من ألمانيا إلى بيوت العالم كله، وسافرت معها هذه الأغنية. | A árvore de Natal chegou da Alemanha às casas do mundo inteiro, e esta canção viajou com ela.
+by Ernst Anschütz, 1824
+bpm 96
+l O fir tree, O fir tree, | О ёлочка, о ёлочка, | Oh, abeto, oh, abeto, | Ô sapin, ô sapin, | O Tannenbaum, o Tannenbaum, | 哦，冷杉树，哦，冷杉树， | يا شجرة التنوب، يا شجرة التنوب، | Ó pinheiro, ó pinheiro, || yā shajarat at-tannūb, yā shajarat at-tannūb,
+~ D4 1 G4 .75 G4 .25 G4 1 A4 1 B4 .75 B4 .25 B4 1.5
+l how faithful are your needles! | как верны твои иголки! | ¡qué fieles son tus hojas! | que tes feuilles sont fidèles ! | wie treu sind deine Blätter! | 你的叶子多么忠诚！ | ما أوفى أوراقكِ! | como são fiéis as suas folhas! || mā awfā awrāqaki!
+~ G4 .5 A4 .5 B4 .5 C5 1 F#4 1 A4 1 G4 1 - .5
+l You are green not only in summer, | Ты зеленеешь не только летом, | No estás verde solo en verano, | Tu n'es pas vert seulement en été, | Du grünst nicht nur zur Sommerzeit, | 你不只在夏天才绿， | لستِ خضراء في الصيف فقط، | Você não fica verde só no verão, || lasti khaḍrāʾ fī ṣ-ṣayf faqaṭ,
+~ B4 .5 D5 .5 B4 .5 E5 1.5 D5 .5 D5 .75 C5 .25 C5 1.5
+l no, also in winter, when it snows. | нет, и зимой, когда идёт снег. | no, también en invierno, cuando nieva. | non, en hiver aussi, quand il neige. | nein, auch im Winter, wenn es schneit. | 不，下雪的冬天你也绿。 | بل في الشتاء أيضًا، حين يسقط الثلج. | não, também no inverno, quando neva. || bal fī sh-shitāʾ ayḍan, ḥīna yasquṭ ath-thalj.
+~ C5 .5 C5 .5 A4 .5 D5 1.5 C5 .5 C5 .75 B4 .25 B4 1
+l O fir tree, O fir tree, | О ёлочка, о ёлочка, | Oh, abeto, oh, abeto, | Ô sapin, ô sapin, | O Tannenbaum, o Tannenbaum, | 哦，冷杉树，哦，冷杉树， | يا شجرة التنوب، يا شجرة التنوب، | Ó pinheiro, ó pinheiro, || yā shajarat at-tannūb, yā shajarat at-tannūb,
+~ D4 1 G4 .75 G4 .25 G4 1 A4 1 B4 .75 B4 .25 B4 1.5
+l how faithful are your needles! | как верны твои иголки! | ¡qué fieles son tus hojas! | que tes feuilles sont fidèles ! | wie treu sind deine Blätter! | 你的叶子多么忠诚！ | ما أوفى أوراقكِ! | como são fiéis as suas folhas! || mā awfā awrāqaki!
+~ G4 .5 A4 .5 B4 .5 C5 1 F#4 1 A4 1 G4 1 - 1
+--
+l O fir tree, O fir tree, | О ёлочка, о ёлочка, | Oh, abeto, oh, abeto, | Ô sapin, ô sapin, | O Tannenbaum, o Tannenbaum, | 哦，冷杉树，哦，冷杉树， | يا شجرة التنوب، يا شجرة التنوب، | Ó pinheiro, ó pinheiro, || yā shajarat at-tannūb, yā shajarat at-tannūb,
+~ D4 1 G4 .75 G4 .25 G4 1 A4 1 B4 .75 B4 .25 B4 1.5
+l I like you very much! | ты мне очень нравишься! | ¡me gustas mucho! | tu me plais beaucoup ! | du kannst mir sehr gefallen! | 我非常喜欢你！ | كم تعجبينني! | eu gosto muito de você! || kam tuʿjibīnanī!
+~ G4 .5 A4 .5 B4 .5 C5 1 F#4 1 A4 1 G4 1 - .5
+l How often at Christmas time | Как часто в рождественские дни | ¡Cuántas veces, en Navidad, | Que de fois, au temps de Noël, | Wie oft hat nicht zur Weihnachtszeit | 多少次，在圣诞节的时候， | كم مرة في عيد الميلاد | Quantas vezes, no Natal, || kam marra fī ʿīd al-mīlād
+~ B4 .5 D5 .5 B4 .5 E5 1.5 D5 .5 D5 .75 C5 .25 C5 1.5
+l has a tree like you made me happy! | такое дерево, как ты, радовало меня! | un árbol como tú me ha alegrado! | un arbre comme toi m'a réjoui ! | ein Baum von dir mich hoch erfreut! | 像你这样的树让我满心欢喜！ | أسعدتني شجرة مثلكِ! | uma árvore como você me alegrou! || asʿadatnī shajara mithluki!
+~ C5 .5 C5 .5 A4 .5 D5 1.5 C5 .5 C5 .75 B4 .25 B4 1
+l O fir tree, O fir tree, | О ёлочка, о ёлочка, | Oh, abeto, oh, abeto, | Ô sapin, ô sapin, | O Tannenbaum, o Tannenbaum, | 哦，冷杉树，哦，冷杉树， | يا شجرة التنوب، يا شجرة التنوب، | Ó pinheiro, ó pinheiro, || yā shajarat at-tannūb, yā shajarat at-tannūb,
+~ D4 1 G4 .75 G4 .25 G4 1 A4 1 B4 .75 B4 .25 B4 1.5
+l I like you very much! | ты мне очень нравишься! | ¡me gustas mucho! | tu me plais beaucoup ! | du kannst mir sehr gefallen! | 我非常喜欢你！ | كم تعجبينني! | eu gosto muito de você! || kam tuʿjibīnanī!
+~ G4 .5 A4 .5 B4 .5 C5 1 F#4 1 A4 1 G4 2
+== mond B1 song de | The Moon Has Risen | Взошла луна | Ha salido la luna | La lune s'est levée | Der Mond ist aufgegangen | 月亮升起来了 | طلع القمر | A lua nasceu
+about | The best-loved evening song in the German language. Poetic forms: "goldnen" for "goldenen", "schweiget" for "schweigt", "Sternlein" for "little stars". | Самая любимая вечерняя песня на немецком языке. Поэтические формы: «goldnen» вместо «goldenen», «schweiget» вместо «schweigt», «Sternlein» — звёздочки. | La canción de la noche más querida en alemán. Formas poéticas: «goldnen» por «goldenen», «schweiget» por «schweigt», «Sternlein» por «estrellitas». | La chanson du soir la plus aimée en allemand. Formes poétiques : « goldnen » pour « goldenen », « schweiget » pour « schweigt », « Sternlein » pour « petites étoiles ». | Das beliebteste deutsche Abendlied. Dichterische Formen: „goldnen“ statt „goldenen“, „schweiget“ statt „schweigt“, „Sternlein“ statt „kleine Sterne“. | 德语里最受喜爱的晚歌。诗歌用的形式：“goldnen”就是“goldenen”，“schweiget”就是“schweigt”，“Sternlein”是“小星星”。 | أحب أغاني المساء في اللغة الألمانية. صيغ شعرية: «goldnen» بدلًا من «goldenen»، و«schweiget» بدلًا من «schweigt»، و«Sternlein» أي «نجوم صغيرة». | A canção de ninar mais querida da língua alemã. Formas poéticas: “goldnen” em vez de “goldenen”, “schweiget” em vez de “schweigt”, “Sternlein” = “estrelinhas”.
+by Matthias Claudius, 1779
+bpm 92
+l The moon has risen, | Взошла луна, | Ha salido la luna, | La lune s'est levée, | Der Mond ist aufgegangen, | 月亮升起来了， | طلع القمر، | A lua nasceu,
+~ G4 1 A4 1 G4 1 C5 1 B4 1 A4 2 G4 1
+l the little golden stars shine | золотые звёздочки сияют | las estrellitas doradas brillan | les petites étoiles d'or brillent | die goldnen Sternlein prangen | 金色的小星星 | والنجوم الذهبية الصغيرة تتلألأ | as estrelinhas douradas brilham
+~ B4 1 B4 1 B4 1 E5 1 D5 1 C5 2 B4 1
+l in the sky, bright and clear. | на небе ярко и ясно. | en el cielo, claras y luminosas. | au ciel, vives et claires. | am Himmel hell und klar. | 在天上闪耀，又明又亮。 | في السماء ساطعة صافية. | no céu, claras e luminosas.
+~ B4 1 B4 1 B4 1 C5 1 B4 1 A4 2 - 1
+l The forest stands black and silent, | Лес стоит чёрный и молчит, | El bosque está negro y calla, | La forêt se dresse, noire, et se tait, | Der Wald steht schwarz und schweiget, | 森林黑黑的，静静的， | الغابة واقفة سوداء صامتة، | O bosque está negro e em silêncio,
+~ G4 1 A4 1 G4 1 C5 1 B4 1 A4 2 G4 1
+l and from the meadows rises | а с лугов поднимается | y de los prados sube | et des prés s'élève | und aus den Wiesen steiget | 草地上升起了 | ومن المروج يرتفع | e dos prados sobe
+~ B4 1 B4 1 B4 1 E5 1 D5 1 C5 2 B4 1
+l the wonderful white mist. | чудесный белый туман. | la maravillosa niebla blanca. | le merveilleux brouillard blanc. | der weiße Nebel wunderbar. | 奇妙的白雾。 | ضباب أبيض عجيب. | a maravilhosa névoa branca.
+~ B4 1 B4 1 B4 1 C5 1 B4 1 A4 1 A4 1 G4 2
+--
+l How quiet the world is, | Как тих мир, | Qué silencioso está el mundo, | Que le monde est calme | Wie ist die Welt so stille | 世界多么安静， | ما أهدأ العالم، | Como o mundo está quieto
+~ G4 1 A4 1 G4 1 C5 1 B4 1 A4 2 G4 1
+l and, wrapped in the dusk, | и, окутанный сумерками, | y, envuelto en el crepúsculo, | et, sous le voile du crépuscule, | und in der Dämmrung Hülle | 裹在暮色里， | وهو ملتف بالغسق، | e, envolto no crepúsculo,
+~ B4 1 B4 1 B4 1 E5 1 D5 1 C5 2 B4 1
+l so cosy and so sweet, | как он уютен и мил, | qué íntimo y qué dulce, | si intime et si doux, | so traulich und so hold | 那么温馨，那么可爱， | وما أدفأه وما أحلاه، | tão aconchegante e tão doce,
+~ B4 1 B4 1 B4 1 C5 1 B4 1 A4 2 - 1
+l like a quiet little room | словно тихая комната, | como un cuarto tranquilo | comme une chambre tranquille | als eine stille Kammer, | 就像一间安静的小屋， | كغرفة هادئة | como um quarto sossegado
+~ G4 1 A4 1 G4 1 C5 1 B4 1 A4 2 G4 1
+l where the sorrow of the day | где все горести дня | donde la pena del día | où vous devez, en dormant, | wo ihr des Tages Jammer | 白天的忧愁， | حيث همّ النهار | onde a tristeza do dia
+~ B4 1 B4 1 B4 1 E5 1 D5 1 C5 2 B4 1
+l is to be slept away and forgotten. | вам нужно проспать и забыть. | debéis olvidarla durmiendo. | oublier le chagrin du jour. | verschlafen und vergessen sollt. | 你们该在睡梦中忘掉。 | تنامون فتنسونه. | vocês devem esquecer dormindo.
+~ B4 1 B4 1 B4 1 C5 1 B4 1 A4 1 A4 1 G4 2
+--
+l Do you see the moon up there? | Видите там луну? | ¿Veis la luna allá arriba? | Voyez-vous la lune là-haut ? | Seht ihr den Mond dort stehen? | 你们看见那边的月亮了吗？ | أترون القمر هناك؟ | Vocês veem a lua lá no alto?
+~ G4 1 A4 1 G4 1 C5 1 B4 1 A4 2 G4 1
+l Only half of it can be seen, | Видна только половина, | Solo se ve la mitad, | On n'en voit que la moitié, | Er ist nur halb zu sehen | 只看得见一半， | لا يُرى منه إلا نصفه، | Só se vê metade dela,
+~ B4 1 B4 1 B4 1 E5 1 D5 1 C5 2 B4 1
+l and yet it is round and beautiful. | а всё же она круглая и прекрасная. | y, sin embargo, es redonda y hermosa. | et pourtant elle est ronde et belle. | und ist doch rund und schön. | 可它其实又圆又美。 | ومع ذلك فهو مستدير وجميل. | e, no entanto, ela é redonda e bela.
+~ B4 1 B4 1 B4 1 C5 1 B4 1 A4 2 - 1
+l So it is with many things | Так и со многими вещами, | Así son muchas cosas | Il en est ainsi de bien des choses | So sind wohl manche Sachen, | 有些事情也是这样： | وهكذا أشياء كثيرة | Assim são muitas coisas
+~ G4 1 A4 1 G4 1 C5 1 B4 1 A4 2 G4 1
+l that we laugh at without a care | над которыми мы спокойно смеёмся, | de las que nos reímos tan tranquilos | dont nous rions sans crainte | die wir getrost belachen, | 我们放心地嘲笑它们， | نضحك منها مطمئنين | de que rimos sem receio
+~ B4 1 B4 1 B4 1 E5 1 D5 1 C5 2 B4 1
+l because our eyes don't see them. | потому что наши глаза их не видят. | porque nuestros ojos no las ven. | parce que nos yeux ne les voient pas. | weil unsre Augen sie nicht sehn. | 只因为我们的眼睛看不见。 | لأن عيوننا لا تراها. | porque nossos olhos não as veem.
+~ B4 1 B4 1 B4 1 C5 1 B4 1 A4 1 A4 1 G4 2
+== nacht B1 song de | Silent Night | Тихая ночь | Noche de paz | Douce nuit | Stille Nacht | 平安夜 | ليلة صامتة | Noite feliz
+about | Two friends wrote it in 1818 for a village church near Salzburg. Today it is sung in more than three hundred languages. | Двое друзей написали её в 1818 году для сельской церкви под Зальцбургом. Сегодня её поют более чем на трёхстах языках. | Dos amigos la escribieron en 1818 para la iglesia de un pueblo cerca de Salzburgo. Hoy se canta en más de trescientas lenguas. | Deux amis l'écrivirent en 1818 pour une église de village près de Salzbourg. On la chante aujourd'hui dans plus de trois cents langues. | Zwei Freunde schrieben es 1818 für eine Dorfkirche bei Salzburg. Heute wird es in mehr als dreihundert Sprachen gesungen. | 1818年，两个朋友为萨尔茨堡附近的一座乡村教堂写了这首歌。今天有三百多种语言的人唱它。 | كتبها صديقان عام 1818 لكنيسة قرية قرب سالزبورغ. تُغنى اليوم بأكثر من ثلاثمئة لغة. | Dois amigos a escreveram em 1818 para a igreja de uma aldeia perto de Salzburgo. Hoje ela é cantada em mais de trezentas línguas.
+by Joseph Mohr, Franz Xaver Gruber, 1818
+bpm 76
+l Silent night, holy night! | Тихая ночь, святая ночь! | ¡Noche silenciosa, noche santa! | Nuit silencieuse, sainte nuit ! | Stille Nacht, heilige Nacht! | 寂静的夜，神圣的夜！ | ليلة صامتة، ليلة مقدسة! | Noite silenciosa, noite santa!
+~ G4 .75 A4 .25 G4 .5 E4 1.5 G4 .75 A4 .25 G4 .5 E4 1.5
+l Everything is asleep; only awake | Всё спит, не спит | Todo duerme, solo vela | Tout dort, seul veille | Alles schläft, einsam wacht | 万物都睡了，醒着的 | الكل نائم، ولا يسهر | Tudo dorme, só vela
+~ D5 1 D5 .5 B4 1.5 C5 1 C5 .5 G4 1.5
+l is the dear, most holy couple. | лишь дорогая, пресвятая чета. | la amada y santísima pareja. | le couple cher et très saint. | nur das traute, hochheilige Paar. | 只有那亲爱的、至圣的一对。 | إلا الزوجان العزيزان المقدسان. | o querido e santíssimo casal.
+~ A4 1 A4 .5 C5 .75 B4 .25 A4 .5 G4 .75 A4 .25 G4 .5 E4 1.5
+l Sweet boy with curly hair, | Милый мальчик кудрявый, | Dulce niño de pelo rizado, | Doux enfant aux cheveux bouclés, | Holder Knabe im lockigen Haar, | 可爱的鬈发小男孩， | أيها الطفل الجميل ذو الشعر المجعد، | Doce menino de cabelos cacheados,
+~ A4 1 A4 .5 C5 .75 B4 .25 A4 .5 G4 .75 A4 .25 G4 .5 E4 1.5
+l sleep in heavenly peace, | спи в небесном покое, | duerme en la paz del cielo, | dors dans la paix du ciel, | schlaf in himmlischer Ruh, | 在天国的安宁里睡吧， | نم في سكينة السماء، | durma na paz do céu,
+~ D5 1 D5 .5 F5 .75 D5 .25 B4 .5 C5 1.5 E5 1.5
+l sleep in heavenly peace. | спи в небесном покое. | duerme en la paz del cielo. | dors dans la paix du ciel. | schlaf in himmlischer Ruh. | 在天国的安宁里睡吧。 | نم في سكينة السماء. | durma na paz do céu.
+~ C5 .5 G4 .5 E4 .5 G4 .75 F4 .25 D4 .5 C4 3
+== gedanken B2 song de | Thoughts Are Free | Мысли свободны | Los pensamientos son libres | Les pensées sont libres | Die Gedanken sind frei | 思想是自由的 | الأفكار حرة | Os pensamentos são livres
+about | For more than two hundred years people have sung it against tyranny and censorship. "Und sperrt man mich ein" means "und wenn man mich einsperrt": the verb at the beginning replaces "wenn". | Уже более двухсот лет её поют против тирании и цензуры. «Und sperrt man mich ein» значит «und wenn man mich einsperrt»: глагол в начале заменяет «wenn». | Desde hace más de doscientos años se canta contra la tiranía y la censura. «Und sperrt man mich ein» significa «und wenn man mich einsperrt»: el verbo al principio sustituye a «wenn». | Depuis plus de deux cents ans, on la chante contre la tyrannie et la censure. « Und sperrt man mich ein » veut dire « und wenn man mich einsperrt » : le verbe en tête remplace « wenn ». | Seit über zweihundert Jahren singt man es gegen Tyrannei und Zensur. „Und sperrt man mich ein“ heißt „und wenn man mich einsperrt“: Das Verb am Anfang ersetzt „wenn“. | 两百多年来，人们唱它来反抗暴政和审查。“Und sperrt man mich ein”就是“und wenn man mich einsperrt”：动词放在句首，代替“wenn”。 | منذ أكثر من مئتي سنة يغنيها الناس ضد الطغيان والرقابة. «Und sperrt man mich ein» تعني «und wenn man mich einsperrt»: الفعل في أول الجملة يحل محل «wenn». | Há mais de duzentos anos ela é cantada contra a tirania e a censura. “Und sperrt man mich ein” quer dizer “und wenn man mich einsperrt”: o verbo no início substitui “wenn”.
+by Volkslied, um 1790
+bpm 126
+l Thoughts are free, | Мысли свободны, | Los pensamientos son libres, | Les pensées sont libres, | Die Gedanken sind frei, | 思想是自由的， | الأفكار حرة، | Os pensamentos são livres,
+~ G4 .5 G4 .5 C5 1 C5 1 E5 .5 C5 .5 G4 2
+l who can guess them? | кто их угадает? | ¿quién puede adivinarlos? | qui peut les deviner ? | wer kann sie erraten? | 谁能猜得到？ | من يستطيع أن يخمنها؟ | quem pode adivinhá-los?
+~ G4 1 F4 1 D4 1 G4 1 E4 1 C4 1
+l They fly past | Они пролетают мимо, | Pasan volando | Elles s'enfuient | Sie fliehen vorbei | 它们一闪而过， | تمر مسرعة | Passam voando
+~ G4 1 C5 1 C5 1 E5 .5 C5 .5 G4 2
+l like shadows in the night. | словно ночные тени. | como sombras en la noche. | comme des ombres nocturnes. | wie nächtliche Schatten. | 就像夜里的影子。 | كظلال الليل. | como sombras na noite.
+~ G4 1 F4 1 D4 1 G4 1 E4 1 C4 1
+l No one can know them, | Никто не может их знать, | Nadie puede conocerlos, | Personne ne peut les connaître, | Kein Mensch kann sie wissen, | 没有人能知道， | لا أحد يستطيع أن يعرفها، | Ninguém pode conhecê-los,
+~ C5 1 B4 1 D5 1.5 B4 .5 C5 1 E5 1
+l no hunter can shoot them. | ни один охотник — подстрелить. | ningún cazador puede abatirlos. | aucun chasseur ne peut les abattre. | kein Jäger erschießen. | 没有猎人能射中。 | ولا صياد يستطيع أن يصيبها. | nenhum caçador pode abatê-los.
+~ C5 1 B4 1 D5 1.5 B4 .5 C5 1 E5 1
+l And so it stays: | Так было и будет: | Y así seguirá siendo: | Et il en sera toujours ainsi : | Es bleibet dabei: | 事实永远如此： | ويبقى الأمر كما هو: | E assim continuará sendo:
+~ C5 1 A4 1 A4 1 C5 .5 A4 .5 G4 2
+l thoughts are free! | мысли свободны! | ¡los pensamientos son libres! | les pensées sont libres ! | die Gedanken sind frei! | 思想是自由的！ | الأفكار حرة! | os pensamentos são livres!
+~ G4 .5 E5 .5 E5 .5 D5 .5 C5 1 B4 1 C5 3
+--
+l I think what I want | Я думаю что хочу | Pienso lo que quiero | Je pense ce que je veux | Ich denke, was ich will | 我想我愿意想的， | أفكر فيما أريد | Penso o que quero
+~ G4 1 C5 1 C5 1 E5 .5 C5 .5 G4 2
+l and what makes me happy, | и что делает меня счастливым, | y lo que me hace feliz, | et ce qui me rend heureux, | und was mich beglücket, | 想让我幸福的事， | وفيما يسعدني، | e o que me faz feliz,
+~ G4 1 F4 1 D4 1 G4 1 E4 1 C4 1
+l but all of it in silence | но всё это в тишине | pero todo en silencio | mais tout cela en silence | doch alles in der Still, | 但一切都藏在心里， | لكن كل ذلك في صمت | mas tudo em silêncio
+~ G4 1 C5 1 C5 1 E5 .5 C5 .5 G4 2
+l and as is fitting. | и как подобает. | y como es debido. | et comme il convient. | und wie es sich schicket. | 而且恰如其分。 | وكما يليق. | e como convém.
+~ G4 1 F4 1 D4 1 G4 1 E4 1 C4 1
+l My wishes and desires | Моих желаний и стремлений | Mis deseos y anhelos | Mes souhaits et mes désirs, | Mein Wunsch und Begehren | 我的愿望和渴求， | أمنياتي ورغباتي | Meus desejos e anseios
+~ C5 1 B4 1 D5 1.5 B4 .5 C5 1 E5 1
+l no one can refuse me. | никто мне не запретит. | nadie me los puede negar. | personne ne peut me les refuser. | kann niemand verwehren. | 谁也无法阻止。 | لا يستطيع أحد أن يمنعني إياها. | ninguém pode me negar.
+~ C5 1 B4 1 D5 1.5 B4 .5 C5 1 E5 1
+l And so it stays: | Так было и будет: | Y así seguirá siendo: | Et il en sera toujours ainsi : | Es bleibet dabei: | 事实永远如此： | ويبقى الأمر كما هو: | E assim continuará sendo:
+~ C5 1 A4 1 A4 1 C5 .5 A4 .5 G4 2
+l thoughts are free! | мысли свободны! | ¡los pensamientos son libres! | les pensées sont libres ! | die Gedanken sind frei! | 思想是自由的！ | الأفكار حرة! | os pensamentos são livres!
+~ G4 .5 E5 .5 E5 .5 D5 .5 C5 1 B4 1 C5 3
+--
+l And if they lock me up | И если меня запрут | Y si me encierran | Et si l'on m'enferme | Und sperrt man mich ein | 就算把我关在 | وإن حبسوني | E se me trancarem
+~ G4 1 C5 1 C5 1 E5 .5 C5 .5 G4 2
+l in a dark dungeon, | в мрачной темнице, | en una oscura mazmorra, | dans un sombre cachot, | im finsteren Kerker, | 黑暗的牢房里， | في زنزانة مظلمة، | numa masmorra escura,
+~ G4 1 F4 1 D4 1 G4 1 E4 1 C4 1
+l all of that is nothing | всё это не более | todo eso no es más | tout cela n'est rien | das alles sind rein | 那也不过是 | فكل ذلك ليس | tudo isso não passa
+~ G4 1 C5 1 C5 1 E5 .5 C5 .5 G4 2
+l but wasted effort. | чем напрасный труд. | que trabajo en vano. | que peine perdue. | vergebliche Werke. | 白费力气。 | إلا جهدًا ضائعًا. | de esforço inútil.
+~ G4 1 F4 1 D4 1 G4 1 E4 1 C4 1
+l For my thoughts | Ведь мои мысли | Pues mis pensamientos | Car mes pensées | Denn meine Gedanken | 因为我的思想 | لأن أفكاري | Pois meus pensamentos
+~ C5 1 B4 1 D5 1.5 B4 .5 C5 1 E5 1
+l tear down the barriers | сносят преграды | rompen las barreras | brisent les barrières | zerreißen die Schranken | 会冲破一切障碍， | تحطم الحواجز | rompem as barreiras
+~ C5 1 B4 1 D5 1.5 B4 .5 C5 1 E5 1
+l and break the walls in two: | и раскалывают стены: | y parten en dos los muros: | et fendent les murs en deux : | und Mauern entzwei: | 把高墙劈成两半： | وتشق الجدران نصفين: | e partem os muros ao meio:
+~ C5 1 A4 1 A4 1 C5 .5 A4 .5 G4 2
+l thoughts are free! | мысли свободны! | ¡los pensamientos son libres! | les pensées sont libres ! | die Gedanken sind frei! | 思想是自由的！ | الأفكار حرة! | os pensamentos são livres!
+~ G4 .5 E5 .5 E5 .5 D5 .5 C5 1 B4 1 C5 3
+
+# ---- 中文
+== tigers A1 song zh | Two Tigers | Два тигра | Dos tigres | Deux tigres | Zwei Tiger | 两只老虎 | نمران | Dois tigres
+about | The tune is "Frère Jacques", but the words are a funny little story that every Chinese child knows. "只" is the measure word for animals. | Мелодия — «Братец Жак», а слова — смешная история, которую знает каждый китайский ребёнок. «只» — счётное слово для животных. | La melodía es la de «Frère Jacques», pero la letra es una historia graciosa que conocen todos los niños chinos. «只» es el clasificador de los animales. | L'air est celui de « Frère Jacques », mais les paroles sont une petite histoire drôle que connaissent tous les enfants chinois. « 只 » est le classificateur des animaux. | Die Melodie ist „Bruder Jakob“, aber der Text ist eine lustige kleine Geschichte, die jedes chinesische Kind kennt. „只“ ist das Zählwort für Tiere. | 曲子来自法国的《雅克兄弟》，歌词却是每个中国孩子都会唱的有趣小故事。 | اللحن هو لحن «الأخ جاك»، لكن الكلمات قصة مضحكة يعرفها كل طفل صيني. «只» كلمة عدّ للحيوانات. | A melodia é a de “Frère Jacques”, mas a letra é uma historinha engraçada que toda criança chinesa conhece. “只” é o classificador dos animais.
+by 中国儿歌
+bpm 116
+l Two tigers, two tigers, | Два тигра, два тигра | Dos tigres, dos tigres | Deux tigres, deux tigres | Zwei Tiger, zwei Tiger | 两只老虎，两只老虎， | نمران، نمران، | Dois tigres, dois tigres || namirān, namirān,
+~ G4 1 A4 1 B4 1 G4 1 G4 1 A4 1 B4 1 G4 1
+l run fast, run fast. | быстро бегут, быстро бегут. | corren rápido, corren rápido. | courent vite, courent vite. | laufen schnell, laufen schnell. | 跑得快，跑得快。 | يركضان بسرعة، يركضان بسرعة. | correm depressa, correm depressa. || yarkuḍān bi-surʿa, yarkuḍān bi-surʿa.
+~ B4 1 C5 1 D5 2 B4 1 C5 1 D5 2
+l One has no ears, | У одного нет ушей, | Uno no tiene orejas, | L'un n'a pas d'oreilles, | Einer hat keine Ohren, | 一只没有耳朵， | أحدهما بلا أذنين، | Um não tem orelhas, || aḥaduhumā bi-lā udhunayn,
+~ D5 .75 E5 .25 D5 .5 C5 .5 B4 1 G4 1
+l one has no tail: | у другого нет хвоста: | el otro no tiene cola: | l'autre n'a pas de queue : | einer hat keinen Schwanz: | 一只没有尾巴， | والآخر بلا ذيل، | o outro não tem rabo: || wa-l-ākhar bi-lā dhayl,
+~ D5 .75 E5 .25 D5 .5 C5 .5 B4 1 G4 1
+l how strange, how strange! | как странно, как странно! | ¡qué raro, qué raro! | c'est bizarre, c'est bizarre ! | wie seltsam, wie seltsam! | 真奇怪，真奇怪！ | شيء غريب، شيء غريب! | que estranho, que estranho! || shayʾ gharīb, shayʾ gharīb!
+~ G4 1 D4 1 G4 2 G4 1 D4 1 G4 2
+== molihua B1 song zh | Jasmine Flower | Цветок жасмина | Flor de jazmín | Fleur de jasmin | Jasminblüte | 茉莉花 | زهرة الياسمين | Flor de jasmim
+about | The first Chinese song that Europe got to know: it was printed in London in 1804, and Puccini used it in his opera Turandot. "香不过它" means "cannot be more fragrant than it". | Первая китайская песня, которую узнала Европа: её напечатали в Лондоне в 1804 году, а Пуччини использовал её в опере «Турандот». «香不过它» значит «не может пахнуть лучше, чем он». | La primera canción china que conoció Europa: se imprimió en Londres en 1804, y Puccini la usó en su ópera Turandot. «香不过它» significa «no puede oler mejor que ella». | La première chanson chinoise que l'Europe ait connue : elle fut imprimée à Londres en 1804, et Puccini l'a reprise dans son opéra Turandot. « 香不过它 » veut dire « ne peut pas sentir meilleur qu'elle ». | Das erste chinesische Lied, das Europa kennenlernte: Es wurde 1804 in London gedruckt, und Puccini verwendete es in seiner Oper Turandot. „香不过它“ heißt „kann nicht besser duften als sie“. | 欧洲人认识的第一首中国歌：1804年就在伦敦印了出来，普契尼还把它用进了歌剧《图兰朵》。 | أول أغنية صينية عرفتها أوروبا: طُبعت في لندن عام 1804، واستخدمها بوتشيني في أوبرا «توراندوت». «香不过它» تعني «لا يمكن أن يكون أطيب رائحة منها». | A primeira canção chinesa que a Europa conheceu: foi impressa em Londres em 1804, e Puccini a usou em sua ópera Turandot. “香不过它” quer dizer “não pode ter perfume melhor que ela”.
+by 江苏民歌
+bpm 72
+l What a jasmine flower, | Какой цветок жасмина, | ¡Qué flor de jazmín, | Quelle fleur de jasmin, | Welch eine Jasminblüte, | 好一朵茉莉花， | يا لها من زهرة ياسمين، | Que flor de jasmim,
+~ F#4 .25 E4 .25 F#4 .25 A4 .25 B4 .25 A4 .25 D5 .25 B4 .25 A4 .25 F#4 .25 A4 1
+l what a jasmine flower! | какой цветок жасмина! | qué flor de jazmín! | quelle fleur de jasmin ! | welch eine Jasminblüte! | 好一朵茉莉花！ | يا لها من زهرة ياسمين! | que flor de jasmim!
+~ B4 .5 D5 .5 E5 .25 F#5 .25 E5 .25 D5 .25 B4 .25 D5 .25 A4 2
+l The whole garden is in bloom, but nothing smells as sweet. | Весь сад в цвету, но ничто не пахнет так сладко. | Todo el jardín está en flor, pero nada huele tan dulce. | Tout le jardin est en fleurs, mais rien ne sent aussi bon. | Der ganze Garten blüht, doch nichts duftet so süß. | 满园花开，香也香不过它。 | الحديقة كلها مزهرة، لكن لا شيء أطيب رائحة منها. | O jardim inteiro está em flor, mas nada tem perfume tão doce.
+~ A4 .25 F#4 .25 A4 1 B4 .5 D5 .5 E5 .25 F#5 .25 D5 .25 B4 .25 A4 .5 A4 .5 E4 .5 F#4 .25 A4 .25 F#4 .25 E4 .25 D4 .25 B3 .25 D4 1.5
+l I would love to pick one and wear it, | Я хотела бы сорвать один и приколоть, | Me gustaría coger una y ponérmela, | J'aimerais en cueillir une et la porter, | Ich würde gern eine pflücken und tragen, | 我有心采一朵戴， | أود أن أقطف واحدة وأتزين بها، | Eu gostaria de colher uma e usá-la,
+~ F#4 .25 E4 .25 D4 .5 E4 .75 F#4 .25 A4 .5 B4 .25 D5 .25 B4 .5 A4 .5
+l but I am afraid that the gardener will scold me. | но боюсь, что садовник меня отругает. | pero temo que el jardinero me riña. | mais j'ai peur que le jardinier me gronde. | doch ich habe Angst, dass der Gärtner schimpft. | 又怕看花的人儿骂。 | لكنني أخاف أن يوبخني البستاني. | mas tenho medo de que o jardineiro ralhe comigo.
+~ A4 .25 F#4 .25 E4 .5 F#4 .25 A4 .25 F#4 .25 E4 .25 D4 .25 E4 .25 B3 1 D4 .5 E4 .75 F#4 .25 D4 .25 E4 .25 D4 .25 B3 .25 D4 .25 B3 .25 A3 1.5
+--
+l What a honeysuckle flower, | Какой цветок жимолости, | ¡Qué flor de madreselva, | Quelle fleur de chèvrefeuille, | Welch eine Geißblattblüte, | 好一朵金银花， | يا لها من زهرة عسل، | Que flor de madressilva,
+~ F#4 .25 E4 .25 F#4 .25 A4 .25 B4 .25 A4 .25 D5 .25 B4 .25 A4 .25 F#4 .25 A4 1
+l what a honeysuckle flower! | какой цветок жимолости! | qué flor de madreselva! | quelle fleur de chèvrefeuille ! | welch eine Geißblattblüte! | 好一朵金银花！ | يا لها من زهرة عسل! | que flor de madressilva!
+~ B4 .5 D5 .5 E5 .25 F#5 .25 E5 .25 D5 .25 B4 .25 D5 .25 A4 2
+l When it opens, it looks like a little hook. | Раскроется — похож на крючочек. | Cuando se abre, parece un ganchito. | Quand elle s'ouvre, on dirait un petit crochet. | Wenn sie aufgeht, sieht sie aus wie ein kleiner Haken. | 金银花开，好比钩儿芽。 | حين تتفتح تشبه خطافًا صغيرًا. | Quando se abre, parece um ganchinho.
+~ A4 .25 F#4 .25 A4 1 B4 .5 D5 .5 E5 .25 F#5 .25 D5 .25 B4 .25 A4 .5 A4 .5 E4 .5 F#4 .25 A4 .25 F#4 .25 E4 .25 D4 .25 B3 .25 D4 1.5
+l I would love to pick one and wear it, | Я хотела бы сорвать один и приколоть, | Me gustaría coger una y ponérmela, | J'aimerais en cueillir une et la porter, | Ich würde gern eine pflücken und tragen, | 我有心采一朵戴， | أود أن أقطف واحدة وأتزين بها، | Eu gostaria de colher uma e usá-la,
+~ F#4 .25 E4 .25 D4 .5 E4 .75 F#4 .25 A4 .5 B4 .25 D5 .25 B4 .5 A4 .5
+l but the gardener would surely scold me. | но садовник меня точно отругает. | pero seguro que el jardinero me riñe. | mais le jardinier me gronderait sûrement. | doch der Gärtner schimpft bestimmt mit mir. | 看花的人儿要把我骂。 | لكن البستاني سيوبخني بالتأكيد. | mas o jardineiro com certeza ralharia comigo.
+~ A4 .25 F#4 .25 E4 .5 F#4 .25 A4 .25 F#4 .25 E4 .25 D4 .25 E4 .25 B3 1 D4 .5 E4 .75 F#4 .25 D4 .25 E4 .25 D4 .25 B3 .25 D4 .25 B3 .25 A3 1.5
+--
+l What a rose, | Какая роза, | ¡Qué rosa, | Quelle rose, | Welch eine Rose, | 好一朵玫瑰花， | يا لها من وردة، | Que rosa,
+~ F#4 .25 E4 .25 F#4 .25 A4 .25 B4 .25 A4 .25 D5 .25 B4 .25 A4 .25 F#4 .25 A4 1
+l what a rose! | какая роза! | qué rosa! | quelle rose ! | welch eine Rose! | 好一朵玫瑰花！ | يا لها من وردة! | que rosa!
+~ B4 .5 D5 .5 E5 .25 F#5 .25 E5 .25 D5 .25 B4 .25 D5 .25 A4 2
+l When it opens, it is as big as a bowl. | Раскроется — большая, как чаша. | Cuando se abre, es grande como un cuenco. | Quand elle s'ouvre, elle est grande comme un bol. | Wenn sie aufgeht, ist sie groß wie eine Schale. | 玫瑰花开，碗口那么大。 | حين تتفتح تكون بحجم الوعاء. | Quando se abre, é grande como uma tigela.
+~ A4 .25 F#4 .25 A4 1 B4 .5 D5 .5 E5 .25 F#5 .25 D5 .25 B4 .25 A4 .5 A4 .5 E4 .5 F#4 .25 A4 .25 F#4 .25 E4 .25 D4 .25 B3 .25 D4 1.5
+l I would love to pick one and wear it, | Я хотела бы сорвать одну и приколоть, | Me gustaría coger una y ponérmela, | J'aimerais en cueillir une et la porter, | Ich würde gern eine pflücken und tragen, | 我有心采一朵戴， | أود أن أقطف واحدة وأتزين بها، | Eu gostaria de colher uma e usá-la,
+~ F#4 .25 E4 .25 D4 .5 E4 .75 F#4 .25 A4 .5 B4 .25 D5 .25 B4 .5 A4 .5
+l but I am afraid that the thorns will prick my hand. | но боюсь уколоть руку шипами. | pero temo que las espinas me pinchen la mano. | mais j'ai peur que les épines me piquent la main. | doch ich habe Angst, dass mich die Dornen stechen. | 又怕刺儿把手扎。 | لكنني أخاف أن يجرح الشوك يدي. | mas tenho medo de que os espinhos furem minha mão.
+~ A4 .25 F#4 .25 E4 .5 F#4 .25 A4 .25 F#4 .25 E4 .25 D4 .25 E4 .25 B3 1 D4 .5 E4 .75 F#4 .25 D4 .25 E4 .25 D4 .25 B3 .25 D4 .25 B3 .25 A3 1.5
+== baicai B1 song zh | Little Cabbage | Капустка | Pequeña col | Petit chou | Kleiner Kohl | 小白菜 | الملفوفة الصغيرة | Repolhinho
+about | A folk song from Hebei: a little girl who has lost her mother sings about life with a stepmother. "爹爹" is "daddy", "后娘" is "stepmother". | Народная песня из Хэбэя: девочка, потерявшая маму, поёт о жизни с мачехой. «爹爹» — папа, «后娘» — мачеха. | Canción popular de Hebei: una niña que ha perdido a su madre canta su vida con la madrastra. «爹爹» es «papá»; «后娘», «madrastra». | Chanson populaire du Hebei : une fillette qui a perdu sa mère chante sa vie avec une belle-mère. « 爹爹 », c'est « papa », « 后娘 », « belle-mère ». | Ein Volkslied aus Hebei: Ein kleines Mädchen, das seine Mutter verloren hat, singt vom Leben mit der Stiefmutter. „爹爹“ heißt „Papa“, „后娘“ „Stiefmutter“. | 河北民歌：一个失去妈妈的小女孩，唱她和后娘一起过的日子。 | أغنية شعبية من خبي: طفلة فقدت أمها تغني عن حياتها مع زوجة أبيها. «爹爹» تعني «بابا»، و«后娘» «زوجة الأب». | Canção popular de Hebei: uma menina que perdeu a mãe canta sua vida com a madrasta. “爹爹” é “papai”; “后娘”, “madrasta”.
+by 河北民歌
+bpm 88
+l Little cabbage, yellow in the field; | Капустка в поле пожелтела; | Pequeña col, amarilla en el campo; | Petit chou, tout jaune dans le champ ; | Kleiner Kohl, so gelb auf dem Feld; | 小白菜呀，地里黄呀； | ملفوفة صغيرة اصفرّت في الحقل؛ | Repolhinho, amarelo no campo;
+~ E5 1 C#5 1 C#5 1 B4 2 E5 1 E5 .5 C#5 .5 C#5 .5 B4 .5 A4 2
+l when I was two or three, I lost my mother. | в два-три года я потеряла мать. | con dos o tres años perdí a mi madre. | à deux ou trois ans, j'ai perdu ma mère. | mit zwei, drei Jahren verlor ich meine Mutter. | 两三岁上，没了娘呀。 | في الثانية أو الثالثة من عمري فقدت أمي. | com dois ou três anos perdi minha mãe.
+~ A4 1 C#5 1 B4 1 F#4 2 B4 1 A4 1 G#4 .5 F#4 .5 E4 2
+l Oh mother, oh mother! | Мама моя, мама моя! | ¡Ay, madre, ay, madre! | Oh, mère, oh, mère ! | Ach Mutter, ach Mutter! | 亲娘呀，亲娘呀！ | آه يا أمي، آه يا أمي! | Ai, mãe, ai, mãe!
+~ F#4 1 A4 .5 F#4 .5 E4 2 F#4 .5 B4 .5 A4 .5 F#4 .5 E4 2
+--
+l With Daddy, life was still all right; | С папой жилось ещё неплохо; | Con papá aún se vivía bien; | Avec papa, la vie allait encore ; | Bei Papa ging es mir noch gut; | 跟着爹爹，还好过呀； | مع أبي كانت الحياة لا بأس بها؛ | Com papai ainda se vivia bem;
+~ E5 1 C#5 1 C#5 1 B4 2 E5 1 E5 .5 C#5 .5 C#5 .5 B4 .5 A4 2
+l I was only afraid that he would marry again. | я боялась только, что он снова женится. | solo temía que volviera a casarse. | j'avais seulement peur qu'il se remarie. | ich hatte nur Angst, dass er wieder heiratet. | 就怕爹爹，娶后娘呀。 | لم أخف إلا من أن يتزوج ثانية. | eu só tinha medo de que ele se casasse de novo.
+~ A4 1 C#5 1 B4 1 F#4 2 B4 1 A4 1 G#4 .5 F#4 .5 E4 2
+l Oh mother, oh mother! | Мама моя, мама моя! | ¡Ay, madre, ay, madre! | Oh, mère, oh, mère ! | Ach Mutter, ach Mutter! | 亲娘呀，亲娘呀！ | آه يا أمي، آه يا أمي! | Ai, mãe, ai, mãe!
+~ F#4 1 A4 .5 F#4 .5 E4 2 F#4 .5 B4 .5 A4 .5 F#4 .5 E4 2
+--
+l Three and a half years after the wedding | Через три с половиной года после свадьбы | Tres años y medio después de la boda | Trois ans et demi après le mariage | Dreieinhalb Jahre nach der Hochzeit | 娶了后娘，三年半呀， | بعد الزواج بثلاث سنوات ونصف | Três anos e meio depois do casamento
+~ E5 1 C#5 1 C#5 1 B4 2 E5 1 E5 .5 C#5 .5 C#5 .5 B4 .5 A4 2
+l a little brother was born, and he had it better than me. | родился братик, и ему жилось лучше, чем мне. | nació un hermanito, y él vivía mejor que yo. | un petit frère est né, et il vivait mieux que moi. | kam ein Brüderchen zur Welt, und ihm ging es besser als mir. | 生个弟弟，比我强呀。 | وُلد أخ صغير، وكان حاله أحسن من حالي. | nasceu um irmãozinho, e ele vivia melhor que eu.
+~ A4 1 C#5 1 B4 1 F#4 2 B4 1 A4 1 G#4 .5 F#4 .5 E4 2
+l Oh mother, oh mother! | Мама моя, мама моя! | ¡Ay, madre, ay, madre! | Oh, mère, oh, mère ! | Ach Mutter, ach Mutter! | 亲娘呀，亲娘呀！ | آه يا أمي، آه يا أمي! | Ai, mãe, ai, mãe!
+~ F#4 1 A4 .5 F#4 .5 E4 2 F#4 .5 B4 .5 A4 .5 F#4 .5 E4 2
+--
+l My brother eats the noodles, I drink the soup; | Братик ест лапшу, а я пью бульон; | Mi hermano come los fideos, yo bebo el caldo; | Mon frère mange les nouilles, moi, je bois le bouillon ; | Mein Bruder isst die Nudeln, ich trinke die Suppe; | 弟弟吃面，我喝汤呀； | أخي يأكل المعكرونة وأنا أشرب الحساء؛ | Meu irmão come o macarrão, eu tomo a sopa;
+~ E5 1 C#5 1 C#5 1 B4 2 E5 1 E5 .5 C#5 .5 C#5 .5 B4 .5 A4 2
+l when I lift my bowl, my eyes fill with tears. | поднимаю миску — и глаза полны слёз. | cuando levanto el cuenco, se me llenan los ojos de lágrimas. | quand je lève mon bol, mes yeux se remplissent de larmes. | wenn ich die Schale hebe, kommen mir die Tränen. | 端起碗来，泪汪汪呀。 | حين أرفع وعائي تمتلئ عيناي بالدموع. | quando levanto a tigela, meus olhos se enchem de lágrimas.
+~ A4 1 C#5 1 B4 1 F#4 2 B4 1 A4 1 G#4 .5 F#4 .5 E4 2
+l Oh mother, oh mother! | Мама моя, мама моя! | ¡Ay, madre, ay, madre! | Oh, mère, oh, mère ! | Ach Mutter, ach Mutter! | 亲娘呀，亲娘呀！ | آه يا أمي، آه يا أمي! | Ai, mãe, ai, mãe!
+~ F#4 1 A4 .5 F#4 .5 E4 2 F#4 .5 B4 .5 A4 .5 F#4 .5 E4 2
+== mengjiang B2 song zh | Lady Meng Jiang | Мэн Цзяннюй | La dama Meng Jiang | Dame Meng Jiang | Die Dame Meng Jiang | 孟姜女 | السيدة منغ جيانغ | A senhora Meng Jiang
+about | One of China's four great legends: her husband is taken away to build the Great Wall. She walks a thousand miles to bring him winter clothes, and she weeps until the wall falls down. "里来" only fills the line. | Одна из четырёх великих легенд Китая: её мужа забрали строить Великую стену. Она идёт за тысячу вёрст, чтобы принести ему тёплую одежду, и плачет, пока стена не рушится. «里来» только заполняет строку. | Una de las cuatro grandes leyendas de China: a su marido se lo llevan a construir la Gran Muralla. Ella camina mil millas para llevarle ropa de invierno y llora hasta que la muralla se derrumba. «里来» solo rellena el verso. | L'une des quatre grandes légendes de Chine : on emmène son mari construire la Grande Muraille. Elle marche mille lieues pour lui apporter des vêtements d'hiver et pleure jusqu'à ce que le mur s'écroule. « 里来 » ne fait que remplir le vers. | Eine der vier großen Legenden Chinas: Ihr Mann wird verschleppt, um die Große Mauer zu bauen. Sie geht tausend Meilen, um ihm Winterkleider zu bringen, und weint, bis die Mauer einstürzt. „里来“ füllt nur die Zeile. | 中国四大民间传说之一：丈夫被抓去修长城，孟姜女走了一千里路给他送冬衣，最后把长城都哭倒了。 | واحدة من أساطير الصين الأربع الكبرى: أُخذ زوجها ليبني سور الصين العظيم، فمشت ألف ميل لتحمل إليه ثياب الشتاء، وبكت حتى انهار السور. «里来» تملأ السطر فقط. | Uma das quatro grandes lendas da China: levam o marido dela para construir a Grande Muralha. Ela caminha mil milhas para lhe levar roupas de inverno e chora até que o muro desabe. “里来” só preenche o verso.
+by 江苏民歌
+bpm 66
+l In the first month comes the new spring; | В первый месяц приходит новая весна; | En el primer mes llega la nueva primavera; | Au premier mois vient le nouveau printemps ; | Im ersten Monat kommt der neue Frühling; | 正月里来是新春， | في الشهر الأول يأتي الربيع الجديد؛ | No primeiro mês chega a nova primavera;
+~ G4 .25 E4 .25 G4 1 A4 .5 B4 .25 D5 .25 B4 .25 A4 .25 B4 1 D5 .5 E5 .25 D5 .25 B4 .25 A4 .25 B4 .25 G4 .25 A4 2
+l every house lights its red lanterns. | в каждом доме зажигают красные фонари. | en cada casa encienden farolillos rojos. | chaque maison allume ses lanternes rouges. | in jedem Haus brennen rote Laternen. | 家家户户点红灯。 | وفي كل بيت تُضاء الفوانيس الحمراء. | em cada casa se acendem lanternas vermelhas.
+~ D5 .5 D5 .5 B4 .375 D5 .125 B4 .25 A4 .25 G4 .25 E4 .25 G4 .25 A4 .25 B4 .75 D5 .25 A4 .25 B4 .25 A4 .25 G4 .25 E4 .25 D4 .25 E4 .25 G4 .25 D4 2
+l Other husbands are at home with their families; | Другие мужья дома, в кругу семьи; | Otros maridos están en casa con su familia; | Les autres maris sont chez eux, en famille ; | Andere Männer sind daheim bei ihrer Familie; | 别家丈夫团圆聚， | الأزواج الآخرون في بيوتهم مع أهلهم؛ | Os outros maridos estão em casa com a família;
+~ E4 .25 G4 .25 D4 .25 E4 .25 G4 1 A4 .25 B4 .25 G4 .25 A4 .25 B4 1 D5 .5 B4 .25 A4 .25 G4 .375 A4 .125 B4 .25 D5 .25 A4 .25 G4 .25 E4 1.5
+l Meng Jiang's husband is building the Great Wall. | муж Мэн Цзяннюй строит Великую стену. | el marido de Meng Jiang construye la Gran Muralla. | le mari de Meng Jiang construit la Grande Muraille. | der Mann von Meng Jiang baut die Große Mauer. | 孟姜女丈夫造长城。 | وزوج منغ جيانغ يبني السور العظيم. | o marido de Meng Jiang constrói a Grande Muralha.
+~ E4 .25 G4 .25 A4 .25 B4 .25 G4 .25 A4 .25 F#4 .25 E4 .25 D4 .25 B3 .25 D4 .25 E4 .25 G4 .75 B4 .25 A4 .25 B4 .25 A4 .25 G4 .25 E4 .25 D4 .25 G4 .25 E4 .25 D4 2
+--
+l In the second month it grows warm; | Во второй месяц теплеет; | En el segundo mes hace ya calorcito; | Au deuxième mois, l'air devient doux ; | Im zweiten Monat wird es warm; | 二月里来暖洋洋， | في الشهر الثاني يدفأ الجو؛ | No segundo mês o ar fica morno;
+~ G4 .25 E4 .25 G4 1 A4 .5 B4 .25 D5 .25 B4 .25 A4 .25 B4 1 D5 .5 E5 .25 D5 .25 B4 .25 A4 .25 B4 .25 G4 .25 A4 2
+l in pairs the swallows come to the south. | парами ласточки летят на юг. | en parejas llegan al sur las golondrinas. | par deux, les hirondelles arrivent dans le Sud. | paarweise kommen die Schwalben in den Süden. | 双双燕子到南方。 | وتصل السنونوات أزواجًا إلى الجنوب. | aos pares, as andorinhas chegam ao sul.
+~ D5 .5 D5 .5 B4 .375 D5 .125 B4 .25 A4 .25 G4 .25 E4 .25 G4 .25 A4 .25 B4 .75 D5 .25 A4 .25 B4 .25 A4 .25 G4 .25 E4 .25 D4 .25 E4 .25 G4 .25 D4 2
+l Their new nest is built neat and straight, | Новое гнездо свито ладно и ровно, | El nido nuevo está hecho con esmero, | Leur nouveau nid est bien fait, bien droit, | Ihr neues Nest ist sauber und gerade gebaut, | 新窝做得端端正， | بنت عشها الجديد مستويًا متقنًا، | O ninho novo está feito com capricho,
+~ E4 .25 G4 .25 D4 .25 E4 .25 G4 1 A4 .25 B4 .25 G4 .25 A4 .25 B4 1 D5 .5 B4 .25 A4 .25 G4 .375 A4 .125 B4 .25 D5 .25 A4 .25 G4 .25 E4 1.5
+l and two by two they rest on the painted beam. | и вдвоём они отдыхают на расписной балке. | y de dos en dos descansan en la viga pintada. | et, deux par deux, elles se reposent sur la poutre peinte. | und zu zweit ruhen sie auf dem bemalten Balken. | 成双成对歇画梁。 | واثنتين اثنتين تستريح على العارضة المزخرفة. | e, de duas em duas, descansam na viga pintada.
+~ E4 .25 G4 .25 A4 .25 B4 .25 G4 .25 A4 .25 F#4 .25 E4 .25 D4 .25 B3 .25 D4 .25 E4 .25 G4 .75 B4 .25 A4 .25 B4 .25 A4 .25 G4 .25 E4 .25 D4 .25 G4 .25 E4 .25 D4 2
+--
+l In the eleventh month snowflakes fly; | В одиннадцатый месяц кружится снег; | En el undécimo mes vuelan los copos de nieve; | Au onzième mois volent les flocons de neige ; | Im elften Monat fliegen die Schneeflocken; | 十一月里雪花飞， | في الشهر الحادي عشر تتطاير ندف الثلج؛ | No décimo primeiro mês voam os flocos de neve;
+~ G4 .25 E4 .25 G4 1 A4 .5 B4 .25 D5 .25 B4 .25 A4 .25 B4 1 D5 .5 E5 .25 D5 .25 B4 .25 A4 .25 B4 .25 G4 .25 A4 2
+l Meng Jiang walks a thousand miles with winter clothes. | Мэн Цзяннюй несёт тёплую одежду за тысячу вёрст. | Meng Jiang camina mil millas con ropa de abrigo. | Meng Jiang marche mille lieues avec des vêtements chauds. | Meng Jiang trägt Winterkleider tausend Meilen weit. | 孟姜女千里送寒衣。 | تمشي منغ جيانغ ألف ميل حاملة ثياب الشتاء. | Meng Jiang caminha mil milhas com roupas de inverno.
+~ D5 .5 D5 .5 B4 .375 D5 .125 B4 .25 A4 .25 G4 .25 E4 .25 G4 .25 A4 .25 B4 .75 D5 .25 A4 .25 B4 .25 A4 .25 G4 .25 E4 .25 D4 .25 E4 .25 G4 .25 D4 2
+l A crow flies ahead and shows her the way; | Ворон летит впереди и указывает путь; | Un cuervo vuela delante y le muestra el camino; | Un corbeau vole devant et lui montre le chemin ; | Eine Krähe fliegt voraus und zeigt ihr den Weg; | 前面乌鸦来引路， | غراب يطير أمامها ويدلها على الطريق؛ | Um corvo voa à frente e lhe mostra o caminho;
+~ E4 .25 G4 .25 D4 .25 E4 .25 G4 1 A4 .25 B4 .25 G4 .25 A4 .25 B4 1 D5 .5 B4 .25 A4 .25 G4 .375 A4 .125 B4 .25 D5 .25 A4 .25 G4 .25 E4 1.5
+l her tears bring down eight hundred miles of wall. | её слёзы обрушили восемьсот вёрст стены. | su llanto derriba ochocientas millas de muralla. | ses pleurs font tomber huit cents lieues de muraille. | ihr Weinen lässt achthundert Meilen Mauer einstürzen. | 哭倒长城八百里。 | وبكاؤها يهدم من السور ثمانمئة ميل. | seu choro derruba oitocentas milhas de muralha.
+~ E4 .25 G4 .25 A4 .25 B4 .25 G4 .25 A4 .25 F#4 .25 E4 .25 D4 .25 B3 .25 D4 .25 E4 .25 G4 .75 B4 .25 A4 .25 B4 .25 A4 .25 G4 .25 E4 .25 D4 .25 G4 .25 E4 .25 D4 2
+== songbie C1 song zh | Farewell | Прощание | Despedida | Adieu | Abschied | 送别 | وداع | Despedida
+about | Li Shutong wrote these words to an American tune. For a hundred years Chinese pupils have sung them on their last day of school. In the classical style, every image stands for parting: the pavilion where friends turn back, the willow, the flute, the setting sun. | Ли Шутун написал эти слова на американскую мелодию. Уже сто лет китайские школьники поют их в последний день учёбы. В классическом стиле каждый образ говорит о разлуке: беседка, где друзья поворачивают обратно, ива, флейта, заходящее солнце. | Li Shutong escribió esta letra para una melodía estadounidense. Desde hace cien años los alumnos chinos la cantan el último día de escuela. Al estilo clásico, cada imagen habla de la despedida: el pabellón donde los amigos dan la vuelta, el sauce, la flauta, el sol poniente. | Li Shutong a écrit ces paroles sur un air américain. Depuis cent ans, les élèves chinois les chantent le dernier jour d'école. Dans le style classique, chaque image parle de séparation : le pavillon où les amis font demi-tour, le saule, la flûte, le soleil couchant. | Li Shutong schrieb diesen Text zu einer amerikanischen Melodie. Seit hundert Jahren singen ihn chinesische Schüler am letzten Schultag. Im klassischen Stil steht jedes Bild für den Abschied: der Pavillon, an dem die Freunde umkehren, die Weide, die Flöte, die sinkende Sonne. | 李叔同为一首美国曲子填了这首词。一百年来，中国的学生在毕业那天都会唱它。长亭、柳树、笛声、夕阳，每一个意象都在说离别。 | كتب لي شوتونغ هذه الكلمات على لحن أمريكي. منذ مئة سنة يغنيها التلاميذ الصينيون في آخر يوم من المدرسة. في الأسلوب الكلاسيكي تدل كل صورة على الفراق: الجناح الذي يعود عنده الأصدقاء، والصفصاف، والناي، والشمس الغاربة. | Li Shutong escreveu esta letra para uma melodia americana. Há cem anos os alunos chineses a cantam no último dia de escola. No estilo clássico, cada imagem fala da separação: o pavilhão onde os amigos dão meia-volta, o salgueiro, a flauta, o sol poente.
+by 李叔同，1915年
+bpm 84
+l Beyond the long pavilion, beside the old road, | За длинной беседкой, у старой дороги, | Más allá del largo pabellón, junto al viejo camino, | Au-delà du long pavillon, au bord de la vieille route, | Vor dem langen Pavillon, am alten Weg | 长亭外，古道边， | خارج الجناح الطويل، على جانب الطريق القديم، | Além do longo pavilhão, à beira da velha estrada,
+~ G4 1 E4 .5 G4 .5 C5 2 A4 1 C5 1 G4 2
+l the fragrant grass stretches green to the sky. | душистые травы зеленеют до самого неба. | la hierba fragante se extiende, verde, hasta el cielo. | l'herbe parfumée s'étend, verte, jusqu'au ciel. | reicht das duftende Gras grün bis zum Himmel. | 芳草碧连天。 | يمتد العشب العطر أخضر حتى السماء. | a relva perfumada se estende, verde, até o céu.
+~ G4 1 C4 .5 D4 .5 E4 1 D4 .5 C4 .5 D4 4
+l The evening wind strokes the willows, the flute dies away; | Вечерний ветер гладит ивы, звук флейты замирает; | El viento de la tarde acaricia los sauces, la flauta se apaga; | Le vent du soir caresse les saules, la flûte se tait peu à peu ; | Der Abendwind streicht durch die Weiden, die Flöte verklingt; | 晚风拂柳笛声残， | ريح المساء تداعب الصفصاف، وصوت الناي يخفت؛ | O vento da tarde acaricia os salgueiros, a flauta se apaga;
+~ G4 1 E4 .5 G4 .5 C5 1.5 B4 .5 A4 1 C5 1 G4 2
+l the sun goes down behind mountains beyond the mountains. | солнце садится за горами, что за горами. | el sol se pone tras las montañas que hay detrás de las montañas. | le soleil se couche derrière des monts au-delà des monts. | die Sonne sinkt hinter Bergen jenseits der Berge. | 夕阳山外山。 | والشمس تغيب خلف جبال وراء الجبال. | o sol se põe atrás de montanhas além das montanhas.
+~ G4 1 D4 .5 E4 .5 F4 1.5 B3 .5 C4 4
+--
+l To the edge of the sky, to the corners of the earth, | На край неба, на край земли | Al confín del cielo, a los rincones de la tierra, | Au bout du ciel, aux coins de la terre, | Bis an den Rand des Himmels, bis ans Ende der Erde | 天之涯，地之角， | إلى أقاصي السماء وأطراف الأرض | Até o confim do céu, aos cantos da terra,
+~ A4 1 C5 1 C5 2 B4 1 A4 .5 B4 .5 C5 2
+l half of my close friends are scattered. | разбросало половину моих друзей. | se ha dispersado la mitad de mis amigos. | la moitié de mes amis s'est dispersée. | sind meine Freunde halb verstreut. | 知交半零落。 | تفرّق نصف أصدقائي المقربين. | metade dos meus amigos se dispersou.
+~ A4 .5 B4 .5 C5 .5 A4 .5 A4 .5 G4 .5 E4 .5 C4 .5 D4 4
+l One jug of cloudy wine to drink up what joy is left; | Кувшином мутного вина допьём остаток радости; | Una jarra de vino turbio para apurar la alegría que queda; | Une cruche de vin trouble pour boire ce qui reste de joie ; | Ein Krug trüber Wein, um den Rest der Freude zu leeren; | 一壶浊酒尽余欢， | إبريق من النبيذ العكر نشرب به ما بقي من الفرح؛ | Uma jarra de vinho turvo para beber a alegria que resta;
+~ G4 1 E4 .5 G4 .5 C5 1.5 B4 .5 A4 1 C5 1 G4 2
+l tonight the dreams of parting will be cold. | холодны будут этой ночью сны разлуки. | esta noche los sueños del adiós serán fríos. | ce soir, les rêves d'adieu seront froids. | heute Nacht werden die Träume vom Abschied kalt sein. | 今宵别梦寒。 | الليلة ستكون أحلام الفراق باردة. | esta noite os sonhos da despedida serão frios.
+~ G4 1 D4 .5 E4 .5 F4 1.5 B3 .5 C4 4
+
+# ---- العربية
+== yalla A2 song ar | Come On, Sleep | Ну же, засыпай | Anda, duérmete | Allez, dors | Komm, schlaf ein | 快睡吧 | يلا تنام | Vamos, durma
+about | A lullaby from Lebanon, in everyday dialect, not in standard Arabic. "يلا" means "come on", "تنام" here "so that she sleeps", "بضحك على" "I'm fooling". | Колыбельная из Ливана на разговорном диалекте, а не на литературном арабском. «يلا» — «давай», «تنام» здесь — «чтобы она уснула», «بضحك على» — «я шучу, обманываю». | Una nana del Líbano, en dialecto cotidiano y no en árabe estándar. «يلا» es «venga», «تنام» aquí «que se duerma» y «بضحك على», «estoy engañando a». | Une berceuse du Liban, en dialecte de tous les jours et non en arabe standard. « يلا » veut dire « allez », « تنام » ici « qu'elle dorme », « بضحك على » « je me moque de ». | Ein Wiegenlied aus dem Libanon, in der Alltagssprache und nicht auf Hocharabisch. „يلا“ heißt „los, komm“, „تنام“ hier „sie soll schlafen“, „بضحك على“ „ich mache nur Spaß mit“. | 一首黎巴嫩摇篮曲，用的是日常方言，不是标准阿拉伯语。“يلا”是“来吧”，“تنام”在这里是“让她睡”，“بضحك على”是“我在哄她”。 | تهويدة من لبنان بالعامية لا بالفصحى. | Uma cantiga de ninar do Líbano, em dialeto do dia a dia, não em árabe padrão. “يلا” é “vamos”, “تنام” aqui é “que ela durma” e “بضحك على”, “estou enganando”.
+by تهويدة تراثية من لبنان
+l Come on, let her sleep, let her sleep, | Ну же, пусть уснёт, пусть уснёт, | Venga, que se duerma, que se duerma, | Allez, qu'elle dorme, qu'elle dorme, | Komm, sie soll schlafen, sie soll schlafen, | 来吧，让她睡，让她睡， | يلا تنام، يلا تنام، | Vamos, que ela durma, que ela durma, || yalla tnām, yalla tnām,
+l and I'll cook a pigeon for her. | а я приготовлю для неё голубя. | y le prepararé una paloma. | et je lui préparerai un pigeon. | dann brate ich ihr eine Taube. | 我给她做一只鸽子吃。 | لأدبح لها طير الحمام. | que eu preparo um pombo para ela. || la-idbaḥ-la ṭayr il-ḥamām.
+l Off you go, pigeon, don't believe it: | Лети, голубь, не верь: | Vete, paloma, no lo creas: | Va-t'en, pigeon, n'y crois pas : | Flieg, Taube, glaub es nicht: | 飞吧，鸽子，别当真： | روح يا حمام، لا تصدق، | Vá embora, pombo, não acredite: || rūḥ yā ḥamām, lā tṣaddiʾ,
+l I'm only fooling Rima so that she sleeps. | я просто обманываю Риму, чтобы она уснула. | solo engaño a Rima para que se duerma. | je dis ça à Rima pour qu'elle s'endorme. | ich sage es Rima nur, damit sie schläft. | 我只是哄丽玛睡觉。 | بضحك على ريما تتنام. | só digo isso a Rima para ela dormir. || biḍḥak ʿa rīma ta-tnām.
+--
+l Come on, let her sleep, let her slumber, | Ну же, пусть уснёт, пусть задремлет, | Venga, que se duerma, que dormite, | Allez, qu'elle dorme, qu'elle sommeille, | Komm, sie soll schlafen, sie soll schlummern, | 来吧，让她睡，让她安睡， | يلا تنام، يلا تنوم، | Vamos, que ela durma, que ela cochile, || yalla tnām, yalla tnūm,
+l let her love prayer and fasting. | пусть полюбит молитву и пост. | que ame la oración y el ayuno. | qu'elle aime la prière et le jeûne. | sie soll Gebet und Fasten lieben. | 让她爱上祷告和斋戒。 | يلا تحب الصلاة والصوم. | que ela ame a oração e o jejum. || yalla tḥibb iṣ-ṣalā w iṣ-ṣawm.
+l Let health come to her, | Пусть придёт к ней здоровье, | Que le llegue la salud, | Que la santé vienne à elle, | Gesundheit soll zu ihr kommen, | 让健康来到她身边， | يلا تجيها العوافي، | Que a saúde venha a ela, || yalla tijīha l-ʿawāfī,
+l day after day. | день за днём. | día tras día. | jour après jour. | Tag für Tag. | 一天又一天。 | كل يوم بيوم. | dia após dia. || kull yawm b-yawm.
+== badr B1 song ar | The Full Moon Has Risen over Us | Взошла над нами полная луна | La luna llena ha salido sobre nosotros | La pleine lune s'est levée sur nous | Der Vollmond ist über uns aufgegangen | 满月照在我们头上 | طلع البدر علينا | A lua cheia surgiu sobre nós
+about | Perhaps the oldest song that is still sung in Arabic: according to tradition, the people of Medina welcomed the Prophet with it in the year 622. The full moon is a picture for him. In verse, all the endings are pronounced. | Может быть, самая старая песня, которую до сих пор поют по-арабски: по преданию, ею жители Медины встречали Пророка в 622 году. Полная луна — это образ. В стихах произносятся все окончания. | Quizá la canción más antigua que aún se canta en árabe: según la tradición, con ella recibió Medina al Profeta en el año 622. La luna llena es una imagen de él. En los versos se pronuncian todas las terminaciones. | Peut-être le plus ancien chant que l'on chante encore en arabe : selon la tradition, Médine accueillit ainsi le Prophète en 622. La pleine lune est son image. En poésie, on prononce toutes les terminaisons. | Vielleicht das älteste Lied, das auf Arabisch noch gesungen wird: Der Überlieferung nach empfing Medina damit im Jahr 622 den Propheten. Der Vollmond ist ein Bild für ihn. Im Vers werden alle Endungen gesprochen. | 这也许是阿拉伯语里至今还在传唱的最古老的歌：相传公元622年，麦地那的人们唱着它迎接先知。满月是对他的比喻。诗歌里所有词尾都要读出来。 | لعلها أقدم أغنية ما زالت تُغنى بالعربية: يُروى أن أهل المدينة استقبلوا بها النبي عام 622. والبدر صورة له. | Talvez a canção mais antiga que ainda se canta em árabe: segundo a tradição, Medina recebeu com ela o Profeta no ano de 622. A lua cheia é uma imagem dele. Nos versos, pronunciam-se todas as terminações.
+by نشيد تراثي
+l The full moon has risen over us | Взошла над нами полная луна | La luna llena ha salido sobre nosotros | La pleine lune s'est levée sur nous | Der Vollmond ist über uns aufgegangen | 满月照在我们头上， | طَلَعَ البَدْرُ عَلَيْنا | A lua cheia surgiu sobre nós || ṭalaʿa l-badru ʿalaynā
+l from the hills of farewell. | из-за холмов прощания. | desde las colinas de la despedida. | du côté des collines de l'adieu. | von den Hügeln des Abschieds her. | 从送别的山冈那边升起。 | مِنْ ثَنِيّاتِ الوَداعْ. | do lado das colinas da despedida. || min thaniyyāti l-wadāʿ.
+l We must give thanks | Мы должны благодарить, | Debemos dar las gracias | Nous devons rendre grâce | Wir müssen danken, | 我们应当感恩， | وَجَبَ الشُّكْرُ عَلَيْنا | Devemos dar graças || wajaba sh-shukru ʿalaynā
+l as long as anyone calls on God. | пока кто-нибудь взывает к Богу. | mientras alguien invoque a Dios. | tant que quelqu'un invoque Dieu. | solange jemand zu Gott ruft. | 只要还有人呼唤真主。 | ما دَعا لِلّهِ داعْ. | enquanto alguém invocar a Deus. || mā daʿā li-llāhi dāʿ.
+--
+l You who were sent to us, | О ты, кто послан к нам, | Tú, que nos has sido enviado, | Toi qui nous as été envoyé, | Du, der zu uns gesandt wurde, | 被派到我们中间的人啊， | أَيُّها المَبْعوثُ فينا | Você, que nos foi enviado, || ayyuhā l-mabʿūthu fīnā
+l you came with a word we will obey. | ты пришёл со словом, которому мы последуем. | viniste con una palabra que obedeceremos. | tu es venu avec une parole que nous suivrons. | du kamst mit einem Wort, dem wir folgen. | 你带来了我们要听从的话。 | جِئْتَ بِالأَمْرِ المُطاعْ. | veio com uma palavra que seguiremos. || jiʾta bi-l-amri l-muṭāʿ.
+l You came and honoured the city: | Ты пришёл и почтил город: | Viniste y honraste la ciudad: | Tu es venu et tu as honoré la ville : | Du kamst und hast die Stadt geehrt: | 你来了，这座城有了光彩： | جِئْتَ شَرَّفْتَ المَدينَة | Você veio e honrou a cidade: || jiʾta sharrafta l-madīna
+l welcome, best of all who call! | добро пожаловать, лучший из зовущих! | ¡bienvenido, el mejor de los que llaman! | bienvenue, ô le meilleur de ceux qui appellent ! | willkommen, du bester aller Rufer! | 欢迎你，最好的召唤者！ | مَرْحَبًا يا خَيْرَ داعْ. | bem-vindo, o melhor dos que chamam! || marḥaban yā khayra dāʿ.
+== qadduka B2 song ar | Your Swaying Figure | Твой гибкий стан | Tu talle cimbreante | Ta taille ondoyante | Deine biegsame Gestalt | 你摇曳的身姿 | قدك المياس | Seu corpo ondulante
+about | One of the famous songs of Aleppo in Syria. It begins in literary Arabic and then changes to dialect, as love songs there often do: "يا محلاهم" = "how lovely they are", "بستناهم" = "I wait for them". | Одна из знаменитых песен сирийского Алеппо. Она начинается на литературном арабском, а потом переходит на диалект, как часто бывает в тамошних песнях о любви: «يا محلاهم» — «как они хороши», «بستناهم» — «я жду их». | Una de las famosas canciones de Alepo, en Siria. Empieza en árabe literario y luego pasa al dialecto, como tantas canciones de amor de allí: «يا محلاهم» = «qué lindos son», «بستناهم» = «los espero». | L'une des célèbres chansons d'Alep, en Syrie. Elle commence en arabe littéraire puis passe au dialecte, comme souvent les chansons d'amour de là-bas : « يا محلاهم » = « qu'ils sont beaux », « بستناهم » = « je les attends ». | Eines der berühmten Lieder aus Aleppo in Syrien. Es beginnt auf Hocharabisch und wechselt dann in den Dialekt, wie dort viele Liebeslieder: „يا محلاهم“ = „wie schön sie sind“, „بستناهم“ = „ich warte auf sie“. | 叙利亚阿勒颇的名曲之一。开头是书面阿拉伯语，后来变成方言，那里的情歌常常这样：“يا محلاهم”是“它们多美”，“بستناهم”是“我等着它们”。 | من أشهر القدود الحلبية. تبدأ بالفصحى ثم تنتقل إلى العامية، كما في كثير من أغاني الحب هناك. | Uma das famosas canções de Alepo, na Síria. Começa em árabe literário e depois passa ao dialeto, como muitas canções de amor de lá: “يا محلاهم” = “como são lindos”, “بستناهم” = “espero por eles”.
+by من القدود الحلبية
+l Your swaying figure, my life, | Твой гибкий стан, жизнь моя, | Tu talle cimbreante, vida mía, | Ta taille ondoyante, ô ma vie, | Deine biegsame Gestalt, mein Leben, | 你摇曳的身姿，我的生命啊， | قدّك الميّاس يا عمري | Seu corpo ondulante, minha vida, || qadduka l-mayyās yā ʿumrī
+l little branch of the ban tree, so tender! | о веточка дерева бан, такая нежная! | ¡ramita de moringa, tan tierna! | petit rameau de moringa, si tendre ! | du zarter Zweig vom Moringabaum! | 像辣木的嫩枝一样柔软！ | يا غصين البان كاليسر | raminho de moringa, tão tenro! || yā ghuṣayna l-bān ka-l-yusri
+l In my eyes you are the loveliest of all: | В моих глазах ты прекраснее всех: | A mis ojos eres lo más hermoso del mundo: | À mes yeux, tu es ce qu'il y a de plus beau : | In meinen Augen bist du das Schönste auf der Welt: | 在我眼里，你比谁都美： | أنت أحلى الناس في نظري | Aos meus olhos você é o que há de mais lindo: || anta aḥlā n-nās fī naẓarī
+l glory to the One who made you, my moon! | слава Тому, кто создал тебя, луна моя! | ¡gloria a quien te creó, luna mía! | gloire à Celui qui t'a fait, ô ma lune ! | gepriesen sei, der dich schuf, mein Mond! | 赞美造出你的那一位，我的月亮！ | جلّ من سوّاك يا قمري | glória a quem fez você, minha lua! || jalla man sawwāka yā qamarī
+--
+l My love and I are in a garden, | Мы с любимым в саду, | Mi amor y yo estamos en un jardín, | Mon amour et moi, nous sommes dans un jardin, | Mein Liebster und ich sind in einem Garten, | 我和爱人在花园里， | أنا وحبيبي في جنينة | Meu amor e eu estamos num jardim, || anā w ḥabībī fī jnayna
+l and the roses make a tent above us; | и розы стоят над нами шатром; | y las rosas nos hacen de toldo; | et les roses font une tente au-dessus de nous ; | und die Rosen sind ein Zelt über uns; | 玫瑰在我们头上搭起帐篷； | والورد خيّم علينا | e as rosas fazem uma tenda sobre nós; || wi-l-ward khayyam ʿalaynā
+l if he asks me for my love, | если он попросит моей любви, | si me pide mi amor, | s'il me demande mon amour, | wenn er mich um meine Liebe bittet, | 如果他求我的爱， | إن طلب مني وصاله | se ele me pedir meu amor, || in ṭalab minnī wiṣālu
+l Lord, protect us! | Господи, сохрани нас! | ¡Señor, protégenos! | Seigneur, protège-nous ! | Herr, beschütze uns! | 主啊，保佑我们！ | يا رب تستر علينا | Senhor, proteja-nos! || yā rabb tistur ʿalaynā
+--
+l Your eyes are black, oh, how lovely they are, | Глаза твои чёрные, ах, как они хороши, | Tus ojos son negros, ay, qué lindos son, | Tes yeux sont noirs, ah, qu'ils sont beaux, | Deine Augen sind schwarz, ach, wie schön sie sind, | 你的眼睛乌黑，啊，多么美， | عيونك سود يا محلاهم | Seus olhos são negros, ah, como são lindos, || ʿyūnak sūd yā maḥlāhum
+l my heart is sick with love for them; | сердце моё томится от любви к ним; | mi corazón está enfermo de amor por ellos; | mon cœur est malade d'amour pour eux ; | mein Herz ist krank vor Liebe zu ihnen; | 我的心为它们害了相思； | قلبي تلوّع بهواهم | meu coração está doente de amor por eles; || qalbī tlawwaʿ bi-hawāhum
+l I have been waiting for them for two years: | уже два года я жду их: | llevo dos años esperándolos: | je les attends depuis deux ans : | seit zwei Jahren warte ich auf sie: | 我已经等了它们两年： | صار لي سنتين بستنّاهم | há dois anos espero por eles: || ṣār-lī santayn bistannāhum
+l you have made the whole world wonder about me. | из-за тебя весь мир дивится на меня. | por ti el mundo entero se asombra de mí. | à cause de toi, le monde entier s'étonne de moi. | deinetwegen wundert sich die ganze Welt über mich. | 因为你，全世界都为我的事犯糊涂。 | حيّرت العالم في أمري | por sua causa o mundo inteiro se espanta comigo. || ḥayyart il-ʿālam fī amrī
+== lamma C1 song ar | When My Love Appeared | Когда явилась любовь моя | Cuando apareció mi amor | Quand parut mon amour | Als mein Lieb erschien | 当我的爱人出现 | لما بدا يتثنى | Quando surgiu meu amor
+about | A muwashshah, a song form that was born in Muslim Spain. Its rhythm has ten beats, and each line is sung twice or more. In old Arabic poetry the loved one is always "he", even when a woman is meant. | Мувашшах — песенная форма, которая родилась в мусульманской Испании. В ритме десять долей, и каждую строку поют по нескольку раз. В старой арабской поэзии о любимом человеке всегда говорят «он», даже если это женщина. | Una moaxaja, forma de canción nacida en al-Ándalus. Su ritmo tiene diez tiempos y cada verso se canta dos veces o más. En la poesía árabe antigua, el ser amado es siempre «él», aunque se trate de una mujer. | Un muwashshah, forme de chanson née en Andalousie musulmane. Son rythme a dix temps, et chaque vers se chante deux fois ou plus. Dans l'ancienne poésie arabe, l'être aimé est toujours « il », même s'il s'agit d'une femme. | Ein Muwaschschah, eine Liedform, die im muslimischen Spanien entstand. Der Rhythmus hat zehn Schläge, und jede Zeile wird mindestens zweimal gesungen. In der alten arabischen Dichtung ist der geliebte Mensch immer „er“, auch wenn eine Frau gemeint ist. | 这是一首“穆瓦沙赫”，诞生于穆斯林时代西班牙的歌曲形式。它的节奏是十拍，每一句都要唱两遍以上。古阿拉伯诗歌里，所爱的人总是用“他”，哪怕指的是女子。 | موشح، وهو شكل من الغناء وُلد في الأندلس. إيقاعه من عشر نقرات، ويُغنى كل سطر مرتين أو أكثر. وفي الشعر القديم يُذكر المحبوب بصيغة المذكر دائمًا، ولو كان امرأة. | Um muwashshah, forma de canção que nasceu na Espanha muçulmana. O ritmo tem dez tempos, e cada verso é cantado duas vezes ou mais. Na poesia árabe antiga, a pessoa amada é sempre “ele”, mesmo quando se trata de uma mulher.
+by موشح أندلسي
+bpm 62
+l When my love appeared, swaying, | Когда явилась любовь моя, покачиваясь, | Cuando apareció mi amor, cimbreándose, | Quand parut mon amour en se balançant, | Als mein Lieb erschien und sich wiegte, | 当我的爱人摇曳着出现， | لَمّا بَدا يَتَثَنّى | Quando surgiu meu amor, balançando-se, || lammā badā yatathannā
+~ D4 .5 G4 1 A4 .25 Bb4 .25 C5 .25 Bb4 .25 Bb4 .25 A4 .25 A4 .25 G4 .25 G4 .25 F#4 .25 G4 1 A4 .25 Bb4 .25 C5 1 D5 .5 Bb4 .75 A4 .25 A4 .25 G4 .25 G4 .25 F#4 .25 G4 1
+l that beauty cast a spell on us. | эта красота нас околдовала. | aquella belleza nos hechizó. | cette beauté nous ensorcela. | verzauberte uns diese Schönheit. | 那份美迷住了我们。 | حُبّي جَمالُهُ فَتَنّا | aquela beleza nos enfeitiçou. || ḥubbī jamāluhu fatannā
+~ A4 .25 G4 .25 F#4 1 G4 .5 Eb4 .75 D4 .25 Eb4 .25 D4 .25 Eb4 .25 F#4 .25 D4 1 Eb5 .25 D5 .25 C5 1 D5 .5 Bb4 .75 A4 .25 A4 .25 G4 .25 G4 .25 F#4 .25 G4 1
+l Something took us captive in a moment: | Что-то пленило нас в один миг: | Algo nos hizo cautivos en un instante: | Quelque chose nous fit captifs en un instant : | Etwas nahm uns im Augenblick gefangen: | 一瞬间，有什么俘虏了我们： | أَمْرٌ ما بِلَحْظَةٍ أَسَرْنا | Algo nos fez cativos num instante: || amrun mā bi-laḥẓatin asarnā
+~ D4 .5 G4 1 A4 .25 Bb4 .25 C5 .25 Bb4 .25 Bb4 .25 A4 .25 A4 .25 G4 .25 G4 .25 F#4 .25 G4 1 A4 .25 Bb4 .25 C5 1 D5 .5 Bb4 .75 A4 .25 A4 .25 G4 .25 G4 .25 F#4 .25 G4 1
+l a branch that bent as it leaned. | ветка, что изогнулась, склоняясь. | una rama que se dobló al inclinarse. | un rameau qui plia en se penchant. | ein Zweig, der sich im Neigen bog. | 像一根树枝，弯着腰轻轻倾斜。 | غُصْنٌ ثَنى حينَ مالْ | um ramo que se curvou ao se inclinar. || ghuṣnun thanā ḥīna māl
+~ A4 .25 G4 .25 F#4 1 G4 .5 Eb4 .75 D4 .25 Eb4 .25 D4 .25 Eb4 .25 F#4 .25 D4 1 Eb5 .25 D5 .25 C5 1 D5 .5 Bb4 .75 A4 .25 A4 .25 G4 .25 G4 .25 F#4 .25 G4 1
+--
+l Oh, my fate, oh, my confusion! | О судьба моя, о смятение моё! | ¡Ay, mi destino! ¡Ay, mi desconcierto! | Ô mon destin, ô mon trouble ! | O mein Schicksal, o meine Verwirrung! | 我的命运啊，我的迷惘啊！ | وَعْدي وَيا حيرَتي | Ó meu destino, ó minha confusão! || waʿdī wa-yā ḥīratī
+~ D4 .5 G4 1 A4 .5 Bb4 1 Bb4 .5 A4 .25 C5 .25 Bb4 1 G4 .5 D5 1 C5 .5 C5 .25 Bb4 .25 Bb4 .25 A4 .25 A4 .25 G4 .25 G4 .25 F4 .25 G4 .5 A4 .25 Bb4 .25 F4 .5
+l No one takes pity on my complaint | Никто не пожалеет меня, когда я сетую | Nadie se apiada de mi queja | Nul n'a pitié de ma plainte | Niemand hat Erbarmen mit meiner Klage | 没有人怜悯我的倾诉， | ما لي رَحيمُ شَكْوَتي | Ninguém tem pena da minha queixa || mā lī raḥīmu shakwatī
+~ G4 1 A4 .5 Bb4 1 Bb4 .5 A4 .25 C5 .25 Bb4 1 G4 .5 C5 1 D5 .5 Bb4 .75 A4 .25 A4 .25 G4 .25 G4 .25 F#4 .25 G4 1
+l about the torment of love | на муки любви, | por el tormento del amor, | sur le tourment de l'amour, | über die Qual der Liebe | 倾诉爱情的煎熬， | في الحُبِّ مِنْ لَوْعَتي | sobre o tormento do amor, || fī l-ḥubbi min lawʿatī
+~ A4 .25 G4 .25 F4 1 G4 .5 F4 .25 Eb4 .25 Eb4 .25 D4 .25 Eb4 .25 D4 .25 Eb4 .25 G4 .25 D4 1
+l except the ruler of beauty. | кроме владыки красоты. | salvo el soberano de la belleza. | sinon le souverain de la beauté. | außer dem Herrscher der Schönheit. | 除了那主宰美的君王。 | إِلّا مَليكُ الجَمالْ | a não ser o soberano da beleza. || illā malīku l-jamāl
+~ Eb5 .25 D5 .25 C5 1 D5 .5 Bb4 .75 A4 .25 A4 .25 G4 .25 G4 .25 F#4 .25 G4 1.5
+
+# ---- português
+== marcha A1 song pt | March, Soldier | Шагай, солдат | Marcha, soldado | Marche, soldat | Marschiere, Soldat | 小兵齐步走 | سِر أيها الجندي | Marcha, soldado
+about | Children march to it in a line, with hats made of newspaper. "Pro" is "para o" the way people say it. | Дети маршируют под неё друг за другом в шляпах из газеты. «Pro» — это разговорное «para o». | Los niños marchan en fila con gorros de papel de periódico. «Pro» es «para o» tal como se dice al hablar. | Les enfants défilent avec des chapeaux en papier journal. « Pro », c'est « para o » à l'oral. | Kinder marschieren dazu in einer Reihe, mit Hüten aus Zeitungspapier. „Pro“ ist gesprochenes „para o“. | 孩子们戴着报纸折的帽子，排成一队边走边唱。“pro”是口语里的“para o”。 | يسير الأطفال على أنغامها في صف، وعلى رؤوسهم قبعات من ورق الجرائد. «pro» هي «para o» كما تُنطق في الكلام. | As crianças marcham em fila com chapéus de papel de jornal.
+by Cantiga tradicional
+bpm 112
+l March, soldier, | Шагай, солдат, | Marcha, soldado, | Marche, soldat, | Marschiere, Soldat, | 齐步走，小兵， | سِر أيها الجندي، | Marcha, soldado, || sir ayyuhā l-jundī,
+~ G4 1 G4 .5 E4 .5 C4 1 C4 .5
+l paper head! | бумажная голова! | ¡cabeza de papel! | tête de papier ! | Kopf aus Papier! | 纸做的脑袋！ | يا رأسًا من ورق! | cabeça de papel! || yā raʾsan min waraq!
+~ E4 .5 G4 .5 G4 .5 G4 .5 E4 .5 D4 1.5
+l If you don't march straight, | Кто не шагает ровно, | Quien no marche derecho | Qui ne marche pas droit | Wer nicht gerade marschiert, | 谁要是走不直， | من لا يسير مستقيمًا | Quem não marchar direito || man lā yasīr mustaqīman
+~ E4 .5 F4 .5 F4 .5 F4 .5 D4 .5 G4 1 G4 .5
+l you'll be locked up in the barracks. | того запрут в казарме. | va preso al cuartel. | ira en prison à la caserne. | kommt in der Kaserne in Arrest. | 就关进兵营里。 | يُحبس في الثكنة. | vai preso pro quartel. || yuḥbas fī th-thukna.
+~ A4 .5 G4 .5 F4 .5 E4 .5 D4 .5 C4 1.5
+--
+l The barracks caught fire, | Казарма загорелась, | El cuartel se incendió, | La caserne a pris feu, | Die Kaserne fing Feuer, | 兵营着火了， | احترقت الثكنة، | O quartel pegou fogo, || iḥtaraqat ath-thukna,
+~ G4 .5 G4 .5 G4 .5 E4 .5 C4 .5 C4 .5 C4 .5
+l the police gave the signal. | полиция дала сигнал. | la policía dio la señal. | la police a donné le signal. | die Polizei gab das Signal. | 警察发出了信号。 | أعطت الشرطة الإشارة. | a polícia deu sinal. || aʿṭat ash-shurṭa l-ishāra.
+~ E4 .5 G4 .5 G4 .25 G4 .25 G4 .5 E4 .5 D4 1.5
+l Save it, save it, save it, | Спасайте, спасайте, спасайте | Salvad, salvad, salvad | Sauvez, sauvez, sauvez | Rettet, rettet, rettet | 快救，快救，快救 | أنقذوا، أنقذوا، أنقذوا | Acode, acode, acode || anqidhū, anqidhū, anqidhū
+~ E4 .5 F4 .5 F4 .5 F4 .5 D4 .5 G4 1 G4 .5
+l the national flag! | государственный флаг! | la bandera nacional. | le drapeau national ! | die Nationalflagge! | 我们的国旗！ | العلم الوطني! | a bandeira nacional! || al-ʿalam al-waṭanī!
+~ A4 .5 G4 .25 G4 .25 F4 .5 E4 .5 D4 .5 C4 1.5
+== ciranda A2 song pt | Ring Dance | Хоровод | Corro, corrito | Ronde, petite ronde | Ringelreihen | 圆圈舞 | رقصة الحلقة | Ciranda, cirandinha
+about | Brazil's best-known children's round: everybody joins hands and turns in a circle. "Cirandar" is the verb for dancing a ciranda. The song uses "tu", as older Portuguese does. | Самый известный детский хоровод Бразилии: все берутся за руки и кружатся. «Cirandar» — глагол «водить хоровод». В песне говорят «tu», как в старом португальском. | El corro infantil más conocido de Brasil: todos se cogen de la mano y giran. «Cirandar» es el verbo para bailar una ciranda. La canción usa «tu», como el portugués antiguo. | La ronde enfantine la plus connue du Brésil : on se donne la main et on tourne. « Cirandar » est le verbe pour danser une ciranda. La chanson dit « tu », comme le portugais d'autrefois. | Der bekannteste Kinderreigen Brasiliens: Alle fassen sich an den Händen und drehen sich im Kreis. „Cirandar“ ist das Verb dazu. Das Lied sagt „tu“, wie das ältere Portugiesisch. | 巴西最有名的儿童圆圈舞：大家手拉手转圈。“cirandar”是“跳圆圈舞”这个动词。歌里用“tu”，是比较老的葡萄牙语。 | أشهر رقصة حلقة للأطفال في البرازيل: يمسك الجميع بالأيدي ويدورون. «cirandar» هو الفعل لهذه الرقصة. تستخدم الأغنية «tu» كما في البرتغالية القديمة. | A cantiga de roda mais conhecida do Brasil: todos dão as mãos e giram. Ela usa “tu”, como o português mais antigo.
+by Cantiga de roda tradicional
+bpm 104
+l Ring, little ring, | Хоровод, хороводик, | Corro, corrito, | Ronde, petite ronde, | Reigen, kleiner Reigen, | 圆圈，小圆圈， | حلقة، حلقة صغيرة، | Ciranda, cirandinha, || ḥalqa, ḥalqa ṣaghīra,
+~ G3 .5 C4 .5 C4 .5 E4 .5 E4 .5 G4 .5 G4 .5
+l let's all dance in a ring! | давайте все водить хоровод! | ¡vamos todos a bailar en corro! | dansons tous la ronde ! | lasst uns alle im Kreis tanzen! | 大家一起来跳圆圈舞！ | هيا نرقص جميعًا في حلقة! | vamos todos cirandar! || hayyā narquṣ jamīʿan fī ḥalqa!
+~ F4 .5 E4 .5 D4 .5 G4 .5 E4 .5 D4 .5 C4 1
+l Let's make a half turn, | Повернёмся на пол-оборота, | Vamos a dar media vuelta, | Faisons un demi-tour, | Machen wir eine halbe Drehung, | 我们转上半圈， | هيا ندور نصف دورة، | Vamos dar a meia-volta, || hayyā nadūr niṣf dawra,
+~ E4 .5 G4 .5 F4 .5 E4 .5 D4 .5 C4 .5 B3 .5 G3 .5
+l let's make a turn and a half. | сделаем полтора оборота. | vamos a dar vuelta y media. | faisons un tour et demi. | machen wir anderthalb Drehungen. | 我们转上一圈半。 | هيا ندور دورة ونصفًا. | volta e meia vamos dar. || hayyā nadūr dawra wa-niṣfan.
+~ F4 .5 D4 .5 E4 .5 C4 .5 D4 .5 B3 .5 C4 1.5
+--
+l The ring you gave me | Кольцо, что ты мне дал, | El anillo que tú me diste | L'anneau que tu m'as donné | Der Ring, den du mir gabst, | 你给我的戒指 | الخاتم الذي أعطيتني إياه | O anel que tu me deste || al-khātam alladhī aʿṭaytanī iyyāh
+~ G3 .5 C4 .5 C4 .5 E4 .5 E4 .5 G4 .5 G4 .5
+l was made of glass and broke; | было стеклянное и разбилось; | era de vidrio y se rompió; | était en verre et s'est brisé ; | war aus Glas und zerbrach; | 是玻璃的，碎了； | كان من زجاج فانكسر؛ | era vidro e se quebrou; || kāna min zujāj fa-nkasar;
+~ F4 .5 E4 .5 D4 .5 G4 .5 E4 .5 D4 .5 C4 1
+l the love you had for me | любовь, что ты ко мне питал, | el amor que tú me tenías | l'amour que tu avais pour moi | die Liebe, die du für mich hattest, | 你对我的爱 | والحب الذي كان في قلبك لي | o amor que tu me tinhas || wa-l-ḥubb alladhī kāna fī qalbik lī
+~ G4 .5 F4 .5 E4 .5 D4 .5 C4 .5 B3 .5 G3 .5
+l was small and came to an end. | была мала и кончилась. | era poco y se acabó. | était petit et il s'est éteint. | war klein und ging zu Ende. | 太少了，没有了。 | كان قليلًا فانتهى. | era pouco e se acabou. || kāna qalīlan fa-ntahā.
+~ F4 .5 D4 .5 E4 .5 C4 .5 D4 .5 B3 .5 C4 1.5
+--
+l And so, Dona Rosa, | Поэтому, дона Роза, | Por eso, doña Rosa, | C'est pourquoi, dona Rosa, | Darum, Dona Rosa, | 所以，罗莎夫人， | لذلك يا سيدة روزا، | Por isso, dona Rosa, || li-dhālika yā sayyida rūzā,
+~ G3 .5 C4 .5 C4 .5 E4 .5 E4 .5 G4 .5 G4 .5
+l step inside this ring, | войдите в этот круг, | entre dentro de este corro, | entrez dans cette ronde, | treten Sie in diesen Kreis, | 请走进圆圈里， | ادخلي في هذه الحلقة، | entre dentro desta roda, || udkhulī fī hādhihi l-ḥalqa,
+~ F4 .5 E4 .5 D4 .5 G4 .5 E4 .5 D4 .5 C4 .5 C4 .5
+l say a very pretty verse, | прочтите красивый стишок, | diga un verso muy bonito, | dites un très joli vers, | sagen Sie einen schönen Vers, | 念一首好听的诗， | قولي بيت شعر جميلًا، | diga um verso bem bonito, || qūlī bayt shiʿr jamīlan,
+~ E4 .5 G4 .5 F4 .5 E4 .5 D4 .5 C4 .5 B3 .5 G3 .5
+l say goodbye and go away. | попрощайтесь и уходите. | diga adiós y váyase. | dites adieu et allez-vous-en. | sagen Sie Adieu und gehen Sie fort. | 说声再见就走吧。 | ودّعي وانصرفي. | diga adeus e vá-se embora. || waddiʿī wa-nṣarifī.
+~ F4 .5 D4 .5 E4 .5 C4 .5 D4 .5 B3 .5 C4 .5 C4 1
+== peixe A2 song pt | The Living Fish | Живая рыбка | El pez vivo | Le poisson vivant | Der lebendige Fisch | 活鱼 | السمكة الحية | Peixe vivo
+about | A folk song from Minas Gerais, the favourite of President Juscelino Kubitschek, who had the capital Brasília built. | Народная песня из штата Минас-Жерайс, любимая песня президента Жуселину Кубичека, построившего столицу Бразилиа. | Canción popular de Minas Gerais, la favorita del presidente Juscelino Kubitschek, que mandó construir la capital, Brasilia. | Chanson populaire du Minas Gerais, la préférée du président Juscelino Kubitschek, qui fit construire la capitale, Brasília. | Ein Volkslied aus Minas Gerais, das Lieblingslied von Präsident Juscelino Kubitschek, der die Hauptstadt Brasília bauen ließ. | 来自米纳斯吉拉斯州的民歌，是兴建首都巴西利亚的总统儒塞利诺·库比契克最喜欢的歌。 | أغنية شعبية من ولاية ميناس جيرايس، وهي المفضلة لدى الرئيس جوسيلينو كوبيتشيك الذي بنى العاصمة برازيليا. | Canção popular de Minas Gerais, a preferida do presidente Juscelino Kubitschek, que mandou construir a capital, Brasília.
+by Canção tradicional, Minas Gerais
+bpm 100
+l How can the living fish | Как же может живая рыбка | ¿Cómo puede el pez vivo | Comment le poisson vivant | Wie kann der lebendige Fisch | 活鱼怎么能 | كيف تستطيع السمكة الحية | Como pode o peixe vivo || kayfa tastaṭīʿ as-samaka l-ḥayya
+~ E4 .5 G4 .5 G4 .5 F4 .5 F4 .5 A4 .5 A4 .5 G4 1.5
+l live outside the cold water? | жить без холодной воды? | vivir fuera del agua fría? | peut-il vivre hors de l'eau froide ? | außerhalb des kalten Wassers leben? | 离开冷水活着？ | أن تعيش خارج الماء البارد؟ | viver fora da água fria? || an taʿīsh khārij al-māʾ al-bārid?
+~ E4 .5 G4 .5 G4 .5 F4 .5 D4 .5 F4 .5 F4 .5 E4 1.5
+l How will I be able to live, | Как же я смогу жить, | ¿Cómo podré vivir, | Comment pourrai-je vivre, | Wie werde ich leben können, | 我怎么能活下去， | كيف سأستطيع أن أعيش، | Como poderei viver, || kayfa sa-astaṭīʿ an aʿīsh,
+~ C5 .5 C5 .5 A4 .5 B4 .5 C5 1 B4 .5 A4 .5 G4 2
+l how will I be able to live | как же я смогу жить | cómo podré vivir | comment pourrai-je vivre | wie werde ich leben können | 我怎么能活下去 | كيف سأستطيع أن أعيش | como poderei viver || kayfa sa-astaṭīʿ an aʿīsh
+~ C5 .5 C5 .5 A4 .5 B4 .5 C5 1 B4 .5 A4 .5 G4 2
+l without your, without your, | без тебя, без тебя, | sin tu, sin tu, | sans ta, sans ta, | ohne deine, ohne deine, | 没有你，没有你， | من دون، من دون | sem a tua, sem a tua, || min dūn, min dūn
+~ E4 .5 G4 .5 G4 .5 F4 .5 F4 .5 A4 .5 A4 .5 G4 1.5
+l without your company? | без твоего общества? | sin tu compañía? | sans ta compagnie ? | ohne deine Gesellschaft? | 没有你的陪伴？ | من دون صحبتكِ؟ | sem a tua companhia? || min dūn ṣuḥbatiki?
+~ E4 .5 G4 .5 G4 .5 F4 .5 D4 .5 E4 .5 C4 .5 C4 1.5
+--
+l The shepherds of this village | Пастухи этой деревни | Los pastores de esta aldea | Les bergers de ce village | Die Hirten dieses Dorfes | 这村子里的牧羊人 | رعاة هذه القرية | Os pastores desta aldeia || ruʿāt hādhihi l-qarya
+~ E4 .5 G4 .5 G4 .5 F4 .5 F4 .5 A4 .5 A4 .5 G4 1.5
+l already make fun of me, | уже смеются надо мной, | ya se burlan de mí, | se moquent déjà de moi | machen sich schon über mich lustig, | 已经在笑话我， | صاروا يسخرون مني، | já me fazem zombaria, || ṣārū yaskharūn minnī,
+~ E4 .5 G4 .5 G4 .5 F4 .5 D4 .5 F4 .5 F4 .5 E4 1.5
+l because they see me crying like this | потому что видят, что я так плачу | porque me ven llorar así | parce qu'ils me voient pleurer ainsi | weil sie mich so weinen sehen | 因为看见我这样哭， | لأنهم يرونني أبكي هكذا | por me verem assim chorando || li-annahum yarawnanī abkī hākadhā
+~ C5 .5 C5 .5 A4 .5 B4 .5 C5 1 B4 .5 A4 .5 G4 2
+l without your company. | без твоего общества. | sin tu compañía. | sans ta compagnie. | ohne deine Gesellschaft. | 没有你的陪伴。 | من دون صحبتكِ. | sem a tua companhia. || min dūn ṣuḥbatiki.
+~ E4 .5 G4 .5 G4 .5 F4 .5 D4 .5 E4 .5 C4 .5 C4 1.5
+== rua B1 song pt | If This Street Were Mine | Если б эта улица была моей | Si esta calle fuera mía | Si cette rue était à moi | Wenn diese Straße mir gehörte | 如果这条街是我的 | لو كان هذا الشارع لي | Se essa rua fosse minha
+about | A lullaby and the best lesson in the "if" of things that are not true: "se fosse minha" (if it were mine) with "eu mandava", which is spoken Portuguese for "eu mandaria" (I would have it done). | Колыбельная и лучший урок о нереальном «если бы»: «se fosse minha» (если б была моей) и «eu mandava» — так в живой речи говорят вместо «eu mandaria» (я бы велел). | Una nana y la mejor lección sobre el «si» de lo irreal: «se fosse minha» (si fuera mía) con «eu mandava», forma hablada de «eu mandaria» (yo mandaría). | Une berceuse et la meilleure leçon sur le « si » de l'irréel : « se fosse minha » (si elle était à moi) avec « eu mandava », forme parlée de « eu mandaria » (je ferais faire). | Ein Wiegenlied und die beste Lektion über das unwirkliche „wenn“: „se fosse minha“ (wenn sie mir gehörte) mit „eu mandava“, der gesprochenen Form von „eu mandaria“ (ich würde lassen). | 一首摇篮曲，也是学“假如”最好的一课：“se fosse minha”（假如是我的）配上“eu mandava”，这是口语里的“eu mandaria”（我就会叫人做）。 | تهويدة وأفضل درس في «لو»: «se fosse minha» (لو كانت لي) مع «eu mandava»، وهي الصيغة المحكية لـ«eu mandaria» (لأمرتُ). | Uma cantiga de ninar e a melhor lição sobre o “se” do que não é real: “se fosse minha” com “eu mandava”, que na fala substitui “eu mandaria”.
+by Cantiga tradicional
+bpm 104
+l If this street, if this street were mine, | Если б улица, если б эта улица была моей, | Si esta calle, si esta calle fuera mía, | Si cette rue, si cette rue était à moi, | Wenn diese Straße, wenn diese Straße mir gehörte, | 如果这条街，如果这条街是我的， | لو كان هذا الشارع، لو كان هذا الشارع لي، | Se essa rua, se essa rua fosse minha,
+~ E4 1 E4 1 A4 1 A4 1 E4 1 C4 1 A3 1 C4 1 G4 1 F4 1 E4 2 B3 2
+l I would have it, I would have it paved | я б велел, я б велел её выложить | yo mandaría, yo mandaría empedrarla | je la ferais, je la ferais paver | ich ließe sie, ich ließe sie pflastern | 我就叫人，我就叫人把它铺满 | لأمرتُ، لأمرتُ أن يُرصف | eu mandava, eu mandava ladrilhar
+~ E4 1 E4 1 B4 1 B4 1 G#4 1 E4 1 F4 1 E4 1 C5 1 B4 1 A4 3
+l with little stones, little stones of diamond, | камушками, камушками бриллиантовыми, | con piedrecitas, con piedrecitas de brillante, | de petites pierres, de petites pierres de diamant, | mit Steinchen, mit Steinchen aus Diamant, | 小石头，钻石的小石头， | بحجارة صغيرة، بحجارة صغيرة من الماس، | com pedrinhas, com pedrinhas de brilhante
+~ E4 1 E4 1 A4 1 A4 1 C5 1 B4 1 A4 1 G4 1 F4 1 E4 1 G4 2 F4 2
+l so that my love, my love could walk there. | чтобы мой, чтобы мой любимый прошёл. | para que mi, para que mi amor pasara. | pour que mon, pour que mon amour y passe. | damit mein, damit mein Liebling darüber geht. | 好让我的，好让我的爱人走过。 | ليمر عليه، ليمر عليه حبيبي. | para o meu, para o meu amor passar.
+~ F4 1 F4 1 E4 2 B4 1 G#4 1 E4 1 D4 1 C4 1 B3 1 A3 3
+--
+l In this street, in this street there is a wood | На той улице, на той улице есть лес, | En esa calle, en esa calle hay un bosque | Dans cette rue, dans cette rue il y a un bois | In dieser Straße, in dieser Straße ist ein Wald, | 这条街上，这条街上有片树林， | في هذا الشارع، في هذا الشارع غابة | Nessa rua, nessa rua tem um bosque
+~ E4 1 E4 1 A4 1 A4 1 E4 1 C4 1 A3 1 C4 1 G4 1 F4 1 E4 2 B3 2
+l that is called, that is called Loneliness. | что зовётся, что зовётся одиночеством. | que se llama, que se llama soledad. | qui s'appelle, qui s'appelle solitude. | der heißt, der heißt Einsamkeit. | 它的名字，它的名字叫孤独。 | اسمها، اسمها الوحدة. | que se chama, que se chama solidão.
+~ E4 1 E4 1 B4 1 B4 1 G#4 1 E4 1 F4 1 E4 1 C5 1 B4 1 A4 3
+l Inside it, inside it lives an angel | Там внутри, там внутри живёт ангел, | Dentro de él, dentro de él vive un ángel | Dedans, dedans habite un ange | Darin wohnt, darin wohnt ein Engel, | 树林里，树林里住着一位天使， | في داخلها، في داخلها يسكن ملاك | Dentro dele, dentro dele mora um anjo
+~ E4 1 E4 1 A4 1 A4 1 C5 1 B4 1 A4 1 G4 1 F4 1 E4 1 G4 2 F4 2
+l who stole, who stole my heart. | что украл, что украл моё сердце. | que robó, que robó mi corazón. | qui a volé, qui a volé mon cœur. | der stahl, der stahl mir mein Herz. | 他偷走，他偷走了我的心。 | سرق، سرق قلبي. | que roubou, que roubou meu coração.
+~ F4 1 F4 1 E4 2 B4 1 G#4 1 E4 1 D4 1 C4 1 B3 1 A3 3
+--
+l If I stole, if I stole your heart, | Если я, если я украл твоё сердце, | Si yo robé, si yo robé tu corazón, | Si j'ai volé, si j'ai volé ton cœur, | Wenn ich dein Herz, wenn ich dein Herz gestohlen habe, | 如果我偷了，如果我偷了你的心， | إن كنتُ سرقتُ، إن كنتُ سرقتُ قلبكِ، | Se eu roubei, se eu roubei teu coração,
+~ E4 1 E4 1 A4 1 A4 1 E4 1 C4 1 A3 1 C4 1 G4 1 F4 1 E4 3
+l it is because you stole mine too. | так и ты моё украл. | es porque tú robaste también el mío. | c'est que tu as volé le mien aussi. | dann weil du auch meines gestohlen hast. | 那是因为你也偷了我的。 | فلأنكِ سرقتِ قلبي أيضًا. | é porque tu roubaste o meu também.
+~ E4 1 E4 1 B4 1 B4 1 G#4 1 E4 1 F4 2 C5 1 B4 1 A4 3
+l If I stole, if I stole your heart, | Если я, если я украл твоё сердце, | Si yo robé, si yo robé tu corazón, | Si j'ai volé, si j'ai volé ton cœur, | Wenn ich dein Herz, wenn ich dein Herz gestohlen habe, | 如果我偷了，如果我偷了你的心， | إن كنتُ سرقتُ، إن كنتُ سرقتُ قلبكِ، | Se eu roubei, se eu roubei teu coração,
+~ E4 1 E4 1 A4 1 A4 1 C5 1 B4 1 A4 1 G4 1 F4 1 E4 1 G4 3
+l it is because, it is because I love you. | потому что, потому что я тебя люблю. | es porque, es porque te quiero. | c'est parce que, c'est parce que je t'aime. | dann weil ich, dann weil ich dich lieb habe. | 那是因为，那是因为我爱你。 | فلأنني، فلأنني أحبكِ. | é porque, é porque te quero bem.
+~ F4 1 F4 1 E4 2 B4 1 G#4 1 E4 1 D4 1 C4 1 B3 1 A3 3
