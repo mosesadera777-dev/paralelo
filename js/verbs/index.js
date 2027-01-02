@@ -70,7 +70,7 @@ export function table(lang, cell, i = -1, ids = null) {
       } else {
         rows = who.map((w, r) => ({ w, who: labels[r], f: first(f[r]), r: tr[r] || '', p: lang === 'es' && w === '2f' ? '2u' : w, m: id === 'impn' || id === 'juss' ? 'n' : 'a', slot: id === 'juss' ? 'past' : c.base === 'كان' && id === 'pres' ? 'when' : slot }));
         if (cell.it) { const x = rows[it(who.indexOf({ m: '3m', f: '3f', n: '3n', p: '3p' }[cell.g]))]; rows = x && group !== 'imp' ? [{ ...x, who: NONE[lang] || '—', p: '3m' }] : []; }
-        else if (cell.su) {
+        else if (cell.su && group !== 'pass') {
           const own = rows[it(who.indexOf(cell.sw))], free = /h/.test(kind), many = /g/.test(kind); if (!free && !many && group === 'imp') continue;
           rows = rows.map(x => x === own ? { ...x, who: free ? x.who : agree(cell.su, cell.sw), p: '3m' } : free || many && /p$/.test(x.w) ? { ...x, p: x.w === '3m' ? '3m+' : x.p } : /^3[mfn]$/.test(x.w) ? { ...x, p: x.w === '3m' ? '3m+' : x.w } : x.w === '3p' && lang !== 'ar' ? { ...x, p: '3np' } : null).filter(Boolean);
         } else if (lang === 'ar' && group === 'pass') { const g = /^[fp]$/.test(cell.g) ? '3f' : '3m'; rows = !cell.p ? [] : PREP.test(cell.r || '') ? rows.slice(0, 1) : rows.slice(0, 2).map(x => x.w === g ? { ...x, p: '3m' } : { ...x, p: 'this' }); }
