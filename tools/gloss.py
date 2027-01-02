@@ -7,7 +7,7 @@ between spaces; between invisible borders in Chinese). Item = parts joined by "+
     Sp3f~1s   subject, pronoun, dictionary row 3f (base 36), first person    Vv=12~pres.3m   verb number 12, present, he
     role: S who  V verb  O what  A when, where, how  L linking word  N not  Q question word  - part of the word next to it
 """
-import json, re
+import json, os, re, unicodedata
 import pron, syntax
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -40,8 +40,8 @@ ART = {'en': {'the', 'a', 'an', 'to'}, 'es': {'el', 'la', 'los', 'las', 'un', 'u
 
 # ---------- reading the analysis ----------
 class Tok:
-    __slots__ = 'a b text lem pos f dep head word alt ref role form cause i seg quo bos eos'.split()
-    def __init__(s, a, b, text, lem, pos, f, dep, head, i=-1): s.a, s.b, s.text, s.lem, s.pos, s.f, s.dep, s.head, s.i = a, b, text, lem, pos, f, dep, head, i; s.word = 0; s.alt = (); s.ref = None; s.role = s.form = s.cause = ''
+    __slots__ = 'a b text lem pos f dep head word alt ref role form cause i seg quo bos eos like'.split()
+    def __init__(s, a, b, text, lem, pos, f, dep, head, i=-1): s.a, s.b, s.text, s.lem, s.pos, s.f, s.dep, s.head, s.i = a, b, text, lem, pos, f, dep, head, i; s.word = 0; s.alt = (); s.ref = None; s.role = s.form = s.cause = s.like = ''
 def feats(s): return dict(x.split('=', 1) for x in s.split('|') if '=' in x)
 def split(l, s): return s.split('\u200b' if l == 'zh' else ' ')
 def tokens(l, s, row):
@@ -113,7 +113,7 @@ def ar_parts(t):
     if e: per, _, kind = e.partition('_'); w = ENC.get(per, '').split(); x = Tok(t.b, t.b, w[-1] if w and kind != 'poss' else w[0] if w else '', '', 't' if kind == 'poss' else 'P', {}, '', 0); x.word = t.word; x.lem = x.text; w and out.append(x)
     return out
 # words that the analyser reads as something rarer: the lemma that is meant (without vowels), or N = a name
-AR_WORD = {'حوالي': 'حوالى', 'كراسي': 'كرسي', 'صحفي': 'صحفي', 'بطني': 'بطن', 'معك': 'مع', 'معكِ': 'مع', 'معكَ': 'مع', 'السبت': 'سبت', 'سدى': 'سدى', 'أمري': 'أمر', 'أيضًا': 'أيضا', 'جدًا': 'جدا', 'أبدًا': 'أبدا', 'غدًا': 'غدا', 'فعلًا': 'فعل', 'بلحية': 'لحية', 'خطية': 'خطي', 'فستانًا': 'فستان', 'تخيلي': 'تخيل', 'أذني': 'أذن', 'أمينة': 'N', 'كريم': 'N', 'جدي': 'جد', 'فيرا': 'N', 'نوفاك': 'N'}
+AR_WORD = {'فتاة': 'فتاة', 'أتمكن': 'تمكن', 'نساء': 'نساء', 'النساء': 'نساء', 'حوالي': 'حوالى', 'كراسي': 'كرسي', 'صحفي': 'صحفي', 'بطني': 'بطن', 'معك': 'مع', 'معكِ': 'مع', 'معكَ': 'مع', 'السبت': 'سبت', 'سدى': 'سدى', 'أمري': 'أمر', 'أيضًا': 'أيضا', 'جدًا': 'جدا', 'أبدًا': 'أبدا', 'غدًا': 'غدا', 'فعلًا': 'فعل', 'بلحية': 'لحية', 'خطية': 'خطي', 'فستانًا': 'فستان', 'تخيلي': 'تخيل', 'أذني': 'أذن', 'أمينة': 'N', 'كريم': 'N', 'جدي': 'جد', 'فيرا': 'N', 'نوفاك': 'N'}
 AR_OUR = {'أرضنا', 'كلانا', 'بيتنا', 'أهلنا', 'عمرنا', 'وقتنا', 'حقنا', 'صوتنا', 'ملكنا', 'شعرنا'}                             # ... our land, not: we ...
 def better(word, an, before=''):
     """the readings of an Arabic word, the likeliest first"""
@@ -130,6 +130,7 @@ def better(word, an, before=''):
         if word == 'الأحد' and before in ('يوم', 'مساء', 'صباح', 'ليلة', 'كل') and pos != 'noun_prop': n += 60
         return n
     an = [an[k] for k in sorted(range(len(an)), key=cost)]
+    if want and want != 'N': an = [x for x in an if ab(x[1]) == want] or an
     if 'enc0=1s_poss' in an[0][3] and word[-2:] != 'اي': an[0] = [*an[0][:3], an[0][3].replace('num=d', 'num=s'), an[0][4]]
     return [[an[0][0], an[0][1], 'noun_prop', an[0][3], ''], *an[1:]] if want == 'N' else an
 AR_LEMMA = {'راوَنْد': 'رَأَى', 'وَرَى': 'رَأَى', 'أَرْأَى': 'رَأَى'}                                       # أرى, يرى: the analyser's lexicon has "to see" under the wrong name
@@ -216,26 +217,28 @@ def run(G):
     verbs = {l: json.loads((G['OUT'] / 'verbs' / f'{l}.json').read_text('utf-8')) for l in CORE}; meta = json.loads((G['OUT'] / 'verbs' / 'meta.json').read_text('utf-8')); vlv = [x[1] for x in meta]; vid = {x[0]: i for i, x in enumerate(meta)}
     asverb = {i: vid[r[0][3:]] for i, r in enumerate(rows) if r[0].startswith('to-') and r[0][3:] in vid}
     index = {l: defaultdict(list) for l in CORE}                      # first lemma -> [(key, entry)]
-    guess = Counter(); avail = Counter()
+    guess = Counter(); avail = Counter(); also = {l: set() for l in CORE}
     for i, r in enumerate(rows):
         for l in CORE:
             ks = set(); tk = []
             for s in [src(l, text['dict'][l][i])] + [src(l, a[CORE.index(l)]) for a in alias.get(i, ())]:
                 if s in nlp[l]: tk_ = tokens(l, s, nlp[l][s]); tk = tk or tk_; ks |= keys(l, tk_, s, r[3] or 'e')
             avail[i] += bool(ks)
-            for k in sorted(ks): index[l][k[0]].append((k, -1 - asverb[i] if i in asverb else i))
+            own = keys(l, tk, src(l, text['dict'][l][i]), r[3] or 'e') if tk and alias.get(i) else ks
+            for k in sorted(ks): index[l][k[0]].append((k, -1 - asverb[i] if i in asverb else i)); k in own or also[l].add((k, -1 - asverb[i] if i in asverb else i))
             if not r[3] and l in ('en', 'de', 'ru', 'es'): t = content(tk); t and guess.update([(i, 'n' if l in ('en', 'de', 'es') and low(t[0].text) in ('the', 'der', 'die', 'das', 'el', 'la', 'los', 'las') else 'v' if l == 'en' and low(t[0].text) == 'to' else 'e' if len(t) > 1 and l in ('en', 'es') else t[0].pos)])
         if not r[3]: best = [(n, p) for (j, p), n in guess.items() if j == i]; r[3] = max(best)[1] if best else '?'
     for l in CORE:
         for i, c in enumerate(verbs[l]):
-            for k in sorted(verbkeys(l, c)): index[l][k[0]].append((k, -1 - i)); avail[-1 - i] = 8
+            for k in sorted(verbkeys(l, c)): index[l][k[0]].append((k, -1 - i)); avail[-1 - i] = 8; also[l].discard((k, -1 - i))
     weak = {l: set() for l in CORE}                                   # words/forms.txt: get = receive, only if the other languages say so
+    other = also                                                      # ... and the keys that are another word with much the same meaning
     for name, cells in G['forms']:
         e = -1 - vid[name[3:]] if name.startswith('to-') and name[3:] in vid else G['words'].get(name)
         if e is None: G['bad']('words/forms', 'no such entry:', name); continue
         for l, c in zip(CORE, cells):
             for x in filter(None, (x.strip() for x in c.split(','))):
-                w = x.lstrip('?'); k = tuple(ab(w).split()) if l == 'ar' else (w,) if l == 'zh' else tuple(w.split()); (k, e) in index[l][k[0]] or index[l][k[0]].append((k, e)); x[0] == '?' and weak[l].add((k, e))
+                w = x.lstrip('?='); k = tuple(ab(w).split()) if l == 'ar' else (w,) if l == 'zh' else tuple(w.split()); (k, e) in index[l][k[0]] or (index[l][k[0]].append((k, e)), x[0] == '=' or other[l].add((k, e))); x[0] == '?' and weak[l].add((k, e))
     POLITE = G['words'].get('you-polite')
     lv = lambda e: 'A1 A2 B1 B2 C1 C2'.split().index(vlv[-1 - e] if e < 0 else rows[e][1])
     known = {k for v in index['zh'].values() for k, _ in v if len(k) == 1}
@@ -274,11 +277,22 @@ def run(G):
         c = {int(x.split(' ')[0]) for x in syntax.table(l).get(w, ()) if x[0] != '='}
         return min((i for i in c if not verbs[l][i].get('l')), default=None, key=lambda i: ('A1 A2 B1 B2 C1 C2'.split().index(vlv[i]), i))
     FORMS = {l: defaultdict(set) for l in ('en', 'ru', 'es', 'fr', 'de', 'pt', 'ar')}                          # written form -> verbs ; Arabic: nouns of action, participles
+    INSIDE = {l: defaultdict(set) for l in FORMS}                     # every word of every form, also gegessen in "hat gegessen" -> verbs
     for l in FORMS:
         for k, v in syntax.table(l).items():
             for x in v:
-                i, _, what = x.partition(' ')
+                i, _, what = x.partition(' '); i[0] != '=' and [INSIDE[l][ab(w) if l == 'ar' else w].add(int(i)) for w in k.split(' ')]
                 if i[0] != '=' and ' ' not in k and not verbs[l][int(i)].get('l') and (l != 'ar' or re.fullmatch('part [234]', what)): FORMS[l][ab(k) if l == 'ar' else k].add((int(i), what.split(' ')[0]))
+    BASE = {}
+    def akin(l, k, e):
+        """is the key only another form of the entry's own word (gegessen, mejor nicht: besser), or a different word (конь for лошадь) ?"""
+        if (l, k, e) not in BASE:
+            if e >= 0 and rows[e][3] in 'tPpmqrcx': BASE[l, k, e] = True
+            else:
+                own = {x for v in index[l].values() for x, y in v if y == e and (x, e) not in other[l]}; flat = lambda s: ab(s) if l == 'ar' else ''.join(c for c in unicodedata.normalize('NFD', s) if not unicodedata.combining(c))
+                a = [flat(''.join(x)) for x in own]; w = flat(''.join(k)); bones = lambda s: re.sub('^ال|[اويأإآءةىؤئ]', '', s)
+                BASE[l, k, e] = any(x == w or (x in w or w in x if l == 'zh' else bones(x) == bones(w) and len(bones(w)) > 1 if l == 'ar' else len(os.path.commonprefix([x, w])) >= max(3, len(w) - 4, len(x) - 4)) for x in a) or e < 0 and l in FORMS and len(k) == 1 and -1 - e in INSIDE[l].get(k[0], ())
+        return BASE[l, k, e]
     def spare(l, t, prev, votes):
         """a word without an entry is often a form of a verb (Schau! written like a noun, verlo, المشي): then another language has this verb, too"""
         w = ab(t.text) if l == 'ar' else low(t.text)
@@ -296,11 +310,11 @@ def run(G):
             M = {l: match(l, tk[l]) for l in CORE}; votes = Counter(e for l in CORE for e in {m[1] for m in M[l]})
             for l in CORE: M[l] = [m for m in M[l] if (m[2], m[1]) not in weak[l] or votes[m[1]] > 2]
             for l in CORE:
-                best = {}
+                best = {}; mine = {id(got[0]) for got, e, k in M[l] if (k, e) not in other[l] and votes[e] > 1}        # words that have an entry of their own
                 for got, e, k in M[l]:
-                    same = e >= 0 and rows[e][3] == got[0].pos or e < 0 and got[0].pos == 'v'; score = (round(votes[e] / (avail[e] + 1) + .12 * (len(got) - 1) + .15 * same, 1), sum(low(t.text) == w for t, w in zip(got, k)), votes[e], -lv(e))
+                    same = e >= 0 and rows[e][3] == got[0].pos or e < 0 and got[0].pos == 'v'; score = (round(votes[e] / (avail[e] + 1) + .12 * (len(got) - 1) + .15 * same - .25 * ((k, e) in other[l] and len(got) == 1 and id(got[0]) in mine), 1), sum(low(t.text) == w for t, w in zip(got, k)), votes[e], -lv(e))
                     for t in got:
-                        if id(t) not in best or score > best[id(t)][0]: best[id(t)] = (score, e, got)
+                        if id(t) not in best or score > best[id(t)][0]: best[id(t)] = (score, e, got, (k, e) in other[l] and not akin(l, k, e))
                 prev = None
                 for t in tk[l]:
                     if t.pos == '.' or not re.search(r'\w', t.text): continue
@@ -313,7 +327,7 @@ def run(G):
                     if not b and l in ('en', 'ru', 'es', 'fr', 'de', 'pt') and (t.pos in 'v?' or t.pos in 'nat' and prev is not None and low(prev.text) in PERSON[l]) and (v := byform(l, low(t.text))) is not None: b = (0, -1 - v, [t]); t.lem = low(re.sub(r"^(se |s'|sich[³]? )", '', verbs[l][v]['v'].split('/')[0])); t.pos = 'v'
                     if not b and l != 'zh' and (v := spare(l, t, prev, votes)) is not None: b = (0, -1 - v, [t])
                     prev = t
-                    if b: t.ref = b[1]; hit[l] += 1
+                    if b: t.ref = b[1]; hit[l] += 1; t.like = "'" if b[3:] and b[3] and not (b[1] < 0 and l in INSIDE and -1 - b[1] in INSIDE[l].get(ab(t.text) if l == 'ar' else low(t.text), ())) else ''
                     else: miss[l][(t.lem, t.pos)] += 1
                 syntax.roles(l, tk[l], S[l]); syntax.forms(l, tk[l]); k_[l].append(write(l, S[l], tk[l])); tok_[l].append(tk[l])
         return c, k_, tok_, {l: dict(x) for l, x in miss.items()}, dict(total), dict(hit)
@@ -334,5 +348,5 @@ def write(l, s, toks):
     out = [[] for _ in split(l, s)]
     for t in toks:
         if t.pos == '.': continue
-        out[t.word].append(f"{t.role or '-'}{t.pos}{'' if t.ref is None else '=' + B36(-1 - t.ref) if t.ref < 0 else B36(t.ref)}{'~' + t.form if t.form else ''}{'^' + t.cause if t.cause else ''}")
+        out[t.word].append(f"{t.role or '-'}{t.pos}{'' if t.ref is None else '=' + B36(-1 - t.ref) if t.ref < 0 else B36(t.ref)}{t.like if t.form[-1:] not in ('+', '*') else ''}{'~' + t.form if t.form else ''}{'^' + t.cause if t.cause else ''}")
     return ' '.join('+'.join(x) or '.' for x in out)

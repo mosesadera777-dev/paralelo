@@ -179,3 +179,4 @@ n C1 the bias | предвзятость | el sesgo | le biais | die Voreingenom
 n C1 the outcome | исход, итог | el desenlace | l'issue | der Ausgang | 结局 | المحصلة | o desfecho
 n C1 the premise | предпосылка | la premisa | la prémisse | die Voraussetzung | 前提 | المقدمة المنطقية | a premissa
 n C1 the implication | следствие, подтекст | la implicación | l'implication | die Tragweite | 含义、影响 | الدلالة الضمنية | a implicação
+n B1 the goal (aim) | цель | el objetivo, la meta | l'objectif, le but | das Ziel | 目标 | الهدف, الغاية | o objetivo, a meta

@@ -184,6 +184,7 @@ rulesat = Rules at work here | Какие правила здесь работа
 moreexpl = Explain more | Объяснить подробнее | Explicar más | Expliquer davantage | Genauer erklären | 再多解释一些 | اشرح أكثر | Explicar mais
 noentry = This word has no entry yet. The whole line means: | У этого слова пока нет статьи. Вся строка значит: | Esta palabra aún no tiene entrada. La línea entera significa: | Ce mot n'a pas encore d'entrée. La ligne entière signifie : | Zu diesem Wort gibt es noch keinen Eintrag. Die ganze Zeile heißt: | 这个词还没有词条。整句的意思是： | لا يوجد مدخل لهذه الكلمة بعد. السطر كله يعني: | Esta palavra ainda não tem verbete. A linha inteira significa:
 baseform = Dictionary form: | Словарная форма: | Forma del diccionario: | Forme du dictionnaire : | Grundform: | 词典形式： | الصيغة في المعجم: | Forma do dicionário:
+muchlike = Much the same as: | Почти то же, что: | Casi lo mismo que: | Presque la même chose que : | Fast dasselbe wie: | 意思接近： | بمعنى قريب من: | Quase o mesmo que:
 fulltable = All forms | Все формы | Todas las formas | Toutes les formes | Alle Formen | 全部形式 | كل الصيغ | Todas as formas
 f_aux = helper of the verb | часть глагольной формы | auxiliar del verbo | auxiliaire du verbe | Hilfswort des Verbs | 动词的辅助词 | كلمة مساعدة للفعل | auxiliar do verbo
 f_svp = second part of the verb | вторая часть глагола | segunda parte del verbo | deuxième partie du verbe | zweiter Teil des Verbs | 动词的第二部分 | الجزء الثاني من الفعل | segunda parte do verbo

@@ -44,6 +44,7 @@ n B2 the biology | биология | la biología | la biologie | die Biologie 
 n B1 the practice | практика | la práctica | la pratique | die Übung, die Praxis | 练习, 实践 | الممارسة | a prática
 n B1 the phrase | фраза, выражение | la frase, la expresión | l'expression | die Redewendung | 短语 | العبارة | a frase, a expressão
 n B1 the rule of thumb | простое правило | la regla práctica | la règle pratique | die Faustregel | 经验法则 | القاعدة العملية | a regra prática
+n A2 the Chinese character | иероглиф | el carácter chino | le caractère chinois | das chinesische Schriftzeichen | 汉字 | الحرف الصيني | o caractere chinês || al-ḥarf aṣ-ṣīnī
 
 == jobs A1 | Jobs | Профессии | Las profesiones | Les métiers | Berufe | 职业 | المهن | As profissões
 + teacher doctor engineer driver student artist author scientist lawyer judge police boss colleague profession to-work

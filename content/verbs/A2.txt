@@ -1,5 +1,5 @@
 m | must :: leave | должен :: уйти | deber :: salir | devoir :: partir | müssen>dürfen :: gehen | 必须 :: 走 | وجب_على wujūb :: الذهاب=adh-dhahāb | dever :: sair
-m | have to :: work | <приходиться/прийтись~n :: работать | tener_que :: trabajar | être_oblig{é|ée|és} :: de travailler | müssen :: arbeiten | 得 :: 工作 | تعيّن_على taʿayyun :: العمل=al-ʿamal | ter_que :: trabalhar
+m | have to :: work | <приходиться/прийтись~n :: работать | tener_que :: trabajar | être_oblig{é|ée|és} :: de travailler | müssen :: arbeiten | 得 :: 工作 | وجب_على wujūb :: العمل=al-ʿamal | ter_que :: trabalhar
 v | walk :: through the city | ходить/походить :: по городу | caminar :: por la ciudad | marcher :: dans la ville | laufen (zu Fuß gehen) :: durch die Stadt | 走 :: <在城里 | مشى ai mashy :: في المدينة=fī l-madīna | caminhar :: pela cidade
 v | come back :: home | возвращаться/вернуться :: домой | volver :: a casa | rentrer :: à la maison | zurückkommen :: nach Hause | 回|家 | عاد au ʿawda :: إلى البيت=ilā l-bayt | voltar :: para casa
 v | enter :: the room | входить/войти :: в комнату | entrar :: en la habitación | entrer :: dans la chambre | hineingehen :: in das Zimmer | 走进 :: 房间 | دخل au dukhūl :: الغرفة=al-ghurfa | entrar :: no quarto

@@ -86,7 +86,7 @@ function simple(text) {
   }
   if (/^глядеть|^выглядеть$/.test(key)) R.imp = key === 'выглядеть' ? '-' : R.imp;
   if (vy) { const g = s => 'вЫ' + un(s).slice(2); R.inf = g(R.inf); R.f = R.f.map(g); R.past = R.past.map(g); R.imp = R.imp === '-' ? '-' : g(R.imp).replace(/([жшчщ])$/, '$1'); if (R.ppp) R.ppp = R.ppp.map(g); }
-  if (R.past[1] && /Ила$/.test(R.past[1]) && /родить$/.test(key)) R.past = refl ? [R.past[0], R.past[1].replace('Ила', 'илА'), R.past[2].replace('Ило', 'илО'), R.past[3].replace('Или', 'илИ')] : [R.past[0], R.past[1].replace('Ила', 'илА'), ...R.past.slice(2)];
+  if (R.past[1] && /Ила$/.test(R.past[1]) && /(^|[^б])родить$/.test(key)) R.past = refl ? [R.past[0], R.past[1].replace('Ила', 'илА'), R.past[2].replace('Ило', 'илО'), R.past[3].replace('Или', 'илИ')] : [R.past[0], R.past[1].replace('Ила', 'илА'), ...R.past.slice(2)];
   // начать, понять … + ся: stress on the end
   if (refl && e && /[аА]$/.test(R.past[1]) && /А$/.test(R.past[1]) && !/ё|[^л]$/.test(R.past[0])) R.past = [un(R.past[0]).replace(/л$/, 'л'), un(R.past[1]).slice(0, -1) + 'А', un(R.past[1]).slice(0, -1) + 'О', un(R.past[1]).slice(0, -1) + 'И'].map((z, k) => k ? z : z === 'начал' ? 'начал!' : syl(low(e.p[0])) > 1 || /дать|жить/.test(low(e.inf)) ? un(z) + 'сЯ!' : at(z, syl(z) - 1)).map(z => z);
   if (refl) { const X = s => { if (s === '-') return s; if (s === 'начал!') return 'началсЯ'; if (s.endsWith('сЯ!')) return s.slice(0, -1); const v = /[аеёиоуыэюя]$/i.test(s), z = !marked(s) && syl(s) === 1 && !v ? at(s, 0) : s; return z + (v ? 'сь' : 'ся'); }; R.inf = (!marked(R.inf) && syl(R.inf) === 1 ? at(R.inf, 0) : R.inf) + (/ь$/.test(R.inf) ? 'ся' : 'сь'); R.f = R.f.map(X); R.past = R.past.map(X); R.imp = X(R.imp).replace(/([^йь])ся$/, '$1ся'); delete R.ppp; }

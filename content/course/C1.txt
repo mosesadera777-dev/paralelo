@@ -71,7 +71,7 @@ w the draft | черновик | el borrador | le brouillon | der Entwurf | 草�
 w the limitation | ограничение | la limitación | la limite | die Einschränkung | 局限 | القيد | a limitação
 w significant | значимый | significativo | significatif | bedeutsam | 显著 | ذو دلالة | significativo
 w valid | обоснованный | válido | valable | stichhaltig | 有效 | صالح | válido
-w to assume | предполагать | suponer | supposer | annehmen | 假定 | يفترض | supor
+w to assume (to suppose) | предполагать | suponer | supposer | annehmen | 假定 | يفترض | supor
 w to conclude | заключать | concluir | conclure | schlussfolgern | 得出结论 | يستنتج | concluir
 w to cite | цитировать | citar | citer | zitieren | 引用 | يستشهد | citar
 s The data suggest that sleep improves memory. | Данные позволяют предположить, что сон улучшает память. | Los datos sugieren que el sueño mejora la memoria. | Les données suggèrent que le sommeil améliore la mémoire. | Die Daten deuten darauf hin, dass Schlaf das Gedächtnis verbessert. | 数据表明，睡眠能改善记忆力。 | تشير البيانات إلى أن النوم يحسن الذاكرة. | Os dados sugerem que o sono melhora a memória.

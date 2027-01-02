@@ -216,3 +216,4 @@ a | frighten :: the child | пугать/испугать :: ребёнка | as
 a | surprise :: my friends | удивлять/удивить :: друзей | sorprender :: a mis amigos | surprendre :: mes amis | überraschen :: meine Freunde | 给 (惊喜) :: 朋友们一个惊喜 | فاجأ :: أصدقائي=aṣdiqāʾī | surpreender :: os meus amigos
 a P | guard :: the house | охранять :: дом | vigilar :: la casa | garder :: la maison | bewachen :: das Haus | 看守 :: 房子 | حرس au ḥirāsa :: البيت=al-bayt | vigiar :: a casa
 a P | control :: the quality | контролировать/проконтролировать :: качество | controlar :: la calidad | contrôler :: la qualité | kontrollieren :: die Qualität | 控制 :: 质量 | راقب :: الجودة=al-jawda | controlar :: a qualidade
+a | go up :: ^the price^ | повышаться/повыситься :: ^цена~f^ | subir :: ^el precio^ | augmenter :: ^le prix~m^ | steigen :: ^der Preis^ | 上涨 :: ^价格^ | ارتفع :: ^السعر=as-siʿr^ | subir :: ^o preço^

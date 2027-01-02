@@ -60,7 +60,7 @@ w How much is it? | Сколько это стоит? | ¿Cuánto cuesta? | Comb
 w Help! | Помогите! | ¡Socorro! | Au secours ! | Hilfe! | 救命！ | النجدة! | Socorro! || an-najda!
 @ deck a1-signs
 t | Signs you will see | Вывески и надписи | Carteles que verás | Panneaux et affiches | Schilder im Alltag | 常见标牌 | لافتات ستراها | Placas que você vai ver
-w open | открыто | abierto | ouvert | geöffnet | 营业中 | مفتوح | aberto || maftūḥ
+w open | открыто | abierto | ouvert | geöffnet, offen | 营业中, 开着 | مفتوح | aberto || maftūḥ
 w closed | закрыто | cerrado | fermé | geschlossen | 已打烊 | مغلق | fechado || mughlaq
 w the entrance | вход | la entrada | l'entrée | der Eingang | 入口 | المدخل | a entrada || al-madkhal
 w the exit | выход | la salida | la sortie | der Ausgang | 出口 | المخرج | a saída || al-makhraj
@@ -117,7 +117,7 @@ w Wednesday | среда | miércoles | mercredi | Mittwoch | 星期三 | الأ
 w Thursday | четверг | jueves | jeudi | Donnerstag | 星期四 | الخميس | quinta-feira || al-khamīs
 w Friday | пятница | viernes | vendredi | Freitag | 星期五 | الجمعة | sexta-feira || al-jumʿa
 w Saturday | суббота | sábado | samedi | Samstag | 星期六 | السبت | sábado || as-sabt
-w Sunday | воскресенье | domingo | dimanche | Sonntag | 星期日 | الأحد | domingo || al-aḥad
+w Sunday | воскресенье | domingo | dimanche | Sonntag | 星期日, 星期天 | الأحد | domingo || al-aḥad
 w today | сегодня | hoy | aujourd'hui | heute | 今天 | اليوم | hoje || al-yawm
 w tomorrow | завтра | mañana | demain | morgen | 明天 | غدًا | amanhã || ghadan
 w yesterday | вчера | ayer | hier | gestern | 昨天 | أمس | ontem || ams
@@ -131,7 +131,7 @@ t | What time is it? | Который час? | ¿Qué hora es? | Quelle heure e
 w the hour | час | la hora | l'heure | die Stunde | 小时 | الساعة | a hora || as-sāʿa
 w the minute | минута | el minuto | la minute | die Minute | 分钟 | الدقيقة | o minuto || ad-daqīqa
 w the day | день | el día | le jour | der Tag | 天 | اليوم | o dia || al-yawm
-w the year | год | el año | l'année | das Jahr | 年 | السنة | o ano || as-sana
+w the year | год | el año | l'année, l'an | das Jahr | 年 | السنة | o ano || as-sana
 w the morning | утро | la mañana | le matin | der Morgen | 早上 | الصباح | a manhã || aṣ-ṣabāḥ
 w the afternoon | день (после обеда) | la tarde | l'après-midi | der Nachmittag | 下午 | بعد الظهر | a tarde || baʿda ẓ-ẓuhr
 w the evening | вечер | la tarde-noche | le soir | der Abend | 晚上 | المساء | a noite || al-masāʾ
@@ -224,14 +224,14 @@ goal | I can talk about my family and say what belongs to whom. | Я умею р
 t | Family and friends | Семья и друзья | Familia y amigos | Famille et amis | Familie und Freunde | 家人和朋友 | العائلة والأصدقاء | Família e amigos
 w the mother | мать | la madre | la mère | die Mutter | 妈妈 | الأم | a mãe || al-umm
 w the father | отец | el padre | le père | der Vater | 爸爸 | الأب | o pai || al-ab
-w the sister | сестра | la hermana | la sœur | die Schwester | 姐妹 | الأخت | a irmã || al-ukht
-w the brother | брат | el hermano | le frère | der Bruder | 兄弟 | الأخ | o irmão || al-akh
+w the sister | сестра | la hermana | la sœur | die Schwester | 姐姐, 妹妹 | الأخت | a irmã || al-ukht
+w the brother | брат | el hermano | le frère | der Bruder | 哥哥, 弟弟 | الأخ | o irmão || al-akh
 w the son | сын | el hijo | le fils | der Sohn | 儿子 | الابن | o filho || al-ibn
 w the daughter | дочь | la hija | la fille | die Tochter | 女儿 | الابنة | a filha || al-ibna
 w the wife | жена | la esposa | la femme | die Ehefrau | 妻子 | الزوجة | a esposa || az-zawja
 w the husband | муж | el marido | le mari | der Ehemann | 丈夫 | الزوج | o marido || az-zawj
-w the grandmother | бабушка | la abuela | la grand-mère | die Großmutter | 奶奶 | الجدة | a avó || al-jadda
-w the grandfather | дедушка | el abuelo | le grand-père | der Großvater | 爷爷 | الجد | o avô || al-jadd
+w the grandmother | бабушка | la abuela | la grand-mère | die Großmutter | 奶奶, 外婆 | الجدة | a avó || al-jadda
+w the grandfather | дедушка | el abuelo | le grand-père | der Großvater | 爷爷, 外公 | الجد | o avô || al-jadd
 w the child | ребёнок | el niño | l'enfant | das Kind | 孩子 | الطفل | a criança || aṭ-ṭifl
 w the friend | друг | el amigo | l'ami | der Freund | 朋友 | الصديق | o amigo || aṣ-ṣadīq
 s This is my brother. | Это мой брат. | Este es mi hermano. | C'est mon frère. | Das ist mein Bruder. | 这是我的兄弟。 | هذا أخي. | Este é o meu irmão. || hādhā akhī.

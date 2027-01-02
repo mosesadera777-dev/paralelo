@@ -36,13 +36,16 @@ function nav(now) {
   const el = $('#nav');
   el.innerHTML = `<a class="logo" href="#path"><i></i><i></i><span>Paralelo</span></a><div class="tabs">${Object.keys(tabs).map(k => `<a href="#${k}" class="${k === now ? 'on' : ''}" ${k === now ? 'aria-current="page"' : ''}>${icon[k]}<span>${t(k)}</span></a>`).join('')}</div>
     <button type="button" class="asknav" id="open-helper">${icon.helper}<span>${t('helper')}</span></button><button type="button" class="ic" id="open-you" aria-label="${t('you')}" title="${t('you')}">${icon.you}</button>`;
-  $('#open-helper').onclick = helper; $('#open-you').onclick = () => you({ go, refresh: show });
+  $('#open-helper').onclick = helper; $('#open-you').onclick = () => you({ go, refresh: show }); fit();
 }
+/** long words (Библиотека) on a narrow window: the labels move under the icons */
+function fit() { const el = $('#nav'); el.classList.remove('tight'); el.classList.toggle('tight', innerWidth > 760 && el.scrollWidth > el.clientWidth + 1); }
+addEventListener('resize', fit); document.fonts?.ready.then(fit);
 
 addEventListener('hashchange', show);
 setTheme(state.theme); save();
 loadMap().then(() => loadUi('en')).then(async () => {
-  if (isOld()) upgrade(await fetch('data/v1.json').then(r => r.json()).catch(() => ({})));       // progress made with the first version
+  if (isOld()) { const slugs = await fetch('data/v1.json').then(r => r.json()).catch(() => null); if (slugs) upgrade(slugs); }       // progress made with the first version ; no connection: next time
   await show();
 }).catch(e => { console.error(e); $('#app').innerHTML = '<p class="fail">The lessons did not load. Check your connection and reload the page.</p>'; });
 

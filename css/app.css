@@ -130,9 +130,10 @@ h1.tt:lang(ar) { font-size: clamp(2.375rem, 1.6rem + 3vw, 3.75rem); line-height:
 .v-start #nav, .v-lesson #nav, .inlesson #nav { display: none } body.v-tab.inlesson { padding-bottom: env(safe-area-inset-bottom) }
 .tabs { display: flex; gap: 4px; margin-inline: auto }
 .tabs a { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 6px 16px; font-weight: 600; border-radius: 14px 14px 14px 4px; color: var(--soft) }
-.tabs a:hover { color: var(--ink); background: color-mix(in srgb, var(--l) 9%, transparent) }
+.tabs a span { white-space: nowrap } .tabs a:hover { color: var(--ink); background: color-mix(in srgb, var(--l) 9%, transparent) }
 .tabs a.on { color: var(--on-both); background: var(--both) }
-#nav .asknav { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 6px 16px; font-weight: 600; border-radius: 14px 14px 4px 14px; background: var(--sun); color: var(--on-sun) }
+#nav .asknav { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 6px 16px; font-weight: 600; border-radius: 14px 14px 4px 14px; background: var(--sun); color: var(--on-sun); white-space: nowrap }
+#nav.tight .tabs { gap: 2px } #nav.tight .tabs a { flex-direction: column; gap: 1px; padding: 5px 10px; font-size: .8125rem; line-height: 1.25; justify-content: center }
 #nav .asknav:hover { background: color-mix(in srgb, var(--sun) 82%, var(--k)) } #nav .asknav:active { scale: .97 }
 @media (max-width: 1000px) { #nav .asknav span { display: none } #nav .asknav { padding: 6px 11px } }
 @media (max-width: 760px) {

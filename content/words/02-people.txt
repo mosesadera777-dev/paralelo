@@ -28,6 +28,7 @@ a B1 single, unmarried | холостой, незамужняя | soltero | cél
 a B1 married | женатый, замужем | casado | marié | verheiratet | 已婚 | متزوج | casado
 a B1 pregnant | беременная | embarazada | enceinte | schwanger | 怀孕 | حامل | grávida
 n B2 the upbringing | воспитание | la crianza | l'éducation (des enfants) | die Erziehung | 教养 | التربية | a criação
+n A2 the grandchildren | внуки | los nietos | les petits-enfants | die Enkelkinder, die Enkel | 孙子孙女 | الأحفاد | os netos || al-aḥfād
 
 == people A1 | People | Люди | Las personas | Les gens | Menschen | 人 | الناس | As pessoas
 + person man woman child friend neighbour guest citizen
@@ -71,6 +72,7 @@ n A2 the traveller | путешественник | el viajero | le voyageur | d
 n A2 the visitor | посетитель, гость | el visitante | le visiteur | der Besucher | 访客, 来访者 | الزائر | o visitante || az-zāʾir
 a B1 older (brother, sister) | старший | mayor | aîné | älterer | 年长的 | أكبر سنا | mais velho
 a B1 younger (brother, sister) | младший | menor | cadet | jüngerer | 年幼的 | أصغر سنا | mais novo
+n A2 the old woman | старушка, старуха | la anciana | la vieille dame | die alte Frau | 老太太, 老奶奶 | العجوز | a senhora idosa || al-ʿajūz
 
 == life A2 | Life | Жизнь | La vida | La vie | Das Leben | 人生 | الحياة | A vida
 + childhood youth wedding birthday memory

@@ -92,7 +92,7 @@ d enough | достаточно, хватает | bastante, suficiente, basta | 
 d more | больше, более, ещё | más | plus, davantage, plus de | mehr | 更, 更多, 多, 再 | أكثر, المزيد | mais || akthar, al-mazīd
 d less, fewer | меньше, менее | menos | moins, moins de | weniger | 少, 更少, 不那么 | أقل | menos || aqall
 d most, the most | самый, самая, самое, больше всего, большинство | el más, la más, más, la mayoría | le plus, la plus, la plupart | am meisten, die meisten, meiste, meisten | 最, 大多数 | الأكثر, معظم, أكثر | o mais, a mais, mais, a maioria || al-akthar, muʿẓam
-t whole | целый, весь | entero, todo | entier, tout | ganz | 整, 整个, 一整天 | كامل, كله | inteiro, todo || kāmil
+t whole (entire) | целый, весь | entero, todo | entier, tout | ganz | 整, 整个, 一整天 | كامل, كله | inteiro, todo || kāmil
 t half | половина, пол, полтора | medio, media, mitad | demi, demie, moitié | halb, Hälfte, halbe | 半, 一半 | نصف | meio, meia, metade || niṣf
 == prepositions A1 | Where, when, with whom | Предлоги | Preposiciones | Prépositions | Präpositionen | 介词与方位词 | حروف الجر والظروف | Preposições
 r in | в, во | en, dentro de | dans, en, à | in | 在, 里, 里面, 中 | في | em, dentro de || fī
@@ -147,7 +147,7 @@ d inside | внутри, внутрь | dentro, adentro | dedans, à l'intérieu
 d outside, out | снаружи, на улице, наружу | fuera, afuera | dehors, à l'extérieur | draußen, außerhalb, raus, hinaus | 外面, 外, 外边 | في الخارج, خارج | fora, lá fora || fī l-khārij, khārija
 d up, upstairs | вверх, наверх, наверху | arriba, hacia arriba | en haut, vers le haut | oben, nach oben, hinauf, hoch | 上, 楼上, 上面 | أعلى, فوق | para cima, em cima, lá em cima || aʿlā, fawqa
 d down, downstairs | вниз, внизу | abajo, hacia abajo | en bas, vers le bas | unten, nach unten, hinunter, runter | 下, 楼下, 下面 | أسفل, تحت | para baixo, embaixo, lá embaixo || asfal, taḥta
-d back | назад, обратно | atrás, de vuelta, hacia atrás | en arrière, de retour | zurück | 回, 回来, 回去 | إلى الوراء, عائدا | de volta, para trás || ilā l-warāʾ
+d back (to a place) | назад, обратно | atrás, de vuelta, hacia atrás | en arrière, de retour | zurück | 回, 回来, 回去 | إلى الوراء, عائدا | de volta, para trás || ilā l-warāʾ
 d away, off | прочь, далеко, долой | fuera, lejos | loin, au loin | weg, fort, ab | 走, 开, 掉 | بعيدا | embora, longe || baʿīdan
 d straight on | прямо | todo recto, recto, derecho | tout droit | geradeaus | 一直, 直 | مباشرة, إلى الأمام | reto, em frente || mubāsharatan
 d on the left, left | слева, налево, левый | a la izquierda, izquierda, izquierdo | à gauche, gauche | links, nach links, linke | 左边, 左, 左转 | على اليسار, يسار, يسارا | à esquerda, esquerda, esquerdo || ʿalā l-yasār, yasār

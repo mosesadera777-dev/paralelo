@@ -1,5 +1,6 @@
 // Tap a word: what it means, what it is, why it looks like this. And "Why?": a whole sentence taken apart in colours.
 // The data comes from tools/gloss.py: one item per written word, e.g. "Ot1f~ams^a5+...": role, part of speech, dictionary row, form, cause.
+// A ' after the row: another word that means much the same as the entry.
 import { t, T, K, P, words, links, joiner, trim, plain, first, target, known, map, BIG, POS, pairFile, pairData, ruleNos } from './content.js';
 import { state } from './store.js';
 import { $, $$, esc, tt, kt, tools, btn, wire, phon, phonOf, rich } from './ui.js';
@@ -10,8 +11,8 @@ import { explainWord, explainSentence, hasAi } from './ai.js';
 
 export const ROLES = ['S', 'V', 'O', 'C', 'A', 'N', 'Q', 'L', 'X'];
 export const unpack = item => !item || item === '.' ? [] : item.split('+').map(p => {
-  const m = p.match(/^(.)(.)(=?)([0-9a-z]*)(?:~([^^]*))?(?:\^(.*))?$/); if (!m) return null;
-  const n = m[4] ? parseInt(m[4], 36) : -1; return { role: m[1], pos: m[2], verb: m[3] ? n : -1, row: m[3] ? -1 : n, form: m[5] || '', cause: m[6] || '' };
+  const m = p.match(/^(.)(.)(=?)([0-9a-z]*)('?)(?:~([^^]*))?(?:\^(.*))?$/); if (!m) return null;
+  const n = m[4] ? parseInt(m[4], 36) : -1; return { role: m[1], pos: m[2], verb: m[3] ? n : -1, row: m[3] ? -1 : n, like: !!m[5], form: m[6] || '', cause: m[7] || '' };
 }).filter(Boolean);
 export const loadVerbs = () => Promise.all([V.load(state.target), V.load(state.known), V.loadAbout(state.target)]);
 
@@ -42,10 +43,10 @@ export async function pop(el, ref, at) {
   closePop(); await loadVerbs(); const w = words(ref), word = trim(w[at]), parts = unpack(links(ref)[at]), box = document.createElement('div'); box.className = 'pop'; box.setAttribute('role', 'dialog');
   const spoken = target().code === 'ru' ? (P(ref).split(' ')[at] || '') : '', known_ = parts.map(p => [p, entry(p)]).filter(([, e]) => e);
   const main = known_[0]?.[1], say = parts.length === 1 && main?.p ? '' : '';
-  const block = ([p, e]) => `<div class="en">${kt(esc(e.k), 'mean', 'p')}<p class="meta"><b>${e.pos}</b> · ${e.lv}</p>${trim(plain(e.base)).toLowerCase() !== word.toLowerCase() ? `<p class="base">${t('baseform')} ${tt(esc(e.base))}${e.p ? ` <span class="ph" dir="ltr">${esc(e.p)}</span>` : ''}</p>` : e.p ? `<p class="ph" dir="ltr">${esc(e.p)}</p>` : ''}${[formText(p), causeText(p, w)].filter(Boolean).length ? `<p class="fo">${[formText(p), causeText(p, w)].filter(Boolean).join(': ')}</p>` : ''}</div>`;
+  const block = ([p, e]) => `<div class="en">${kt(esc(e.k), 'mean', 'p')}<p class="meta"><b>${e.pos}</b> · ${e.lv}</p>${trim(plain(e.base)).toLowerCase() !== word.toLowerCase() ? `<p class="base">${t(p.like ? 'muchlike' : 'baseform')} ${tt(esc(e.base))}${e.p ? ` <span class="ph" dir="ltr">${esc(e.p)}</span>` : ''}</p>` : e.p ? `<p class="ph" dir="ltr">${esc(e.p)}</p>` : ''}${[formText(p), causeText(p, w)].filter(Boolean).length ? `<p class="fo">${[formText(p), causeText(p, w)].filter(Boolean).join(': ')}</p>` : ''}</div>`;
   box.innerHTML = `<div class="popin" data-t="${esc(word)}" data-k="${esc(main ? first(main.k) : '')}" data-p="${esc(spoken ? phonOf(word, spoken) : '')}" data-s="${esc(main?.pos || '')}"><div class="ptop">${tt(esc(word), 'tx', 'p')}${tools(word, { say: false, save: !!main })}</div>
     ${known_.length ? known_.map(block).join('') : parts[0]?.pos === 'N' ? `<p class="meta"><b>${t('name')}</b></p>` : `<p class="nt">${t('noentry')}</p>${kt(esc(K(ref)), '', 'p')}`}
-    <div class="pacts">${known_.some(([p]) => p.verb >= 0) ? `<a class="link" href="#verbs/${V.info()[known_.find(([p]) => p.verb >= 0)[0].verb][0]}">${t('fulltable')}</a>` : ''}<button type="button" class="link" data-why>${t('whysent')}</button></div></div>`;
+    <div class="pacts">${known_.filter(([p]) => p.verb >= 0).slice(0, 1).map(([p, e]) => `<a class="link" href="#verbs/${V.info()[p.verb][0]}">${t('fulltable')}${p.like ? `: ${tt(esc(e.base))}` : ''}</a>`).join('')}<button type="button" class="link" data-why>${t('whysent')}</button></div></div>`;
   document.body.append(box); el.classList.add('hit'); wire(box);
   const r = el.getBoundingClientRect(), W = Math.min(340, innerWidth - 24), H = box.firstElementChild.offsetHeight; box.style.width = W + 'px';
   const top = r.bottom + 10 + H > innerHeight && r.top > H + 80 ? r.top - H - 10 : r.bottom + 8; box.style.top = scrollY + top + 'px'; box.style.left = Math.max(12, Math.min(innerWidth - W - 12, r.left + r.width / 2 - W / 2)) + 'px';

@@ -318,7 +318,7 @@ w tall | высокий | alto | grand | groß | 高 | طويل | alto || ṭaw�
 w slim | стройный | delgado | mince | schlank | 苗条 | نحيف | magro || naḥīf
 w beautiful | красивый | hermoso | beau | schön | 漂亮 | جميل | bonito || jamīl
 w young | молодой | joven | jeune | jung | 年轻 | شاب | jovem || shābb
-w old | старый | viejo | vieux | alt | 老 | عجوز | velho || ʿajūz
+w old | старый | viejo | vieux | alt | 老, 旧 | عجوز, قديم | velho || ʿajūz, qadīm
 w hair | волосы | el pelo | les cheveux | die Haare | 头发 | الشعر | o cabelo || ash-shaʿr
 w the beard | борода | la barba | la barbe | der Bart | 胡子 | اللحية | a barba || al-liḥya
 w the glasses | очки | las gafas | les lunettes | die Brille | 眼镜 | النظارة | os óculos || an-naẓẓāra
