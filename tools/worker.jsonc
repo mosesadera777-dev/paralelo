@@ -1,0 +1,14 @@
+// Settings of the optional answering service in worker.js. README.md ("Free questions") says how to put it online.
+{
+  "name": "paralelo-answers",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "vars": {
+    // the address of the website, without a path: questions from anywhere else are refused
+    "ORIGIN": "https://mosesadera777-dev.github.io",
+    // the name of a current Claude model, from https://platform.claude.com/docs/en/about-claude/models/overview
+    "MODEL": ""
+  },
+  // about ten questions a minute for one visitor
+  "ratelimits": [{ "name": "LIMIT", "namespace_id": "1001", "simple": { "limit": 10, "period": 60 } }]
+}
