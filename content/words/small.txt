@@ -46,6 +46,7 @@ t their | их, свой | su, sus, suyo | leur, leurs | ihr, ihre | 他们的, 
 t one's own | свой, собственный | propio, su | propre | eigen, eigener | 自己的 | خاص, الخاص | próprio, seu || khāṣṣ
 p mine | мой, моя, моё | mío, mía | le mien, la mienne, à moi | meiner, meins | 我的 | لي | meu, minha || lī
 p A2 the one who, the one which | тот, кто; тот, который | el que, la que, los que, las que | celui, celle, ceux, celles | derjenige, diejenige, der | 的人, 的那个 | الذي, من | aquele que, aquela que, quem || alladhī, man
+p A2 each other, one another | друг друга, друг другу, друг с другом, друг к другу, друг напротив друга | uno a otro, unos a otros, el uno al otro, entre sí | l'un l'autre, les uns les autres, entre eux | einander, gegenseitig, zueinander | 互相, 彼此, 相互 | بعضهم بعضا, بعضهم, بعضنا بعضا | um ao outro, uns aos outros, uns dos outros, entre si || baʿḍuhum baʿḍan, baʿḍuhum, baʿḍunā baʿḍan
 p B2 whoever, anyone who | кто бы ни, любой, кто | quien, quienquiera que | quiconque | wer, wer auch immer | 无论谁, 谁 | أيا كان, كل من | quem quer que, quem
 p B2 whatever, anything that | что бы ни, что угодно | cualquier cosa, lo que sea | n'importe quoi, quoi que ce soit | was auch immer, egal was | 无论什么, 随便什么 | مهما, أي شيء | qualquer coisa, o que quer que
 == questions A1 | Question words | Вопросительные слова | Palabras para preguntar | Les mots pour questionner | Fragewörter | 疑问词 | أدوات الاستفهام | Palavras para perguntar
@@ -153,6 +154,7 @@ d straight on | прямо | todo recto, recto, derecho | tout droit | geradeaus
 d on the left, left | слева, налево, левый | a la izquierda, izquierda, izquierdo | à gauche, gauche | links, nach links, linke | 左边, 左, 左转 | على اليسار, يسار, يسارا | à esquerda, esquerda, esquerdo || ʿalā l-yasār, yasār
 d on the right, right | справа, направо, правый | a la derecha, derecha, derecho | à droite, droite, droit | rechts, nach rechts, rechte | 右边, 右, 右转 | على اليمين, يمين, يمينا | à direita, direita, direito || ʿalā l-yamīn, yamīn
 r B1 within (a time, limits) | в течение, в пределах, за | en, dentro de, en el plazo de | en, dans un délai de | innerhalb, binnen | 之内, 以内, 内 | خلال, في غضون | em, dentro de
+r B1 past (going past something) | мимо | por delante de | devant | vorbei an, vorbei | 经过, 路过 | مرورا بـ, بجوار | por, ao lado de
 d B1 with it, with that | с этим, этим | con eso, con ello | avec ça, avec cela | damit | 用这个 | بذلك, به | com isso
 d B1 for it, for that | за это, для этого | para eso, por eso, para ello | pour ça, pour cela | dafür | 为此, 为这个 | لذلك, من أجل ذلك | para isso, por isso
 d B1 about it, about that | об этом, на этот счёт | de eso, sobre eso | à ce sujet, là-dessus | darüber, davon | 关于这个 | عن ذلك, حول ذلك | sobre isso, disso
@@ -188,6 +190,7 @@ d for example | например | por ejemplo | par exemple | zum Beispiel | �
 c B1 as long as, provided that | если только, лишь бы, пока | siempre que, con tal de que, mientras | pourvu que, tant que, à condition que | solange, sofern | 只要 | ما دام, طالما, شرط أن | desde que, contanto que, enquanto
 c B1 not only | не только | no solo, no sólo | non seulement | nicht nur | 不仅, 不但, 不只 | ليس فقط, لا فقط | não só, não apenas
 c B1 either ... or | или, либо | o bien, o | soit, ou bien | entweder | 要么, 或者 | إما | ou, ou então
+x A2 and so on | и так далее, и тому подобное | etcétera, y así | et cetera, et ainsi de suite | und so weiter | 等等 | وهكذا, إلى آخره | et cetera, e assim por diante || wa-hākadhā, ilā ākhirih
 c B2 no matter (what, how) | независимо от, неважно | no importa, da igual | peu importe, quel que soit | egal, ganz gleich | 不管, 无论 | بغض النظر عن, مهما | não importa, seja qual for
 == adverbs A1 | Yes, no, very, already | Да, нет, очень, уже | Sí, no, muy, ya | Oui, non, très, déjà | Ja, nein, sehr, schon | 副词与语气词 | الظروف والأدوات | Sim, não, muito, já
 x yes | да | sí | oui, si | ja, doch | 是, 是的, 对, 有, 好 | نعم, أجل, بلى | sim || naʿam, ajal, balā
@@ -233,6 +236,7 @@ d quite, rather, pretty | довольно, вполне | bastante | assez, plu
 d so, that much | так, настолько, такой | tan, tanto, así de | si, tellement, tant, aussi | so, dermaßen | 那么, 这么, 太, 如此 | هكذا, إلى هذا الحد, جدا | tão, tanto || hākadhā, ilā hādhā l-ḥadd
 d so, like this, this way | так, вот так, таким образом | así, de esta manera | ainsi, comme ça, de cette façon | so, auf diese Weise | 这样, 那样, 这么 | هكذا, بهذه الطريقة, كذلك | assim, desse jeito || hākadhā, bi-hādhihi ṭ-ṭarīqa
 d better | лучше, лучший | mejor, mejores | mieux, meilleur, meilleure | besser, lieber | 更好, 好一点, 好一些 | أفضل, أحسن, خير | melhor, melhores || afḍal, aḥsan
+d B1 rather, would rather | скорее, лучше, охотнее | más bien, antes | plutôt | lieber, eher | 宁愿, 宁可 | بالأحرى, أولى | antes, de preferência
 d best | лучше всего, лучший, самый лучший | el mejor, la mejor, lo mejor, mejor | le meilleur, la meilleure, le mieux | am besten, beste, bester, besten | 最好 | الأفضل, أفضل, الأحسن | o melhor, a melhor, melhor || al-afḍal, afḍal
 d worse, worst | хуже, худший | peor, peores | pire, moins bien, plus mal | schlechter, schlimmer, schlimmste | 更糟, 更坏, 最糟, 更差 | أسوأ, الأسوأ | pior, piores || aswaʾ
 d together | вместе | juntos, juntas, junto, juntos, a la vez | ensemble | zusammen, gemeinsam, miteinander | 一起, 一块儿, 共同 | معا, سويا | juntos, juntas, junto || maʿan, sawiyyan
@@ -248,9 +252,11 @@ i well, so | ну, итак, что ж | bueno, pues | eh bien, bon, ben | na, n
 i oh | ой, ах, о | ah, ay, oh | oh, ah | oh, ach | 哦, 啊, 哎呀 | آه, أوه | ah, oh, ai || āh
 i come on, let's | давай, давайте, пойдём | vamos, venga, anda | allez, allons | komm, los, lass uns | 走吧, 来, 加油 | هيا, هيا بنا, دعنا | vamos, vai, anda || hayyā, hayyā binā
 d B1 besides, moreover | кроме того, к тому же | además | en plus, de plus | außerdem | 而且, 此外 | علاوة على ذلك, كما أن | além disso
+a B1 unable | не в состоянии, неспособный | incapaz | incapable | unfähig | 无法 | عاجز, غير قادر | incapaz
 d A2 definitely, surely | обязательно, наверняка | seguro, sin falta | certainement, sûrement | bestimmt, sicher | 一定, 肯定 | بالتأكيد, حتما | com certeza || bi-t-taʾkīd
 d A2 at all | вообще, совсем | en absoluto, para nada | du tout | überhaupt, gar | 根本, 完全 | على الإطلاق, أبدا | de jeito nenhum, absolutamente || ʿalā l-iṭlāq
 d B1 further, on | дальше, вперёд | más adelante, más allá | plus loin | weiter | 继续, 往前 | إلى الأمام, أبعد | mais adiante
+d B1 from there | оттуда | desde allí, de allí | de là | von dort, daher | 从那里, 从那儿 | من هناك | de lá, dali
 d A2 somewhere | где-то, куда-то, где-нибудь, куда-нибудь | en algún lugar, en alguna parte, a algún sitio | quelque part | irgendwo, irgendwohin | 某个地方、某处、哪儿 | في مكان ما | em algum lugar || fī makān mā
 d B1 secondly | во-вторых | en segundo lugar | deuxièmement | zweitens | 其次、第二 | ثانيًا | em segundo lugar
 

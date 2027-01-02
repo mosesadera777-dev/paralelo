@@ -192,6 +192,7 @@ def zh_cut(t, known, keep=()):
         if best[i] is None: continue
         for j in range(i + 1, n + 1):
             w = s[i:j]; ok = (w,) in known or all(c in DIGITS for c in w)
+            if len(w) > 1 and w[0] == '十' and i and s[i - 1] in DIGITS: ok = False                                     # 三十一: 30 + 1, not 3 + 11
             if (ok or j == i + 1) and (best[j] is None or best[i][0] + (1 if ok else 5) < best[j][0]): best[j] = (best[i][0] + (1 if ok else 5), best[i][1] + [w])
     cut = best[n] if not re.fullmatch('.得到', s) else (2, [s[0], '得', '到'])
     if cut[0] >= 5 or len(cut[1]) < 2 or s in keep and max(map(len, cut[1])) < 2: return [t]
@@ -316,10 +317,45 @@ def run(G):
         return [p for t in toks for p in zh_cut(t, known, G['zh_keep'])] if l == 'zh' else toks
     miss = {l: Counter() for l in CORE}; total = Counter(); hit = Counter()
     SUBJECTS, OBJECTS = ({G['words'][x] for x in y.split()} for y in ('i he she it we they you you-polite you-all', 'me him her it-that-thing us them you-to-you you-to-you-polite you-to-you-all'))
-    YESNO, GIVE = G['words']['makes-a-yes-no-question'], -1 - vid['give-back']; RARE = {G['words'][x] for x in ('on-a-day', 'at-a-time', 'per')}
+    YESNO, GIVE, AWAY, PILL = G['words']['makes-a-yes-no-question'], -1 - vid['give-back'], G['words']['away-off'], -1 - vid['take-medicine']; RARE = {G['words'][x] for x in ('on-a-day', 'at-a-time', 'per')}
     HAD, WENT = (G['words'][x] for x in ('have-helper-for-the-past-i-have-seen', 'have-helper-for-the-past-of-verbs-like-go-and-become')); HAVE, BE = {-1 - vid['have']}, {-1 - vid[x] for x in ('be-someone', 'be-somewhere')}
     SELF, COUNT, POSS = (G['words'][x] for x in ('points-back-to-the-same-person', 'counting-word-stands-between-number-and-noun', 's')); MEASURE = {k[0] for v in index['zh'].values() for k, e in v if e == COUNT}
     def counted(p): return p is not None and (p.pos == 'm' or all(c in DIGITS for c in p.text) or p.text in ('这', '那', '哪', '几', '每', '某', '半', '整', '多少', '好几', '另', '同', '前', '后', '第', '上', '下') or p.text[0] == '第' or p.text in MEASURE)      # three, this, every ... + counting word
+    THE, LINK, THERE, JOBLESS, YOU = (G['words'][x] for x in ('the', 'who-which-that-linking', 'there-is-there-are', 'unemployed-person', 'you-to-you-polite')); ONDAY, ATTIME, PER = (G['words'][x] for x in ('on-a-day', 'at-a-time', 'per'))
+    names = lambda w: {G['words'][x] for x in w.split()}; known_as = lambda what: {l: {f for f, v in index[l].items() if any(e in what and len(k) == 1 for k, e in v)} for l in CORE}
+    DAYS = known_as(names('monday tuesday wednesday thursday friday saturday sunday day date weekend birthday christmas new-years-eve anniversary holiday')); UNITS = known_as(names('day week month year hour minute second-of-time night'))
+    HOURS = known_as({e for e, r in enumerate(rows) if 'time' in r[2] and r[3] == 'n'})
+    def timely(l, T, got, k, e):
+        """am, el, at, im: on (a day), at (a time), per only if such a word follows"""
+        i = next(j for j, x in enumerate(T) if x is got[-1]); n = next((x for x in T[i + 1:i + 5] if x.pos in 'nNm' or {x.lem, low(x.text)} & HOURS[l]), None)
+        if n is None: return False
+        w = {n.lem, low(n.text)}
+        if e == ONDAY: return n.pos == 'm' or bool(w & DAYS[l]) or l == 'de' and bool(re.search('(tag|morgen|mittag|abend|wochenende)s?$', low(n.text)))
+        if e == ATTIME: return n.pos == 'm' or bool(w & HOURS[l])
+        if len(k) == 1 and low(got[0].text) in ('par', 'por'): return T[i + 1:i + 2] == [n] and (bool(w & UNITS[l]) or n.lem in ('personne', 'persona', 'pessoa', 'enfant', 'cabeza', 'cabeça'))
+        if len(k) == 1 and low(got[0].text) not in ('al', 'ao', 'à'): return True
+        j = next(j for j, x in enumerate(T) if x is got[0]); return bool(w & UNITS[l]) and j > 0 and (T[j - 1].pos in 'mn' or low(T[j - 1].text) in ('mal', 'veces', 'vez', 'vezes', 'fois') or low(T[j - 1].text).endswith('mal'))
+    verbs_with = lambda l, name: {w.rstrip('_') for w in re.search(rf"const {name} = set\('([^']*)'", (Path(__file__).resolve().parent.parent / f'js/verbs/{l}.js').read_text(encoding='utf-8'))[1].split()}
+    TO_BE = {'fr': verbs_with('fr', 'ETRE'), 'de': verbs_with('de', 'SEIN')}
+    def helper(l, x, T):
+        """have, haber, ter, avoir, être, haben, sein in front of a participle: 'had', or 'went' for the verbs with être and sein ; '' = a full verb (I have time, c'est bon)"""
+        i = next((j for j, y in enumerate(T) if y is x), 0); part = lambda y: y is not None and y.f.get('VerbForm') == 'Part' and not (l == 'fr' and y.f.get('Tense') == 'Pres')
+        if l == 'en': return 'had' if x.dep == 'aux' and x.lem == 'have' else ''
+        if l == 'de':
+            m = next((y for y in T if y is not x and y.head == x.i and y.dep in ('oc', 'pd') and part(y)), None)
+            if m is None: return ''
+            return 'had' if x.lem == 'haben' else 'went' if x.lem == 'sein' and (m.lem in TO_BE[l] or re.match('(?!be|ver|zer|ge)', m.lem) and any(len(b) > 4 and m.lem.endswith(b) for b in TO_BE[l])) else ''
+        m = next((y for y in T if y.i == x.head), None) if x.dep.startswith('aux') else None
+        if not part(m):
+            m = None
+            for y in T[i + 1:i + 5]:
+                if part(y): m = y; break
+                if not (y.pos in 'dpPx' or low(y.text) in ('pas', 'plus', 'jamais', 'rien', 'bien', 'já', 'sempre', 'nunca', 'não', 'été')) or l == 'es': break
+        if m is None or low(x.text) in ('hay', 'há'): return ''
+        if l != 'fr': return 'had' if x.lem in ('haber', 'ter', 'haver') else ''
+        if x.lem == 'avoir': return 'had'
+        before = [low(y.text) for y in T[max(0, i - 3):i] if low(y.text) not in ('y', 'en', 'ne', "n'")]; own = before[-1:] and (before[-1] in ('me', "m'", 'te', "t'", 'se', "s'") or before[-1] in ('nous', 'vous') and before[-2:-1] == before[-1:])
+        return 'went' if x.lem == 'être' and x.f.get('VerbForm') != 'Part' and (own or m.lem in TO_BE[l]) else ''
     def match(l, toks):
         """[(first token, length, entry)] for everything in the sentence that has an entry"""
         out = []; t = [x for x in toks if x.pos != '.']; n = len(t)
@@ -334,9 +370,16 @@ def run(G):
                     if x.own == '*v' and len(k) == 1 and e >= 0 and rows[e][3] != 'v': continue                 # demande-moi: ask, not request
                     if e == YESNO and l == 'fr' and form != 'est': continue                                     # ne serait-ce que
                     if e == GIVE and l == 'zh' and x.text == '还' and (x.f.get('tag') != 'VV' or i + 1 < n and t[i + 1].i == x.i and t[i + 1].text not in ('给', '回', '回去', '清', '钱', '书')): continue          # 还要: still
+                    if l == 'zh' and (e == AWAY and not (i and t[i - 1].pos == 'v') or e == PILL and not any('药' in y.text or '片' in y.text for y in t)): continue      # 拿走: away ; 吃药: take, not eat
                     if len(k) == 1 and (x.dep in WHO and e in OBJECTS or x.dep in WHOM and e in SUBJECTS): continue
                     if e >= 0 and rows[e][3] == 'N' and x.text[0].islower(): continue                          # klein, brown, rosa: not a name
-                    if e == COUNT and not counted(t[i - 1] if i else None): continue
+                    if e == COUNT and not counted(t[i - 1] if i else None) and not (x.f.get('tag') == 'M' and i and t[i - 1].pos == 'v'): continue
+                    if len(k) == 1 and (e in (HAD, WENT, THERE) or e in HAVE or e in BE) and l in ('en', 'es', 'fr', 'de', 'pt'):
+                        h = helper(l, x, t)
+                        if (e in (HAD, WENT)) != bool(h) or h and e != (WENT if h == 'went' else HAD): continue
+                    if e == THE and (x.pos == 'p' and l in ('es', 'fr', 'pt', 'de') and not (l in ('es', 'pt') and i + 1 < n and low(t[i + 1].text) in ('de', 'do', 'da', 'dos', 'das', 'del')) or l == 'de' and low(x.text) in ('dessen', 'deren', 'denen')): continue      # la veo: her, not the
+                    if l == 'de' and (e == LINK and x.pos == 't' and low(x.text) not in ('dessen', 'deren', 'denen') and x.lem not in ('welcher', 'welch') or e in (POLITE, YOU) and (x.text[0].islower() or x.f.get('Number') == 'Sing')): continue
+                    if l == 'es' and e == JOBLESS and x.pos != 'n': continue                                    # el tren está parado
                     if e >= 0 and rows[e][3] in 'Prcqxi' and l not in ('ru', 'ar', 'zh') and form != k[0] and len(k) == 1: continue
                     if e >= 0 and rows[e][3] == 'i' and len(k) == 1 and x.pos == 'a' and i + 1 < n and t[i + 1].pos in 'nN': continue
                     if len(k) > 1:                                        # the other words follow, for verbs with a gap
@@ -478,7 +521,7 @@ def run(G):
         for n in range(lo, hi):
             S = {l: src(l, text[c][l][n]) for l in CORE}; tk = {l: parts(l, tokens(l, S[l], nlp[l][S[l]])) if S[l] in nlp[l] else [] for l in CORE}
             M = {l: match(l, tk[l]) for l in CORE}; votes = Counter(e for l in CORE for e in {m[1] for m in M[l]})
-            for l in CORE: M[l] = [m for m in M[l] if ((m[2], m[1]) not in weak[l] and not (m[1] in RARE and len(m[2]) == 1)) or votes[m[1]] > 2]
+            for l in CORE: M[l] = [m for m in M[l] if ((m[2], m[1]) not in weak[l] and not (m[1] in RARE and len(m[2]) == 1)) or votes[m[1]] > 2]; T = [t for t in tk[l] if t.pos != '.']; M[l] = [m for m in M[l] if m[1] not in RARE or timely(l, T, m[0], m[2], m[1])]
             EN.clear(); EN.update(low(t.text) for t in tk['en'])
             for l in CORE:
                 best = {}; mine = {id(got[0]) for got, e, k in M[l] if (k, e) not in other[l] and votes[e] > 1}        # words that have an entry of their own
@@ -509,10 +552,12 @@ def run(G):
                     else: miss[l][(t.lem, t.pos)] += 1
                 syntax.roles(l, tk[l], S[l]); syntax.forms(l, tk[l])
                 if l in MINE: oneself(l, tk[l], votes)
-                at = {t.i: t for t in tk[l]}; done = lambda t: (h := at.get(t.head)) is not None and h.pos == 'v' and h.f.get('VerbForm') == 'Part'
-                for t in tk[l] if l in ('en', 'es', 'fr', 'de', 'pt') else ():
-                    if t.form == 'aux' and t.dep != 'aux:pass' and t.ref in HAVE: t.ref = HAD                                      # j'ai vu
-                    if t.form == 'aux' and t.ref in BE and (l == 'fr' and t.dep == 'aux:tense' and done(t) or l == 'de'): t.ref = WENT             # je suis allé, ich bin gegangen
+                for t in T if l in ('en', 'es', 'fr', 'de', 'pt') else ():             # j'ai vu, ich bin gegangen: helpers ; j'ai faim, ich bin da: full verbs
+                    if t.ref in HAVE or t.ref in BE or t.ref in (HAD, WENT):
+                        h = helper(l, t, T)
+                        if h: t.ref = WENT if h == 'went' else HAD
+                        elif not h and t.ref == HAD: t.ref = THERE if l == 'es' else next(iter(HAVE))
+                        elif not h and t.ref == WENT: t.ref = THERE if l == 'es' else max(sorted(BE), key=lambda e: votes[e]) if t.lem in ('être', 'sein') else next(iter(HAVE))
                 for j, t in enumerate(tk[l]):                            # a greeting, a thank-you, yes and no have no job in the sentence
                     if t.ref in GREET and not (l == 'zh' and t.pos == 'v') and (len(tk[l]) == 1 or t.pos == 'i' or any(x is not t and x.ref == t.ref for x in tk[l][max(0, j - 2):j + 3])) or t.ref in YES and t.role != 'N' and tk[l][j + 1:j + 2] and tk[l][j + 1].pos == '.': t.role = ''
                 k_[l].append(write(l, S[l], tk[l], rows)); tok_[l].append(tk[l])

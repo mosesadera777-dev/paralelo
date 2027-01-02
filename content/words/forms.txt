@@ -73,7 +73,7 @@ to-transform:  | | convertir | | | 变成 | |
 to-replace:  | | sustituir | | | | |
 to-produce:  | | fabricar | | | | |
 to-arrest:  | | detener | | | | |
-to-add:  | ?прибавлять, ?прибавить | sumar | | hinzufügen | 加上, 加, ?添, ?补充 | | somar
+to-add:  | ?прибавлять, ?прибавить | sumar | | hinzufügen | 加上, 加, ?补充 | | somar
 to-employ:  | | | engager | | | |
 to-go:  | пойти, сходить, поехать, ездить, съездить | | se rendre | | | |
 to-go-out:  | | | | | 出去, 出来, 出 | خرج |
@@ -119,7 +119,7 @@ to-turn-on:  | | | | | | أشعل |
 to-happen:  | случиться, ?случаться | | | passieren | | تم |
 to-give:  | | | | | ?给出, ?授, ?授予 | منح |
 to-give-as-a-present:  | | | | ?verschenken | 送, 送给, ?送礼 | أهدى |
-to-cut:  | ?отрезать, ?разрубить | | ?découper | | ?剪, ?割, ?砍 | قص |
+to-cut:  | ?отрезать, ?разрубить | | ?découper | | ?割, ?砍 | قص |
 to-improve:  | | | | | | تحسن |
 to-fall:  | | | ?chuter | ?herunterfiel | 掉, 落 | انخفض |
 to-oppose: object | | | | | | اعترض |
@@ -154,7 +154,7 @@ to-try:  | ?постараться | | | ?ausprobieren | 试, 试试 | |
 to-hold:  | | | | | 拿着, 抓住, ?握 | |
 to-take:  | | coger, tomar | prendre | | 拿, 拿走 | | pegar
 to-catch:  | | coger | ?rattraper | | 抓 | | pegar
-to-carry:  | | | | | 拿, 提, ?扛 | |
+to-carry:  | | | | | 拿, 提 | |
 to-keep:  | | | | | 留, 保存 | ?احتفظ |
 to-wake-up:  | проснуться | | | | 醒, 醒来 | |
 to-love:  | полюбить | querer | | | | |
@@ -1236,3 +1236,68 @@ day: | | | | | 日 | |
 factory: ?mill | | | | | 厂 | |
 to-apologise: | | | | verzeihung | 致歉, 深表歉意 | |
 to-help: | | | | | 帮 | |
+price: | | | | | 物价 | |
+to-deliver: | | | | | 交货 | |
+day: | | | | | 白天 | |
+sun: | | | | | ?日 | |
+to-fall: | | | | | 落下 | |
+dream: | | | | | 做梦 | |
+low: | | | | | 低于 | |
+who-which-that-linking: | | | | denen | | |
+so-that-much: | столько, столь | tantos, tantas, tanta | autant | soviel, soviele | 这么多, 那么多 | | tantos, tantas, tanta
+since: | | | | | 从此, 从那以后, 此后 | |
+myself-yourself-himself-herself-themselves-itself-ourselves: | | | | | 本身 | |
+links-a-description-to-a-noun: | | | | | 之 | |
+little-a-bit: | | | | | 点儿, 少许 | |
+which-what-kind-of: | | | | | 哪些, 什么样, 何 | |
+how: | | | | | 怎 | |
+only: | | | | | 只好, 只能 | |
+whole-entire: | | | | | 整整, 一整 | |
+while: | | | | | 趁 | |
+as-soon-as-once: | | | | | 一旦 | |
+still: | | | | | 照样 | |
+once-long-ago: | | | | | ?曾, ?曾经 | |
+with: | | | | | 同, 随 | |
+in: | | | | | 于 | |
+early: | | | | | 早点 | |
+both: | | | | | 俩 | |
+quietly: | | | | | 小声 | |
+and: | | | | | 并且 | |
+this: | сей | | | | 此 | |
+well: | | | | | 好好 | |
+instead-of-instead: | | | | | 替 | |
+fortunately: | | | | | 幸亏 | |
+quite-rather-pretty: | | | | | 较 | |
+until-till-up-to: | | | | | 至 | |
+just-in-case: | | | | | 万一 | |
+life: | | | | | 一辈子 | |
+all: | | | | | 全都, 一共 | |
+twice-as-much: | вдвое | | | | | |
+lonely: | одиноко | | | | | |
+one: | одному | | | | | |
+because: | ибо | | | | | |
+fair: | справедливо | | | | | |
+thoughtless: | бездумно | | | | | |
+right-correct: | верно | | | | | |
+beautifully: | красиво | | | | | |
+there-is-no-need: | незачем | | | | | |
+legal: | законно | | | | | |
+sincere: | искренно, искренне | | | | | |
+outside-out: | вне | | | | | |
+wide: | широко | | | | | |
+really-truly: | поистине | | | | | والله |
+unfortunately: | увы | | | | | |
+they: | | | | | | هما |
+them: | | | | | | هما |
+their: | | | | | | هما |
+him: | | | | | | إياه |
+her: | | | | | | إياها |
+come-on-lets: | | | | | | يلا |
+that: | | | | | | ذاك |
+there-is-there-are: | | | | | | ثمة |
+what: | | | | | | شو |
+now: | | | | | | هلق |
+little-few: | | | | | | قليلون |
+tea: | | | | | | شايا |
+grateful: | | | | | | ممتنا |
+green: | | | | | | خضراوان, خضراوين |
